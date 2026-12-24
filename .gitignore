@@ -1,0 +1,9 @@
+# Publish only the built site; originals, zips and build caches stay local
+/*
+!/index.html
+!/_notes/
+!/.nojekyll
+!/.gitignore
+!/README.md
+/_notes/_build/cache/
+__pycache__/

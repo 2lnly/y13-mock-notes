@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IBOptionD_2018_MS</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<script>window.NOTES_ROOT="../../";try{var t=localStorage.getItem("notes-theme");if(t)document.documentElement.dataset.theme=t;var m=localStorage.getItem("notes-mode");if(m)document.documentElement.dataset.mode=m;}catch(e){}</script>
+
+</head>
+<body class="pdf s-cs">
+<header class="top">
+  <button class="iconbtn tocbtn" aria-label="Contents" title="Contents">☰</button>
+  <nav class="crumbs"><a href="../../../index.html">Home</a> <span class="sep">/</span> <a href="../../../index.html#cs">Computer Science</a> <span class="sep">/</span> <span>B4 ADT</span> <span class="sep">/</span> <b>IBOptionD_2018_MS</b></nav>
+  <div class="search"><input type="search" placeholder="Search all notes  ( / )" aria-label="Search all notes"><div class="results" hidden></div></div>
+  <div class="tools"><button class="iconbtn themebtn" title="Light / dark" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg></button></div>
+</header>
+<div class="layout has-toc"><aside class="toc"><div class="tochead"><input type="search" class="tocfilter" placeholder="Filter pages…"></div><ol><li><a href="#p1"><span class="n">1</span><span class="l">– 24 –</span></a></li><li><a href="#p2"><span class="n">2</span><span class="l">– 25 –</span></a></li><li><a href="#p3"><span class="n">3</span><span class="l">– 26 –</span></a></li><li><a href="#p4"><span class="n">4</span><span class="l">– 27 –</span></a></li><li><a href="#p5"><span class="n">5</span><span class="l">– 28 –</span></a></li><li><a href="#p6"><span class="n">6</span><span class="l">– 29 –</span></a></li><li><a href="#p7"><span class="n">7</span><span class="l">– 25 –</span></a></li><li><a href="#p8"><span class="n">8</span><span class="l">– 26 –</span></a></li><li><a href="#p9"><span class="n">9</span><span class="l">– 27 –</span></a></li><li><a href="#p10"><span class="n">10</span><span class="l">– 28 –</span></a></li><li><a href="#p11"><span class="n">11</span><span class="l">– 29 –</span></a></li><li><a href="#p12"><span class="n">12</span><span class="l">– 30 –</span></a></li><li><a href="#p13"><span class="n">13</span><span class="l">– 31 –</span></a></li><li><a href="#p14"><span class="n">14</span><span class="l">– 32 –</span></a></li><li><a href="#p15"><span class="n">15</span><span class="l">– 33 –</span></a></li><li><a href="#p16"><span class="n">16</span><span class="l">– 34 –</span></a></li></ol></aside><main class="main"><div class="dochead"><div class="kicker">Computer Science · B4 ADT</div><h1>IBOptionD_2018_MS</h1><div class="meta">16 pages · PDF · <a href="../../../cs/B4%20ADT/IBOptionD_2018_MS.pdf" target="_blank">Open original file ↗</a></div></div><section class="pdfpage" id="p1"><div class="shead"><a class="snum" href="#p1">Page 1</a></div><a class="pimg" href="../../pdfpages/cs/iboptiond-2018-ms-268a2/1.webp" data-n="1"><img loading="lazy" src="../../pdfpages/cs/iboptiond-2018-ms-268a2/1.webp" alt="Page 1" style="aspect-ratio:0.7069"></a><details class="ptext"><summary>Text on this page</summary><pre>– 24 –
+M18/4/COMSC/HP2/ENG/TZ0/XX/M 
+Option D — Object-oriented programming 
+15.
+(a) 
+public;
+Allows access to variables from outside of the class/unlimited access; 
+protected; 
+Allows access to variable from within the package (project) in which they are 
+created/subclasses; 
+final; 
+Prevents variables from being modified; 
+static; 
+Refers to variables that act on the class as a whole (and not on individual 
+objects); 
+Note: 
+
+Accept at most one example pertaining to methods.
+
+Do not accept two examples pertaining to the same modifier.
+[4] 
+(b)
+The OOP feature shown in the constructors (accept the 2 signatures) is
+overloading (accept polymorphism);
+The constructor methods have a different number / type of parameters / different
+parameters;
+The method calling the constructor / compiler will determine which of these
+methods is selected;
+By matching up with the parameters;
+[4] 
+(c)
+Silver;
+[1] 
+(d)
+Through the use of the (appropriate) array index / appropriate code description;
+Example:
+Individual object = allVisits[individual object’s location]
+[1] 
+(e)
+public boolean isGold()
+{
+return (statusNow.equals(&quot;Gold&quot;); // allows = 
+} 
+Award marks as follows: 
+Signature; 
+Correct comparison (allow use of getStatusNow()); 
+Return (that matches the signature – allow FT); 
+Note:  
+
+Allow the equivalent use of IF/THEN statements.
+
+Do not accept parameters to be passed.
+
+Do not allow the use of totalPoints.
+[3]</pre></details></section><section class="pdfpage" id="p2"><div class="shead"><a class="snum" href="#p2">Page 2</a></div><a class="pimg" href="../../pdfpages/cs/iboptiond-2018-ms-268a2/2.webp" data-n="2"><img loading="lazy" src="../../pdfpages/cs/iboptiond-2018-ms-268a2/2.webp" alt="Page 2" style="aspect-ratio:0.7069"></a><details class="ptext"><summary>Text on this page</summary><pre>– 25 –
+M18/4/COMSC/HP2/ENG/TZ0/XX/M 
+16.
+(a) 
+Award [1] for three compartments, [1] for correct + and –, and [1] for correct
+contents. 
+Visits 
+- hotelCode: String
+- days: int
++ Visits(String, int)
++ getDays():int
+Note:  
+
+allow variations in the format, but must use + / –
+
+accept additional getters/setters, but the given content must be present.
+[3] 
+(b)
+(i) 
+m102;
+[1] 
+(ii)
+0;
+[1] 
+(iii)
+6;
+[1] 
+(c)
+Example 1:
+public int calculateTotalPoints()
+{
+int totalPoints = 0; 
+for (int x = 0; x &lt; y; x++) 
+ { 
+totalPoints = totalPoints + allVisits[x].getDays(); 
+ } 
+totalPoints = totalPoints * 1000 + bonusPoints; 
+return totalPoints; 
+}  
+Award marks for correctly including the following: 
+Signature + matching return; 
+Loop through the number of visits (y); // do not allow length statements; 
+Any use of allVisits array; 
+Correct update of totalPoints (with or without bonusPoints); 
+Inclusion of bonus points outside of the loop (or if the loop is absent); 
+Example 2: 
+public int calculateTotalPoints() 
+{ 
+int totalDays = 0; 
+  for (int x = 0; x &lt; y; x++) 
+  { 
+totalDays = totalDays + allVisits[x].getDays(); 
+  } 
+totalPoints = totalDays * 1000 + bonusPoints; 
+  return totalPoints; 
+} 
+[5]</pre></details></section><section class="pdfpage" id="p3"><div class="shead"><a class="snum" href="#p3">Page 3</a></div><a class="pimg" href="../../pdfpages/cs/iboptiond-2018-ms-268a2/3.webp" data-n="3"><img loading="lazy" src="../../pdfpages/cs/iboptiond-2018-ms-268a2/3.webp" alt="Page 3" style="aspect-ratio:0.7069"></a><details class="ptext"><summary>Text on this page</summary><pre>– 26 –
+M18/4/COMSC/HP2/ENG/TZ0/XX/M 
+(d)
+public int daysMissing()
+{
+int pointsNeeded = 0; 
+int points; 
+// convert present status to minimum number of days   
+if (statusNow.equals(&quot;Silver&quot;)) 
+// allow = or use of 
+// isSilver() 
+ pointsNeeded = 10000; 
+else if (statusNow.equals(&quot;Gold&quot;)) // allow = or use of  
+// isGold() 
+pointsNeeded = 50000; 
+points = pointsNeeded - calculateTotalPoints();  
+if (points &gt; 0)  // might be negative 
+ { 
+ return points/1000; 
+ } 
+else 
+ { 
+ return 0; 
+ } 
+} 
+Award marks for correctly including the following: 
+Signature + return of an integer; 
+All required declaration (initialization if needed); 
+Conversion to points/days for all 3 statuses  // bronze can be the default; 
+Calculation of points missing (allow getTotalPoints() or the variable 
+totalPoints for calculateTotalPoints()) ; 
+Convert to days (divide by 1000)  // allow if the conversion has already taken place; 
+Returning calculated number;  // allow even if negative or if incorrect or without an 
+if else clause;
+Returning 0  // when the points needed would have been negative / when 
+required points have already been gained;
+[7] 
+(e)
+A generic class / Status / Point / Bronze class can be used as a superclass;
+Sub-classes can then be created (2 or 3) for the individual statuses;
+Containing elements specific to them / overriding superclass methods;
+And inheriting methods/variables required by all status levels from the
+superclass;
+Do not award more than [2] for a generic response.
+[4] 
+(f)
+(In the Points class) statusNow = statusNextYear;
+bonusPoints set to 0 (accept reset bonusPoints);
+totalPoints set to 0 (accept reset totalPoints);
+variable y (that counts the visits) needs to be set to 0;
+statusNextYear = Bronze (accept reset statusNextYear);
+Note: Do not accept “array allVisits reinitialised to empty”.
+[3 max]</pre></details></section><section class="pdfpage" id="p4"><div class="shead"><a class="snum" href="#p4">Page 4</a></div><a class="pimg" href="../../pdfpages/cs/iboptiond-2018-ms-268a2/4.webp" data-n="4"><img loading="lazy" src="../../pdfpages/cs/iboptiond-2018-ms-268a2/4.webp" alt="Page 4" style="aspect-ratio:0.7069"></a><details class="ptext"><summary>Text on this page</summary><pre>– 27 –
+M18/4/COMSC/HP2/ENG/TZ0/XX/M 
+17.
+Award up to [ 7 max]. Note there are 9 marking points.
+An array of objects / 2 parallel arrays would be created / any other appropriate
+structure;  // Do not allow 2D array;
+Containing hotel codes and number of days;
+Repeat/loop for each object in the allVisits array;
+
+Inspect the hotel ids and days stayed / find a matching hotel;
+
+Update the array(s);  // see first note below
+
+By increasing the number of days (for the specific hotel);
+Sort / search / look for / find;  // see first note below;
+The object / hotel code with the largest number of days;
+Find the name of the hotel using the hotel code / Hotel class;
+ [7 max] 
+Note: 
+
+mps can be awarded even if the wrong values are being updated or searched for
+(eg stays instead of days).
+
+For mp 7 only allow the use of “look for” and “find” if accompanied by a suitable
+description.</pre></details></section><section class="pdfpage" id="p5"><div class="shead"><a class="snum" href="#p5">Page 5</a></div><a class="pimg" href="../../pdfpages/cs/iboptiond-2018-ms-268a2/5.webp" data-n="5"><img loading="lazy" src="../../pdfpages/cs/iboptiond-2018-ms-268a2/5.webp" alt="Page 5" style="aspect-ratio:0.7069"></a><details class="ptext"><summary>Text on this page</summary><pre>– 28 –
+M18/4/COMSC/HP2/ENG/TZ0/XX/M 
+18.
+(a) 
+Example 1:
+The link list will enable space to be allocated dynamically/will only take up the 
+space required; 
+Because the number of customers is unknown / customers may join or leave the 
+loyalty scheme during the year; 
+Example 2: 
+Customers / objects / nodes can be easily added or deleted; 
+so customers may join or leave the loyalty scheme during the year; 
+[2] 
+(b)
+public ArrayList goldMails()
+{
+ArrayList al = new ArrayList(); // Allow use of &lt;String&gt; identifier 
+int s = allCustomers.size(); 
+int x = 0; 
+while(!(allPoints[x] == null)) // Allow(allPoints[x]!=null) 
+ { 
+  if (allPoints[x].isGold()) 
+  { 
+String a = allPoints[x].getMemberId(); 
+  for (int y = 0; y &lt; s; y++) 
+  { 
+String b = allCustomers.get(y).getMemberId(); 
+if (a.equals(b))  // allow = 
+al.add(allCustomers.get(y).getEmail()); 
+  } 
+}
+ x = x + 1 
+ } 
+return al; 
+} 
+Award marks as follows: 
+Declaring a new ArrayList (with or without the String identifier); 
+Looping through the allPoints array; 
+Testing for “Gold”; 
+Loping through the allCustomers linked list (using the size or an iterator); 
+Correct check for identical ids; 
+Adding the email to the ArrayList; 
+Returning the arraylist; 
+[6 max] 
+Note:  
+Do not allow any methods that are not part of the LinkedList or ArrayList
+library classes – eg the length function for the linked list is invalid.
+
+Do not penalize more than once for omitting the “gets”.
+
+Allow the for loop: for (Customer currCust : allCustomers).
+
+Allow for loop instead of a while loop.</pre></details></section><section class="pdfpage" id="p6"><div class="shead"><a class="snum" href="#p6">Page 6</a></div><a class="pimg" href="../../pdfpages/cs/iboptiond-2018-ms-268a2/6.webp" data-n="6"><img loading="lazy" src="../../pdfpages/cs/iboptiond-2018-ms-268a2/6.webp" alt="Page 6" style="aspect-ratio:0.7069"></a><details class="ptext"><summary>Text on this page</summary><pre>– 29 –
+M18/4/COMSC/HP2/ENG/TZ0/XX/M 
+19.
+(a) 
+The method calls itself;
+With a changing parameter; 
+There is a base (terminating) case; 
+[2 max] 
+(b) 
+parameter passed to 
+method 
+output 
+3 
+3 
+2 
+2 
+1 
+1 
+0 
+1
+2
+3
+Award marks as follows: 
+Outputting 6 values; 
+Correct parameter list  
+First 3 output numbers correct; 
+Last 3 output numbers correct; 
+[4] 
+(c)
+An infinite loop / program will never end/terminate;
+Will eventually cause the program to crash;
+As it runs out of memory for the parameters stored / Stack overflow;
+As the base case is never reached;
+[3 max] 
+(d)
+Comments can be added;
+Use of meaningful names;
+Correct indentation;
+Relationships/dependencies shown between class (UML) diagrams;
+[3]</pre></details></section><section class="pdfpage" id="p7"><div class="shead"><a class="snum" href="#p7">Page 7</a></div><a class="pimg" href="../../pdfpages/cs/iboptiond-2018-ms-268a2/7.webp" data-n="7"><img loading="lazy" src="../../pdfpages/cs/iboptiond-2018-ms-268a2/7.webp" alt="Page 7" style="aspect-ratio:0.7070"></a><details class="ptext"><summary>Text on this page</summary><pre>– 25 –
+N18/4/COMSC/HP2/ENG/TZ0/XX/M 
+Option D — Object-oriented programming 
+13.
+(a)
+(i)
+Award up to [1] for each part of a suitable definition up to [2 max].
+An object is an abstract entity;
+and its components are data and/or actions;
+[2] 
+(ii)
+Award up to [1] for identifying each disadvantage and [1] for an elaboration
+of this disadvantage, up to [2 max].
+Mark as [2] and [2].
+[4] 
+Unsuitable for minor projects;
+since OOP increases complexity for little gain;
+OOP programs are larger than other programs;
+and therefore slower;
+OOP programs take more effort to construct;
+because of the decomposition needed to achieve abstraction;
+(iii)
+Award [1] for identifying an advantage and [1] for an elaboration of this
+advantage up to [2 max].
+[2] 
+Example answers:
+Faster development;
+Because different programming teams can work on different modules;
+Easier to debug;
+Because the smaller modules will have fewer mistakes than one big
+program;
+Easier to update (in the future);
+Because it is easier to update a module than the full program;
+Re-usability;
+Modules can be stored in libraries and reused for different programs;
+(b)
+Award up to [1] for any indication of aggregation.
+Example answer:
+The Arrival object has/stores a Flight object;
+[1]</pre></details></section><section class="pdfpage" id="p8"><div class="shead"><a class="snum" href="#p8">Page 8</a></div><a class="pimg" href="../../pdfpages/cs/iboptiond-2018-ms-268a2/8.webp" data-n="8"><img loading="lazy" src="../../pdfpages/cs/iboptiond-2018-ms-268a2/8.webp" alt="Page 8" style="aspect-ratio:0.7070"></a><details class="ptext"><summary>Text on this page</summary><pre>– 26 –
+N18/4/COMSC/HP2/ENG/TZ0/XX/M 
+(c)
+Award up to [4 max].
+Award [1] for including 3 distinct sections.
+Award [1] for including a component with all variables.
+Award [1] for including a component with all listed methods.
+Award [1] for indicating private/public using + / –.
+Don&#x27;t penalize the absence of accessor and mutator methods.
+[4] 
+Example answer:
+class Arrival 
+- Flight: myFlight
+- String: STA
+- int: runway
+- String: gate
+- int: delay
+- boolean: landed
++ void addDelay (int)
++ String getETA()
++ int compareWith(String)
++ int compareWith(Arrival)
+(d)
+Award up to [4 max].
+Award [1] for a while loop.
+Award [1] for correctly testing the flightID using compareWith().
+Award [1] for incrementing the loop counter.
+Award [1] for a return statement.
+[4] 
+Example answer:
+private int search(String flightID)
+{ 
+int i = 0; 
+while (inbound[i].compareWith(flightID) != 0) 
+{  i++;  } 
+return i; 
+} 
+(e)
+(i)
+Award up to [2 max]. 
+Award [1] for identifying an advantage of using a binary search and [1] for 
+an elaboration of the advantage up to [2 max]. 
+Binary search is much faster than sequential search; 
+Because it halves the search range for every comparison; 
+[2] 
+(ii)
+Award up to [2 max].
+Award [1] for identifying a disadvantage of using a binary search and [1] for
+an elaboration of the disadvantage up to [2 max].
+However, it is not applicable to unsorted data sets;
+Because the data must be sorted first which adds to computational cost;
+[2]</pre></details></section><section class="pdfpage" id="p9"><div class="shead"><a class="snum" href="#p9">Page 9</a></div><a class="pimg" href="../../pdfpages/cs/iboptiond-2018-ms-268a2/9.webp" data-n="9"><img loading="lazy" src="../../pdfpages/cs/iboptiond-2018-ms-268a2/9.webp" alt="Page 9" style="aspect-ratio:0.7070"></a><details class="ptext"><summary>Text on this page</summary><pre>– 27 –
+N18/4/COMSC/HP2/ENG/TZ0/XX/M 
+14.
+(a)
+Award up to [2 max]. 
+Award [1] for stating encapsulation as an OOP property. 
+Award [1] for an elaboration. 
+[2] 
+Example answer: 
+Encapsulation allows to make instance variables (and methods) of a class private 
+to that class; 
+So that the main program / other classes can&#x27;t accidentally access / change the 
+data in an object; 
+(b)
+(i)
+Award up to [2 max]. 
+The two methods have different parameters; 
+allowing the compiler to choose the correct one. 
+[2] 
+(ii)
+Polymorphism
+[1] 
+(c)
+Award up to [3 max].
+Award [1] for correctly using compareTo.
+Award [1] for correctly using getETA() twice (with or without “this”).
+Award [1] for returning the correct result.
+[3] 
+Example answers:
+public int compareWith(Arrival anotherArrival)
+{ 
+int result; 
+result = this.getETA().compareTo(anotherArrival.getETA()); 
+return result; 
+} 
+public int compareWith(Arrival anotherArrival) 
+{ 
+String currentETA = this.getETA(); 
+String otherETA = anotherArrival.getETA(); 
+return currentETA.compareTo(otherETA); 
+}</pre></details></section><section class="pdfpage" id="p10"><div class="shead"><a class="snum" href="#p10">Page 10</a></div><a class="pimg" href="../../pdfpages/cs/iboptiond-2018-ms-268a2/10.webp" data-n="10"><img loading="lazy" src="../../pdfpages/cs/iboptiond-2018-ms-268a2/10.webp" alt="Page 10" style="aspect-ratio:0.7070"></a><details class="ptext"><summary>Text on this page</summary><pre>– 28 –
+N18/4/COMSC/HP2/ENG/TZ0/XX/M 
+15.
+(a)
+Award up to [2 max]. 
+[1 max] for any two out of three underlined key components. 
+[2 max] for all three key components. 
+Note: the return type is not part of the method signature. 
+Example answers: 
+The method name and all of its parameters and the type of these parameters. 
+The method name and the type of all of its parameters. 
+[2] 
+(b)
+Award up to [4 max].
+Award [1] for a correct loop until last Arrival.
+Award [1] for including correct test for ETA.
+Award [1] for including correct test landed.
+Award [1] for correctly using double dot notation in output statement.
+Do not penalize incorrect use of accessor methods.
+[4] 
+Example answers: 
+public void showDelayed(String t) 
+{ 
+int i = 0; 
+while (i &lt;= last) 
+{ 
+if (inbound[i].getETA().compareTo(t) &lt; 0) 
+{ 
+if (!inbound[i].getLanded()) 
+{ 
+output(inbound[i].getMyFlight().getID()); 
+} 
+i = i + 1 
+} 
+} 
+} 
+public void showDelayed(String t) 
+{ 
+int i = 0; 
+while ((i &lt;= last) &amp;&amp; (inbound[i].getETA().compareTo(t) &lt; 0)) 
+{ 
+if (!inbound[i].landed) 
+{ 
+output(inbound[i].myFlight.id); 
+} 
+i = i + 1 
+} 
+} 
+public void showDelayed(String t) 
+{ 
+for (int i = 0; i &lt;= last; i++) 
+{ 
+if ((inbound[i].getETA().compareTo(t) &lt; 0) &amp;&amp; 
+(!inbound[i].landed)) 
+{ 
+output(inbound[i].myFlight.id); 
+} 
+} 
+}</pre></details></section><section class="pdfpage" id="p11"><div class="shead"><a class="snum" href="#p11">Page 11</a></div><a class="pimg" href="../../pdfpages/cs/iboptiond-2018-ms-268a2/11.webp" data-n="11"><img loading="lazy" src="../../pdfpages/cs/iboptiond-2018-ms-268a2/11.webp" alt="Page 11" style="aspect-ratio:0.7070"></a><details class="ptext"><summary>Text on this page</summary><pre>– 29 –
+N18/4/COMSC/HP2/ENG/TZ0/XX/M 
+(c)
+Award up to [6 max].
+Award [1] for a loop comparing newArrival to entries in inbound.
+Award [1] for testing for the last entry.
+Award [1] for good attempt a for loop in reverse order.
+Award [1] for a fully correct for loop in reverse order.
+Award [1] for correctly shifting elements in the array.
+Award [1] for assigning newArrival.
+Award [1] for incrementing last.
+[6] 
+Example answer: 
+public void add(Arrival newArrival) 
+{ 
+int i = 0; 
+while ((i &lt;= last)&amp;&amp;(inbound[i].compareWith(newArrival) &lt; 0)) 
+{ i++; 
+} 
+for (int j = last + 1; j&gt;i; j--) 
+{ 
+inbound[j] = inbound[j - 1]; 
+} 
+inbound[i] = newArrival; 
+last++; 
+} 
+Alternative answer: 
+public void add(Arrival newArrival) 
+{ 
+int i = 0; 
+while (i &lt;= last)&amp;&amp; 
+(inbound[i].getETA().compareTo(newArrival.getETA()) &lt; 0) 
+{ 
+i++; 
+} 
+for (int j = last; j &gt;= i; j--) 
+{ 
+inbound[j + 1] = inbound[j]; 
+} 
+inbound[i] = newArrival; 
+last++; 
+} 
+(d)
+Award up to [4 max].
+Award [1] for declaring a variable of type Arrival.
+Award [1] for calling remove(flightID).
+Award [1] for calling addDelay(minutes).
+Award [1] for adding the updated Arrival object to array inbound.
+[4] 
+Award [1] for adding the update to the array inbound by calling add(update).
+public void delay(String flightID, int minutes) 
+{ 
+Arrival update = remove(flightID); 
+update.addDelay(minutes); 
+add(update); 
+}</pre></details></section><section class="pdfpage" id="p12"><div class="shead"><a class="snum" href="#p12">Page 12</a></div><a class="pimg" href="../../pdfpages/cs/iboptiond-2018-ms-268a2/12.webp" data-n="12"><img loading="lazy" src="../../pdfpages/cs/iboptiond-2018-ms-268a2/12.webp" alt="Page 12" style="aspect-ratio:0.7070"></a><details class="ptext"><summary>Text on this page</summary><pre>– 30 –
+N18/4/COMSC/HP2/ENG/TZ0/XX/M 
+16.
+(a)
+Award up to [2 max]. 
+Award [1] for identifying an advantage. 
+Award [1] for an elaboration of the advantage. 
+[2] 
+Example answers: 
+Convenience; 
+Because implementations of common tasks are available; 
+Reliability; 
+because these implementations are fully developed, functional and robust. 
+(b)
+Award up to [4 max].
+Award [1] for identifying an issue and [1] for a valid comparison related to the
+issue.
+Mark as [2] and [2]
+[4] 
+Issue 
+dynamic linked list 
+static array 
+memory use 
+efficiently uses memory 
+as needed 
+uses a fixed amount of 
+memory which is 
+inefficient 
+access 
+only sequential access 
+direct access using an 
+array index 
+overflow 
+amount of elements 
+only limited by amount 
+of memory available 
+overflow is a problem as 
+there is a fixed amount of 
+elements allowed 
+manipulation 
+rearranging is easy by 
+changing pointers 
+rearranging often 
+involves shifting 
+elements 
+(c)
+Award up to [2 max].
+Award [1] for a good attempt (for example the new node being added as the 3rd
+node in the list).
+Award [2] for a fully correct diagram.
+[2]</pre></details></section><section class="pdfpage" id="p13"><div class="shead"><a class="snum" href="#p13">Page 13</a></div><a class="pimg" href="../../pdfpages/cs/iboptiond-2018-ms-268a2/13.webp" data-n="13"><img loading="lazy" src="../../pdfpages/cs/iboptiond-2018-ms-268a2/13.webp" alt="Page 13" style="aspect-ratio:0.7070"></a><details class="ptext"><summary>Text on this page</summary><pre>– 31 –
+N18/4/COMSC/HP2/ENG/TZ0/XX/M 
+(d)
+(i)
+When a method calls on itself. 
+[1] 
+(ii)
+Award up to [4 max].
+Award [1] for correct recursion levels i including i = 3.
+Award [1] for the correct flight id&#x27;s (with or without the line for i = 3.
+Award [1] for 12:55 and 11:05 in the correct order.
+Award [1] for 12:30 (ETA) in the correct order.
+Note: that there are many ways to trace a recursive algorithm.
+[4] 
+i 
+id 
+output 
+0 
+KL1102 
+1 
+MH9077 
+2 
+LH8803 
+3 
+– 
+2 
+LH8803 
+12:55 
+1 
+MH9077 
+12:30 
+0 
+KL1102 
+11:05</pre></details></section><section class="pdfpage" id="p14"><div class="shead"><a class="snum" href="#p14">Page 14</a></div><a class="pimg" href="../../pdfpages/cs/iboptiond-2018-ms-268a2/14.webp" data-n="14"><img loading="lazy" src="../../pdfpages/cs/iboptiond-2018-ms-268a2/14.webp" alt="Page 14" style="aspect-ratio:0.7070"></a><details class="ptext"><summary>Text on this page</summary><pre>– 32 –
+N18/4/COMSC/HP2/ENG/TZ0/XX/M 
+(e)
+For answers without iterators
+Award up to [7 max].
+Award [1] for correctly instantiating the LinkedList variable result.
+Award [1] for declaring (and instantiating) all other variables.
+Award [1] for correct main loop.
+Award [1] for correctly comparing the first Arrivals in the two lists.
+Award [1] for correctly removing the earlier Arrival from its original list.
+Award [1] for correctly adding this Arrival to the end of the resulting list.
+Award [1] for attempting to add the remainder of a non-empty linked list.
+Award [1] for correct loop for copying the remainder of runway1.
+Award [1] for correctly removing/adding the remainder of runway1.
+Award [1] for also copying a possible remainder of runway2.
+Example without iterator: 
+public LinkedList&lt;Arrival&gt; mergeLists() 
+{ 
+LinkedList&lt;Arrival&gt; result = new LinkedList&lt;Arrival&gt;(); 
+Arrival temp = null; 
+while (!runway1.isEmpty() &amp;&amp; !runway2.isEmpty()) 
+{ 
+if (runway1.getFirst().compareWith(runway2.getFirst())&lt;0) 
+{ temp = runway1.removeFirst(); } 
+else 
+{ temp = runway2.removeFirst(); } 
+result.addLast(temp); 
+} 
+while (!runway1.isEmpty()) 
+{ 
+temp = runway1.removeFirst(); 
+result.addLast(temp); 
+} 
+while (!runway2.isEmpty()) 
+{ 
+temp = runway2.removeFirst(); 
+result.addLast(temp); 
+} 
+return result; 
+} 
+Alternative example without iterator: 
+public LinkedList&lt;Arrival&gt; mergeLists() 
+{ 
+LinkedList&lt;Arrival&gt; result = new LinkedList&lt;Arrival&gt;(); 
+Arrival head1 = runway1.peekFirst(); 
+Arrival head2 = runway2.peekFirst(); 
+while ((head1 != null) &amp;&amp; (head2 != null)) 
+{ 
+if (head1.compareWith(head2) &lt;= 0)  
+ // or &lt;
+{ 
+result.addLast(head1); 
+runway1.removeFirst(); 
+head1 = runway1.peekFirst(); 
+} 
+else 
+{ 
+result.addLast(head2); 
+runway2.removeFirst(); 
+head2 = runway2.peekFirst(); 
+} 
+} 
+while (!runway1.isEmpty())</pre></details></section><section class="pdfpage" id="p15"><div class="shead"><a class="snum" href="#p15">Page 15</a></div><a class="pimg" href="../../pdfpages/cs/iboptiond-2018-ms-268a2/15.webp" data-n="15"><img loading="lazy" src="../../pdfpages/cs/iboptiond-2018-ms-268a2/15.webp" alt="Page 15" style="aspect-ratio:0.7070"></a><details class="ptext"><summary>Text on this page</summary><pre>– 33 –
+N18/4/COMSC/HP2/ENG/TZ0/XX/M 
+{ 
+result.addLast(runway1.removeFirst()); 
+} 
+while (!runway2.isEmpty()) 
+{ 
+result.addLast(runway2.removeFirst()); 
+} 
+return result; 
+} 
+[7] 
+For answers that use iterators 
+Award up to [7 max]. 
+Award [1] for correctly instantiating the LinkedList variable result. 
+Award [1] for declaring and instantiating iterators and all other variables. 
+Award [1] for correct main loop. 
+Award [1] for correctly comparing the first Arrivals in the two lists. 
+Award [1] for correctly adding the earlier Arrival to the end of the resulting list. 
+Award [1] for testing iter.hasNext() and loop termination. 
+Award [1] for attempting to add the remainder of a non-empty linked list. 
+Award [1] for correct loop used for copying the remainder of runway1. 
+Award [1] for correctly copying the remainder of runway1. 
+Award [1] for also copying a possible remainder of runway2.</pre></details></section><section class="pdfpage" id="p16"><div class="shead"><a class="snum" href="#p16">Page 16</a></div><a class="pimg" href="../../pdfpages/cs/iboptiond-2018-ms-268a2/16.webp" data-n="16"><img loading="lazy" src="../../pdfpages/cs/iboptiond-2018-ms-268a2/16.webp" alt="Page 16" style="aspect-ratio:0.7070"></a><details class="ptext"><summary>Text on this page</summary><pre>– 34 –
+N18/4/COMSC/HP2/ENG/TZ0/XX/M 
+Example with iterator: 
+public LinkedList&lt;Arrival&gt; mergeLists() 
+{ 
+LinkedList&lt;Arrival&gt; result = new LinkedList&lt;Arrival&gt;(); 
+ListIterator&lt;Arrival&gt; iter1 = runway1.listIterator(); 
+ListIterator&lt;Arrival&gt; iter2 = runway2.listIterator(); 
+Arrival curr1 = null; 
+Arrival curr2 = null; 
+if (iter1.hasNext()) {curr1 = iter1.next();} 
+if (iter2.hasNext()) {curr2 = iter2.next();} 
+while ((curr1 != null) &amp;&amp; (curr2 != null)) 
+{ 
+if (curr1.compareWith(curr2) &lt;= 0)  
+  // or &lt; 
+{ 
+result.addLast(curr1); 
+if (iter1.hasNext()) {curr1 = iter1.next();} 
+else {curr1 = null;} 
+} 
+else 
+{ 
+result.addLast(curr2); 
+if (iter2.hasNext()) {curr2 = iter2.next();} 
+else {curr2 = null;} 
+} 
+} 
+while (iter1.hasNext()) result.addLast(iter1.next()); 
+while (iter2.hasNext()) result.addLast(iter2.next()); 
+return result; 
+}</pre></details></section><nav class="prevnext"><a class="prev" href="../../p/cs/iboptiond-2018-fd398.html"><small>← Previous</small><span>IBOptionD_2018</span></a><a class="next" href="../../p/cs/linked-list-exercises-answers-fb668.html"><small>Next →</small><span>Linked List exercises+answers</span></a></nav></main></div>
+<div class="lightbox" hidden><button class="lb-close" aria-label="Close">×</button><button class="lb-prev" aria-label="Previous">‹</button><img alt=""><button class="lb-next" aria-label="Next">›</button><div class="lb-cap"></div></div>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

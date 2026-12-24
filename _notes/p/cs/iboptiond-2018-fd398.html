@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IBOptionD_2018</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<script>window.NOTES_ROOT="../../";try{var t=localStorage.getItem("notes-theme");if(t)document.documentElement.dataset.theme=t;var m=localStorage.getItem("notes-mode");if(m)document.documentElement.dataset.mode=m;}catch(e){}</script>
+
+</head>
+<body class="pdf s-cs">
+<header class="top">
+  <button class="iconbtn tocbtn" aria-label="Contents" title="Contents">☰</button>
+  <nav class="crumbs"><a href="../../../index.html">Home</a> <span class="sep">/</span> <a href="../../../index.html#cs">Computer Science</a> <span class="sep">/</span> <span>B4 ADT</span> <span class="sep">/</span> <b>IBOptionD_2018</b></nav>
+  <div class="search"><input type="search" placeholder="Search all notes  ( / )" aria-label="Search all notes"><div class="results" hidden></div></div>
+  <div class="tools"><button class="iconbtn themebtn" title="Light / dark" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg></button></div>
+</header>
+<div class="layout has-toc"><aside class="toc"><div class="tochead"><input type="search" class="tocfilter" placeholder="Filter pages…"></div><ol><li><a href="#p1"><span class="n">1</span><span class="l">Option D — Object-oriented programming</span></a></li><li><a href="#p2"><span class="n">2</span><span class="l">(Option D continued)</span></a></li><li><a href="#p3"><span class="n">3</span><span class="l">(Option D continued)</span></a></li><li><a href="#p4"><span class="n">4</span><span class="l">(Option D, question 16 continued)</span></a></li><li><a href="#p5"><span class="n">5</span><span class="l">(Option D continued)</span></a></li><li><a href="#p6"><span class="n">6</span><span class="l">(Option D continued)</span></a></li><li><a href="#p7"><span class="n">7</span><span class="l">Option D — Object-oriented programming</span></a></li><li><a href="#p8"><span class="n">8</span><span class="l">(Option D continued)</span></a></li><li><a href="#p9"><span class="n">9</span><span class="l">(Option D, question 13 continued)</span></a></li><li><a href="#p10"><span class="n">10</span><span class="l">(Option D continued)</span></a></li><li><a href="#p11"><span class="n">11</span><span class="l">(Option D continued)</span></a></li><li><a href="#p12"><span class="n">12</span><span class="l">(Option D, question 16 continued)</span></a></li></ol></aside><main class="main"><div class="dochead"><div class="kicker">Computer Science · B4 ADT</div><h1>IBOptionD_2018</h1><div class="meta">12 pages · PDF · <a href="../../../cs/B4%20ADT/IBOptionD_2018.pdf" target="_blank">Open original file ↗</a></div></div><section class="pdfpage" id="p1"><div class="shead"><a class="snum" href="#p1">Page 1</a></div><a class="pimg" href="../../pdfpages/cs/iboptiond-2018-fd398/1.webp" data-n="1"><img loading="lazy" src="../../pdfpages/cs/iboptiond-2018-fd398/1.webp" alt="Page 1" style="aspect-ratio:0.7071"></a><details class="ptext"><summary>Text on this page</summary><pre>Option D — Object-oriented programming
+A hotel chain has a loyalty scheme in which customers are awarded 1000 points for each day they 
+stay in one of their hotels.  With these points, customers can achieve one of three status levels: 
+Gold, Silver or Bronze.  The level will determine the extra services to which they are entitled.
+The total number of points collected during the current year will determine which of the three 
+status levels they are assigned for the following year:  For example only the points collected in 
+2018 will determine the status level for 2019.
+Occasionally, new customers receive additional bonus points as part of a promotion.
+The Points class keeps details of the points and status levels of each customer.
+public class Points
+{
+	 private String memberId;  // id of the hotel customer
+	 private int totalPoints;  // this year&#x27;s points 
+	 private int bonusPoints;  // any bonus points given to this year&#x27;s new member 
+	 private String statusNow; // current(this year&#x27;s)status
+	 private String statusNextYear; // following year&#x27;s status 
+	 private Visits[] allVisits = new Visits[366];//details of each visit
+                                        		
+  // during this year
+	 int y;                    // number of visits this year
+	 public Points(String id) // constructor for new member
+	 {
+	 	 memberId = id;
+	 	 bonusPoints = 0;
+	 	 y = 0;
+	 	 statusNow = &quot;Bronze&quot;;
+	 }
+	 //constructor for new member given bonus points (valid for current year only)
+	 public Points(String id, int bp) 
+	 {
+	 	 memberId = id;
+	 	 bonusPoints = bp; // multiples of 1000 - maximum number is 5000
+	 	 y = 0;  
+	 	 statusNow = &quot;Bronze&quot;;
+	 }
+	 // all the accessor and mutator methods are present but not shown
+	 public Visits getAllVisits(int v)
+	 {
+	 	 return allVisits[v];
+	 }
+	 public void addVisit(Visits v) // adds a new Visit object to the array
+	 {
+	 	 allVisits[y] = v;
+	 	 y = y + 1;
+	 }
+	 isGold()   {code missing}   
+	 calculateTotalPoints(){code missing}
+	 daysMissing(){code missing}
+}
+(Option D continues on the following page)
+M18/4/COMSC/HP2/ENG/TZ0/XX
+– 18 –</pre></details></section><section class="pdfpage" id="p2"><div class="shead"><a class="snum" href="#p2">Page 2</a></div><a class="pimg" href="../../pdfpages/cs/iboptiond-2018-fd398/2.webp" data-n="2"><img loading="lazy" src="../../pdfpages/cs/iboptiond-2018-fd398/2.webp" alt="Page 2" style="aspect-ratio:0.7071"></a><details class="ptext"><summary>Text on this page</summary><pre>(Option D continued)
+15.	
+The instance variables in the Points class are preceded by the modifier private.  The 
+choice of modifier affects the way in which these variables are accessed or used.
+(a)	
+With the use of two examples other than private, outline how the choice of this 
+modifier affects the way in which these variables are accessed or used.
+[4]
+(b)	
+With reference to the two methods with the same name in the Points class,  
+explain the OOP feature that makes it possible to successfully implement either of 
+these methods.
+[4]
+The customers will be assigned one of three levels for the following year (Gold, Silver or 
+Bronze) depending upon the current year’s total points as follows.
+•	 Bronze = less than 10 000 points
+•	 Silver = 10 000 or more but less than 50 000
+•	 Gold = 50 000 or more.
+In 2018, Tim became a member for the first time and was awarded a bonus of  
+1000 points.  So far, in 2018, Tim has stayed three times at one of these hotels.  The first visit 
+lasted 2 days, the second visit lasted 1 day and the third visit lasted 6 days. 
+(c)	
+State the status level that Tim has been assigned, for 2019, following these visits.
+[1]
+The different Points objects are stored in an array which is declared globally in the main 
+(driver) class as follows: Points[] allPoints = new Points[10000];
+(d)	
+State how an individual object can be identified using this array.
+[1]
+The attribute statusNow is assigned its correct value at the beginning of every year for 
+existing members.  It cannot be changed during the year.
+(e)	
+Construct the method isGold() in the Points class, which will return whether the 
+current status is “Gold”.
+[3]
+(Option D continues on the following page)
+Turn over
+M18/4/COMSC/HP2/ENG/TZ0/XX
+– 19 –</pre></details></section><section class="pdfpage" id="p3"><div class="shead"><a class="snum" href="#p3">Page 3</a></div><a class="pimg" href="../../pdfpages/cs/iboptiond-2018-fd398/3.webp" data-n="3"><img loading="lazy" src="../../pdfpages/cs/iboptiond-2018-fd398/3.webp" alt="Page 3" style="aspect-ratio:0.7071"></a><details class="ptext"><summary>Text on this page</summary><pre>(Option D continued)
+16.	
+The details of hotel stays during the current year are stored in the variable allVisits which 
+is an array of the Visits class.  allVisits is used in determining the total points awarded in 
+the current year.
+The Visits class is outlined below:
+public class Visits 
+{
+	 private String hotelCode;  //  id of the hotel 
+	 private int days;          //  number of days of the visit
+	 public Visits(String h, int d)
+	 {
+	 	 hotelCode = h;
+	 	 days = d;
+	 }
+	 public int getDays()
+	 {
+	 	 return days;
+	 }
+}
+(a)	
+Construct a UML diagram for the Visits class.
+[3]
+The main (driver) class manages the Points and Visits classes.  It contains the  
+following code:
+Points[] allPoints = new Points[10000]; // declared globally
+allPoints[0] = new Points(&quot;m100&quot;);
+allPoints[1] = new Points(&quot;m101&quot;,5000);
+allPoints[2] = new Points(&quot;m102&quot;,2000);
+Visits v1 = new Visits(&quot;h003&quot;, 3);
+Visits v2 = new Visits(&quot;h013&quot;, 1);
+Visits v3 = new Visits(&quot;h013&quot;, 2);
+Visits v4 = new Visits(&quot;h005&quot;, 6);
+allPoints[0].addVisit(v1);
+allPoints[0].addVisit(v2);
+allPoints[0].addVisit(v3);
+allPoints[0].addVisit(v4);
+allPoints[1].addVisit(v1);
+allPoints[1].addVisit(new Visits(&quot;h004&quot;,6));
+(Option D continues on the following page)
+M18/4/COMSC/HP2/ENG/TZ0/XX
+– 20 –</pre></details></section><section class="pdfpage" id="p4"><div class="shead"><a class="snum" href="#p4">Page 4</a></div><a class="pimg" href="../../pdfpages/cs/iboptiond-2018-fd398/4.webp" data-n="4"><img loading="lazy" src="../../pdfpages/cs/iboptiond-2018-fd398/4.webp" alt="Page 4" style="aspect-ratio:0.7071"></a><details class="ptext"><summary>Text on this page</summary><pre>(Option D, question 16 continued)
+(b)	
+State the output given by the following statements:
+(i)	
+System.out.println(allPoints[2].getMemberId()); 
+[1]
+(ii)	
+System.out.println(allPoints[0].getBonusPoints());
+[1]
+(iii)	 System.out.println(allPoints[1].getAllVisits(1).getDays());
+[1]
+(c)	
+Construct the method calculateTotalPoints(), in the Points class, which will 
+calculate and return the total number of points awarded so far in the current year.
+[5]
+(d)	
+Construct the method daysMissing(), in the Points class, that will return the 
+number of extra days that a customer needs to stay in order to keep the same status 
+the following year as they have in the current year.
+[7]
+The hotel chain maintains the details of the extra benefits that each status provides in 
+appropriate classes.
+(e)	
+Suggest how the hotel chain might make use of the inheritance feature of OOP when 
+designing the classes from pages 18 and 20.
+[4]
+At midnight on 31st December each year the systems are temporarily made unavailable as 
+the hotel chain makes the changes needed to prepare the system for the new year.
+(f)	
+Identify three changes that would have to be made to the classes previously described 
+in order for the system to function correctly in the new year. 
+[3]
+17.	
+Full details of each hotel are stored as objects of the Hotel class.
+For research purposes, the managers want to identify the name of the hotel in which a 
+particular customer has stayed the most days during the current year.
+Without writing code, outline the steps that would have to be taken to accomplish this.   
+You should include reference to any classes, methods or attributes that will be created or will 
+be needed.
+[7]
+(Option D continues on the following page)
+Turn over
+M18/4/COMSC/HP2/ENG/TZ0/XX
+– 21 –</pre></details></section><section class="pdfpage" id="p5"><div class="shead"><a class="snum" href="#p5">Page 5</a></div><a class="pimg" href="../../pdfpages/cs/iboptiond-2018-fd398/5.webp" data-n="5"><img loading="lazy" src="../../pdfpages/cs/iboptiond-2018-fd398/5.webp" alt="Page 5" style="aspect-ratio:0.7071"></a><details class="ptext"><summary>Text on this page</summary><pre>(Option D continued)
+18.	
+Full details of the customers are stored as objects of the Customer class.  This class is 
+partially shown below:
+public class Customer
+{
+	 private String memberId;
+	 private String email; //email address (assume only 1 per customer)
+	 public Customer(String a, String b)
+	 {
+	 	 memberId = a;
+	 	 email = b;
+	 }
+  
+	 public String getMemberId()
+	 {
+	 	 return memberId;
+	 }
+	 public String getEmail()
+	 {
+	 	 return email;
+	 }
+}
+The objects can be accessed through the linked list allCustomers which is declared in the 
+main (driver) class as follows:
+LinkedList&lt;Customer&gt; allCustomers = new LinkedList&lt;Customer&gt;();
+(a)	
+Outline why a linked list structure has been chosen for allCustomers.
+[2]
+(b)	
+Construct the method goldMails() that will return an ArrayList containing the email 
+addresses of all current “Gold” members.  You should make use of any previously 
+defined methods.
+[6]
+(Option D continues on the following page)
+– 22 –
+M18/4/COMSC/HP2/ENG/TZ0/XX</pre></details></section><section class="pdfpage" id="p6"><div class="shead"><a class="snum" href="#p6">Page 6</a></div><a class="pimg" href="../../pdfpages/cs/iboptiond-2018-fd398/6.webp" data-n="6"><img loading="lazy" src="../../pdfpages/cs/iboptiond-2018-fd398/6.webp" alt="Page 6" style="aspect-ratio:0.7071"></a><details class="ptext"><summary>Text on this page</summary><pre>(Option D continued)
+19.	
+(a)	
+Identify two essential features of a recursive algorithm. 
+[2]
+(b)	
+Consider the following recursive method. 
+public void recursionEx(int x)
+{
+	 if(x != 0)
+	 {
+	 	 System.out.println(x);
+	 	 recursionEx(x - 1);
+	 	 System.out.println(x);
+	 }
+}  
+Copy and complete the following table to show the output when the method is called by: 
+recursionEx(3);
+parameter passed to method
+output
+3
+[4]
+(c)	
+Explain what would happen if the method was called by recursionEx(-3).
+[3]
+(d)	
+Identify three features which should be included in either program code or UML 
+diagrams to help programmers understand and modify programs in the future.
+[3]
+End of Option D
+– 23 –
+M18/4/COMSC/HP2/ENG/TZ0/XX</pre></details></section><section class="pdfpage" id="p7"><div class="shead"><a class="snum" href="#p7">Page 7</a></div><a class="pimg" href="../../pdfpages/cs/iboptiond-2018-fd398/7.webp" data-n="7"><img loading="lazy" src="../../pdfpages/cs/iboptiond-2018-fd398/7.webp" alt="Page 7" style="aspect-ratio:0.7071"></a><details class="ptext"><summary>Text on this page</summary><pre>Option D — Object-oriented programming
+An airport uses an object-oriented program to keep track of arrivals and departures of planes. 
+There are many objects in this system and some are listed below.
+Flight
+Each Flight has many attributes including a unique ID code. 
+Arrival
+In addition to a variable of the type Flight, each Arrival has a 
+Scheduled Time of Arrival (STA) in 24-hour format, a runway number, 
+a gate code, a delay time (in minutes) and an indicator whether the 
+airplane has landed.
+FlightManagement
+The main class that manages the arrival and departure of all flights.
+The code below outlines the Arrival class used in this program. 
+public class Flight 
+{	private String id;
+	 public String getId() {return this.id;}
+	 // ... more variables, accessor and mutator methods
+}
+public class Arrival 
+{	private Flight myFlight;
+	 private String sta;  	
+// Scheduled Time of Arrival (&quot;hh:mm&quot;)
+	 private int runway; 
+	 private String gate;
+	 private int delay;
+	 private boolean landed;
+	 public Arrival(Flight myFlight, String sta)  
+	 {	this.myFlight = myFlight; 
+	 	 this.sta = sta;
+	 	 this.runway = 0;
+	 	 this.gate = null;
+	 	 this.delay = 0;
+	 	 this.landed = false;
+	 }
+	 public void addDelay(int newDelay) 
+	 {	this.delay = newDelay;
+	 }
+	 public String getETA()
+ { // calculates the Estimated Time of Arrival (ETA) of the flight
+	 	 // by adding the delay to the sta and returning the result as a 
+	 	 // String (&quot;hh:mm&quot;)
+	 }
+	 public int compareWith(String flightID)
+	 {	if (myFlight.getID().equals(flightID)) { return 0; }
+	 	 else { return 1; }
+	 }
+	 public int compareWith(Arrival anotherArrival)
+	 {	// missing code
+	 } 
+	 // ... plus accessor and mutator methods
+}
+(Option D continues on the following page)
+N18/4/COMSC/HP2/ENG/TZ0/XX
+– 12 –</pre></details></section><section class="pdfpage" id="p8"><div class="shead"><a class="snum" href="#p8">Page 8</a></div><a class="pimg" href="../../pdfpages/cs/iboptiond-2018-fd398/8.webp" data-n="8"><img loading="lazy" src="../../pdfpages/cs/iboptiond-2018-fd398/8.webp" alt="Page 8" style="aspect-ratio:0.7071"></a><details class="ptext"><summary>Text on this page</summary><pre>(Option D continued)
+13.	
+ (a) 
+(i) 
+Outline the general nature of an object.
+[2]
+(ii)	
+ Describe two disadvantages of using Object Oriented Programming (OOP).
+[4]
+(iii)	
+Outline one advantage of using modularity in program development. 
+[2]
+(b) 
+ State the relationship between the Flight object and the Arrival object. 
+[1]
+(c) 
+ Construct a UML diagram to represent the Arrival object. 
+[4]
+The code below outlines part of the FlightManagement class used in this program.
+For the purposes of this exam only arriving flights are being considered.
+public class FlightManagement
+{
+	 private Arrival[] inbound;        // array of inbound airplanes
+	 private int last = -1;            // index of last used entry
+  
+	 public FlightManagement() 
+	 {	inbound = new Arrival[200]; 
+	 }
+	 public void add(Arrival newArrival) 
+	 {	// missing code that adds the newArrival to the array inbound
+	 	 // sorted by ETA, and updates last
+	 }
+	 private int search (String flightID)
+	 {	// missing code that searches the array inbound and 
+  // returns the index of the Arrival object with flightID
+	 }  
+	 public Arrival remove(String flightID) 
+	 {	Arrival result;
+	 	 int index = search(flightID);
+	 	 result = inbound[index];
+	 	 while (index &lt; last)
+	 	 {	inbound[index] = inbound[index + 1];
+	 	 	 index++;
+	 	 }
+	 	 last--;
+	 	 return result;
+	 }
+	 // ... many more methods
+}
+(Option D continues on the following page)
+Turn over
+N18/4/COMSC/HP2/ENG/TZ0/XX
+– 13 –</pre></details></section><section class="pdfpage" id="p9"><div class="shead"><a class="snum" href="#p9">Page 9</a></div><a class="pimg" href="../../pdfpages/cs/iboptiond-2018-fd398/9.webp" data-n="9"><img loading="lazy" src="../../pdfpages/cs/iboptiond-2018-fd398/9.webp" alt="Page 9" style="aspect-ratio:0.7071"></a><details class="ptext"><summary>Text on this page</summary><pre>(Option D, question 13 continued)
+The method search in the FlightManagement class searches the array inbound and 
+returns the index of the Arrival object with the given flightID.
+(d)	
+ Construct the method search() implementing a linear search. Use the first 
+compareWith() method in the Arrival object.
+You may assume that an Arrival object with the given flightID exists in the array 
+inbound. 
+[4]
+(e)	
+	(i)	
+Outline one advantage of using a binary search. 
+[2]
+(ii)	
+	Outline one disadvantage of using a binary search. 
+[2]
+14.	
+(a) 
+Outline the use of data-hiding as a security feature in OOP. 
+[2]
+(b) 
+	(i)	
+The Arrival object has two methods named compareWith. 
+Outline why calling the compareWith method does not cause a conflict. 
+[2]
+(ii)	
+ State the name of this OOP property.
+[1]
+The method compareWith(Arrival anotherArrival) compares the Estimated Time of 
+Arrival (ETA) of the current Arrival object with the ETA of another Arrival object. The 
+method should return a negative value if the current Arrival object’s ETA is less than the 
+ETA of anotherArrival.
+Remember that the String class contains a method compareTo() as follows:
+given two String variables A and B, 
+A.compareTo(B) &lt; 0  when A is lexicographically smaller than B
+A.compareTo(B) = 0 when A is equal to B
+A.compareTo(B) &gt; 0  when A is lexicographically bigger than B.
+(c) 
+ Construct the code for this method compareWith(). 
+[3]
+(Option D continues on the following page)
+N18/4/COMSC/HP2/ENG/TZ0/XX
+– 14 –</pre></details></section><section class="pdfpage" id="p10"><div class="shead"><a class="snum" href="#p10">Page 10</a></div><a class="pimg" href="../../pdfpages/cs/iboptiond-2018-fd398/10.webp" data-n="10"><img loading="lazy" src="../../pdfpages/cs/iboptiond-2018-fd398/10.webp" alt="Page 10" style="aspect-ratio:0.7071"></a><details class="ptext"><summary>Text on this page</summary><pre>(Option D continued)
+15.	
+ (a) 
+Define the term method signature. 
+[2]
+The array inbound in the FlightManagement class is sorted by Estimated Time of Arrival 
+(ETA). 
+(b) 
+ Construct a method showDelayed() that outputs the IDs of all delayed flights in the 
+array inbound that have not yet landed and that have an ETA before a given time t. 
+The time t is passed as a String parameter. 
+[4]
+(c) 
+Without using a sorting algorithm, construct the method add(Arrival newArrival) 
+that inserts a newArrival in the sorted array inbound. You may assume that 
+newArrival has been instantiated and that the array inbound is not full. 
+[6]
+When a flight is delayed, a method in FlightManagement is used to find and update the 
+flight with the delay and to reorganize the array so that it remains sorted for the ETA. 
+(d)	
+Describe how this method would be implemented using the methods provided. 
+[4]
+(Option D continues on the following page)
+Turn over
+N18/4/COMSC/HP2/ENG/TZ0/XX
+– 15 –</pre></details></section><section class="pdfpage" id="p11"><div class="shead"><a class="snum" href="#p11">Page 11</a></div><a class="pimg" href="../../pdfpages/cs/iboptiond-2018-fd398/11.webp" data-n="11"><img loading="lazy" src="../../pdfpages/cs/iboptiond-2018-fd398/11.webp" alt="Page 11" style="aspect-ratio:0.7071"></a><details class="ptext"><summary>Text on this page</summary><pre>(Option D continued)
+16.	
+A different airport has two runways for arriving flights. Two objects of the LinkedList class, 
+named runway1 and runway2, are associated with these two runways. 
+(a)	
+ Outline an advantage of using a library. 
+[2]
+Arriving flights are added to a list depending on the runway they are assigned to.
+Both linked lists contain Arrival objects, corresponding to arriving flights, and are sorted 
+by ETA. 
+(b) 
+ Evaluate the use of dynamic linked lists to static arrays when managing arriving 
+airplanes. 
+[4]
+The following diagram represents runway1.
+KL1102
+STA 11:05
+delay 0
+MH9077
+STA 11:45
+delay 45
+LH8803
+STA 12:55
+delay 0
+(c) 
+Sketch the resulting linked list when an airplane with ID RO225, STA 12:05 and delay 0 
+is added to this list. 
+[2]
+(d)	
+(i) 
+Define the term recursion. 
+[1]
+Consider the following method.
+void process(LinkedList&lt;Arrival&gt; myList, int i)
+{	if (i &lt; myList.size()) 
+	 {	process(myList, i + 1); 
+	 	 System.out.println(myList.get(i).getETA()); 
+	 } 
+}
+(ii)	
+Trace the call process(runway1,0) given the diagram of runway1 as drawn 
+above. Copy and complete the following table.
+i
+id
+output
+0
+KL1102
+…
+…
+…
+[4]
+(Option D continues on the following page)
+N18/4/COMSC/HP2/ENG/TZ0/XX
+– 16 –</pre></details></section><section class="pdfpage" id="p12"><div class="shead"><a class="snum" href="#p12">Page 12</a></div><a class="pimg" href="../../pdfpages/cs/iboptiond-2018-fd398/12.webp" data-n="12"><img loading="lazy" src="../../pdfpages/cs/iboptiond-2018-fd398/12.webp" alt="Page 12" style="aspect-ratio:0.7071"></a><details class="ptext"><summary>Text on this page</summary><pre>(Option D, question 16 continued)
+In case of bad weather it is possible that one of the runways has to be closed and the two 
+linked lists (runway1 and runway2) need to be merged using a method mergeLists() into 
+one new linked list runway.
+(e)	
+ Construct the method public LinkedList&lt;Arrival&gt; mergeLists() that merges 
+the two sorted linked lists in to one sorted linked list result which needs to be 
+returned. You may assume that runway1 and runway2 are accessible to the method 
+and do not need to be passed. The original two lists are allowed to become null as a 
+result of the merging. 
+[7]
+In answering this question, you may use the following methods from the JETS 
+LinkedList class, in addition to any method provided or developed in this exam 
+paper.
+addFirst(&lt;object&gt;)	 // adds the object at the head of the list
+addLast(&lt;object&gt;)	
+// adds the object at the tail of the list
+getFirst()	
+	
+// returns the head object in the list
+getLast()	
+	
+// returns the tail object in the list
+removeFirst()		
+// removes and returns the head object
+removeLast()	 	
+// removes and returns the tail object
+size()	
+	
+	
+// returns the number of objects in the list
+isEmpty()	
+	
+// returns true if the list is empty 
+End of Option D
+– 17 –
+N18/4/COMSC/HP2/ENG/TZ0/XX</pre></details></section><nav class="prevnext"><a class="prev" href="../../p/cs/b4-sets-fa4c6.html"><small>← Previous</small><span>B4_Sets</span></a><a class="next" href="../../p/cs/iboptiond-2018-ms-268a2.html"><small>Next →</small><span>IBOptionD_2018_MS</span></a></nav></main></div>
+<div class="lightbox" hidden><button class="lb-close" aria-label="Close">×</button><button class="lb-prev" aria-label="Previous">‹</button><img alt=""><button class="lb-next" aria-label="Next">›</button><div class="lb-cap"></div></div>
+<script src="../../assets/app.js"></script>
+</body>
+</html>
