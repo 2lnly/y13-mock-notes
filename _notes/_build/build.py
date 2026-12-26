@@ -246,13 +246,16 @@ def render_tree(node, depth=0):
     return ''.join(out)
 
 
-def write_index(items):
+def write_index(items, syllabus=None):
+    syllabus = syllabus or {}
     cols = []
     for key, name in SUBJECTS:
         its = [i for i in items if i['subject'] == key]
         n_slides = sum(i.get('count') or 0 for i in its if i['type'] == 'slides')
+        syl = (f'<a class="sylink" href="_notes/p/{key}/syllabus.html"><span>☑</span><span class="fn">Syllabus statements → the slides that explain them</span>'
+               f'<span class="fm">{syllabus[key]}</span></a>') if syllabus.get(key) else ''
         cols.append(f'<section class="subject s-{key}" id="{key}"><div class="subhead"><h2>{esc(name)}</h2>'
-                    f'<div class="subm">{len(its)} files · {n_slides:,} slides</div></div>{render_tree(tree_of(its))}</section>')
+                    f'<div class="subm">{len(its)} files · {n_slides:,} slides</div></div>{syl}{render_tree(tree_of(its))}</section>')
     total_slides = sum(i.get('count') or 0 for i in items if i['type'] == 'slides')
     body = f'''<main class="home">
 <div class="hero"><h1>School Notes</h1><p>{len(items)} files · {total_slides:,} slides · Physics, Computer Science &amp; Economics</p></div>
@@ -326,7 +329,14 @@ def main(only=None):
     if miss:
         print('  vector images not converted:', len(miss))
     if not only:
-        write_index(items)
+        try:
+            import syllabus
+            n_syl = syllabus.build(items, page, search_files, search_entries)
+        except Exception as e:
+            traceback.print_exc()
+            failures.append(('cs syllabus page', str(e)))
+            n_syl = 0
+        write_index(items, {'cs': n_syl} if n_syl else {})
         with open(os.path.join(OUT, 'assets', 'search-index.js'), 'w') as f:
             f.write('window.NOTES_FILES=' + json.dumps(search_files, ensure_ascii=False, separators=(',', ':')) + ';\n')
             f.write('window.NOTES_INDEX=' + json.dumps(search_entries, ensure_ascii=False, separators=(',', ':')) + ';\n')

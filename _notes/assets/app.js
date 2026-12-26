@@ -37,7 +37,7 @@
   var toc = $('.toc');
   if (!toc && tocBtn) tocBtn.style.visibility = 'hidden';
   if (tocBtn) tocBtn.addEventListener('click', function () { document.body.classList.toggle('tocopen'); });
-  var sections = $$('section.slide, section.pdfpage');
+  var sections = $$('section.slide, section.pdfpage, section.subtopic');
   var tocLinks = {};
   $$('.toc a').forEach(function (a) { tocLinks[a.getAttribute('href').slice(1)] = a; });
   var activeId = null;
@@ -80,6 +80,37 @@
       li.style.display = !q || hay.indexOf(q) >= 0 ? '' : 'none';
     });
   });
+
+  /* ---------- syllabus page: filter + hide HL ---------- */
+  var sf = $('.sylfilter');
+  if (sf) {
+    var stEls = $$('.stmt'), subEls = $$('.subtopic'), topEls = $$('.topic');
+    var hay = stEls.map(function (el) { return el.textContent.toLowerCase(); });
+    var hlBox = $('.hltog input'), sCnt = $('.sylcount'), sNone = $('.sylnone');
+    try { hlBox.checked = localStorage.getItem('notes-nohl') === '1'; } catch (e) {}
+    var applySyl = function () {
+      var q = sf.value.trim().toLowerCase(), words = q.split(/\s+/).filter(Boolean), noHL = hlBox.checked, shown = 0;
+      stEls.forEach(function (el, i) {
+        var ok = !(noHL && el.classList.contains('hl')) && words.every(function (w) { return hay[i].indexOf(w) >= 0; });
+        el.hidden = !ok;
+        if (ok) shown++;
+      });
+      subEls.forEach(function (s) { s.hidden = !s.querySelector('.stmt:not([hidden])'); });
+      topEls.forEach(function (t) { t.hidden = !t.querySelector('.subtopic:not([hidden])'); });
+      $$('.syltoc li').forEach(function (li) {
+        var t = document.getElementById(li.firstElementChild.getAttribute('href').slice(1));
+        li.hidden = !!(t && t.hidden);
+      });
+      sCnt.textContent = q || noHL ? shown + ' of ' + stEls.length + ' statements' : '';
+      sNone.hidden = shown > 0;
+    };
+    sf.addEventListener('input', applySyl);
+    hlBox.addEventListener('change', function () {
+      try { localStorage.setItem('notes-nohl', hlBox.checked ? '1' : '0'); } catch (e) {}
+      applySyl();
+    });
+    applySyl();
+  }
 
   /* ---------- lightbox ---------- */
   var lb = $('.lightbox');
@@ -184,8 +215,9 @@
       var html = '<div class="rinfo">' + total + ' match' + (total === 1 ? '' : 'es') + (total > 80 ? ' — showing top 80' : '') + '</div>';
       res.forEach(function (r) {
         var p = prepared[r[1]], e = p.e, f = p.f;
-        var anchor = e[1] ? (f[4] === 'pdf' ? '#p' : '#s') + e[1] : '';
-        var where = e[1] ? (f[4] === 'pdf' ? 'Page ' : 'Slide ') + e[1] + (e[2] ? ' — ' + e[2] : '') : (f[3] || '');
+        var syl = f[4] === 'syllabus';
+        var anchor = e[1] ? (f[4] === 'pdf' ? '#p' : syl ? '#' : '#s') + e[1] : '';
+        var where = e[1] ? (syl ? 'Syllabus statement ' + e[1] : (f[4] === 'pdf' ? 'Page ' : 'Slide ') + e[1] + (e[2] ? ' — ' + e[2] : '')) : (f[3] || '');
         var href = ROOT + 'p/' + f[0] + '.html?q=' + encodeURIComponent(q) + anchor;
         html += '<a class="r s-' + f[2] + '" href="' + href + '"><div class="rti"><span class="tag">' + SUBJ[f[2]] + '</span>' + escH(f[1]) + '</div>' +
           '<div class="rw">' + escH(where) + '</div><div class="rs">' + snippet(e[3] || e[2] || '', words) + '</div></a>';
@@ -239,7 +271,7 @@
         node.parentNode.replaceChild(frag, node);
       });
       setTimeout(function () {
-        if (target && target.tagName === 'SECTION') { target.scrollIntoView(); target.classList.add('flash'); }
+        if (target && (target.tagName === 'SECTION' || target.classList.contains('stmt'))) { target.scrollIntoView(); target.classList.add('flash'); }
         else if (first) first.scrollIntoView({ block: 'center' });
       }, 50);
     }

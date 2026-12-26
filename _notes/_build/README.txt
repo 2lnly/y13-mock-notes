@@ -18,3 +18,9 @@ to those folders.
 To update after adding or changing notes:
     python3 _notes/_build/rebuild.py
 (needs LibreOffice installed; first run sets up a small Python environment in _build/cache)
+
+CS syllabus page (p/cs/syllabus.html, linked from the Computer Science box on the home page)
+  Lists every syllabus statement found on the CS "Syllabus Content" slides, word for word,
+  with links to the slides that explain it. Which slides go with which statement is set by
+  hand in _build/syllabus.py (SLIDES and EXTRA near the top): edit that if you add decks,
+  then run rebuild.py again. New statements that appear on slides show up automatically.
