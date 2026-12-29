@@ -1,0 +1,2162 @@
+[
+ {
+  "statement": "A3.3.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term data definition language (DDL).",
+  "answer": [
+   "The SQL commands used to ==define and modify the structure== of database objects...",
+   "...i.e. the ==database schema==: tables, columns, data types, primary/foreign keys and indexes."
+  ],
+  "sources": [
+   "SQL 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term data manipulation language (DML).",
+  "answer": [
+   "The SQL commands used to ==manipulate the data within database tables==...",
+   "...by ==adding, modifying, removing or querying== data (managing the content of the database)."
+  ],
+  "sources": [
+   "SQL 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.1",
+  "command": "List",
+  "marks": 3,
+  "question": "List three DDL commands.",
+  "answer": [
+   "==CREATE TABLE== (or CREATE DATABASE)",
+   "==ALTER TABLE==",
+   "==DROP TABLE=="
+  ],
+  "sources": [
+   "SQL 2-4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.1",
+  "command": "List",
+  "marks": 4,
+  "question": "List four DML commands.",
+  "answer": [
+   "==SELECT==",
+   "==INSERT INTO==",
+   "==UPDATE==",
+   "==DELETE=="
+  ],
+  "sources": [
+   "SQL 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.1",
+  "command": "Identify",
+  "marks": 6,
+  "question": "Identify whether each SQL statement is DDL or DML.",
+  "context": "```sql\n-- (a)\nCREATE TABLE Courses (CourseID INT PRIMARY KEY, Title VARCHAR(100));\n-- (b)\nINSERT INTO Courses (CourseID, Title) VALUES (7, 'Physics');\n-- (c)\nALTER TABLE Courses ADD Room VARCHAR(10);\n-- (d)\nSELECT Title FROM Courses WHERE CourseID = 7;\n-- (e)\nDELETE FROM Courses WHERE CourseID = 7;\n-- (f)\nDROP TABLE Courses;\n```",
+  "answer": [
+   "(a) ==DDL== – creates a table (structure).",
+   "(b) ==DML== – adds a record (data).",
+   "(c) ==DDL== – modifies the table structure.",
+   "(d) ==DML== – retrieves data.",
+   "(e) ==DML== – removes records.",
+   "(f) ==DDL== – deletes the whole table."
+  ],
+  "sources": [
+   "SQL 2-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.1",
+  "command": "Identify",
+  "marks": 4,
+  "question": "Identify the SQL command the database administrator should use for each task, and state whether it is DDL or DML.",
+  "context": "A school database administrator needs to: (a) add a new Email column to the Students table; (b) add a newly arrived student; (c) change a student's year group; (d) remove the OldClubs table completely.",
+  "answer": [
+   "(a) ==ALTER TABLE== (… ADD Email …) – ==DDL==.",
+   "(b) ==INSERT INTO== – ==DML==.",
+   "(c) ==UPDATE== (… SET … WHERE …) – ==DML==.",
+   "(d) ==DROP TABLE== – ==DDL==."
+  ],
+  "sources": [
+   "SQL 2-5",
+   "SQL 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.1",
+  "command": "Outline",
+  "marks": 4,
+  "question": "Outline the differences between DDL and DML.",
+  "answer": [
+   "==DDL defines and modifies the structure== of database objects (the ==schema==: tables, columns, data types, keys, indexes)...",
+   "...whereas ==DML manipulates the data== inside the tables (the ==content==).",
+   "DDL commands ==create, alter or drop== structures (CREATE TABLE, ALTER TABLE, DROP TABLE)...",
+   "...whereas DML commands ==insert, update, delete or retrieve== records (INSERT INTO, UPDATE, DELETE, SELECT)."
+  ],
+  "sources": [
+   "SQL 2",
+   "SQL 5-6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how DDL and DML are used together to manage a database.",
+  "answer": [
+   "==DDL establishes the framework for data storage== (e.g. creates an Orders table with its columns and keys)...",
+   "...while ==DML handles data interaction== (e.g. inserts new orders or retrieves order details for reports)."
+  ],
+  "sources": [
+   "SQL 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of the ALTER TABLE command.",
+  "answer": [
+   "It ==modifies the structure of an existing table== (DDL)...",
+   "...e.g. ==ADD== a new attribute (`ALTER TABLE Customer ADD deliveryAddress varchar(255);`) or ==DROP COLUMN== to remove one."
+  ],
+  "sources": [
+   "SQL 2",
+   "SQL 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how DDL helps to ensure data integrity.",
+  "answer": [
+   "DDL ==sets constraints== when tables are defined, e.g. ==NOT NULL==, ==PRIMARY KEY==, ==FOREIGN KEY==...",
+   "...so the DBMS ==rejects invalid data== (empty or duplicate keys, references to non-existent records), keeping the data organized and valid."
+  ],
+  "sources": [
+   "SQL 2-3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.1",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe what this DDL statement does.",
+  "context": "```sql\nCREATE TABLE Item (\n    ItemID int NOT NULL PRIMARY KEY,\n    ItemDesc varchar(255),\n    ItemCost real,\n    ArtistID int,\n    FOREIGN KEY (ArtistID) REFERENCES Artist(ArtistID)\n);\n```",
+  "answer": [
+   "It ==creates a new table== called Item with four attributes: ItemID, ItemDesc, ItemCost and ArtistID.",
+   "Each attribute has a ==data type==: int, varchar(255) (text of up to 255 characters), real and int.",
+   "==ItemID NOT NULL PRIMARY KEY==: the value ==cannot be empty== and ==must be unique==, as it is the primary key.",
+   "==ArtistID== is identified as a ==foreign key== that ==references ArtistID in the Artist table==, creating the ==link between the Artist and Item== entities."
+  ],
+  "sources": [
+   "SQL 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.1",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between DROP TABLE and DELETE FROM.",
+  "answer": [
+   "==DROP TABLE== is ==DDL==: it ==deletes the whole table== – its ==structure== and all its data...",
+   "...whereas ==DELETE FROM== is ==DML==: it ==removes records (rows)== that meet a WHERE condition, but the ==table structure remains==."
+  ],
+  "sources": [
+   "SQL 2",
+   "SQL 4-5",
+   "SQL 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.1",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between ALTER TABLE and UPDATE.",
+  "answer": [
+   "==ALTER TABLE== (DDL) changes a table's ==structure==, e.g. adding or removing a ==column==...",
+   "...whereas ==UPDATE== (DML) changes the ==data values== stored in existing ==records==, e.g. `UPDATE Item SET ArtistID = '101' WHERE ItemID = '2940'`."
+  ],
+  "sources": [
+   "SQL 2",
+   "SQL 4-5",
+   "SQL 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.1",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the columns of the Customer table after both statements have run.",
+  "context": "Customer(CustomerID, CustomerEmail, CustomerAddress, deliveryPreference)\n\n```sql\nALTER TABLE Customer ADD deliveryAddress varchar(255);\nALTER TABLE Customer DROP COLUMN deliveryPreference;\n```",
+  "answer": [
+   "Columns: ==CustomerID, CustomerEmail, CustomerAddress, deliveryAddress==.",
+   "==deliveryAddress== (varchar(255)) is ==added== by the first statement and ==deliveryPreference is removed== by the second; no data rows are added or deleted (these are ==DDL== changes to the structure)."
+  ],
+  "answer_note": "Checked in SQLite. The slide example omits the keyword COLUMN (“ALTER TABLE Customer DROP deliveryPreference”); MySQL accepts both forms, but the standard syntax shown on the same slide is DROP COLUMN.",
+  "sources": [
+   "SQL 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.1",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why the NOT NULL constraint is used with the primary key in a CREATE TABLE statement.",
+  "answer": [
+   "NOT NULL means the ==value cannot be empty==; a primary key must also be ==unique==...",
+   "...because the primary key is used to ==uniquely identify every record== (entity integrity), a record without one could not be identified or referenced by a foreign key."
+  ],
+  "sources": [
+   "SQL 3",
+   "DBD 18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.1",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why DROP TABLE should be used with great care in a live database.",
+  "answer": [
+   "DROP TABLE ==deletes the table structure and all the data== in it at once (it is not limited by a WHERE condition)...",
+   "...so if used by mistake, ==all records are lost== and other tables whose ==foreign keys reference== it are affected; it should only be run after a ==backup==."
+  ],
+  "answer_note": "Partly beyond the slides: the slides only say DROP TABLE “deletes a table”; the consequences are standard knowledge.",
+  "sources": [
+   "SQL 2",
+   "SQL 4"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "State",
+  "marks": 1,
+  "question": "State the purpose of the SELECT command.",
+  "answer": [
+   "Returns (retrieves) the ==selected attributes (columns)== from a table."
+  ],
+  "sources": [
+   "SQL 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "State",
+  "marks": 1,
+  "question": "State the meaning of the * symbol in `SELECT * FROM Customers`.",
+  "answer": [
+   "It is a ==wildcard== meaning ==return all attributes (columns)== of the table."
+  ],
+  "sources": [
+   "SQL 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "State",
+  "marks": 1,
+  "question": "State the purpose of the FROM clause.",
+  "answer": [
+   "It indicates the ==table(s) where the data should be extracted from==."
+  ],
+  "sources": [
+   "SQL 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "State",
+  "marks": 1,
+  "question": "State the purpose of the WHERE clause.",
+  "answer": [
+   "It gives a ==condition that has to be met== for a record to be included in the result (==filtering==)."
+  ],
+  "sources": [
+   "SQL 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "State",
+  "marks": 2,
+  "question": "State what the % and _ wildcards represent when used with LIKE.",
+  "answer": [
+   "==%== represents ==any number of characters== (zero, one or many).",
+   "==_== represents ==exactly one single character==."
+  ],
+  "sources": [
+   "SQL 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "State",
+  "marks": 2,
+  "question": "State the effect of ASC and DESC in an ORDER BY clause.",
+  "answer": [
+   "==ASC== orders the results in ==ascending== order (A–Z, smallest first; the default).",
+   "==DESC== orders them in ==descending== order (Z–A, largest first)."
+  ],
+  "sources": [
+   "SQL 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "State",
+  "marks": 3,
+  "question": "State the meaning of the relational operators <>, >= and <=.",
+  "answer": [
+   "`<>`: ==not equal to==.",
+   "`>=`: ==greater than or equal to==.",
+   "`<=`: ==less than or equal to==."
+  ],
+  "answer_note": "Not on the slides: the slides use relational operators (e.g. Grade > 80) but do not list them.",
+  "sources": [
+   "SQL 5"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "State",
+  "marks": 1,
+  "question": "State which SQL keyword is used to remove duplicate values from the result of a query.",
+  "answer": [
+   "==DISTINCT== (SELECT DISTINCT)."
+  ],
+  "sources": [
+   "SQL 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "Identify",
+  "marks": 4,
+  "question": "Identify which of the names match each pattern.",
+  "context": "Names: Maria, Jackson, Mo, Sam, Mason, Mohammed, Sienna",
+  "answer": [
+   "(a) `LIKE 'M%'`: ==Maria, Mo, Mason, Mohammed== (start with M, followed by ==any number of characters==).",
+   "(b) `LIKE '%son'`: ==Jackson, Mason== (end in “son”).",
+   "(c) `LIKE '_a%'`: ==Maria, Jackson, Sam, Mason== (“a” is the ==second== character).",
+   "(d) `LIKE 'S__'`: ==Sam== (S followed by ==exactly two== characters; Sienna has ==five characters after the S==)."
+  ],
+  "answer_note": "Output checked by running the query in SQLite.",
+  "sources": [
+   "SQL 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what the BETWEEN operator does.",
+  "answer": [
+   "It selects values ==within a range==...",
+   "...==inclusive of the start and end values== (e.g. BETWEEN 20 AND 50 includes 20 and 50)."
+  ],
+  "sources": [
+   "SQL 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of SELECT DISTINCT, giving an example of its use.",
+  "answer": [
+   "It ==only returns unique values== – duplicate values are listed once.",
+   "e.g. to find ==all the different types of items sold in a shop== (each type once, however many items of that type exist)."
+  ],
+  "sources": [
+   "SQL 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of the GROUP BY clause.",
+  "answer": [
+   "It ==groups the rows that have the same values== (in the given column)...",
+   "...into ==summary rows==, usually so an ==aggregate function== (e.g. COUNT) can be applied to each group."
+  ],
+  "sources": [
+   "SQL 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of the HAVING clause.",
+  "answer": [
+   "HAVING gives a ==condition that has to be met before the data is displayed==, like WHERE...",
+   "...but it is used when ==grouping the data==: it filters the ==groups== (e.g. HAVING COUNT(CustomerID) > 5)."
+  ],
+  "sources": [
+   "SQL 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of the LIKE operator.",
+  "answer": [
+   "LIKE is used ==within the WHERE clause== to look for ==non-exact matches==...",
+   "...known as ==pattern matching== within the attribute, using the wildcards ==%== and ==_==."
+  ],
+  "sources": [
+   "SQL 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what a JOIN does in an SQL query.",
+  "answer": [
+   "A JOIN ==combines rows from two tables== into one result...",
+   "...by matching a ==foreign key== in one table with the ==primary key== in the other (the ON condition, e.g. `ON Item.ArtistID = Artist.ArtistID`)."
+  ],
+  "answer_note": "Partly beyond the slides: the slides list JOIN and say DML supports “joining tables”, but do not show JOIN syntax.",
+  "sources": [
+   "SQL 5",
+   "DBF 3"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "Outline",
+  "marks": 3,
+  "question": "Outline the purpose of the logical operators AND, OR and NOT in a WHERE clause.",
+  "answer": [
+   "==AND==: a record is returned only if ==both conditions are true==.",
+   "==OR==: a record is returned if ==at least one condition is true==.",
+   "==NOT==: ==reverses (negates)== a condition, returning records for which it is false."
+  ],
+  "answer_note": "Not on the slides: AND, OR and NOT are in the syllabus list but the slides do not describe them.",
+  "sources": [
+   "SQL 7"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe what this query on the Customers table returns.",
+  "context": "```sql\nSELECT CustomerName, City\nFROM Customers\nWHERE Country = 'UK' AND NOT City = 'London'\nORDER BY CustomerName ASC;\n```",
+  "answer": [
+   "It returns the ==CustomerName and City== (only these columns)...",
+   "...of customers ==in the UK== whose City is ==not London== (both conditions must be true: ==AND== / ==NOT==)...",
+   "...listed in ==alphabetical order of CustomerName== (==ascending==)."
+  ],
+  "sources": [
+   "SQL 8",
+   "SQL 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe what this query, which joins Item and Artist, returns.",
+  "context": "```sql\nSELECT Item.ItemDesc, Artist.ArtistName\nFROM Item\nJOIN Artist ON Item.ArtistID = Artist.ArtistID\nWHERE Item.ItemCost BETWEEN 20 AND 100\nORDER BY Item.ItemCost DESC;\n```",
+  "answer": [
+   "It ==joins== the Item and Artist tables, matching each item to its artist using ==ArtistID== (foreign key → primary key).",
+   "It returns the ==ItemDesc and ArtistName== of items whose cost is ==between 20 and 100 inclusive==...",
+   "...sorted by ItemCost from ==highest to lowest== (==DESC==)."
+  ],
+  "sources": [
+   "SQL 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe what the query from the class slides does.",
+  "context": "```sql\nSELECT Country, COUNT(CustomerID) AS [Number of Customers]\nFROM Customers\nGROUP BY Country\nHAVING COUNT(CustomerID) > 5\nORDER BY COUNT(CustomerID) DESC;\n```",
+  "answer": [
+   "It ==groups the customers by Country== and ==counts== the CustomerIDs in each group, displaying the count under the heading “Number of Customers”.",
+   "The ==HAVING== clause keeps only the countries with ==more than 5 customers==.",
+   "The results are ordered by the count in ==descending== order (country with most customers first)."
+  ],
+  "sources": [
+   "SQL 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between the WHERE and HAVING clauses.",
+  "answer": [
+   "==WHERE== filters ==individual rows (records)== before they are grouped...",
+   "...whereas ==HAVING== filters ==groups== after ==GROUP BY==.",
+   "So conditions on ==aggregate functions== (e.g. COUNT(CustomerID) > 5) must use HAVING, not WHERE."
+  ],
+  "answer_note": "The slides only say HAVING is “similar to the Where operator… used grouping the data”; the row/group distinction is standard knowledge.",
+  "sources": [
+   "SQL 8-9"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between the % and _ wildcards.",
+  "answer": [
+   "==%== matches ==any number of characters== (zero, one or many)...",
+   "...whereas ==_== matches ==exactly one character==."
+  ],
+  "sources": [
+   "SQL 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between SELECT and SELECT DISTINCT.",
+  "answer": [
+   "==SELECT== returns ==every matching row==, including ==duplicate values==...",
+   "...whereas ==SELECT DISTINCT== returns ==only unique values== (each value once)."
+  ],
+  "sources": [
+   "SQL 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between using = and LIKE in a WHERE condition.",
+  "answer": [
+   "==`=`== looks for an ==exact match== (e.g. City = 'London')...",
+   "...whereas ==LIKE== looks for ==non-exact matches== using ==wildcard patterns== (e.g. City LIKE 'L%')."
+  ],
+  "sources": [
+   "SQL 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the output of this query, which uses a relational operator to filter the Students table.",
+  "context": "**Students**\n\n| StudentID | Name | YearGroup | ClubID |\n| --- | --- | --- | --- |\n| S01 | Aisha | 12 | C2 |\n| S02 | Ben | 11 | C1 |\n| S03 | Carlos | 13 | C2 |\n| S04 | Dana | 12 | C3 |\n| S05 | Erik | 11 | C1 |\n| S06 | Farah | 13 | C3 |\n\n```sql\nSELECT Name, YearGroup\nFROM Students\nWHERE YearGroup >= 12\nORDER BY Name;\n```",
+  "answer": [
+   "| Name | YearGroup |\n| --- | --- |\n| Aisha | 12 |\n| Carlos | 13 |\n| Dana | 12 |\n| Farah | 13 |",
+   "Only students in year ==12 or above== (the ==relational operator >= includes 12==) are returned, in ==alphabetical order of Name== (ascending is the default)."
+  ],
+  "answer_note": "Output checked by running the query in SQLite.",
+  "sources": [
+   "SQL 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the output of this SELECT DISTINCT query on the Customers table.",
+  "context": "**Customers**\n\n| CustomerID | CustomerName | City | Country |\n| --- | --- | --- | --- |\n| 1 | Bruno Silva | Lisbon | Portugal |\n| 2 | Grace Kim | Seoul | South Korea |\n| 3 | Lucy Ward | London | UK |\n| 4 | Arthur Lee | Manchester | UK |\n| 5 | Omar Haddad | Porto | Portugal |\n| 6 | Ella Ross | London | UK |\n| 7 | Priya Nair | Mumbai | India |\n\n```sql\nSELECT DISTINCT City\nFROM Customers\nORDER BY City;\n```",
+  "answer": [
+   "| City |\n| --- |\n| Lisbon |\n| London |\n| Manchester |\n| Mumbai |\n| Porto |\n| Seoul |",
+   "==DISTINCT== removes the duplicate “London” (Lucy Ward and Ella Ross), so ==6 cities== are listed, each once, in ==alphabetical order==."
+  ],
+  "answer_note": "Output checked by running the query in SQLite.",
+  "sources": [
+   "SQL 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the output of this query, which uses BETWEEN on the Item table.",
+  "context": "**Item**\n\n| ItemID | ItemDesc | ItemCost | ArtistID |\n| --- | --- | --- | --- |\n| 2938 | Blue vase | 45.00 | 102 |\n| 2939 | Oil painting | 120.00 | 101 |\n| 2940 | Clay bowl | 20.00 | 103 |\n| 2941 | Print | 15.50 | 102 |\n| 2942 | Sculpture | 50.00 | 101 |\n| 2943 | Sketch | 30.00 | 102 |\n\n```sql\nSELECT ItemDesc, ItemCost\nFROM Item\nWHERE ItemCost BETWEEN 20 AND 50\nORDER BY ItemCost;\n```",
+  "answer": [
+   "| ItemDesc | ItemCost |\n| --- | --- |\n| Clay bowl | 20.00 |\n| Sketch | 30.00 |\n| Blue vase | 45.00 |\n| Sculpture | 50.00 |",
+   "==BETWEEN is inclusive==, so the Clay bowl (==20.00==) and the Sculpture (==50.00==) are included; the Print (15.50) and Oil painting (120.00) are not. Ordered by ItemCost ==ascending==."
+  ],
+  "answer_note": "Output checked by running the query in SQLite.",
+  "sources": [
+   "SQL 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the output of this query, which is the example from the class slides.",
+  "context": "**Customers**\n\n| CustomerID | CustomerName | City | Country |\n| --- | --- | --- | --- |\n| 1 | Bruno Silva | Lisbon | Portugal |\n| 2 | Grace Kim | Seoul | South Korea |\n| 3 | Lucy Ward | London | UK |\n| 4 | Arthur Lee | Manchester | UK |\n| 5 | Omar Haddad | Porto | Portugal |\n| 6 | Ella Ross | London | UK |\n| 7 | Priya Nair | Mumbai | India |\n\n```sql\nSELECT * FROM Customers\nWHERE CustomerName LIKE '_r%';\n```",
+  "answer": [
+   "| CustomerID | CustomerName | City | Country |\n| --- | --- | --- | --- |\n| 1 | Bruno Silva | Lisbon | Portugal |\n| 2 | Grace Kim | Seoul | South Korea |\n| 4 | Arthur Lee | Manchester | UK |\n| 7 | Priya Nair | Mumbai | India |",
+   "`_r%` means ==any one character==, then ==“r” in the second position==, then ==any number of characters==: Bruno, Grace, Arthur and Priya match; ==* returns all columns==."
+  ],
+  "answer_note": "Output checked by running the query in SQLite.",
+  "sources": [
+   "SQL 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the output of this pattern-matching query on the City column.",
+  "context": "**Customers**\n\n| CustomerID | CustomerName | City | Country |\n| --- | --- | --- | --- |\n| 1 | Bruno Silva | Lisbon | Portugal |\n| 2 | Grace Kim | Seoul | South Korea |\n| 3 | Lucy Ward | London | UK |\n| 4 | Arthur Lee | Manchester | UK |\n| 5 | Omar Haddad | Porto | Portugal |\n| 6 | Ella Ross | London | UK |\n| 7 | Priya Nair | Mumbai | India |\n\n```sql\nSELECT CustomerName\nFROM Customers\nWHERE City LIKE 'L%'\nORDER BY CustomerName;\n```",
+  "answer": [
+   "| CustomerName |\n| --- |\n| Bruno Silva |\n| Ella Ross |\n| Lucy Ward |",
+   "==L%== matches cities ==starting with L== followed by ==any number of characters==: Lisbon and London (twice). Results in ==alphabetical order==."
+  ],
+  "answer_note": "Output checked by running the query in SQLite.",
+  "sources": [
+   "SQL 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the output of this query, which combines AND with NOT.",
+  "context": "**Customers**\n\n| CustomerID | CustomerName | City | Country |\n| --- | --- | --- | --- |\n| 1 | Bruno Silva | Lisbon | Portugal |\n| 2 | Grace Kim | Seoul | South Korea |\n| 3 | Lucy Ward | London | UK |\n| 4 | Arthur Lee | Manchester | UK |\n| 5 | Omar Haddad | Porto | Portugal |\n| 6 | Ella Ross | London | UK |\n| 7 | Priya Nair | Mumbai | India |\n\n```sql\nSELECT CustomerName, City\nFROM Customers\nWHERE Country = 'UK' AND NOT City = 'London';\n```",
+  "answer": [
+   "| CustomerName | City |\n| --- | --- |\n| Arthur Lee | Manchester |",
+   "Both conditions must be true (==AND==): the customer is in the UK ==and== the city is ==NOT London==, so only Arthur Lee (Manchester) is returned."
+  ],
+  "answer_note": "Output checked by running the query in SQLite.",
+  "sources": [
+   "SQL 7-8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the output of this query, which sorts on two columns.",
+  "context": "**Students**\n\n| StudentID | Name | YearGroup | ClubID |\n| --- | --- | --- | --- |\n| S01 | Aisha | 12 | C2 |\n| S02 | Ben | 11 | C1 |\n| S03 | Carlos | 13 | C2 |\n| S04 | Dana | 12 | C3 |\n| S05 | Erik | 11 | C1 |\n| S06 | Farah | 13 | C3 |\n\n```sql\nSELECT Name, YearGroup\nFROM Students\nORDER BY YearGroup DESC, Name ASC;\n```",
+  "answer": [
+   "| Name | YearGroup |\n| --- | --- |\n| Carlos | 13 |\n| Farah | 13 |\n| Aisha | 12 |\n| Dana | 12 |\n| Ben | 11 |\n| Erik | 11 |",
+   "Rows are sorted by ==YearGroup descending== (13, 12, 11) first; ==students with the same YearGroup are then sorted by Name ascending== (A–Z)."
+  ],
+  "answer_note": "Output checked by running the query in SQLite.",
+  "sources": [
+   "SQL 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "Deduce the output of each query and explain why they differ.",
+  "context": "**Students**\n\n| StudentID | Name | YearGroup | ClubID |\n| --- | --- | --- | --- |\n| S01 | Aisha | 12 | C2 |\n| S02 | Ben | 11 | C1 |\n| S03 | Carlos | 13 | C2 |\n| S04 | Dana | 12 | C3 |\n| S05 | Erik | 11 | C1 |\n| S06 | Farah | 13 | C3 |\n\n```sql\n-- Query 1\nSELECT Name FROM Students\nWHERE YearGroup = 12 OR YearGroup = 13 AND NOT ClubID = 'C3'\nORDER BY Name;\n-- Query 2\nSELECT Name FROM Students\nWHERE (YearGroup = 12 OR YearGroup = 13) AND NOT ClubID = 'C3'\nORDER BY Name;\n```",
+  "answer": [
+   "Query 1:\n\n| Name |\n| --- |\n| Aisha |\n| Carlos |\n| Dana |",
+   "Query 2:\n\n| Name |\n| --- |\n| Aisha |\n| Carlos |",
+   "==AND is evaluated before OR==, so Query 1 means YearGroup = 12 ==OR== (YearGroup = 13 AND not in club C3): ==all year 12 students== are returned, ==including Dana (C3)==.",
+   "In Query 2 the ==brackets== make the OR happen first, so the ==NOT ClubID = 'C3'== condition applies to both year groups and Dana is excluded."
+  ],
+  "answer_note": "Not on the slides: operator precedence of AND over OR is standard SQL. Output checked by running the query in SQLite.",
+  "sources": [
+   "SQL 7"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the output of this query, which joins the two tables.",
+  "context": "**Artist**\n\n| ArtistID | ArtistName | Country |\n| --- | --- | --- |\n| 101 | Lena Ortiz | Spain |\n| 102 | Marc Dubois | France |\n| 103 | Yuki Sato | Japan |\n\n**Item**\n\n| ItemID | ItemDesc | ItemCost | ArtistID |\n| --- | --- | --- | --- |\n| 2938 | Blue vase | 45.00 | 102 |\n| 2939 | Oil painting | 120.00 | 101 |\n| 2940 | Clay bowl | 20.00 | 103 |\n| 2941 | Print | 15.50 | 102 |\n| 2942 | Sculpture | 50.00 | 101 |\n| 2943 | Sketch | 30.00 | 102 |\n\n```sql\nSELECT Item.ItemDesc, Artist.ArtistName\nFROM Item\nJOIN Artist ON Item.ArtistID = Artist.ArtistID\nWHERE Artist.Country = 'France'\nORDER BY Item.ItemCost DESC;\n```",
+  "answer": [
+   "| ItemDesc | ArtistName |\n| --- | --- |\n| Blue vase | Marc Dubois |\n| Sketch | Marc Dubois |\n| Print | Marc Dubois |",
+   "The ==JOIN== matches each item's ==ArtistID (foreign key)== to the Artist table's ==primary key==; only items by the French artist (Marc Dubois, 102) pass the ==WHERE== condition.",
+   "They are sorted by ItemCost ==descending==: 45.00, 30.00, 15.50 (ItemCost is used for ordering but not displayed)."
+  ],
+  "answer_note": "Output checked by running the query in SQLite.",
+  "sources": [
+   "SQL 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the output of this query, which joins Customers and Orders and filters on Amount.",
+  "context": "**Customers**\n\n| CustomerID | CustomerName | City | Country |\n| --- | --- | --- | --- |\n| 1 | Bruno Silva | Lisbon | Portugal |\n| 2 | Grace Kim | Seoul | South Korea |\n| 3 | Lucy Ward | London | UK |\n| 4 | Arthur Lee | Manchester | UK |\n| 5 | Omar Haddad | Porto | Portugal |\n| 6 | Ella Ross | London | UK |\n| 7 | Priya Nair | Mumbai | India |\n\n**Orders**\n\n| OrderID | CustomerID | OrderDate | Amount |\n| --- | --- | --- | --- |\n| 101 | 1 | 2026-03-01 | 45.00 |\n| 102 | 3 | 2026-03-02 | 120.00 |\n| 103 | 1 | 2026-03-05 | 15.50 |\n| 104 | 4 | 2026-03-07 | 60.00 |\n| 105 | 2 | 2026-03-09 | 82.00 |\n| 106 | 3 | 2026-03-10 | 30.00 |\n| 107 | 5 | 2026-03-12 | 99.99 |\n\n```sql\nSELECT Customers.CustomerName, Orders.OrderID, Orders.Amount\nFROM Customers\nJOIN Orders ON Customers.CustomerID = Orders.CustomerID\nWHERE Orders.Amount > 50\nORDER BY Orders.Amount DESC;\n```",
+  "answer": [
+   "| CustomerName | OrderID | Amount |\n| --- | --- | --- |\n| Lucy Ward | 102 | 120.00 |\n| Omar Haddad | 107 | 99.99 |\n| Grace Kim | 105 | 82.00 |\n| Arthur Lee | 104 | 60.00 |",
+   "Each order is ==joined== to its customer by ==CustomerID==; only orders with Amount ==greater than 50== are kept, ==highest amount first==."
+  ],
+  "answer_note": "Output checked by running the query in SQLite.",
+  "sources": [
+   "SQL 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the output of this query, which joins Customers and Orders and filters by a date range and country.",
+  "context": "**Customers**\n\n| CustomerID | CustomerName | City | Country |\n| --- | --- | --- | --- |\n| 1 | Bruno Silva | Lisbon | Portugal |\n| 2 | Grace Kim | Seoul | South Korea |\n| 3 | Lucy Ward | London | UK |\n| 4 | Arthur Lee | Manchester | UK |\n| 5 | Omar Haddad | Porto | Portugal |\n| 6 | Ella Ross | London | UK |\n| 7 | Priya Nair | Mumbai | India |\n\n**Orders**\n\n| OrderID | CustomerID | OrderDate | Amount |\n| --- | --- | --- | --- |\n| 101 | 1 | 2026-03-01 | 45.00 |\n| 102 | 3 | 2026-03-02 | 120.00 |\n| 103 | 1 | 2026-03-05 | 15.50 |\n| 104 | 4 | 2026-03-07 | 60.00 |\n| 105 | 2 | 2026-03-09 | 82.00 |\n| 106 | 3 | 2026-03-10 | 30.00 |\n| 107 | 5 | 2026-03-12 | 99.99 |\n\n```sql\nSELECT Customers.CustomerName, Orders.OrderDate\nFROM Customers\nJOIN Orders ON Customers.CustomerID = Orders.CustomerID\nWHERE Orders.OrderDate BETWEEN '2026-03-05' AND '2026-03-10'\n  AND Customers.Country = 'UK'\nORDER BY Orders.OrderDate;\n```",
+  "answer": [
+   "| CustomerName | OrderDate |\n| --- | --- |\n| Arthur Lee | 2026-03-07 |\n| Lucy Ward | 2026-03-10 |",
+   "Orders dated 5–10 March ==inclusive== are 103, 104, 105, 106; of these only ==UK customers== (Arthur Lee: 104, Lucy Ward: 106) satisfy ==both conditions (AND)==. Sorted by date ==ascending==."
+  ],
+  "answer_note": "Output checked by running the query in SQLite.",
+  "sources": [
+   "SQL 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the output of this query, which joins Students and Clubs and excludes one club.",
+  "context": "**Students**\n\n| StudentID | Name | YearGroup | ClubID |\n| --- | --- | --- | --- |\n| S01 | Aisha | 12 | C2 |\n| S02 | Ben | 11 | C1 |\n| S03 | Carlos | 13 | C2 |\n| S04 | Dana | 12 | C3 |\n| S05 | Erik | 11 | C1 |\n| S06 | Farah | 13 | C3 |\n\n**Clubs**\n\n| ClubID | ClubName | Room |\n| --- | --- | --- |\n| C1 | Chess | R4 |\n| C2 | Robotics | Lab 2 |\n| C3 | Drama | Hall |\n| C4 | Debate | R9 |\n\n```sql\nSELECT Students.Name, Clubs.ClubName, Clubs.Room\nFROM Students\nJOIN Clubs ON Students.ClubID = Clubs.ClubID\nWHERE Clubs.ClubName <> 'Drama'\nORDER BY Clubs.ClubName, Students.Name;\n```",
+  "answer": [
+   "| Name | ClubName | Room |\n| --- | --- | --- |\n| Ben | Chess | R4 |\n| Erik | Chess | R4 |\n| Aisha | Robotics | Lab 2 |\n| Carlos | Robotics | Lab 2 |",
+   "Students are ==joined to their club== by ==ClubID==; Drama members are excluded by `<>` (==not equal==). Debate has ==no members==, so it does not appear (only ==matching rows== are joined). Sorted by ClubName, then Name."
+  ],
+  "answer_note": "Output checked by running the query in SQLite.",
+  "sources": [
+   "SQL 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce which club names this query returns.",
+  "context": "**Students**\n\n| StudentID | Name | YearGroup | ClubID |\n| --- | --- | --- | --- |\n| S01 | Aisha | 12 | C2 |\n| S02 | Ben | 11 | C1 |\n| S03 | Carlos | 13 | C2 |\n| S04 | Dana | 12 | C3 |\n| S05 | Erik | 11 | C1 |\n| S06 | Farah | 13 | C3 |\n\n**Clubs**\n\n| ClubID | ClubName | Room |\n| --- | --- | --- |\n| C1 | Chess | R4 |\n| C2 | Robotics | Lab 2 |\n| C3 | Drama | Hall |\n| C4 | Debate | R9 |\n\n```sql\nSELECT DISTINCT Clubs.ClubName\nFROM Students\nJOIN Clubs ON Students.ClubID = Clubs.ClubID\nORDER BY Clubs.ClubName;\n```",
+  "answer": [
+   "| ClubName |\n| --- |\n| Chess |\n| Drama |\n| Robotics |",
+   "The join gives one row per student; ==DISTINCT== lists each club that ==has at least one student== once. ==Debate (C4) has no students==, so it is not in the result."
+  ],
+  "answer_note": "Output checked by running the query in SQLite.",
+  "sources": [
+   "SQL 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the output of this version of the slides' GROUP BY query, run on the Customers table.",
+  "context": "**Customers**\n\n| CustomerID | CustomerName | City | Country |\n| --- | --- | --- | --- |\n| 1 | Bruno Silva | Lisbon | Portugal |\n| 2 | Grace Kim | Seoul | South Korea |\n| 3 | Lucy Ward | London | UK |\n| 4 | Arthur Lee | Manchester | UK |\n| 5 | Omar Haddad | Porto | Portugal |\n| 6 | Ella Ross | London | UK |\n| 7 | Priya Nair | Mumbai | India |\n\n```sql\nSELECT Country, COUNT(CustomerID) AS NumberOfCustomers\nFROM Customers\nGROUP BY Country\nHAVING COUNT(CustomerID) > 1\nORDER BY COUNT(CustomerID) DESC;\n```",
+  "answer": [
+   "| Country | NumberOfCustomers |\n| --- | --- |\n| UK | 3 |\n| Portugal | 2 |",
+   "==GROUP BY== makes one summary row per country (UK 3, Portugal 2, South Korea 1, India 1); ==HAVING== keeps only groups with ==more than 1== customer; ordered by the count ==descending==."
+  ],
+  "answer_note": "The slide uses HAVING COUNT(CustomerID) > 5; the threshold is changed to fit this small table. Output checked by running the query in SQLite.",
+  "sources": [
+   "SQL 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "The programmer forgot the join condition. Deduce how many rows this query returns and explain why.",
+  "context": "Students has 6 rows and Clubs has 4 rows (as in the tables above).\n\n```sql\nSELECT Students.Name, Clubs.ClubName\nFROM Students, Clubs;\n```",
+  "answer": [
+   "It returns ==24 rows== (6 students × 4 clubs).",
+   "Without a ==join condition== (ON Students.ClubID = Clubs.ClubID), ==every row of Students is combined with every row of Clubs== (a Cartesian product), most of which are meaningless pairs."
+  ],
+  "answer_note": "Not on the slides: the Cartesian product is standard SQL behaviour. Output checked by running the query in SQLite.",
+  "sources": [
+   "SQL 8"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a query often needs to join two tables to answer a question about a normalized database.",
+  "answer": [
+   "Normalization ==splits data into separate related tables== (e.g. customers and their orders) to reduce redundancy.",
+   "A question such as “which customers placed orders over 50?” needs ==columns from both tables==.",
+   "A ==JOIN== matches the ==foreign key== (Orders.CustomerID) with the ==primary key== (Customers.CustomerID) so that the related data can be ==combined in one result==."
+  ],
+  "sources": [
+   "SQL 5",
+   "DBD2 6",
+   "DBF 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why a condition such as COUNT(CustomerID) > 5 must be placed in a HAVING clause rather than a WHERE clause.",
+  "answer": [
+   "WHERE is applied to ==individual rows before grouping==, when the ==count for each group does not exist yet==.",
+   "HAVING is applied ==after GROUP BY== to the ==summary rows==, so it can test the ==aggregate value== of each group."
+  ],
+  "answer_note": "The slides say HAVING is used when grouping data; the order of evaluation is standard knowledge.",
+  "sources": [
+   "SQL 9"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A3.3.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why SQL syntax may vary between different database systems, giving examples.",
+  "answer": [
+   "Different DBMS (e.g. MySQL, PostgreSQL, SQL Server, Oracle) have ==slight syntax differences or additional features==; ==core commands (SELECT, JOIN, WHERE) are consistent==.",
+   "e.g. to restrict rows, MySQL uses ==LIMIT== (`SELECT Name FROM Students LIMIT 10;`) while SQL Server uses ==TOP== (`SELECT TOP 10 Name FROM Students;`).",
+   "e.g. PostgreSQL uses ==ILIKE== for ==case-insensitive pattern matching==; differences arise in ==advanced features, functions or performance optimizations==."
+  ],
+  "sources": [
+   "SQL 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.3",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term index in the context of a database.",
+  "answer": [
+   "A separate ==data structure== built on one or more ==columns== of a table (e.g. the primary key)...",
+   "...that lets the DBMS ==find rows quickly== without scanning the whole table, so queries on that column are faster."
+  ],
+  "answer_note": "Not on the slides: the slides discuss index performance but do not define an index.",
+  "sources": [
+   "SQL 14-15"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A3.3.3",
+  "command": "State",
+  "marks": 3,
+  "question": "State the SQL command used to (a) add a new record, (b) modify existing data, (c) remove records.",
+  "answer": [
+   "(a) ==INSERT INTO==",
+   "(b) ==UPDATE== … ==SET==",
+   "(c) ==DELETE== (FROM … WHERE …)"
+  ],
+  "sources": [
+   "SQL 5",
+   "SQL 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.3",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how the INSERT INTO statement adds a new record.",
+  "answer": [
+   "It names the ==table and the attributes== to fill: `INSERT INTO table_name (Attribute1, Attribute2, …)`...",
+   "...followed by ==VALUES (value1, value2, …)== in the ==same order==, creating ==one new row==."
+  ],
+  "sources": [
+   "SQL 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.3",
+  "command": "Outline",
+  "marks": 3,
+  "question": "Outline how the UPDATE statement modifies data.",
+  "answer": [
+   "`UPDATE table_name` names the ==table== to change.",
+   "==SET Attribute1 = value1, Attribute2 = value2== gives the ==new values==.",
+   "==WHERE condition== selects ==which records== are changed (e.g. `WHERE ItemID = '2940'`)."
+  ],
+  "sources": [
+   "SQL 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.3",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how the DELETE statement removes data.",
+  "answer": [
+   "`DELETE FROM table_name` ==removes records (rows)== from the named table...",
+   "...only those that meet the ==WHERE condition== (e.g. `WHERE ItemID = '49393'`); the table structure remains."
+  ],
+  "sources": [
+   "SQL 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.3",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline why index rebuilding is needed.",
+  "answer": [
+   "==Frequent inserts, updates or deletes== can ==fragment indexes==...",
+   "...==reducing query efficiency==, so the index is rebuilt/reorganized to ==restore performance==."
+  ],
+  "sources": [
+   "SQL 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.3",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the process of rebuilding an index and its impact on the database.",
+  "answer": [
+   "Rebuilding ==reorganizes the index== to ==optimize performance== (e.g. in MySQL `OPTIMIZE TABLE Students;` rebuilds indexes to improve query speed).",
+   "It is ==often done during maintenance windows==, when the system is little used.",
+   "It is ==resource-intensive==: it ==temporarily locks tables==...",
+   "...and ==increases CPU/disk usage==, which can disrupt service if not planned."
+  ],
+  "sources": [
+   "SQL 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.3",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between INSERT INTO and UPDATE.",
+  "answer": [
+   "==INSERT INTO== ==adds a new record== (row) to a table...",
+   "...whereas ==UPDATE== ==modifies the values in existing records== (those that meet the WHERE condition)."
+  ],
+  "sources": [
+   "SQL 5",
+   "SQL 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.3",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the contents of the Item table after this UPDATE statement is run.",
+  "context": "**Item**\n\n| ItemID | ItemDesc | ItemCost | ArtistID |\n| --- | --- | --- | --- |\n| 2938 | Blue vase | 45.00 | 102 |\n| 2939 | Oil painting | 120.00 | 101 |\n| 2940 | Clay bowl | 20.00 | 103 |\n| 2941 | Print | 15.50 | 102 |\n| 2942 | Sculpture | 50.00 | 101 |\n| 2943 | Sketch | 30.00 | 102 |\n\n```sql\nUPDATE Item\nSET ArtistID = 101\nWHERE ItemID = 2940;\n```",
+  "answer": [
+   "**Item**\n\n| ItemID | ItemDesc | ItemCost | ArtistID |\n| --- | --- | --- | --- |\n| 2938 | Blue vase | 45.00 | 102 |\n| 2939 | Oil painting | 120.00 | 101 |\n| 2940 | Clay bowl | 20.00 | 101 |\n| 2941 | Print | 15.50 | 102 |\n| 2942 | Sculpture | 50.00 | 101 |\n| 2943 | Sketch | 30.00 | 102 |",
+   "Only the record with ==ItemID 2940== (Clay bowl) meets the ==WHERE== condition, so only its ArtistID ==changes from 103 to 101==; all other rows are unchanged."
+  ],
+  "answer_note": "Based on the slide example `UPDATE Item SET ArtistID = '101' WHERE ItemID = '2940'`. Result checked by running the statements in SQLite.",
+  "sources": [
+   "SQL 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.3",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the contents of the Item table after this DELETE statement is run.",
+  "context": "**Item**\n\n| ItemID | ItemDesc | ItemCost | ArtistID |\n| --- | --- | --- | --- |\n| 2938 | Blue vase | 45.00 | 102 |\n| 2939 | Oil painting | 120.00 | 101 |\n| 2940 | Clay bowl | 20.00 | 103 |\n| 2941 | Print | 15.50 | 102 |\n| 2942 | Sculpture | 50.00 | 101 |\n| 2943 | Sketch | 30.00 | 102 |\n\n```sql\nDELETE FROM Item\nWHERE ItemCost < 30;\n```",
+  "answer": [
+   "**Item**\n\n| ItemID | ItemDesc | ItemCost | ArtistID |\n| --- | --- | --- | --- |\n| 2938 | Blue vase | 45.00 | 102 |\n| 2939 | Oil painting | 120.00 | 101 |\n| 2942 | Sculpture | 50.00 | 101 |\n| 2943 | Sketch | 30.00 | 102 |",
+   "The records with ItemCost ==less than 30== (Clay bowl 20.00, Print 15.50) are ==removed==; the Sketch (==30.00==) stays because `<` does not include 30."
+  ],
+  "answer_note": "Result checked by running the statements in SQLite.",
+  "sources": [
+   "SQL 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.3",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the contents of the Employees table after this UPDATE statement, which gives the Sales staff a pay rise, is run.",
+  "context": "**Employees**\n\n| EmployeeID | Name | Department | Salary |\n| --- | --- | --- | --- |\n| 1 | Hana | Sales | 32000 |\n| 2 | Ivan | IT | 45000 |\n| 3 | Jade | Sales | 28000 |\n| 4 | Kofi | HR | 30000 |\n| 5 | Leah | IT | 52000 |\n| 6 | Musa | Sales | 35000 |\n\n```sql\nUPDATE Employees\nSET Salary = Salary + 1000\nWHERE Department = 'Sales';\n```",
+  "answer": [
+   "**Employees**\n\n| EmployeeID | Name | Department | Salary |\n| --- | --- | --- | --- |\n| 1 | Hana | Sales | 33000 |\n| 2 | Ivan | IT | 45000 |\n| 3 | Jade | Sales | 29000 |\n| 4 | Kofi | HR | 30000 |\n| 5 | Leah | IT | 52000 |\n| 6 | Musa | Sales | 36000 |",
+   "Each ==Sales== employee's salary is ==increased by 1000== (Hana 33000, Jade 29000, Musa 36000)...",
+   "...because ==SET Salary = Salary + 1000== uses the ==current value== of each row; employees in IT and HR are ==not affected== by the ==WHERE== condition."
+  ],
+  "answer_note": "Result checked by running the statements in SQLite.",
+  "sources": [
+   "SQL 12",
+   "VIEW 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.3",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "The WHERE clause was left out by mistake. Deduce the contents of the Employees table after this statement is run.",
+  "context": "**Employees**\n\n| EmployeeID | Name | Department | Salary |\n| --- | --- | --- | --- |\n| 1 | Hana | Sales | 32000 |\n| 2 | Ivan | IT | 45000 |\n| 3 | Jade | Sales | 28000 |\n| 4 | Kofi | HR | 30000 |\n| 5 | Leah | IT | 52000 |\n| 6 | Musa | Sales | 35000 |\n\n```sql\nUPDATE Employees\nSET Salary = 30000;\n```",
+  "answer": [
+   "**Employees**\n\n| EmployeeID | Name | Department | Salary |\n| --- | --- | --- | --- |\n| 1 | Hana | Sales | 30000 |\n| 2 | Ivan | IT | 30000 |\n| 3 | Jade | Sales | 30000 |\n| 4 | Kofi | HR | 30000 |\n| 5 | Leah | IT | 30000 |\n| 6 | Musa | Sales | 30000 |",
+   "==Without a WHERE clause, every record is updated==: ==all six employees== now have a salary of 30000, and the original salaries are lost."
+  ],
+  "answer_note": "The slides always show UPDATE with WHERE; the effect of omitting it is standard SQL. Result checked by running the statements in SQLite.",
+  "sources": [
+   "SQL 12"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A3.3.3",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "Deduce the contents of the Customers table after these three statements are run in order.",
+  "context": "**Customers**\n\n| CustomerID | CustomerName | City | Country |\n| --- | --- | --- | --- |\n| 1 | Bruno Silva | Lisbon | Portugal |\n| 2 | Grace Kim | Seoul | South Korea |\n| 3 | Lucy Ward | London | UK |\n| 4 | Arthur Lee | Manchester | UK |\n| 5 | Omar Haddad | Porto | Portugal |\n| 6 | Ella Ross | London | UK |\n| 7 | Priya Nair | Mumbai | India |\n\n```sql\nINSERT INTO Customers (CustomerID, CustomerName, City, Country)\nVALUES (8, 'Noah Berg', 'Oslo', 'Norway');\nUPDATE Customers SET City = 'Bristol' WHERE CustomerID = 6;\nDELETE FROM Customers WHERE Country = 'Portugal';\n```",
+  "answer": [
+   "**Customers**\n\n| CustomerID | CustomerName | City | Country |\n| --- | --- | --- | --- |\n| 2 | Grace Kim | Seoul | South Korea |\n| 3 | Lucy Ward | London | UK |\n| 4 | Arthur Lee | Manchester | UK |\n| 6 | Ella Ross | Bristol | UK |\n| 7 | Priya Nair | Mumbai | India |\n| 8 | Noah Berg | Oslo | Norway |",
+   "==INSERT INTO== adds Noah Berg (8) as a ==new row==.",
+   "==UPDATE== changes Ella Ross's (6) City to ==Bristol==.",
+   "==DELETE== removes ==both Portuguese customers== (Bruno Silva and Omar Haddad)."
+  ],
+  "answer_note": "In a real database the DELETE would be rejected if Orders still referenced these customers and referential integrity were enforced; Orders is ignored here. Result checked by running the statements in SQLite.",
+  "sources": [
+   "SQL 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.3",
+  "command": "Explain",
+  "marks": 6,
+  "question": "Explain how SQL is used to keep the shop's data up to date in each situation.",
+  "context": "An online shop must: (a) record a new customer who has just registered; (b) change a customer's address after they move; (c) remove a product that is discontinued.",
+  "answer": [
+   "(a) ==INSERT INTO== Customers (…) ==VALUES== (…) adds the new customer as a ==new record==...",
+   "...with a value for each named attribute (e.g. a new ==unique== CustomerID).",
+   "(b) ==UPDATE== Customers ==SET== Address = … ==WHERE== CustomerID = …...",
+   "...the WHERE clause on the ==primary key== ensures ==only that one customer's record== is changed.",
+   "(c) ==DELETE FROM== Products ==WHERE== ProductID = … removes the discontinued product's record...",
+   "...leaving the table structure and all other products in place."
+  ],
+  "sources": [
+   "SQL 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a WHERE clause is essential in most UPDATE and DELETE statements.",
+  "answer": [
+   "The WHERE clause ==selects which records== are changed or removed.",
+   "Without it, ==UPDATE changes every record== in the table and ==DELETE removes every record==...",
+   "...so data would be ==overwritten or lost==; using the ==primary key== in the WHERE clause targets exactly one record."
+  ],
+  "answer_note": "Partly beyond the slides: the slide syntax includes WHERE, but the effect of leaving it out is standard knowledge.",
+  "sources": [
+   "SQL 12"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A3.3.3",
+  "command": "Explain",
+  "marks": 6,
+  "question": "Explain the performance implications of inserting, updating and deleting data in indexed columns.",
+  "answer": [
+   "==Inserts==: adding records to indexed columns (e.g. primary keys) ==requires updating the index==...",
+   "...==increasing write time==, e.g. inserting a new StudentID updates the primary key index, potentially ==slowing large inserts==.",
+   "==Updates==: modifying an indexed column requires ==index updates==...",
+   "...e.g. updating a StudentID requires ==rebalancing the index structure==, impacting performance especially in ==large tables==.",
+   "==Deletes==: removing records ==triggers index updates==...",
+   "...e.g. deleting a unique StudentID ==adjusts the index to maintain order==, which can be ==resource-intensive==."
+  ],
+  "sources": [
+   "SQL 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why the Orders table slows down and what the company could do about it.",
+  "context": "A large Orders table has an index on OrderDate. During busy periods thousands of INSERT statements run every minute, and over time both inserts and date-based queries become slower.",
+  "answer": [
+   "Every INSERT must also ==update the index on OrderDate==; frequent inserts ==fragment the index==, ==reducing query efficiency==.",
+   "==Rebuilding the index periodically== reorganizes it and ==restores performance==...",
+   "...but it is ==resource-intensive== and ==locks the table==, so it should be ==scheduled== in a maintenance window to ==avoid service disruption==."
+  ],
+  "sources": [
+   "SQL 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.3",
+  "command": "Suggest",
+  "marks": 2,
+  "question": "Suggest two ways to reduce the impact of index maintenance on a busy database.",
+  "answer": [
+   "Use ==selective indexing==: only index ==frequently queried columns==, so fewer indexes must be updated on every write.",
+   "==Schedule maintenance== (index rebuilding) for quiet periods / ==maintenance windows== to ==minimize downtime==."
+  ],
+  "sources": [
+   "SQL 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.3",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate the proposal to add an index to every column of the Orders table.",
+  "context": "An online shop's Orders table receives thousands of new orders per hour. A manager suggests indexing every column “so every search is fast”.",
+  "answer": [
+   "Strength: queries that ==filter or sort== on any column (e.g. WHERE OrderDate…, ORDER BY Amount) can ==find rows faster== using an index.",
+   "Strength: managers' ad-hoc searches on different columns would all benefit.",
+   "Limitation: ==every INSERT, UPDATE and DELETE must update every index==, ==increasing write time== – serious for a table with frequent inserts.",
+   "Limitation: more indexes ==fragment== with frequent changes, so ==rebuilding== is needed more often, which is ==resource-intensive== and ==locks tables==.",
+   "Limitation: indexes take extra storage.",
+   "Conclusion: for a write-heavy Orders table this is ==not sensible==; use ==selective indexing== on the few ==frequently queried columns== (e.g. OrderDate, CustomerID) instead."
+  ],
+  "answer_note": "Award up to [5] for strengths and limitations (both needed) and [1] for a conclusion; maximum [6]. The storage point is not on the slides.",
+  "sources": [
+   "SQL 14-15"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A3.3.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term aggregate function in SQL.",
+  "answer": [
+   "A function that ==performs a calculation on a set of values== (e.g. a column, or each group of rows)...",
+   "...and ==returns a single result== (e.g. AVG, COUNT, MAX, MIN, SUM)."
+  ],
+  "sources": [
+   "SQL 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.4",
+  "command": "State",
+  "marks": 5,
+  "question": "State the purpose of each SQL aggregate function: AVG, COUNT, MAX, MIN, SUM.",
+  "answer": [
+   "==AVG==(attribute): finds the ==average== (mean) of the values.",
+   "==COUNT==(attribute): returns the ==number of rows== that match a specific criterion.",
+   "==MAX==(attribute): returns the ==highest value== of the selected attribute.",
+   "==MIN==(attribute): returns the ==smallest value== of the selected attribute.",
+   "==SUM==(attribute): returns the ==total== of a ==numeric== attribute."
+  ],
+  "sources": [
+   "SQL 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.4",
+  "command": "State",
+  "marks": 1,
+  "question": "The syllabus lists the aggregate command AVERAGE. State the name of the SQL function that calculates an average.",
+  "answer": [
+   "==AVG== (e.g. `AVG(Salary)`)."
+  ],
+  "answer_note": "The syllabus says “AVERAGE”, but the SQL function is AVG, as on the slide.",
+  "sources": [
+   "SQL 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.4",
+  "command": "Identify",
+  "marks": 4,
+  "question": "Identify the aggregate function the manager should use for each report.",
+  "context": "A shop manager wants: (a) the total value of all sales this month; (b) the number of orders placed today; (c) the price of the most expensive product; (d) the mean delivery time in days.",
+  "answer": [
+   "(a) Total value of all sales this month: ==SUM==.",
+   "(b) Number of orders placed today: ==COUNT==.",
+   "(c) The most expensive product: ==MAX==.",
+   "(d) The mean delivery time: ==AVG==."
+  ],
+  "sources": [
+   "SQL 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.4",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how aggregate functions aid reporting and decision-making.",
+  "answer": [
+   "They ==summarize large amounts of data== into ==single results== (totals, averages, counts, highest/lowest)...",
+   "...which ==generate insights== (e.g. sales per region) that support ==business or analytical decisions==."
+  ],
+  "sources": [
+   "SQL 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.4",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how GROUP BY is used with an aggregate function to produce a report.",
+  "answer": [
+   "==GROUP BY== groups the rows that have the ==same value== in a column (e.g. Department) into ==summary rows==.",
+   "The ==aggregate function== (e.g. SUM(Salary)) is then calculated ==separately for each group==...",
+   "...giving ==one result row per group== (e.g. total salary per department); ==HAVING== can then filter the groups."
+  ],
+  "sources": [
+   "SQL 9",
+   "SQL 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.4",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between COUNT and SUM.",
+  "answer": [
+   "==COUNT== returns the ==number of rows== (how many values)...",
+   "...whereas ==SUM== ==adds up the values== of a ==numeric== attribute (their total)."
+  ],
+  "sources": [
+   "SQL 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.4",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between COUNT(*) and COUNT(Email).",
+  "answer": [
+   "==COUNT(*)== counts ==all rows== in the table/group...",
+   "...whereas ==COUNT(Email)== counts only rows where Email is ==not NULL== (has a value)."
+  ],
+  "answer_note": "Not on the slides: the handling of NULL by COUNT(column) is standard SQL.",
+  "sources": [
+   "SQL 11"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A3.3.4",
+  "command": "Deduce",
+  "marks": 5,
+  "question": "Deduce the output of this query, which applies all five aggregate functions to the Employees table.",
+  "context": "**Employees**\n\n| EmployeeID | Name | Department | Salary |\n| --- | --- | --- | --- |\n| 1 | Hana | Sales | 32000 |\n| 2 | Ivan | IT | 45000 |\n| 3 | Jade | Sales | 28000 |\n| 4 | Kofi | HR | 30000 |\n| 5 | Leah | IT | 52000 |\n| 6 | Musa | Sales | 35000 |\n\n```sql\nSELECT COUNT(*) AS NumStaff, SUM(Salary) AS Total,\n       AVG(Salary) AS Average, MAX(Salary) AS Highest,\n       MIN(Salary) AS Lowest\nFROM Employees;\n```",
+  "answer": [
+   "| NumStaff | Total | Average | Highest | Lowest |\n| --- | --- | --- | --- | --- |\n| 6 | 222000 | 37000 | 52000 | 28000 |",
+   "==COUNT== = 6 rows; ==SUM== = 32000 + 45000 + 28000 + 30000 + 52000 + 35000 = 222000; ==AVG== = 222000 ÷ 6 = 37000; ==MAX== = 52000 (Leah); ==MIN== = 28000 (Jade)."
+  ],
+  "answer_note": "Output checked by running the query in SQLite.",
+  "sources": [
+   "SQL 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.4",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the output of this query, which totals the salaries in each department.",
+  "context": "**Employees**\n\n| EmployeeID | Name | Department | Salary |\n| --- | --- | --- | --- |\n| 1 | Hana | Sales | 32000 |\n| 2 | Ivan | IT | 45000 |\n| 3 | Jade | Sales | 28000 |\n| 4 | Kofi | HR | 30000 |\n| 5 | Leah | IT | 52000 |\n| 6 | Musa | Sales | 35000 |\n\n```sql\nSELECT Department, SUM(Salary) AS TotalPay\nFROM Employees\nGROUP BY Department\nORDER BY Department;\n```",
+  "answer": [
+   "| Department | TotalPay |\n| --- | --- |\n| HR | 30000 |\n| IT | 97000 |\n| Sales | 95000 |",
+   "==GROUP BY== gives one row per department: HR = 30000; IT = 45000 + 52000 = 97000; Sales = 32000 + 28000 + 35000 = 95000 (==SUM== per group), in alphabetical order."
+  ],
+  "answer_note": "Output checked by running the query in SQLite.",
+  "sources": [
+   "SQL 9",
+   "SQL 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.4",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "Deduce the output of this query, which uses HAVING with AVG.",
+  "context": "**Employees**\n\n| EmployeeID | Name | Department | Salary |\n| --- | --- | --- | --- |\n| 1 | Hana | Sales | 32000 |\n| 2 | Ivan | IT | 45000 |\n| 3 | Jade | Sales | 28000 |\n| 4 | Kofi | HR | 30000 |\n| 5 | Leah | IT | 52000 |\n| 6 | Musa | Sales | 35000 |\n\n```sql\nSELECT Department, COUNT(EmployeeID) AS Staff, AVG(Salary) AS AvgSalary\nFROM Employees\nGROUP BY Department\nHAVING AVG(Salary) > 31000\nORDER BY AvgSalary DESC;\n```",
+  "answer": [
+   "| Department | Staff | AvgSalary |\n| --- | --- | --- |\n| IT | 2 | 48500 |\n| Sales | 3 | 31666.67 |",
+   "Group averages: IT = 97000 ÷ 2 = 48500; Sales = 95000 ÷ 3 = 31666.67 (2 d.p.); HR = 30000.",
+   "==HAVING== removes ==HR== (30000 is not > 31000); the rest are ordered by average ==descending==."
+  ],
+  "answer_note": "Output checked by running the query in SQLite.",
+  "sources": [
+   "SQL 9",
+   "SQL 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.4",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the output of this query, which calculates total sales per country.",
+  "context": "**Customers**\n\n| CustomerID | CustomerName | City | Country |\n| --- | --- | --- | --- |\n| 1 | Bruno Silva | Lisbon | Portugal |\n| 2 | Grace Kim | Seoul | South Korea |\n| 3 | Lucy Ward | London | UK |\n| 4 | Arthur Lee | Manchester | UK |\n| 5 | Omar Haddad | Porto | Portugal |\n| 6 | Ella Ross | London | UK |\n| 7 | Priya Nair | Mumbai | India |\n\n**Orders**\n\n| OrderID | CustomerID | OrderDate | Amount |\n| --- | --- | --- | --- |\n| 101 | 1 | 2026-03-01 | 45.00 |\n| 102 | 3 | 2026-03-02 | 120.00 |\n| 103 | 1 | 2026-03-05 | 15.50 |\n| 104 | 4 | 2026-03-07 | 60.00 |\n| 105 | 2 | 2026-03-09 | 82.00 |\n| 106 | 3 | 2026-03-10 | 30.00 |\n| 107 | 5 | 2026-03-12 | 99.99 |\n\n```sql\nSELECT Customers.Country, SUM(Orders.Amount) AS TotalSales\nFROM Customers\nJOIN Orders ON Customers.CustomerID = Orders.CustomerID\nGROUP BY Customers.Country\nORDER BY TotalSales DESC;\n```",
+  "answer": [
+   "| Country | TotalSales |\n| --- | --- |\n| UK | 210.00 |\n| Portugal | 160.49 |\n| South Korea | 82.00 |",
+   "Orders are ==joined== to customers, then ==grouped by Country==: UK = 120.00 + 30.00 + 60.00 = 210.00; Portugal = 45.00 + 15.50 + 99.99 = 160.49; South Korea = 82.00.",
+   "India does not appear: Priya Nair has ==no orders==, so there are no joined rows for India."
+  ],
+  "answer_note": "Output checked by running the query in SQLite.",
+  "sources": [
+   "SQL 9",
+   "SQL 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.4",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the number returned by this COUNT query.",
+  "context": "**Orders**\n\n| OrderID | CustomerID | OrderDate | Amount |\n| --- | --- | --- | --- |\n| 101 | 1 | 2026-03-01 | 45.00 |\n| 102 | 3 | 2026-03-02 | 120.00 |\n| 103 | 1 | 2026-03-05 | 15.50 |\n| 104 | 4 | 2026-03-07 | 60.00 |\n| 105 | 2 | 2026-03-09 | 82.00 |\n| 106 | 3 | 2026-03-10 | 30.00 |\n| 107 | 5 | 2026-03-12 | 99.99 |\n\n```sql\nSELECT COUNT(OrderID) AS BigOrders\nFROM Orders\nWHERE Amount > 50;\n```",
+  "answer": [
+   "| BigOrders |\n| --- |\n| 4 |",
+   "==WHERE== keeps orders 102, 104, 105 and 107 (amount over 50); ==COUNT== returns ==4==."
+  ],
+  "answer_note": "Output checked by running the query in SQLite.",
+  "sources": [
+   "SQL 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.4",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "Deduce the output of this query, which counts each artist's items and finds their most expensive item.",
+  "context": "**Artist**\n\n| ArtistID | ArtistName | Country |\n| --- | --- | --- |\n| 101 | Lena Ortiz | Spain |\n| 102 | Marc Dubois | France |\n| 103 | Yuki Sato | Japan |\n\n**Item**\n\n| ItemID | ItemDesc | ItemCost | ArtistID |\n| --- | --- | --- | --- |\n| 2938 | Blue vase | 45.00 | 102 |\n| 2939 | Oil painting | 120.00 | 101 |\n| 2940 | Clay bowl | 20.00 | 103 |\n| 2941 | Print | 15.50 | 102 |\n| 2942 | Sculpture | 50.00 | 101 |\n| 2943 | Sketch | 30.00 | 102 |\n\n```sql\nSELECT Artist.ArtistName, COUNT(Item.ItemID) AS Items,\n       MAX(Item.ItemCost) AS MostExpensive\nFROM Artist\nJOIN Item ON Artist.ArtistID = Item.ArtistID\nGROUP BY Artist.ArtistName\nORDER BY Artist.ArtistName;\n```",
+  "answer": [
+   "| ArtistName | Items | MostExpensive |\n| --- | --- | --- |\n| Lena Ortiz | 2 | 120.00 |\n| Marc Dubois | 3 | 45.00 |\n| Yuki Sato | 1 | 20.00 |",
+   "Each item is joined to its artist; ==grouping by artist==, ==COUNT== gives the number of items (Lena 2, Marc 3, Yuki 1) and ==MAX== the highest ItemCost in each group."
+  ],
+  "answer_note": "Output checked by running the query in SQLite.",
+  "sources": [
+   "SQL 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.4",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "Deduce the output of this query, which finds customers with at least two orders.",
+  "context": "**Customers**\n\n| CustomerID | CustomerName | City | Country |\n| --- | --- | --- | --- |\n| 1 | Bruno Silva | Lisbon | Portugal |\n| 2 | Grace Kim | Seoul | South Korea |\n| 3 | Lucy Ward | London | UK |\n| 4 | Arthur Lee | Manchester | UK |\n| 5 | Omar Haddad | Porto | Portugal |\n| 6 | Ella Ross | London | UK |\n| 7 | Priya Nair | Mumbai | India |\n\n**Orders**\n\n| OrderID | CustomerID | OrderDate | Amount |\n| --- | --- | --- | --- |\n| 101 | 1 | 2026-03-01 | 45.00 |\n| 102 | 3 | 2026-03-02 | 120.00 |\n| 103 | 1 | 2026-03-05 | 15.50 |\n| 104 | 4 | 2026-03-07 | 60.00 |\n| 105 | 2 | 2026-03-09 | 82.00 |\n| 106 | 3 | 2026-03-10 | 30.00 |\n| 107 | 5 | 2026-03-12 | 99.99 |\n\n```sql\nSELECT Customers.CustomerName, COUNT(Orders.OrderID) AS NumOrders,\n       SUM(Orders.Amount) AS Spent\nFROM Customers\nJOIN Orders ON Customers.CustomerID = Orders.CustomerID\nGROUP BY Customers.CustomerName\nHAVING COUNT(Orders.OrderID) >= 2\nORDER BY Spent DESC;\n```",
+  "answer": [
+   "| CustomerName | NumOrders | Spent |\n| --- | --- | --- |\n| Lucy Ward | 2 | 150.00 |\n| Bruno Silva | 2 | 60.50 |",
+   "Only customers with ==two or more orders== pass ==HAVING==: Lucy Ward (120.00 + 30.00 = 150.00) and Bruno Silva (45.00 + 15.50 = 60.50), ordered by total spent ==descending==."
+  ],
+  "answer_note": "Output checked by running the query in SQLite.",
+  "sources": [
+   "SQL 9",
+   "SQL 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.4",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the average order value returned by this query.",
+  "context": "**Orders**\n\n| OrderID | CustomerID | OrderDate | Amount |\n| --- | --- | --- | --- |\n| 101 | 1 | 2026-03-01 | 45.00 |\n| 102 | 3 | 2026-03-02 | 120.00 |\n| 103 | 1 | 2026-03-05 | 15.50 |\n| 104 | 4 | 2026-03-07 | 60.00 |\n| 105 | 2 | 2026-03-09 | 82.00 |\n| 106 | 3 | 2026-03-10 | 30.00 |\n| 107 | 5 | 2026-03-12 | 99.99 |\n\n```sql\nSELECT AVG(Amount) AS AverageOrder\nFROM Orders;\n```",
+  "answer": [
+   "| AverageOrder |\n| --- |\n| 64.64 |",
+   "==AVG== = total ÷ number of orders = 452.49 ÷ 7 = ==64.64== (2 d.p.)."
+  ],
+  "answer_note": "Output checked by running the query in SQLite.",
+  "sources": [
+   "SQL 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.4",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how the supermarket chain could use aggregate functions on grouped data to support its decisions.",
+  "context": "A supermarket chain records every sale (store, product, date, quantity and sale value) in its database.",
+  "answer": [
+   "==GROUP BY Store== with ==SUM(SaleValue)== gives the ==total sales of each store==...",
+   "...so managers can see which stores ==perform best/worst== and decide where to invest or cut costs.",
+   "==GROUP BY Product== with ==COUNT== (number sold) or ==AVG== (average price) shows ==which products sell most==...",
+   "...so stock can be ==reordered== in the right quantities; ==MAX/MIN== show peaks (e.g. busiest day) for ==staff planning==."
+  ],
+  "sources": [
+   "SQL 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.4",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why the query `SELECT Department, AVG(Salary) FROM Employees` needs a GROUP BY clause to give the average salary of each department.",
+  "answer": [
+   "Without GROUP BY, AVG is calculated over ==all rows as one set==, giving a ==single overall average== (not one per department).",
+   "==GROUP BY Department== splits the rows into ==one group per department==, so AVG is calculated ==for each group==."
+  ],
+  "answer_note": "Partly beyond the slides. In standard SQL the query without GROUP BY is an error; some DBMSs (e.g. SQLite, older MySQL) run it and show one arbitrary department.",
+  "sources": [
+   "SQL 9",
+   "SQL 11"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A3.3.5",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term virtual view.",
+  "answer": [
+   "A ==virtual table created from a query==...",
+   "...that ==does not store data physically==: only the ==query expression is stored== and the result is generated when the view is accessed."
+  ],
+  "sources": [
+   "VIEW 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.5",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term materialized (snapshot) view.",
+  "answer": [
+   "A view that ==stores the results of a query physically== in the database...",
+   "...so they can be ==retrieved faster==; it must be ==refreshed== when the underlying tables change."
+  ],
+  "sources": [
+   "VIEW 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.5",
+  "command": "List",
+  "marks": 4,
+  "question": "List four benefits of database views.",
+  "answer": [
+   "==Hiding data complexity==",
+   "==Data consistency==",
+   "==(Logical data) independence==",
+   "==Performance==",
+   "==Query simplification==",
+   "==Security==",
+   "==Read-only or updatable data=="
+  ],
+  "answer_note": "Award [1] per benefit, up to [4].",
+  "sources": [
+   "VIEW 4-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.5",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe a virtual view.",
+  "answer": [
+   "A ==virtual table created from a query==; it ==doesn't store data physically==, ==only the query expression is stored==.",
+   "The result set is ==generated dynamically when the view is accessed==, so it always shows ==up-to-date values==.",
+   "It has ==no storage overhead==...",
+   "...but ==performance depends on query complexity and base table size==; best when data is ==accessed infrequently== and must be up to date."
+  ],
+  "sources": [
+   "VIEW 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.5",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe a materialized view.",
+  "answer": [
+   "It ==stores the results of a query physically== in the database, ==consuming additional storage space==.",
+   "This ==improves performance for complex queries==, reducing computation time for ==frequent access==...",
+   "...because the stored results are read instead of re-running the query.",
+   "It ==needs manual or automatic refresh== to update the stored data ==when the underlying tables change== (otherwise it can be out of date)."
+  ],
+  "sources": [
+   "VIEW 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.5",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe how a view can hide data complexity.",
+  "answer": [
+   "A view ==presents data as a single, easy-to-use table==...",
+   "...while ==hiding the underlying joins or calculations== (users query the view without needing to know the base tables)."
+  ],
+  "sources": [
+   "VIEW 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.5",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe how views support data consistency.",
+  "answer": [
+   "A view ==defines a standard query== once...",
+   "...so ==every application presents the data in the same, consistent way== (same joins, filters and calculations)."
+  ],
+  "sources": [
+   "VIEW 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.5",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe how views provide logical data independence.",
+  "answer": [
+   "Applications query the ==view rather than the base tables==...",
+   "...so ==changes to base table structures== (e.g. adding columns) ==don't affect the view== or the applications, as long as the view's query ==remains valid==."
+  ],
+  "sources": [
+   "VIEW 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.5",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe how views can improve performance.",
+  "answer": [
+   "Views ==simplify complex queries== by ==abstracting join operations into a single reusable object== (the view)...",
+   "...and ==materialized views store results==, so complex queries need not be recomputed on every access."
+  ],
+  "sources": [
+   "VIEW 3-4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.5",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe how views can be used for query simplification.",
+  "answer": [
+   "Complex queries can be ==broken down into smaller parts==, with each part saved as a view that ==hides unnecessary details==...",
+   "...and ==applies filters and calculations==, so later queries just select from the view."
+  ],
+  "sources": [
+   "VIEW 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.5",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how a view can be used to improve security.",
+  "answer": [
+   "A view ==restricts access to specific data== – users are given access to ==the view only==, not the base tables.",
+   "It ==hides sensitive columns or tables==...",
+   "...e.g. a view showing ==EmployeeName but not Salary== keeps salary data hidden from ==unauthorized users==."
+  ],
+  "sources": [
+   "VIEW 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.5",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between a virtual view and a materialized view.",
+  "answer": [
+   "A ==virtual view== ==stores only the query==, which runs ==each time the view is accessed==...",
+   "...whereas a ==materialized view== ==stores the query results physically==.",
+   "A virtual view is ==always up to date== and has ==no storage overhead== but can be ==slow for complex queries==...",
+   "...whereas a materialized view is ==faster to read== but ==uses extra storage== and must be ==refreshed== when base tables change."
+  ],
+  "sources": [
+   "VIEW 2-3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.5",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between a read-only view and an updatable view.",
+  "answer": [
+   "In an ==updatable view==, changes made through the view are ==passed through to the underlying tables== (only if certain conditions are met)...",
+   "...whereas a ==read-only view== ==cannot be used to change data== because those conditions are not met (e.g. it uses ==aggregate functions==, ==GROUP BY==, ==DISTINCT== or ==calculated columns==)."
+  ],
+  "answer_note": "The example conditions (aggregates, GROUP BY, DISTINCT, calculated columns) are not on the slide.",
+  "sources": [
+   "VIEW 5"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A3.3.5",
+  "command": "Compare",
+  "marks": 3,
+  "question": "Compare virtual views and materialized views.",
+  "answer": [
+   "Both are ==defined by a query on one or more base tables== (e.g. a join).",
+   "Both ==present the data to users as if it were a table==, ==hiding data complexity== and the underlying joins/calculations.",
+   "Both can ==improve security== by exposing ==only selected columns or rows== (e.g. no Salary column)."
+  ],
+  "answer_note": "Compare = similarities only.",
+  "sources": [
+   "VIEW 2-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.5",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the output of the SELECT statement and explain how the view supports security.",
+  "context": "**Employees**\n\n| EmployeeID | Name | Department | Salary |\n| --- | --- | --- | --- |\n| 1 | Hana | Sales | 32000 |\n| 2 | Ivan | IT | 45000 |\n| 3 | Jade | Sales | 28000 |\n| 4 | Kofi | HR | 30000 |\n| 5 | Leah | IT | 52000 |\n| 6 | Musa | Sales | 35000 |\n\n```sql\nCREATE VIEW StaffDirectory AS\n  SELECT EmployeeID, Name, Department\n  FROM Employees;\n\nSELECT * FROM StaffDirectory\nWHERE Department = 'Sales'\nORDER BY Name;\n```",
+  "answer": [
+   "| EmployeeID | Name | Department |\n| --- | --- | --- |\n| 1 | Hana | Sales |\n| 3 | Jade | Sales |\n| 6 | Musa | Sales |",
+   "The view ==contains only EmployeeID, Name and Department==; the WHERE clause selects the ==Sales== staff, ordered by Name.",
+   "Users given access to the view ==cannot see the Salary column==, so sensitive data is ==hidden from unauthorized users==."
+  ],
+  "answer_note": "Output checked by running the query in SQLite.",
+  "sources": [
+   "VIEW 2",
+   "VIEW 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.5",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the output of the final SELECT statement.",
+  "context": "**Customers**\n\n| CustomerID | CustomerName | City | Country |\n| --- | --- | --- | --- |\n| 1 | Bruno Silva | Lisbon | Portugal |\n| 2 | Grace Kim | Seoul | South Korea |\n| 3 | Lucy Ward | London | UK |\n| 4 | Arthur Lee | Manchester | UK |\n| 5 | Omar Haddad | Porto | Portugal |\n| 6 | Ella Ross | London | UK |\n| 7 | Priya Nair | Mumbai | India |\n\n**Orders**\n\n| OrderID | CustomerID | OrderDate | Amount |\n| --- | --- | --- | --- |\n| 101 | 1 | 2026-03-01 | 45.00 |\n| 102 | 3 | 2026-03-02 | 120.00 |\n| 103 | 1 | 2026-03-05 | 15.50 |\n| 104 | 4 | 2026-03-07 | 60.00 |\n| 105 | 2 | 2026-03-09 | 82.00 |\n| 106 | 3 | 2026-03-10 | 30.00 |\n| 107 | 5 | 2026-03-12 | 99.99 |\n\n```sql\nCREATE VIEW OrderSummary AS\n  SELECT Customers.CustomerName, Orders.OrderID, Orders.Amount\n  FROM Customers\n  JOIN Orders ON Customers.CustomerID = Orders.CustomerID;\n\nSELECT CustomerName, Amount\nFROM OrderSummary\nWHERE Amount < 50\nORDER BY Amount;\n```",
+  "answer": [
+   "| CustomerName | Amount |\n| --- | --- |\n| Bruno Silva | 15.50 |\n| Lucy Ward | 30.00 |\n| Bruno Silva | 45.00 |",
+   "The view ==hides the join== between Customers and Orders; querying it returns orders under 50 with the ==customer's name==, ==smallest amount first==."
+  ],
+  "answer_note": "Output checked by running the query in SQLite.",
+  "sources": [
+   "VIEW 4-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.5",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "At 10:05 both views are queried. Deduce what each view returns and explain the difference.",
+  "context": "**Employees**\n\n| EmployeeID | Name | Department | Salary |\n| --- | --- | --- | --- |\n| 1 | Hana | Sales | 32000 |\n| 2 | Ivan | IT | 45000 |\n| 3 | Jade | Sales | 28000 |\n| 4 | Kofi | HR | 30000 |\n| 5 | Leah | IT | 52000 |\n| 6 | Musa | Sales | 35000 |\n\nAt 09:00 a virtual view ITStaff and a materialized view ITStaff_MV are both created with the query `SELECT Name, Salary FROM Employees WHERE Department = 'IT'`. The materialized view is refreshed every night at 02:00.\n\nAt 10:00 this statement is run:\n\n```sql\nUPDATE Employees SET Salary = 47000 WHERE EmployeeID = 2;\n```",
+  "answer": [
+   "Virtual view ITStaff:\n\n| Name | Salary |\n| --- | --- |\n| Ivan | 47000 |\n| Leah | 52000 |",
+   "Materialized view ITStaff_MV (not yet refreshed):\n\n| Name | Salary |\n| --- | --- |\n| Ivan | 45000 |\n| Leah | 52000 |",
+   "The ==virtual view re-runs its query== on the base table when accessed, so it shows Ivan's ==new salary (47000)==.",
+   "The ==materialized view stores the results from 09:00==; it ==has not been refreshed== since the update, so it still shows ==45000==."
+  ],
+  "answer_note": "Checked in SQLite (which has no materialized views; one was simulated with CREATE TABLE … AS SELECT).",
+  "sources": [
+   "VIEW 2-3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.5",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why a materialized view needs to be refreshed.",
+  "answer": [
+   "A materialized view ==stores a copy of the query results==, which is ==not automatically recalculated== when the base tables change...",
+   "...so it must be ==refreshed (manually or automatically)== or it will show ==out-of-date data==."
+  ],
+  "sources": [
+   "VIEW 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.5",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a virtual view always gives up-to-date results but may be slow.",
+  "answer": [
+   "Only the ==query expression is stored==; the result is ==generated dynamically each time== the view is accessed...",
+   "...so it always reads the ==current data in the base tables==.",
+   "But the query is ==re-run every time==, so ==performance depends on query complexity and base table size== (e.g. large joins are slow)."
+  ],
+  "sources": [
+   "VIEW 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.5",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how the hospital could use views to give receptionists the data they need while protecting patients' medical information.",
+  "context": "A hospital database has Patients, Appointments, Doctors and Diagnoses tables. Receptionists need to see who has an appointment with which doctor today.",
+  "answer": [
+   "Create a view containing ==only the columns receptionists need== (e.g. patient name, appointment time, doctor), ==hiding sensitive columns== such as diagnosis.",
+   "Give receptionists access ==to the view only==, not the base tables, so the view ==restricts access to specific data== (==security==).",
+   "The view can ==hide the joins== between Patients, Appointments and Doctors, so receptionists query ==one simple table== (==hiding complexity / query simplification==).",
+   "Because it is a ==virtual view==, it shows ==up-to-date== appointments; it could be made ==read-only== so receptionists cannot change medical data through it."
+  ],
+  "sources": [
+   "VIEW 2",
+   "VIEW 4-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.5",
+  "command": "Suggest",
+  "marks": 4,
+  "question": "Suggest whether a virtual view or a materialized view is more appropriate for each situation, justifying each answer.",
+  "context": "(a) A sales dashboard, viewed thousands of times per hour, showing totals calculated by joining five large tables; figures refreshed hourly are acceptable.\n(b) A report of current stock levels for one warehouse, checked by a manager once a week.",
+  "answer": [
+   "(a) ==Materialized view==: the complex summary is ==accessed very frequently==, so storing the results ==avoids recomputing== it each time...",
+   "...and figures that are slightly out of date are acceptable because it is ==refreshed== every hour.",
+   "(b) ==Virtual view==: it is ==accessed infrequently== and must show ==up-to-date values== (current stock)...",
+   "...and it has ==no storage overhead==."
+  ],
+  "sources": [
+   "VIEW 2-3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.5",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate the use of materialized views for the company's monthly management reports.",
+  "context": "A company produces monthly management reports from several very large tables. The reports are opened by many managers each day.",
+  "answer": [
+   "Strength: ==results are stored physically==, so reports on large data are ==retrieved much faster== – no need to recompute complex joins/aggregations each time.",
+   "Strength: reduces ==computation time for frequent access==; many managers can open the reports without slowing the live system.",
+   "Strength: like any view it ==hides complexity== and can ==hide sensitive data== from report users.",
+   "Limitation: ==consumes additional storage space==.",
+   "Limitation: data is only as current as the ==last refresh==; changes to base tables are not shown until it is ==refreshed==, and refreshing costs processing time.",
+   "Conclusion: as monthly reports are ==read often== and do not need ==up-to-the-second== data, materialized views (refreshed e.g. nightly) are a ==good choice==."
+  ],
+  "answer_note": "Award up to [5] for strengths and limitations (both needed) and [1] for a conclusion; maximum [6].",
+  "sources": [
+   "VIEW 3-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.6",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term transaction in the context of a database.",
+  "answer": [
+   "A ==single (logical) operation== that ==accesses, deletes or modifies data== within a database...",
+   "...using ==read, write and modify== operations; it may group ==several SQL statements== that are treated as one unit."
+  ],
+  "sources": [
+   "VIEW 6",
+   "VIEW 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.6",
+  "command": "State",
+  "marks": 4,
+  "question": "State what each letter of ACID stands for.",
+  "answer": [
+   "A: ==Atomicity==",
+   "C: ==Consistency==",
+   "I: ==Isolation==",
+   "D: ==Durability=="
+  ],
+  "sources": [
+   "VIEW 7-8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.6",
+  "command": "List",
+  "marks": 3,
+  "question": "List the three transaction control language (TCL) commands.",
+  "answer": [
+   "==BEGIN TRANSACTION==",
+   "==COMMIT==",
+   "==ROLLBACK=="
+  ],
+  "sources": [
+   "VIEW 9-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.6",
+  "command": "Identify",
+  "marks": 2,
+  "question": "Identify the TCL command that (a) ensures the durability of a transaction's changes and (b) restores the database to its state before the transaction.",
+  "answer": [
+   "(a) ==COMMIT== – permanently saves the changes.",
+   "(b) ==ROLLBACK== – undoes all changes made during the transaction."
+  ],
+  "sources": [
+   "VIEW 10-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.6",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of BEGIN TRANSACTION.",
+  "answer": [
+   "It ==marks the start of a transaction==, ==grouping multiple SQL statements into a single unit==...",
+   "...so that ==all subsequent operations are treated as a single atomic unit== (e.g. updating an order and its payment status)."
+  ],
+  "sources": [
+   "VIEW 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.6",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of COMMIT.",
+  "answer": [
+   "It ==permanently saves all changes made during the transaction== to the database...",
+   "...confirming ==successful completion== and ==ensuring durability== (e.g. finalizes a bank transfer after debiting one account and crediting another)."
+  ],
+  "sources": [
+   "VIEW 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.6",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of ROLLBACK.",
+  "answer": [
+   "It ==undoes all changes made during the transaction== if an error occurs, ==restoring the database to its prior state==...",
+   "...which ==maintains consistency== by reverting ==incomplete or erroneous== transactions (e.g. cancels a transfer if the credit fails, preventing ==partial updates==)."
+  ],
+  "sources": [
+   "VIEW 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.6",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe the atomicity property of a transaction.",
+  "answer": [
+   "A transaction is treated as a ==single, indivisible unit==: ==all operations complete successfully, or none are applied==.",
+   "e.g. a transfer (debit one account, credit another) either ==fully completes== or is ==rolled back== if an error occurs."
+  ],
+  "sources": [
+   "VIEW 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.6",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe the consistency property of a transaction.",
+  "answer": [
+   "A transaction brings the database ==from one valid state to another== by ==adhering to constraints== (e.g. primary keys, foreign keys)...",
+   "...e.g. a transaction adding an order ensures the ==CustomerID exists== in the Customers table (==referential integrity==)."
+  ],
+  "sources": [
+   "VIEW 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.6",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe the isolation property of a transaction.",
+  "answer": [
+   "Transactions are ==executed independently==, preventing ==interference from concurrent transactions==...",
+   "...e.g. if two users update the same record, ==one transaction waits until the other completes==, avoiding inconsistent data."
+  ],
+  "sources": [
+   "VIEW 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.6",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe the durability property of a transaction.",
+  "answer": [
+   "Once a transaction is ==committed==, its changes are ==permanently saved==...",
+   "...==even in case of system failure==, e.g. a committed bank transfer is ==saved to disk==, surviving a ==power outage==."
+  ],
+  "sources": [
+   "VIEW 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.6",
+  "command": "Describe",
+  "marks": 8,
+  "question": "Describe the role of the ACID properties in ensuring the reliable processing of transactions.",
+  "answer": [
+   "==Atomicity==: the transaction is a ==single indivisible unit==; ==all operations succeed or none are applied==...",
+   "...so there are ==no partial updates== (e.g. money debited but not credited).",
+   "==Consistency==: the transaction moves the database ==from one valid state to another==, ==obeying constraints== (PK, FK)...",
+   "...so invalid data (e.g. an order for a non-existent customer) is never stored.",
+   "==Isolation==: concurrent transactions ==do not interfere==...",
+   "...e.g. one waits until another updating the same record completes, so no ==inconsistent data== results.",
+   "==Durability==: once ==committed==, changes are ==permanently saved==...",
+   "...and survive ==system failure== (e.g. power outage)."
+  ],
+  "sources": [
+   "VIEW 6-8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.6",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how a transaction maintains data integrity when a customer places an order.",
+  "context": "When a customer places an order, the online shop must: insert the order, reduce the stock level of each product, and record the payment.",
+  "answer": [
+   "==BEGIN TRANSACTION== marks the start; the order insert, stock update and payment status update are ==grouped into a single unit==.",
+   "If ==all statements succeed==, ==COMMIT== ==permanently saves== them (==durability==).",
+   "If ==any statement fails== (e.g. not enough stock, payment declined), ==ROLLBACK== ==undoes all changes==, so there is ==no partial update== (==atomicity==).",
+   "Constraints (e.g. CustomerID must exist) keep the database in a ==valid state== (==consistency==), and other customers' transactions ==cannot interfere== (==isolation==)."
+  ],
+  "sources": [
+   "VIEW 7-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.6",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between COMMIT and ROLLBACK.",
+  "answer": [
+   "==COMMIT== ==permanently saves== all changes made during the transaction (successful completion)...",
+   "...whereas ==ROLLBACK== ==undoes== all changes made during the transaction, ==restoring the previous state== (after an error)."
+  ],
+  "sources": [
+   "VIEW 10-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.6",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between atomicity in normalization and atomicity in transactions.",
+  "answer": [
+   "In ==normalization==, atomicity means each column holds ==indivisible single values== (no lists in a cell; needed for 1NF)...",
+   "...whereas in ==transactions== (ACID), atomicity means the transaction is an ==indivisible unit of work==: ==all operations happen or none do==."
+  ],
+  "sources": [
+   "DBD 30",
+   "VIEW 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.6",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the contents of the Accounts table after this transaction, and state the effect of COMMIT.",
+  "context": "**Accounts**\n\n| AccountID | Balance |\n| --- | --- |\n| A | 500 |\n| B | 200 |\n\n```sql\nBEGIN TRANSACTION;\n-- Deduct $150 from Account A\nUPDATE Accounts SET Balance = Balance - 150 WHERE AccountID = 'A';\n-- Add $150 to Account B\nUPDATE Accounts SET Balance = Balance + 150 WHERE AccountID = 'B';\n-- Commit the transaction if both operations succeed\nCOMMIT;\n```",
+  "answer": [
+   "| AccountID | Balance |\n| --- | --- |\n| A | 350 |\n| B | 350 |",
+   "A is ==debited 150== (500 → 350) and B is ==credited 150== (200 → 350); the ==total (700) is unchanged==.",
+   "Both updates succeed, so ==COMMIT permanently saves== them (==durability==)."
+  ],
+  "answer_note": "Example transaction from VIEW 12. Checked in SQLite.",
+  "sources": [
+   "VIEW 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.6",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "Deduce the Salary values after Transaction 1 and after Transaction 2 (each is run on the original table).",
+  "context": "**Employees**\n\n| EmployeeID | Name | Department | Salary |\n| --- | --- | --- | --- |\n| 1 | Hana | Sales | 32000 |\n| 5 | Leah | IT | 52000 |\n\n```sql\n-- Transaction 1\nBEGIN TRANSACTION;\nUPDATE Employees SET Salary = Salary + 100 WHERE EmployeeID = 1;\nUPDATE Employees SET Salary = Salary - 100 WHERE EmployeeID = 5;\nCOMMIT;\n\n-- Transaction 2\nBEGIN TRANSACTION;\nUPDATE Employees SET Salary = Salary + 100 WHERE EmployeeID = 1;\nUPDATE Employees SET Salary = Salary - 100 WHERE EmployeeID = 5;\nROLLBACK;\n```",
+  "answer": [
+   "After Transaction 1 (==COMMIT==):\n\n| EmployeeID | Name | Department | Salary |\n| --- | --- | --- | --- |\n| 1 | Hana | Sales | 32100 |\n| 5 | Leah | IT | 51900 |",
+   "After Transaction 2 (==ROLLBACK==):\n\n| EmployeeID | Name | Department | Salary |\n| --- | --- | --- | --- |\n| 1 | Hana | Sales | 32000 |\n| 5 | Leah | IT | 52000 |",
+   "COMMIT ==permanently saves== both updates: Hana +100, Leah −100.",
+   "ROLLBACK ==undoes all changes made during the transaction==, so the table is ==restored to its prior state==."
+  ],
+  "answer_note": "Transactions from VIEW 10-11. Checked in SQLite.",
+  "sources": [
+   "VIEW 10-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.6",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "Deduce the final balances (a) when the two updates are run inside the transaction, as shown, and (b) if the same two updates were run without a transaction. Explain the difference.",
+  "context": "Accounts(AccountID, Balance) has the constraint `CHECK (Balance >= 0)`.\n\n**Accounts**\n\n| AccountID | Balance |\n| --- | --- |\n| A | 100 |\n| B | 200 |\n\n```sql\nBEGIN TRANSACTION;\nUPDATE Accounts SET Balance = Balance + 150 WHERE AccountID = 'B';\nUPDATE Accounts SET Balance = Balance - 150 WHERE AccountID = 'A';\n-- if any statement fails: ROLLBACK; otherwise: COMMIT;\n```",
+  "answer": [
+   "(a) The credit to B succeeds, but the debit from A ==fails the CHECK constraint== (100 − 150 < 0), so the application issues ==ROLLBACK==:\n\n| AccountID | Balance |\n| --- | --- |\n| A | 100 |\n| B | 200 |",
+   "(b) Without a transaction the ==first update is kept== even though the second fails:\n\n| AccountID | Balance |\n| --- | --- |\n| A | 100 |\n| B | 350 |",
+   "In (b) B gains 150 that A never paid: the database is ==inconsistent== (total grew from 300 to 450) – a ==partial update==.",
+   "The transaction gives ==atomicity==: ==all or nothing==, so ROLLBACK ==restores the prior valid state== (==consistency==)."
+  ],
+  "answer_note": "Checked in SQLite.",
+  "sources": [
+   "VIEW 7",
+   "VIEW 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.6",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how atomicity prevents errors when money is transferred between two bank accounts.",
+  "answer": [
+   "A transfer needs ==two operations==: ==debit== one account and ==credit== the other.",
+   "If a failure happened between them, one account would change without the other (a ==partial update==: money lost or created).",
+   "Atomicity treats both as ==one indivisible unit==: if the credit fails, the debit is ==rolled back==, so ==either both happen or neither does==."
+  ],
+  "sources": [
+   "VIEW 7",
+   "VIEW 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.6",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how isolation prevents the same seat being sold twice.",
+  "context": "Two customers try to book the last seat on a flight at exactly the same moment.",
+  "answer": [
+   "Both customers' transactions ==read and then update the same record== (the seat) at the same time.",
+   "Without isolation, both could read “available” and both ==write a booking== – inconsistent data (a double booking).",
+   "Isolation executes the transactions ==independently==: ==one waits until the other completes==, so the second sees the seat is ==already taken==."
+  ],
+  "sources": [
+   "VIEW 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.6",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain how durability protects an online shop's orders.",
+  "answer": [
+   "Once an order's transaction is ==committed==, its changes are ==permanently saved== (e.g. ==written to disk==)...",
+   "...so even if there is a ==system failure or power outage== immediately afterwards, the order is ==not lost==."
+  ],
+  "sources": [
+   "VIEW 8",
+   "VIEW 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.3.6",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how the consistency property protects referential integrity when a new order is added.",
+  "answer": [
+   "Consistency means a transaction must take the database ==from one valid state to another==, ==obeying all constraints==.",
+   "The new order's ==CustomerID (foreign key)== must ==exist in the Customers table==.",
+   "If it does not, the transaction ==violates a constraint== and is ==rejected / rolled back==, so no order without a valid customer is stored."
+  ],
+  "sources": [
+   "VIEW 7"
+  ],
+  "beyond_slides": false
+ }
+]

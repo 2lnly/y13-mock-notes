@@ -246,14 +246,17 @@ def render_tree(node, depth=0):
     return ''.join(out)
 
 
-def write_index(items, syllabus=None):
-    syllabus = syllabus or {}
+def write_index(items, syllabus=None, questions=None):
+    syllabus, questions = syllabus or {}, questions or {}
     cols = []
     for key, name in SUBJECTS:
         its = [i for i in items if i['subject'] == key]
         n_slides = sum(i.get('count') or 0 for i in its if i['type'] == 'slides')
         syl = (f'<a class="sylink" href="_notes/p/{key}/syllabus.html"><span>☑</span><span class="fn">Syllabus statements → the slides that explain them</span>'
                f'<span class="fm">{syllabus[key]}</span></a>') if syllabus.get(key) else ''
+        if questions.get(key):
+            syl += (f'<a class="sylink" href="_notes/p/{key}/questions.html"><span>?</span><span class="fn">Exam question bank: questions on every statement, with answers</span>'
+                    f'<span class="fm">{questions[key]:,}</span></a>')
         cols.append(f'<section class="subject s-{key}" id="{key}"><div class="subhead"><h2>{esc(name)}</h2>'
                     f'<div class="subm">{len(its)} files · {n_slides:,} slides</div></div>{syl}{render_tree(tree_of(its))}</section>')
     total_slides = sum(i.get('count') or 0 for i in items if i['type'] == 'slides')
@@ -336,7 +339,14 @@ def main(only=None):
             traceback.print_exc()
             failures.append(('cs syllabus page', str(e)))
             n_syl = 0
-        write_index(items, {'cs': n_syl} if n_syl else {})
+        try:
+            import questions
+            n_q = questions.build(items, page, search_files, search_entries)
+        except Exception as e:
+            traceback.print_exc()
+            failures.append(('cs question bank', str(e)))
+            n_q = 0
+        write_index(items, {'cs': n_syl} if n_syl else {}, {'cs': n_q} if n_q else {})
         with open(os.path.join(OUT, 'assets', 'search-index.js'), 'w') as f:
             f.write('window.NOTES_FILES=' + json.dumps(search_files, ensure_ascii=False, separators=(',', ':')) + ';\n')
             f.write('window.NOTES_INDEX=' + json.dumps(search_entries, ensure_ascii=False, separators=(',', ':')) + ';\n')

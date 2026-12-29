@@ -1,0 +1,1416 @@
+[
+ {
+  "statement": "B2.2.1",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term data structure.",
+  "answer": [
+   "A ==data structure== is a way of ==organising and storing data== in memory (e.g. an array, list, stack or queue) so that it can be ==accessed and processed== efficiently"
+  ],
+  "answer_note": "Not on the slides: a definition of \"data structure\".",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.2.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term static data structure.",
+  "answer": [
+   "A ==static data structure== has a ==fixed memory size==",
+   "that is ==set at the time of compilation== (before the program runs), e.g. an ==array=="
+  ],
+  "sources": [
+   "DS 2",
+   "DS 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term dynamic data structure.",
+  "answer": [
+   "A ==dynamic data structure== has its ==memory allocated as the program runs== (at run time)",
+   "so its ==size can increase or decrease== as required, e.g. a Python ==list=="
+  ],
+  "sources": [
+   "DS 2",
+   "DS 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.1",
+  "command": "State",
+  "marks": 2,
+  "question": "State one example of a static data structure and one example of a dynamic data structure.",
+  "answer": [
+   "Static: an ==array== (e.g. a Java array, fixed size defined before it is populated)",
+   "Dynamic: a Python ==list== (or a linked list / Java ArrayList)"
+  ],
+  "sources": [
+   "DS 3",
+   "DS 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.1",
+  "command": "Identify",
+  "marks": 4,
+  "question": "Identify whether each of the following is a static or a dynamic data structure: (a) a Python list; (b) a Java array declared as `int[] marks = new int[30];`; (c) a Java ArrayList; (d) a linked list.",
+  "answer": [
+   "(a) ==dynamic== (size increases/decreases as required)",
+   "(b) ==static== (fixed size of 30 set when it is created)",
+   "(c) ==dynamic== (grows and shrinks as items are added/removed)",
+   "(d) ==dynamic== (nodes are allocated as the program runs)"
+  ],
+  "answer_note": "Not on the slides: Java ArrayList and that a linked list is dynamic (linked lists are only mentioned on DS 8).",
+  "sources": [
+   "DS 3",
+   "DS 4",
+   "DS 8"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.2.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline two advantages of static data structures.",
+  "answer": [
+   "As the memory size is ==fixed==, there will be ==no problems with memory allocation during run time==",
+   "==Easier to program==: the programmer only needs to check that the ==preset limit== is not exceeded"
+  ],
+  "sources": [
+   "DS 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline two disadvantages of static data structures.",
+  "answer": [
+   "==Potentially wasted memory== space: memory reserved for the maximum size is used even if few items are stored",
+   "The size ==cannot change==: if more items are needed than the fixed size, they ==cannot be stored== (overflow)"
+  ],
+  "sources": [
+   "DS 2",
+   "DS 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline two advantages of dynamic data structures.",
+  "answer": [
+   "Makes the ==most efficient use of memory==: it ==uses only what is required==",
+   "==Flexible==: the size can be ==increased or decreased== as required while the program runs"
+  ],
+  "sources": [
+   "DS 2",
+   "DS 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline two disadvantages of dynamic data structures.",
+  "answer": [
+   "Possibility of ==overflow or underflow during run time== if memory allocations are exceeded",
+   "==Harder to program==: the programmer must ==keep track of memory sizes and locations=="
+  ],
+  "sources": [
+   "DS 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by overflow and underflow in a data structure.",
+  "answer": [
+   "==Overflow==: trying to ==add== an item when there is ==no space left== (the fixed size or memory allocation is exceeded)",
+   "==Underflow==: trying to ==remove== an item from a structure that is ==empty== (e.g. popping an empty stack)"
+  ],
+  "answer_note": "Not on the slides: definitions of the two terms (DS 2 and DS 6 use them).",
+  "sources": [
+   "DS 2",
+   "DS 6"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.2.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how memory is allocated as items are added to and removed from a dynamic data structure.",
+  "answer": [
+   "Memory is ==allocated at run time== (from the free memory / ==heap==) each time an item is ==added==",
+   "When an item is ==removed== its memory is ==released== to be reused, so the structure only uses what it needs",
+   "The program/runtime ==keeps track of where== the items are (e.g. ==pointers== between nodes in a linked list, or by ==moving== a Python list to a larger block of memory when it becomes full)"
+  ],
+  "answer_note": "Not on the slides: the heap, pointers and resizing mechanism (DS 2 says memory is allocated as the program runs).",
+  "sources": [
+   "DS 2",
+   "DS 4"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.2.1",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between static and dynamic data structures.",
+  "answer": [
+   "A ==static== structure's memory size is ==fixed and set at compile time==, whereas a ==dynamic== structure's memory is ==allocated as the program runs==",
+   "A static structure ==cannot change size==, whereas a dynamic structure can ==grow and shrink== as required",
+   "A static structure may ==waste memory== (unused reserved space), whereas a dynamic structure ==uses only what is required==",
+   "A static structure has ==no memory allocation problems at run time== and is ==easier to program==, whereas a dynamic structure can ==overflow/underflow at run time== and is ==harder to program== (must track memory sizes and locations)"
+  ],
+  "answer_note": "Award [1] per paired difference, up to [4].",
+  "sources": [
+   "DS 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.1",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between the way memory is allocated and resized for a static array and for a dynamic list.",
+  "answer": [
+   "A static array is given ==one fixed block of memory== when the program is ==compiled==, whereas a dynamic list is given memory ==at run time==, as items are added",
+   "A static array ==cannot be resized==: to hold more items a ==new, larger array== must be created and the items ==copied== across, whereas a dynamic list ==grows and shrinks automatically== as items are added or removed",
+   "Memory reserved for a static array stays reserved even when ==unused==, whereas memory for removed items in a dynamic structure is ==released== for reuse"
+  ],
+  "answer_note": "Not on the slides: copying to a larger array and releasing memory (DS 2-4 give the fixed/run-time allocation).",
+  "sources": [
+   "DS 2",
+   "DS 3",
+   "DS 4"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.2.1",
+  "command": "Compare",
+  "marks": 3,
+  "question": "Compare static and dynamic data structures.",
+  "answer": [
+   "Both store a ==collection of data items== under a ==single identifier== in ==main memory==",
+   "Both (arrays and Python lists) allow items to be ==accessed by index== and ==traversed== with a loop",
+   "Both can be used to ==implement== other structures such as ==stacks and queues== (e.g. a stack can be built on an array or a linked list)"
+  ],
+  "answer_note": "Compare = similarities only; the differences are asked with Distinguish. Not on the slides in this form.",
+  "sources": [
+   "DS 2-4",
+   "DS 8"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.2.1",
+  "command": "Compare",
+  "marks": 2,
+  "question": "Compare implementing a stack using a static array and using a dynamic list.",
+  "answer": [
+   "In both, a variable / the end of the structure marks the ==top of the stack==, and ==push== and ==pop== only work at the top (==LIFO==)",
+   "In both, push, pop, peek and isEmpty take the ==same (constant) time== however many items are stored, so the stack ==behaves identically== for the user"
+  ],
+  "answer_note": "Compare = similarities only (the difference is that the array version has a maximum size and can overflow). Not on the slides: the constant-time point.",
+  "sources": [
+   "DS 8",
+   "DS 9"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.2.1",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why a static data structure may waste memory.",
+  "answer": [
+   "Its size must be ==fixed in advance== (at compile time), so it is usually set to the ==maximum number of items== that might be needed",
+   "If ==fewer items== are actually stored, the reserved but ==unused== memory cannot be used by anything else"
+  ],
+  "sources": [
+   "DS 2",
+   "DS 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how the speed of accessing and adding data can differ between static and dynamic data structures.",
+  "answer": [
+   "A static array is stored in a ==fixed, contiguous block==, so any element can be found ==directly== by calculating its address from the ==index== (fast)",
+   "A dynamic structure must ==allocate memory at run time== when it grows, which adds ==overhead==; resizing may mean ==copying== the items to a larger block",
+   "Linked dynamic structures have to ==follow pointers== from node to node to reach an item, which is ==slower== than direct indexing"
+  ],
+  "answer_note": "Not on the slides: the speed factors (the syllabus asks for speed, memory usage and flexibility).",
+  "sources": [
+   "DS 2"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.2.1",
+  "command": "Suggest",
+  "marks": 4,
+  "question": "Suggest whether a static or a dynamic data structure is more suitable for each of the following, justifying each answer: (a) the total rainfall for each month of one year; (b) the items in an online shopping basket.",
+  "answer": [
+   "(a) ==static== (array)",
+   "because there are always exactly ==12 months==, the size is ==fixed and known==, so no memory is wasted and it is simpler to program",
+   "(b) ==dynamic== (list)",
+   "because the ==number of items changes== as the customer adds and removes products, so the structure must ==grow and shrink=="
+  ],
+  "sources": [
+   "DS 2-4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.1",
+  "command": "Justify",
+  "marks": 2,
+  "question": "A program for young children stores a 5 × 5 table that must be filled with the numbers 1 to 25. Justify the decision to store the table as a static two-dimensional array.",
+  "answer": [
+   "The table always has exactly ==25 elements== (5 rows × 5 columns), so its size is ==known in advance and never changes== – no memory is wasted",
+   "A static array has ==no run-time allocation problems== and is ==easier to program==; each cell is accessed directly by its ==row and column index=="
+  ],
+  "sources": [
+   "B2QP",
+   "DS 2",
+   "DS 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.1",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "A hospital stores its list of patients waiting to be seen. Evaluate the use of a dynamic data structure for this list.",
+  "answer": [
+   "Strength: the number of waiting patients ==varies greatly== during the day, and a dynamic structure can ==grow and shrink== to match",
+   "Strength: it ==uses only the memory required==, with no wasted space when few patients are waiting",
+   "Strength: there is ==no fixed limit==, so patients are never refused because the structure is \"full\"",
+   "Limitation: it is ==harder to program== (memory sizes and locations must be tracked)",
+   "Limitation: there is a possibility of ==overflow/underflow at run time==, and allocating memory at run time can make it ==slower==",
+   "Conclusion: as the number of patients is ==unpredictable== and ==flexibility== matters more than the small speed cost, a dynamic structure is the ==better choice=="
+  ],
+  "answer_note": "Award up to [3] for strengths, up to [3] for limitations; [1] for a reasoned conclusion; maximum [6].",
+  "sources": [
+   "DS 2",
+   "DS 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.1",
+  "command": "Discuss",
+  "marks": 6,
+  "question": "Discuss whether a static or a dynamic data structure is more suitable for storing the last 100 readings from a temperature sensor in an embedded system with very limited memory.",
+  "answer": [
+   "Static: the number of readings is ==fixed (100)==, so a static array of exactly that size ==wastes no memory==",
+   "Static: memory is ==allocated at compile time==, so there are ==no memory allocation problems at run time== – important in an embedded system that must run ==reliably== without crashing",
+   "Static: ==direct indexed access== is ==fast== and the code is ==easier to program==",
+   "Dynamic: would ==only use the memory required==, but allocating at run time adds ==overhead== and the risk of ==overflow== when memory is very limited",
+   "Dynamic: its ==flexibility== is ==not needed== because the number of readings never changes",
+   "Conclusion: a ==static array== is more suitable here because the size is known and ==predictable memory use== matters most"
+  ],
+  "answer_note": "Award marks for a balanced range of arguments and a supported conclusion, up to [6]. Not on the slides: the embedded-system context.",
+  "sources": [
+   "DS 2",
+   "DS 3"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.2.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term array.",
+  "answer": [
+   "An ==array== is a ==static data structure== that stores a collection of elements under one identifier, each accessed by an ==index==",
+   "It has a ==fixed size== which is defined ==before it can be populated== (and usually holds elements of the ==same data type==)"
+  ],
+  "answer_note": "Not on the slides: \"same data type\".",
+  "sources": [
+   "DS 3"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.2.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term list, as used in Python.",
+  "answer": [
+   "A ==list== is a ==dynamic data structure== that stores an ordered collection of items accessed by ==index==",
+   "whose ==size can be increased or decreased== as required while the program runs"
+  ],
+  "sources": [
+   "DS 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term two-dimensional (2D) list.",
+  "answer": [
+   "A ==2D list== (or 2D array) is a ==list of lists==, which can be pictured as a table of ==rows and columns==",
+   "Each element is accessed with ==two indexes==, e.g. `gameScores[row][column]`"
+  ],
+  "sources": [
+   "DS 4",
+   "DS 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.2",
+  "command": "State",
+  "marks": 4,
+  "question": "State the Python statement or method used to: (a) add an item to the end of a list; (b) remove the item at a specific index; (c) remove a specific value; (d) visit every item in the list.",
+  "answer": [
+   "(a) ==append()==, e.g. `list_name.append(value)`",
+   "(b) ==del==, e.g. `del myList[index]`",
+   "(c) ==remove()==, e.g. `list_name.remove(value)`",
+   "(d) a ==for loop== (traversal), e.g. `for item in list_name:`"
+  ],
+  "sources": [
+   "DS 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.2",
+  "command": "State",
+  "marks": 1,
+  "question": "State why Python programs use lists where other languages use arrays.",
+  "answer": [
+   "==Python does not have arrays== (as a built-in static structure); it uses ==lists==, which can be manipulated in a ==flexible== manner"
+  ],
+  "sources": [
+   "DS 3",
+   "DS 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.2",
+  "command": "State",
+  "marks": 3,
+  "question": "Three dice are thrown seven times and the results are stored in the two-dimensional array DICEDIAL shown below. State: (a) the value of DICEDIAL[3][0]; (b) the value of DICEDIAL[6][2]; (c) the total number of elements in the array.",
+  "context": "|  | [0] | [1] | [2] |\n|---|---|---|---|\n| [0] | 4 | 2 | 2 |\n| [1] | 4 | 4 | 4 |\n| [2] | 5 | 2 | 3 |\n| [3] | 6 | 5 | 5 |\n| [4] | 5 | 5 | 6 |\n| [5] | 1 | 1 | 4 |\n| [6] | 3 | 2 | 1 |",
+  "answer": [
+   "(a) ==6== (row 3, column 0)",
+   "(b) ==1== (row 6, column 2)",
+   "(c) ==21== (7 rows × 3 columns)"
+  ],
+  "sources": [
+   "B2QP",
+   "B2MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by parallel arrays, using the NAMES and SCORES arrays shown below as an example.",
+  "context": "| index | [0] | [1] | [2] | [3] | [4] | [5] |\n|---|---|---|---|---|---|---|\n| NAMES | Anna | Ava | Baker | Emma | Nolan | Zara |\n| SCORES | 56 | 47 | 24 | 87 | 63 | 90 |",
+  "answer": [
+   "Two (or more) arrays in which elements at the ==same index== hold ==related data== about the ==same item==",
+   "e.g. ==NAMES[3]== holds \"Emma\" and ==SCORES[3]== holds her score, 87"
+  ],
+  "answer_note": "Not on the slides: the term \"parallel arrays\" (the exam question describes them).",
+  "sources": [
+   "B2QP",
+   "B2MS"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.2.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how every element of a 2D list such as `StudentInfo` is traversed.",
+  "answer": [
+   "An ==outer loop== goes through each ==row== (inner list) of the 2D list, e.g. `for items in StudentInfo:`",
+   "A ==nested inner loop== goes through each ==element== of that row, e.g. `for each_item in items:`",
+   "Each element is then processed (e.g. printed); with indexes it is accessed as ==StudentInfo[row][column]=="
+  ],
+  "sources": [
+   "DS 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "A cinema has 10 rows of 20 seats. Describe how a 2D array could be used to record which seats have been booked.",
+  "answer": [
+   "A 2D array with ==10 rows and 20 columns== (one element per seat)",
+   "Each element holds a ==Boolean== (True = booked, False = free)",
+   "A seat is checked or booked using its ==row and seat number as the two indexes==, e.g. `seats[4][12] = True`; a static array suits this because the number of seats is ==fixed=="
+  ],
+  "sources": [
+   "DS 3",
+   "DS 4",
+   "DS 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the steps of an algorithm that calculates the product of all the values stored in the 2D array DICEDIAL (7 rows, 3 columns).",
+  "answer": [
+   "==Initialise== PRODUCT to ==1==",
+   "An ==outer loop== goes through the ==rows== (I from 0 to 6)",
+   "A ==nested inner loop== goes through the ==columns== (J from 0 to 2), and PRODUCT is ==multiplied== by DICEDIAL[I][J] inside the loop"
+  ],
+  "answer_note": "Award [1] per step (mark scheme: correct row loop, correct column loop, initialising PRODUCT and multiplying inside the loop using correct indices).",
+  "sources": [
+   "B2MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.2",
+  "command": "Describe",
+  "marks": 6,
+  "question": "The sub-program lowestRT(DICEDIAL) outputs the lowest row total in DICEDIAL and the indexes of all the rows with that total. Describe the steps of this algorithm.",
+  "answer": [
+   "==Initialise== LOWEST to a value larger than any possible row total (e.g. ==19==) or to the first row total",
+   "==Loop== through each row I from 0 to 6 and calculate the ==sum== of DICEDIAL[I][0] + DICEDIAL[I][1] + DICEDIAL[I][2]",
+   "==Compare== the row sum with LOWEST and, if it is smaller, ==update== LOWEST",
+   "After the loop, ==output== the lowest row total ==once==",
+   "Use a ==second loop== through the rows, recalculating (or storing in a ROWTOTALS array) each row total",
+   "If a row total ==equals== LOWEST, ==output the row index== I"
+  ],
+  "answer_note": "Award [1] per step, up to [6] (the exam question was worth [8] when written as pseudocode).",
+  "sources": [
+   "B2MS",
+   "B2QP"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.2",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between `del myList[index]` and `myList.remove(value)`.",
+  "answer": [
+   "`del myList[index]` removes the item at a given ==index position==...",
+   "...whereas `remove(value)` removes (the first occurrence of) a given ==value==, wherever it is in the list"
+  ],
+  "sources": [
+   "DS 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.2",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between an array and a list.",
+  "answer": [
+   "An ==array== is a ==static== data structure, whereas a ==list== is ==dynamic==",
+   "An array has a ==fixed size defined before it is populated==, whereas the size of a list can be ==increased or decreased== as required",
+   "An array usually holds elements of ==one data type==, whereas a Python list can hold ==mixed types== (Python does not have arrays; it uses lists)"
+  ],
+  "answer_note": "Not on the slides: the data-type point.",
+  "sources": [
+   "DS 3",
+   "DS 4"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.2.2",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between a Java array and a Java ArrayList.",
+  "answer": [
+   "A Java ==array== has a ==fixed size== set when it is created (static)...",
+   "...whereas an ==ArrayList== is ==dynamic==: it ==resizes automatically== as items are added (`add()`) or removed (`remove()`)"
+  ],
+  "answer_note": "Not on the slides: Java ArrayList (named in the syllabus).",
+  "sources": [
+   "DS 3"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.2.2",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "Deduce the output of the following Python code, which adds and removes list items.",
+  "context": "```python\nnumList = [23, 9, 34, 87, 64, 12]\nnumList.append(50)\ndel numList[1]\nnumList.remove(87)\nprint(numList)\nprint(len(numList))\nprint(numList[2])\n```",
+  "answer": [
+   "`append(50)` adds 50 to the ==end==: [23, 9, 34, 87, 64, 12, 50]",
+   "`del numList[1]` removes the item at ==index 1== (9)",
+   "`remove(87)` removes the ==value== 87; output `[23, 34, 64, 12, 50]`",
+   "Then `5` (==len== gives the number of items) and `64` (the item at ==index 2==, counting from 0)"
+  ],
+  "sources": [
+   "DS 4",
+   "DS 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.2",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "Deduce the output of the following Python code, which uses a 2D list.",
+  "context": "```python\ngameScores = [[1, 2, 0], [1, 0, 2], [0, 1, 2]]\nprint(gameScores[1][2])\nprint(gameScores[2])\nprint(len(gameScores))\ngameScores[0][1] = 5\nprint(gameScores[0])\n```",
+  "answer": [
+   "`2`: row (inner list) at ==index 1==, then the element at ==index 2== of that row",
+   "`[0, 1, 2]`: a ==single index== returns a ==whole row== (inner list)",
+   "`3`: the 2D list contains ==3 rows== (inner lists)",
+   "`[1, 5, 0]`: the element at ==row 0, column 1== has been ==replaced== by 5"
+  ],
+  "sources": [
+   "DS 4",
+   "DS 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.2",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "Deduce the output of the following Python code, which changes the 2D list StudentInfo.",
+  "context": "```python\nStudentInfo = [[\"Bob\", \"Lisa\", \"Geo\", \"Simi\"],\n               [\"Basketball\", \"Football\", \"Hockey\", \"Netball\"],\n               [\"Maths\", \"CS\", \"History\", \"Science\"]]\nprint(StudentInfo[1][0])\nStudentInfo[2].append(\"Art\")\ndel StudentInfo[0][3]\nStudentInfo[1].remove(\"Hockey\")\nprint(StudentInfo[0])\nprint(StudentInfo[1])\nprint(len(StudentInfo[2]))\n```",
+  "answer": [
+   "`Basketball`: ==row 1, element 0==",
+   "`['Bob', 'Lisa', 'Geo']`: `del StudentInfo[0][3]` removed the item at ==index 3 of row 0== (Simi)",
+   "`['Basketball', 'Football', 'Netball']`: `StudentInfo[1].remove(\"Hockey\")` removed that ==value== from row 1",
+   "`5`: `StudentInfo[2].append(\"Art\")` ==added== an item to the ==end of row 2==, which now has 5 items"
+  ],
+  "sources": [
+   "DS 4",
+   "DS 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.2",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the output of the following Python code, which traverses a 2D list with nested loops.",
+  "context": "```python\nStudentInfo = [[\"Bob\", \"Lisa\", \"Geo\", \"Simi\"],\n               [\"Basketball\", \"Football\", \"Hockey\", \"Netball\"],\n               [\"Maths\", \"CS\", \"History\", \"Science\"]]\ncount = 0\nfor items in StudentInfo:\n    for each_item in items:\n        count = count + 1\n    print(items[0], count)\n```",
+  "answer": [
+   "`Bob 4`",
+   "`Basketball 8`",
+   "`Maths 12`: the ==inner loop== visits ==every element== of each row (4 per row) and `count` is ==not reset==, so it keeps increasing; the print is in the ==outer loop==, so it runs ==once per row=="
+  ],
+  "sources": [
+   "DS 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.2",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the output of the following Python code, which traverses a list of names by index.",
+  "context": "```python\nstuNames = [\"Alice\", \"Ben\", \"Arthur\", \"Jake\", \"Ava\", \"Luca\"]\nfor i in range(len(stuNames)):\n    if stuNames[i][0] == \"A\":\n        print(i, stuNames[i])\n```",
+  "answer": [
+   "`0 Alice`",
+   "`2 Arthur`",
+   "`4 Ava`: the loop ==traverses== indexes 0 to 5 and `stuNames[i][0]` is the ==first character== of each name; only names starting with \"A\" are output"
+  ],
+  "sources": [
+   "DS 4",
+   "DS 5",
+   "PF 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.2",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "The sub-program DuplicateNum(DICEDIAL, R) returns the repeated number in row R of DICEDIAL, or 0 if no number is repeated. For example, DuplicateNum(DICEDIAL, 0) returns 2. Deduce the value returned by DuplicateNum for rows 3, 4 and 6.",
+  "context": "|  | [0] | [1] | [2] |\n|---|---|---|---|\n| [0] | 4 | 2 | 2 |\n| [1] | 4 | 4 | 4 |\n| [2] | 5 | 2 | 3 |\n| [3] | 6 | 5 | 5 |\n| [4] | 5 | 5 | 6 |\n| [5] | 1 | 1 | 4 |\n| [6] | 3 | 2 | 1 |",
+  "answer": [
+   "Row 3 (6, 5, 5): ==5==",
+   "Row 4 (5, 5, 6): ==5==",
+   "Row 6 (3, 2, 1): ==0== (all three numbers are different, ==no repeat==)"
+  ],
+  "sources": [
+   "B2QP",
+   "B2MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.2",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the output of the following Python code, which processes the DICEDIAL array.",
+  "context": "```python\nDICEDIAL = [[4, 2, 2], [4, 4, 4], [5, 2, 3], [6, 5, 5],\n            [5, 5, 6], [1, 1, 4], [3, 2, 1]]\ntotals = []\nfor row in DICEDIAL:\n    totals.append(row[0] + row[1] + row[2])\nprint(totals)\nlowest = min(totals)\nfor i in range(len(totals)):\n    if totals[i] == lowest:\n        print(i)\n```",
+  "answer": [
+   "`[8, 12, 10, 16, 16, 6, 6]`: each ==row total== is ==appended== to the list `totals`",
+   "The lowest total is ==6==",
+   "The second loop outputs the ==indexes== of the rows with that total: `5` and `6`"
+  ],
+  "sources": [
+   "B2MS",
+   "DS 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.2",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the contents of the FLAGS array after all the elements of the MAT array shown have been visited, and the message that is output.",
+  "context": "The sub-program isCorrectlyCompleted(MAT) checks that a 5 × 5 table contains each number from 1 to 25 exactly once:\n- Initialize a one-dimensional array, FLAGS (25 elements), with zero (0) values.\n- Visit all elements of the MAT array.\n- Use the number stored in the MAT array to match up the index in the FLAGS array (index = number − 1).\n- Assign one (1) to the FLAGS array at that index.\n- If all the elements in FLAGS are 1, the table has been completed correctly.\n\nMAT (Figure 3b):\n\n|  | [0] | [1] | [2] | [3] | [4] |\n|---|---|---|---|---|---|\n| [0] | 12 | 24 | 1 | 8 | 15 |\n| [1] | 23 | 5 | 7 | 14 | 16 |\n| [2] | 4 | 6 | 13 | 20 | 22 |\n| [3] | 10 | 12 | 19 | 21 | 3 |\n| [4] | 11 | 18 | 25 | 2 | 9 |",
+  "answer": [
+   "Every element of FLAGS is ==1== ==except FLAGS[16]==, which is still ==0==",
+   "because the number ==17== (index 17 − 1 = 16) ==never appears== in MAT (12 appears twice instead)",
+   "So the output says the table has ==not been completed correctly=="
+  ],
+  "sources": [
+   "B2QP",
+   "B2MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain what happens when the following Python code is run.",
+  "context": "```python\nnumList = [23, 9, 34, 87, 64, 12]\nprint(numList[5])\nprint(numList[6])\n```",
+  "answer": [
+   "`numList[5]` outputs ==12==, the ==last== item, because the 6 items have indexes ==0 to 5==",
+   "`numList[6]` refers to an index that ==does not exist==",
+   "so an ==IndexError== (\"list index out of range\") is raised and the program ==crashes== (unless it is handled with try/except)"
+  ],
+  "answer_note": "Not on the slides: IndexError.",
+  "sources": [
+   "DS 4",
+   "PF 12"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.2.2",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why PRODUCT must be initialised to 1, rather than 0, in an algorithm that multiplies together all the values in an array.",
+  "answer": [
+   "Anything ==multiplied by 0== is 0, so starting at 0 would give a final product of ==0== whatever the values",
+   "==1== is the ==identity== for multiplication: multiplying by it does not change the first value (just as a running ==total== starts at 0 for addition)"
+  ],
+  "sources": [
+   "B2MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.2",
+  "command": "Explain",
+  "marks": 2,
+  "question": "In the lowestRT algorithm, LOWEST is initialised to 19. Explain why.",
+  "answer": [
+   "The ==largest possible row total== is 6 + 6 + 6 = ==18==",
+   "so 19 is ==greater than any real row total==, which guarantees the first row total is ==smaller== and replaces it, so the minimum is found correctly"
+  ],
+  "sources": [
+   "B2MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.2",
+  "command": "Explain",
+  "marks": 2,
+  "question": "In the isCorrectlyCompleted algorithm, the FLAGS index used for a number is MAT[R][C] − 1. Explain why 1 is subtracted.",
+  "answer": [
+   "The numbers stored are ==1 to 25==, but array indexes ==start at 0==, so FLAGS has indexes ==0 to 24==",
+   "Subtracting 1 ==maps== each number to its own index (1 → 0, 25 → 24); using the number itself would skip index 0 and go ==out of range== for 25"
+  ],
+  "sources": [
+   "B2MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.2",
+  "command": "Explain",
+  "marks": 2,
+  "question": "The isCorrectlyCompleted algorithm only looks for zeros in FLAGS, but it still detects a number that appears twice. Explain why.",
+  "answer": [
+   "The table has exactly ==25 cells== for ==25 different numbers==",
+   "so if any number appears ==twice==, some other number must be ==missing==, and its FLAGS element stays ==0=="
+  ],
+  "sources": [
+   "B2MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.3",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term stack.",
+  "answer": [
+   "A ==stack== is a ==last in, first out (LIFO)== data structure",
+   "the ==most recent== piece of data placed onto the stack is the ==first== to be taken off; data is added and removed only at the ==top=="
+  ],
+  "sources": [
+   "DS 7",
+   "DS 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.3",
+  "command": "State",
+  "marks": 1,
+  "question": "State what the abbreviation LIFO stands for.",
+  "answer": [
+   "==Last In, First Out=="
+  ],
+  "sources": [
+   "DS 7",
+   "DS 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.3",
+  "command": "State",
+  "marks": 4,
+  "question": "State the purpose of each of the stack operations push, pop, peek and isEmpty.",
+  "answer": [
+   "==push()==: ==adds== an item to the ==top== of the stack",
+   "==pop()==: ==removes== (and returns) the item at the ==top== of the stack",
+   "==peek()==: ==views== the data at the top of the stack ==without removing it==",
+   "==isEmpty()==: returns a ==Boolean== value showing whether the stack is ==empty=="
+  ],
+  "sources": [
+   "DS 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.3",
+  "command": "List",
+  "marks": 4,
+  "question": "List four uses of stacks in computing.",
+  "answer": [
+   "==Recursive algorithms== (the call stack)",
+   "==Parsing== (e.g. checking brackets / evaluating expressions)",
+   "==Undo functions==",
+   "==Reversing a string=="
+  ],
+  "answer_note": "Also accept: the back button of a web browser; storing return addresses when subroutines are called.",
+  "sources": [
+   "DS 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.3",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what happens when a pop operation is performed on an empty stack.",
+  "answer": [
+   "There is ==no item to remove== (stack ==underflow==)",
+   "so the operation can generate an ==error message==; the program should check ==isEmpty()== before popping"
+  ],
+  "answer_note": "Not on the slides: the term \"underflow\".",
+  "sources": [
+   "DS 6",
+   "DS 9"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.2.3",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe the main feature of a stack that results from it being a LIFO structure.",
+  "answer": [
+   "Only the ==most recently added== item (at the ==top==) can be ==removed / read==; items are added to the top",
+   "The items ==in between== cannot be accessed by the programmer without first ==popping== everything above them"
+  ],
+  "sources": [
+   "DS 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.3",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how a stack can be implemented using an array (or Python list).",
+  "answer": [
+   "An ==array / list== holds the data, with a variable (==pointer==) that records the position of the ==top== of the stack",
+   "==Push==: move the top pointer up by one and store the item there (in Python, `append()` adds to the end of the list)",
+   "==Pop==: return the item at the top and move the pointer down by one (in Python, `pop()` removes the last item); ==isEmpty== checks whether the top pointer shows no items (length 0)"
+  ],
+  "answer_note": "Not on the slides: the Python details (the slide says a stack uses an array or linked list and a variable pointing to the top).",
+  "sources": [
+   "DS 8"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.2.3",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between the pop and peek operations on a stack.",
+  "answer": [
+   "==pop== ==removes== the top item from the stack (and returns it), so the stack gets smaller...",
+   "...whereas ==peek== only ==views== (returns) the top item ==without removing it==, so the stack is unchanged"
+  ],
+  "sources": [
+   "DS 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.3",
+  "command": "Trace",
+  "marks": 4,
+  "question": "A stack initially contains 17, 45 and 39 (17 at the bottom, at index 0). The value 11 is pushed onto the stack, followed by two pop operations. Trace the contents of the stack after each operation and state the values removed.",
+  "answer": [
+   "| Operation | Stack (bottom → top) | Top item | Value removed |\n|---|---|---|---|\n| (start) | 17, 45, 39 | 39 | – |\n| PUSH 11 | 17, 45, 39, 11 | 11 | – |\n| POP | 17, 45, 39 | 39 | 11 |\n| POP | 17, 45 | 45 | 39 |",
+   "After PUSH: ==11== is added at the ==top== (index 3)",
+   "First POP removes ==11== (the ==last in==)",
+   "Second POP removes ==39==; the stack is left holding ==17, 45=="
+  ],
+  "sources": [
+   "DS 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.3",
+  "command": "Trace",
+  "marks": 5,
+  "question": "An empty stack has the following operations applied in order: push(5), push(8), pop(), push(3), peek(), push(9), pop(), pop(), isEmpty(). Trace the contents of the stack and the value returned by each pop, peek and isEmpty.",
+  "answer": [
+   "| Operation | Stack (bottom → top) | Returned |\n|---|---|---|\n| push(5) | 5 |  |\n| push(8) | 5, 8 |  |\n| pop() | 5 | 8 |\n| push(3) | 5, 3 |  |\n| peek() | 5, 3 | 3 |\n| push(9) | 5, 3, 9 |  |\n| pop() | 5, 3 | 9 |\n| pop() | 5 | 3 |\n| isEmpty() | 5 | False |",
+   "pop() returns ==8==",
+   "peek() returns ==3== ==without removing it==",
+   "the next two pops return ==9== then ==3==",
+   "isEmpty() returns ==False== because ==5== is still on the stack"
+  ],
+  "sources": [
+   "DS 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.3",
+  "command": "Trace",
+  "marks": 4,
+  "question": "Trace the bracket-checking algorithm described below for the expression `([]{()})`, showing the stack after each character, and state the result.",
+  "context": "A stack is used to check whether the brackets in an expression are balanced. Each character is read in turn:\n- an opening bracket `(`, `[` or `{` is pushed onto the stack;\n- for a closing bracket, the top item is popped and must be the matching opening bracket;\n- at the end, the stack must be empty.",
+  "answer": [
+   "| Character | Action | Stack (bottom → top) |\n|---|---|---|\n| ( | push ( | ( |\n| [ | push [ | ( [ |\n| ] | pop [ (matches) | ( |\n| { | push { | ( { |\n| ( | push ( | ( { ( |\n| ) | pop ( (matches) | ( { |\n| } | pop { (matches) | ( |\n| ) | pop ( (matches) | (empty) |",
+   "Every closing bracket ==pops a matching== opening bracket",
+   "The stack is ==empty at the end==, so the expression is ==balanced=="
+  ],
+  "answer_note": "Not on the slides: the bracket-matching algorithm (an example of the \"parsing\" use on DS 11).",
+  "sources": [
+   "DS 11"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.2.3",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace the bracket-checking algorithm described below for the expression `([)]`, and state the result.",
+  "context": "A stack is used to check whether the brackets in an expression are balanced. Each character is read in turn:\n- an opening bracket `(`, `[` or `{` is pushed onto the stack;\n- for a closing bracket, the top item is popped and must be the matching opening bracket;\n- at the end, the stack must be empty.",
+  "answer": [
+   "| Character | Action | Stack (bottom → top) |\n|---|---|---|\n| ( | push ( | ( |\n| [ | push [ | ( [ |\n| ) | pop [ (does not match) | ( |",
+   "At `)` the item popped is ==[==, which ==does not match==",
+   "so the expression is ==not balanced== (the check stops there)"
+  ],
+  "answer_note": "Not on the slides: the bracket-matching algorithm.",
+  "sources": [
+   "DS 11"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.2.3",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the output of the following Python code, which uses a list as a stack.",
+  "context": "```python\nstack = []\nfor ch in \"CODE\":\n    stack.append(ch)\nresult = \"\"\nwhile len(stack) > 0:\n    result = result + stack.pop()\nprint(result)\n```",
+  "answer": [
+   "Output: ==EDOC==",
+   "Each character is ==pushed== (`append`) in order, so \"E\" ends up at the ==top==",
+   "`pop()` removes the ==last item added first== (==LIFO==), so the characters come off in ==reverse order== – this is how a stack ==reverses a string=="
+  ],
+  "sources": [
+   "DS 9",
+   "DS 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a stack is an appropriate data structure for the undo function of a word processor.",
+  "answer": [
+   "Each action the user performs is ==pushed== onto the stack as it happens",
+   "Undo must reverse the ==most recent action first==",
+   "Popping the stack always returns the ==last action added== (==LIFO==), so repeated undos reverse the actions in the ==reverse order== they were done"
+  ],
+  "sources": [
+   "DS 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a stack is appropriate for implementing the \"back\" button of a web browser.",
+  "answer": [
+   "Each page visited is ==pushed== onto the stack",
+   "Pressing back should return to the ==most recently visited== page first",
+   "so ==popping== the top of the stack (==LIFO==) gives the previous page each time, in ==reverse order== of visiting"
+  ],
+  "answer_note": "Not on the slides: the browser example.",
+  "sources": [
+   "DS 11"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.2.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how a stack can be used to check whether a word is a palindrome.",
+  "answer": [
+   "Each character of the word is ==pushed== onto the stack in order",
+   "The characters are then ==popped== one by one; because a stack is ==LIFO== they come off in ==reverse order==, building the reversed word",
+   "The reversed word is ==compared== with the original: if they are the ==same==, the word is a palindrome"
+  ],
+  "answer_note": "Not on the slides: the palindrome application (reversing a string is listed on DS 11).",
+  "sources": [
+   "DS 11",
+   "PCX"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.2.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how the stack operations push, pop, peek and isEmpty affect the performance of a program.",
+  "answer": [
+   "All four operations only access the ==top== of the stack (through the top pointer)",
+   "so they take the ==same time however many items are stored== (==constant time, O(1)==)",
+   "No other items need to be ==searched or shifted==, so stacks are ==efficient== for adding and removing data"
+  ],
+  "answer_note": "Not on the slides: the O(1) analysis.",
+  "sources": [
+   "DS 8",
+   "DS 9"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.2.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how the use of a stack affects memory usage.",
+  "answer": [
+   "Each ==push== uses ==more memory== and each ==pop== frees it (in a dynamic implementation the memory grows and shrinks)",
+   "A stack implemented with a ==static array== reserves its ==maximum size== in advance, which can ==waste memory== when few items are stored and ==overflows== when it is full",
+   "Deep recursion pushes a frame for every call, so memory use grows with the ==depth== and can cause a ==stack overflow== error"
+  ],
+  "answer_note": "Not on the slides in this form (the slides give the static/dynamic memory points and stack overflow separately).",
+  "sources": [
+   "DS 2",
+   "DS 8",
+   "REC 28"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.2.3",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain one disadvantage of a stack compared with a list.",
+  "answer": [
+   "A stack is ==less flexible==: only the ==top== item can be read or removed",
+   "so to reach an item lower down, all the items ==above it must be popped== first (the items in between cannot be accessed directly)"
+  ],
+  "sources": [
+   "DS 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term queue.",
+  "answer": [
+   "A ==queue== is a ==first in, first out (FIFO)== data structure",
+   "the ==first== item added is the ==first== removed; data is added at the ==back== and removed from the ==front== (the most recent item is the last taken out)"
+  ],
+  "sources": [
+   "DS 12",
+   "DS 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.4",
+  "command": "State",
+  "marks": 1,
+  "question": "State what the abbreviation FIFO stands for.",
+  "answer": [
+   "==First In, First Out=="
+  ],
+  "sources": [
+   "DS 12",
+   "DS 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.4",
+  "command": "State",
+  "marks": 4,
+  "question": "State the purpose of each of the queue operations enqueue, dequeue, front and isEmpty.",
+  "answer": [
+   "==enqueue()==: ==adds== data to the ==back== of the queue",
+   "==dequeue()==: ==removes== data from the ==front== of the queue",
+   "==front()==: ==views== the data at the front of the queue ==without removing it==",
+   "==isEmpty()==: returns a ==Boolean== value showing whether the queue is ==empty=="
+  ],
+  "sources": [
+   "DS 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.4",
+  "command": "State",
+  "marks": 2,
+  "question": "State where in a queue data is added and where it is removed.",
+  "answer": [
+   "Data is ==added== at the ==back== (rear) of the queue",
+   "Data is ==removed== from the ==front== of the queue"
+  ],
+  "sources": [
+   "DS 12",
+   "DS 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.4",
+  "command": "List",
+  "marks": 3,
+  "question": "List three uses of queues in computing.",
+  "answer": [
+   "==Printer queues==",
+   "==Managing playlists== in media players",
+   "==Networking== (e.g. buffering data packets)"
+  ],
+  "answer_note": "Also accept: keyboard buffers, processes waiting for the CPU (scheduling).",
+  "sources": [
+   "DS 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.4",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline one advantage and one disadvantage of a queue compared with a general list.",
+  "answer": [
+   "Advantage: it is ==easy to ensure== that items are ==removed (read) in the order they were entered==",
+   "Disadvantage: it is ==not as flexible== as a general list, because ==only the front== of the queue can be read"
+  ],
+  "sources": [
+   "DS 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.4",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what happens when a dequeue operation is performed on an empty queue.",
+  "answer": [
+   "There is ==no item to remove== (queue ==underflow==)",
+   "so an ==error== is generated unless the program first checks ==isEmpty()=="
+  ],
+  "answer_note": "Not on the slides: underflow for queues.",
+  "sources": [
+   "DS 13"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.2.4",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe the main feature of a queue that results from it being a FIFO structure.",
+  "answer": [
+   "Only the ==first== item (at the ==front==) can be ==removed / read==; new items are added to the ==back==",
+   "The items ==in between== cannot be accessed by the programmer"
+  ],
+  "sources": [
+   "DS 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.4",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how a queue can be implemented using an array with front and rear pointers.",
+  "answer": [
+   "An ==array== holds the items, with a ==front pointer== to the first item and a ==rear pointer== to the last item",
+   "==Enqueue==: move the rear pointer on by one and store the new item there (checking first that the array is ==not full==)",
+   "==Dequeue==: return the item at the front pointer and move the front pointer on by one; the queue is ==empty== when front has passed rear"
+  ],
+  "answer_note": "Not on the slides: the pointer implementation.",
+  "sources": [
+   "DS 13"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.2.4",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between a stack and a queue.",
+  "answer": [
+   "A ==stack== is ==LIFO== (last in, first out), whereas a ==queue== is ==FIFO== (first in, first out)",
+   "In a stack items are added and removed at the ==same end== (the ==top==), whereas in a queue items are added at the ==back== and removed from the ==front==",
+   "A stack uses ==push/pop/peek==, whereas a queue uses ==enqueue/dequeue/front==",
+   "Stacks suit ==undo, recursion, reversing==, whereas queues suit ==printer queues, playlists, networking== (processing in arrival order)"
+  ],
+  "answer_note": "Award [1] per paired difference, up to [4].",
+  "sources": [
+   "DS 9",
+   "DS 11",
+   "DS 13",
+   "DS 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.4",
+  "command": "Trace",
+  "marks": 5,
+  "question": "An empty queue has the following operations applied in order: enqueue(A), enqueue(B), enqueue(C), dequeue(), enqueue(D), front(), dequeue(), isEmpty(). Trace the contents of the queue and the value returned by each dequeue, front and isEmpty.",
+  "answer": [
+   "| Operation | Queue (front → back) | Returned |\n|---|---|---|\n| enqueue(A) | A |  |\n| enqueue(B) | A, B |  |\n| enqueue(C) | A, B, C |  |\n| dequeue() | B, C | A |\n| enqueue(D) | B, C, D |  |\n| front() | B, C, D | B |\n| dequeue() | C, D | B |\n| isEmpty() | C, D | False |",
+   "The first dequeue returns ==A== (the ==first in==)",
+   "front() returns ==B== ==without removing it==",
+   "The second dequeue returns ==B==",
+   "isEmpty() returns ==False==; the queue finishes holding ==C, D=="
+  ],
+  "sources": [
+   "DS 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.4",
+  "command": "Trace",
+  "marks": 4,
+  "question": "A queue holds 1, 2, 3, 4 (1 at the front). Every item is dequeued and pushed onto an empty stack; then every item is popped from the stack and enqueued again. Trace the contents of the queue and the stack, and state the final order of the queue.",
+  "answer": [
+   "| Step | Queue (front → back) | Stack (bottom → top) |\n|---|---|---|\n| start | 1, 2, 3, 4 | (empty) |\n| dequeue 1, push 1 | 2, 3, 4 | 1 |\n| dequeue 2, push 2 | 3, 4 | 1, 2 |\n| dequeue 3, push 3 | 4 | 1, 2, 3 |\n| dequeue 4, push 4 | (empty) | 1, 2, 3, 4 |\n| pop 4, enqueue 4 | 4 | 1, 2, 3 |\n| pop 3, enqueue 3 | 4, 3 | 1, 2 |\n| pop 2, enqueue 2 | 4, 3, 2 | 1 |\n| pop 1, enqueue 1 | 4, 3, 2, 1 | (empty) |",
+   "Dequeuing takes items in ==FIFO== order (1, 2, 3, 4), so 4 ends on ==top== of the stack",
+   "Popping takes them in ==LIFO== order (4, 3, 2, 1)",
+   "Final queue: ==4, 3, 2, 1== – the queue has been ==reversed=="
+  ],
+  "sources": [
+   "DS 9",
+   "DS 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.4",
+  "command": "Compare",
+  "marks": 3,
+  "question": "Compare stacks and queues.",
+  "answer": [
+   "Both are ==linear data structures== with ==restricted access==: the programmer ==cannot access the items in between==",
+   "Both have an ==isEmpty== operation and an operation to ==view an item without removing it== (peek / front)",
+   "Both can be ==implemented using an array / list== (or a linked list), so both can be ==static or dynamic=="
+  ],
+  "sources": [
+   "DS 8",
+   "DS 9",
+   "DS 11",
+   "DS 13",
+   "DS 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.4",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "A print server uses a Python list as a queue. Deduce the output of the following code.",
+  "context": "```python\nqueue = []\nfor job in [\"doc1\", \"photo\", \"report\"]:\n    queue.append(job)\nprint(queue.pop(0))\nqueue.append(\"poster\")\nprint(queue[0])\nprint(queue)\n```",
+  "answer": [
+   "`doc1`: `pop(0)` ==dequeues== the item at the ==front== (the first job added)",
+   "`photo`: `queue[0]` shows the new ==front== without removing it",
+   "`['photo', 'report', 'poster']`: \"poster\" was ==enqueued== at the ==back== (`append`)"
+  ],
+  "sources": [
+   "DS 13",
+   "DS 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a queue is an appropriate data structure for managing the jobs sent to a shared school printer.",
+  "answer": [
+   "Jobs should be printed ==in the order they were sent== (fairly)",
+   "A new job is ==enqueued at the back== and the printer always ==dequeues from the front==",
+   "so ==FIFO== ensures the ==first job sent is the first printed==, and no job can jump the queue"
+  ],
+  "sources": [
+   "DS 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how queues are used in networking, for example in a router.",
+  "answer": [
+   "Data ==packets== can ==arrive faster== than the router can forward them",
+   "so they are ==buffered== in a queue: each arriving packet is ==enqueued at the back==",
+   "and packets are ==dequeued from the front== and sent in the ==order they arrived== (FIFO), so none are lost and order is kept"
+  ],
+  "answer_note": "Not on the slides: the router detail (DS 14 lists networking as a use).",
+  "sources": [
+   "DS 14"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.2.4",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why a queue is suitable for managing a playlist in a media player.",
+  "answer": [
+   "Songs should be played in the ==order they were added== to the playlist",
+   "a queue is ==FIFO==: new songs are ==added at the back== and the next song to play is ==taken from the front=="
+  ],
+  "sources": [
+   "DS 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.2.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how the queue operations enqueue and dequeue affect the performance of a program.",
+  "answer": [
+   "==Enqueue== adds at the ==back== (rear pointer), which takes ==constant time (O(1))== however long the queue is",
+   "With ==front and rear pointers==, ==dequeue== also takes constant time because only the front pointer moves",
+   "But if a ==Python list== is used and the front item is removed with `pop(0)`, ==every remaining item is shifted== forward, so dequeue becomes ==O(n)== and slows down as the queue grows"
+  ],
+  "answer_note": "Not on the slides: the Big O of queue operations.",
+  "sources": [
+   "DS 13"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.2.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how the way a queue is implemented affects its memory usage.",
+  "answer": [
+   "A ==static array== reserves memory for the ==maximum size==, which is ==wasted== when the queue is short, and the queue ==overflows== when it is full",
+   "In a simple array queue the front pointer ==moves forward== as items are dequeued, so the space at the start is ==not reused== unless the queue ==wraps around== (circular queue)",
+   "A ==dynamic== implementation allocates memory on ==enqueue== and frees it on ==dequeue==, so it ==only uses what is required== (but is harder to program)"
+  ],
+  "answer_note": "Not on the slides: circular queues and pointer movement.",
+  "sources": [
+   "DS 2",
+   "DS 13"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.2.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "A hospital emergency department is considering using a simple queue to decide the order in which patients are treated. Explain why a simple queue may not be suitable.",
+  "answer": [
+   "A simple queue is ==FIFO==: patients would be treated strictly in ==order of arrival==",
+   "In an emergency department, patients with ==life-threatening== conditions must be treated ==first==, even if they arrived later",
+   "so a ==priority queue== (items removed by priority, not arrival time) would be more suitable"
+  ],
+  "answer_note": "Not on the slides: priority queues.",
+  "sources": [
+   "DS 12",
+   "DS 14"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.2.4",
+  "command": "Suggest",
+  "marks": 4,
+  "question": "Suggest whether a stack or a queue is more appropriate for each of the following, giving a reason: (a) calls waiting at a customer support centre; (b) the undo history in a drawing app; (c) keys pressed on a keyboard waiting to be processed; (d) reversing the order of words in a sentence.",
+  "answer": [
+   "(a) ==queue==: callers should be answered in the ==order they called== (FIFO)",
+   "(b) ==stack==: the ==most recent== action is undone first (LIFO)",
+   "(c) ==queue==: key presses must be processed in the ==order they were typed== (FIFO)",
+   "(d) ==stack==: pushing the words and popping them returns them in ==reverse order== (LIFO)"
+  ],
+  "answer_note": "Award [1] per correct choice with reason.",
+  "sources": [
+   "DS 11",
+   "DS 14"
+  ],
+  "beyond_slides": false
+ }
+]

@@ -1,0 +1,2130 @@
+[
+ {
+  "statement": "A2.4.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term firewall.",
+  "answer": [
+   "Hardware or software that ==inspects and filters incoming and outgoing network traffic==…",
+   "…comparing each packet with ==pre-defined security rules== to ==allow or deny== it."
+  ],
+  "sources": [
+   "NET4 3",
+   "NET4 59",
+   "NET1 28"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.1",
+  "command": "State",
+  "marks": 2,
+  "question": "State two types of information that a firewall's rules can be based on.",
+  "answer": [
+   "==Allow (white) and deny (black) lists==.",
+   "==Individual IP addresses or IP ranges==.",
+   "==Application port numbers==.",
+   "==MAC addresses=="
+  ],
+  "answer_note": "Award [1] per item, up to [2].",
+  "sources": [
+   "NET4 5",
+   "NET4 59"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.1",
+  "command": "State",
+  "marks": 2,
+  "question": "State two strengths of firewalls.",
+  "answer": [
+   "==Filters incoming and outgoing traffic==, so access to the internal network from outside is controlled.",
+   "Can ==restrict which external sources internal users can access== and ==stop internal devices communicating==.",
+   "==Logs traffic requests==, useful for identifying exploits and breaches.",
+   "Helps ==detect and respond to suspicious activity=="
+  ],
+  "answer_note": "Award [1] per strength, up to [2].",
+  "sources": [
+   "NET4 6-7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.1",
+  "command": "State",
+  "marks": 2,
+  "question": "State two limitations of firewalls.",
+  "answer": [
+   "==Not effective against all attack vectors==.",
+   "Cannot stop attacks from a ==malicious insider== within the network.",
+   "==Not effective if an outside threat has already gained access== internally.",
+   "Sophisticated threats can ==mimic legitimate requests== and ==spoof IP and MAC addresses==.",
+   "==Vulnerable if allow/deny lists are not reviewed, updated and configured properly== (human error)."
+  ],
+  "answer_note": "Award [1] per limitation, up to [2].",
+  "sources": [
+   "NET4 7-8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline two aims of using a firewall.",
+  "answer": [
+   "==Prevent unauthorised access== to a network, ==both in and out==.",
+   "==Prevent malicious traffic entering== a network, e.g. ==stopping the downloading of malware==, improving network security."
+  ],
+  "sources": [
+   "NET4 60"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.1",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how a firewall can protect a network.",
+  "answer": [
+   "The firewall ==inspects the packets== passing through, ==filtering incoming and outgoing traffic==.",
+   "It ==compares packet information== (IP addresses/ranges, port numbers, MAC addresses) with ==pre-defined security rules== – allow and deny lists.",
+   "==Each packet is checked against the rules in turn until a rule is found that allows or denies it==; traffic that does not meet the criteria is ==blocked==.",
+   "With ==stateful inspection==, active connections are monitored and packets on an ==established connection== are allowed until it closes; traffic is also ==logged==."
+  ],
+  "answer_note": "This is the teacher's example question (NET4 2).",
+  "sources": [
+   "NET4 2-7",
+   "NET4 59"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.1",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe stateful inspection by a firewall.",
+  "answer": [
+   "The firewall ==monitors active connections== and uses them to decide whether traffic may pass…",
+   "…so ==packets belonging to an established connection are allowed through until the connection closes==."
+  ],
+  "sources": [
+   "NET4 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.1",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe how a firewall can be used to control outgoing traffic from a network.",
+  "answer": [
+   "Rules can be applied to ==internal sources== to control ==which external sources/sites they can access== (e.g. blocking known malicious IP addresses).",
+   "Rules can also ==stop internal devices communicating== with each other, and can ==stop malware being downloaded==."
+  ],
+  "sources": [
+   "NET4 6",
+   "NET4 60"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the role of NAT in enhancing network security.",
+  "answer": [
+   "NAT ==translates private IP addresses== in an internal network ==into a public IP address== before packets are sent to an external network, ==modifying the address information in packet headers==.",
+   "This ==hides the internal private IP addresses== from the outside…",
+   "…making it ==more difficult for a hacker to reach an internal system== directly – ==another layer of security==."
+  ],
+  "sources": [
+   "NET4 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.1",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between a whitelist and a blacklist used by a firewall.",
+  "answer": [
+   "A whitelist (allow list) ==only permits the listed traffic== (IP addresses, ports, MAC addresses) and ==denies everything else==…",
+   "…whereas a blacklist (deny list) ==blocks the listed traffic== and ==allows everything else==."
+  ],
+  "sources": [
+   "NET4 5",
+   "NET1 28"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.1",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between packet filtering and stateful inspection.",
+  "answer": [
+   "In packet filtering, ==each packet is checked individually against the rules== until one allows or denies it…",
+   "…whereas stateful inspection ==tracks active connections== and allows packets that belong to an ==established connection== until it closes."
+  ],
+  "sources": [
+   "NET4 3-4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.1",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "A firewall checks each packet against its rules in order, and the first rule that matches decides what happens. Deduce whether each packet is allowed or denied, and which rule decides it.",
+  "context": "| Rule | Action | Condition |\n|---|---|---|\n| 1 | DENY | Source IP in 198.51.100.0/24 (blacklisted range) |\n| 2 | ALLOW | Destination 192.168.1.10 (web server), TCP port 443 |\n| 3 | ALLOW | Destination 192.168.1.10 (web server), TCP port 80 |\n| 4 | DENY | All other traffic |\n\n(a) From 198.51.100.7 to 192.168.1.10, port 443\n(b) From 203.0.113.50 to 192.168.1.10, port 443\n(c) From 203.0.113.50 to 192.168.1.20, port 22\n(d) From 203.0.113.77 to 192.168.1.10, port 23\n(e) What would happen if a new rule 'ALLOW all traffic' were placed at the top of the list?",
+  "answer": [
+   "(a) ==Denied by rule 1== – the source 198.51.100.7 is in the ==blacklisted range==, which is checked before the HTTPS rule.",
+   "(b) ==Allowed by rule 2== – HTTPS (port 443) to the web server.",
+   "(c) ==Denied by rule 4== – SSH (port 22) to 192.168.1.20 matches no allow rule.",
+   "(d) ==Denied by rule 4== – Telnet (port 23) is not an allowed port.",
+   "(e) If 'ALLOW all' were rule 1, ==every packet would be allowed== – the firewall would ==filter nothing==, as no later rule is reached."
+  ],
+  "answer_note": "Award [1] per correct outcome, up to [4]. Checked by simulating the rules in Python.",
+  "sources": [
+   "NET4 3",
+   "NET4 5-6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.1",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why a firewall cannot protect a network against a malicious insider.",
+  "answer": [
+   "A firewall ==filters traffic crossing the boundary== between the internal network and outside sources…",
+   "…but a malicious insider is ==already inside the network== with legitimate access, so their actions ==never pass through the firewall's rules== (or look like normal traffic)."
+  ],
+  "sources": [
+   "NET4 7-8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.1",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why firewall logs are useful.",
+  "answer": [
+   "The firewall ==logs traffic requests==, so administrators can ==identify potential exploits and breaches==…",
+   "…and ==detect and respond to suspicious activity== (e.g. repeated blocked attempts from one IP address)."
+  ],
+  "sources": [
+   "NET4 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.1",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why a firewall's allow and deny lists must be continually reviewed.",
+  "answer": [
+   "New threats and new legitimate services appear, so ==out-of-date or misconfigured lists== leave ==vulnerabilities exposed== (or block needed traffic).",
+   "==Human error will always occur== – e.g. an over-permissive rule like ==permit ip any any== – so regular review catches mistakes."
+  ],
+  "sources": [
+   "NET4 6",
+   "NET4 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.1",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain how attackers can get past a firewall by spoofing.",
+  "answer": [
+   "Sophisticated threats can ==spoof (fake) IP and MAC addresses== that are on the ==allow list==…",
+   "…so their packets ==mimic legitimate requests== and match an allow rule, and the firewall lets them through."
+  ],
+  "sources": [
+   "NET4 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why NAT alone is not enough to protect a network.",
+  "answer": [
+   "NAT ==only rewrites address information== in packet headers – it ==does not inspect packets against security rules== like a firewall.",
+   "Connections ==started from inside== the network are translated and allowed, so a user who ==clicks a phishing link or downloads malware== is not stopped.",
+   "It hides internal addresses but ==does not stop attacks carried in legitimate traffic== (e.g. SQL injection to a published web server), so it must be used ==with a firewall and other measures==."
+  ],
+  "answer_note": "Partly beyond the slides: the slides say NAT 'offers another layer of security' and is not a protocol; its limits are standard knowledge.",
+  "sources": [
+   "NET4 9",
+   "NET3 13"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A2.4.1",
+  "command": "Suggest",
+  "marks": 4,
+  "question": "Suggest two firewall rules the school could use to protect its network, explaining the purpose of each.",
+  "context": "A school has a web server that the public must be able to reach, admin and finance servers for staff only, and a separate student network.",
+  "answer": [
+   "==Deny all incoming traffic except to the school's web server on ports 80/443==…",
+   "…so outsiders can view the website but ==cannot reach other internal devices or services== (e.g. remote login ports).",
+   "==Deny traffic from the student segment to the admin/finance servers== (by IP range)…",
+   "…so students ==cannot access confidential staff systems==; (or: ==blacklist known malicious IP ranges / websites==, or ==whitelist the MAC addresses== of school-owned devices)."
+  ],
+  "answer_note": "Award [1] per suitable rule and [1] for its purpose, up to [4].",
+  "sources": [
+   "NET4 5-6",
+   "NET2 33"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.1",
+  "command": "Discuss",
+  "marks": 6,
+  "question": "Discuss how effective a firewall is at protecting a network.",
+  "answer": [
+   "Strength: it ==inspects and filters all incoming and outgoing traffic== against ==rules== (allow/deny lists, IP ranges, ports, MAC addresses), blocking unauthorised access.",
+   "Strength: ==stateful inspection== only lets in packets for ==established connections==, and rules can also ==control outgoing traffic== and stop internal devices communicating.",
+   "Strength: ==logs== help identify exploits and respond to suspicious activity; with ==NAT== it hides internal IP addresses.",
+   "Limitation: it is ==not effective against all attack vectors== – a ==malicious insider==, or a threat that has ==already gained access== internally, bypasses it.",
+   "Limitation: attackers can ==spoof IP/MAC addresses== and ==mimic legitimate requests==; ==poorly configured or out-of-date rules== (human error) leave gaps.",
+   "Conclusion: a firewall is ==very effective as a first line of defence== at the network boundary, but only if ==well configured and regularly reviewed==, and it must be ==combined with other countermeasures== (anti-malware, training, authentication)."
+  ],
+  "answer_note": "This is the teacher's example question (NET4 2). Award up to [5] for balanced points and [1] for a reasoned conclusion.",
+  "sources": [
+   "NET4 2-9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.1",
+  "command": "To what extent",
+  "marks": 8,
+  "question": "To what extent would a hardware firewall alone protect the online shop from attack?",
+  "context": "An online shop runs its website on a web server in its own small office network. Customers connect using HTTPS.",
+  "answer": [
+   "A firewall can ==block all ports except 80/443== to the web server, so attackers ==cannot reach other internal systems== or services directly.",
+   "It can ==blacklist IP addresses/ranges== known to be malicious and ==log== suspicious requests for investigation.",
+   "==Stateful inspection== and ==NAT== stop unsolicited connections reaching internal devices, ==hiding their private addresses==.",
+   "However, customers must be allowed in on ==port 443==, so attacks ==carried inside legitimate web traffic== – such as ==SQL injection or XSS== in a form – pass straight through.",
+   "A ==DDoS== attack uses many bots sending legitimate-looking requests, which can ==overwhelm the server== (and the firewall) – ==DDoS mitigation tools== are needed.",
+   "==Phishing== of staff, ==weak passwords==, ==malicious insiders== and ==unpatched software== are not stopped by filtering packets.",
+   "Attackers can ==spoof== allowed addresses, and the rules are only as good as their ==configuration and review==.",
+   "Conclusion: the firewall protects the shop ==only to a limited extent== – it is an essential ==first layer==, but must be combined with ==input validation, DDoS mitigation, updates, strong authentication/MFA and staff training==."
+  ],
+  "answer_note": "Award up to [7] for points on both sides and [1] for a reasoned conclusion.",
+  "sources": [
+   "NET4 3-9",
+   "NET4 15",
+   "NET4 30-33"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term distributed denial of service (DDoS) attack.",
+  "answer": [
+   "An attack where ==many computers (a botnet)== simultaneously ==send a large number of requests to a (web) server==…",
+   "…with the aim of ==overloading and crashing it==, so ==legitimate users cannot access the service==."
+  ],
+  "sources": [
+   "NET4 14-16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term botnet.",
+  "answer": [
+   "A network of computers that have been ==infected with malware and turned into bots==…",
+   "…which a ==third party controls== to carry out attacks such as ==sending requests simultaneously== in a DDoS."
+  ],
+  "sources": [
+   "NET4 14",
+   "NET4 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term malware.",
+  "answer": [
+   "==Malicious software== designed to ==damage a computer system, gain unauthorised access to data, monitor users==…",
+   "…or ==disrupt the normal operation== of a computer."
+  ],
+  "sources": [
+   "NET4 18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term zero-day exploit.",
+  "answer": [
+   "An attack that targets a ==software or hardware vulnerability that is unknown to the developers==…",
+   "…leaving them ==zero days to create a fix== (no patch exists) before attackers use it to compromise systems."
+  ],
+  "answer_note": "This is the teacher's example question (NET4 10).",
+  "sources": [
+   "NET4 10",
+   "NET4 38"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term man-in-the-middle (MitM) attack.",
+  "answer": [
+   "An attack in which the attacker ==positions themselves in the data path between two systems== (e.g. a user and a server)…",
+   "…to ==eavesdrop on, intercept and possibly alter== their communications, while both think they are talking to each other directly."
+  ],
+  "sources": [
+   "NET4 23",
+   "NET4 25"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term phishing.",
+  "answer": [
+   "An attack where the attacker sends a ==fake email, text message or website that appears to come from a trusted organisation==…",
+   "…to persuade the victim to ==reveal confidential information== (usernames, passwords, bank details) or click a malicious link."
+  ],
+  "sources": [
+   "NET4 26-27"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "List",
+  "marks": 2,
+  "question": "List two common network vulnerabilities.",
+  "answer": [
+   "==DDoS==",
+   "==Insecure network protocols==",
+   "==Malware==",
+   "==Man-in-the-middle attacks==",
+   "==Phishing==",
+   "==SQL injection==",
+   "==Cross-site scripting (XSS)==",
+   "==Unpatched software==",
+   "==Weak authentication==",
+   "==Zero-day exploits=="
+  ],
+  "answer_note": "This is the teacher's example question (NET4 10). Award [1] per vulnerability, up to [2].",
+  "sources": [
+   "NET4 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "State",
+  "marks": 2,
+  "question": "State two common network vulnerabilities that cannot be stopped by a firewall.",
+  "answer": [
+   "==Phishing== – the user is tricked into handing over details or clicking a link; the traffic looks legitimate.",
+   "==SQL injection / XSS== – the attack arrives inside ==normal web traffic on an allowed port==.",
+   "==Malware brought in from inside== (e.g. a 'lost' USB) / a ==malicious insider==.",
+   "==Weak authentication== – an attacker logging in with a guessed or stolen password is treated as a legitimate user."
+  ],
+  "answer_note": "This is the teacher's example question (NET4 10). Award [1] per vulnerability, up to [2].",
+  "sources": [
+   "NET4 7-8",
+   "NET4 10",
+   "NET4 19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "State",
+  "marks": 2,
+  "question": "State two reasons why an attacker might carry out a DDoS attack.",
+  "answer": [
+   "==Revenge== – to damage a company's ==reputation==.",
+   "To ==demand a ransom== to stop the attack.",
+   "==Entertainment== for the attacker (no real reason).",
+   "==Testing purposes=="
+  ],
+  "answer_note": "Award [1] per reason, up to [2].",
+  "sources": [
+   "NET4 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "State",
+  "marks": 2,
+  "question": "State two techniques used to carry out a man-in-the-middle attack.",
+  "answer": [
+   "Setting up or joining a ==fake public Wi-Fi network==.",
+   "==ARP cache poisoning==.",
+   "==DNS spoofing==.",
+   "==SSL hijacking==.",
+   "==Stealing browser cookies==.",
+   "==Eavesdropping / packet sniffing=="
+  ],
+  "answer_note": "Award [1] per technique, up to [2].",
+  "sources": [
+   "NET4 24-25"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the process of a DDoS attack.",
+  "answer": [
+   "A third party ==sends malware== to many computers, which ==become bots==; together they form a ==botnet==.",
+   "The third party ==initiates the attack==, and the ==bots simultaneously send requests== to the target web server.",
+   "The huge number of requests ==overwhelms the web server==, which ==crashes== (or becomes too slow to respond).",
+   "==Legitimate users cannot access== the website or service."
+  ],
+  "sources": [
+   "NET4 14-16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the possible impact of a DDoS attack on an online bank.",
+  "answer": [
+   "The bank's servers are ==overloaded and crash==, ==disrupting online services==.",
+   "==Legitimate customers cannot access== their accounts and ==payments cannot be made==.",
+   "The bank's ==reputation is damaged==, and the attackers may ==demand a ransom== to stop the attack."
+  ],
+  "sources": [
+   "NET4 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe why insecure network protocols are a vulnerability.",
+  "answer": [
+   "==Older protocols== such as ==FTP, HTTP and Telnet== ==do not use modern security features==.",
+   "Data (including ==usernames and passwords==) is transmitted as ==plain text without encryption==.",
+   "So data can be ==intercepted, altered and manipulated in transit== (e.g. by packet sniffing / MitM)."
+  ],
+  "sources": [
+   "NET4 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how malware can get onto a device and what happens next.",
+  "answer": [
+   "Malware is installed by users ==picking up 'lost' USB drives==, ==clicking links in emails==, ==downloading infected software== or ==viewing compromised websites==.",
+   "It may ==run automatically== or be ==run accidentally by the user==.",
+   "It then ==carries out its malicious action==, so ==data, systems and accounts are compromised==."
+  ],
+  "sources": [
+   "NET4 19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the aims of spyware, adware and ransomware.",
+  "answer": [
+   "==Spyware==: ==steals personal information, usernames and passwords== by ==monitoring keystrokes, webcams and user activity==, sending them to a third party.",
+   "==Adware==: ==displays unwanted pop-ups==, often to sell items based on ==browsing habits (cookies)==.",
+   "==Ransomware==: ==encrypts files and data==, preventing access, until a ==payment is made for the decryption key==."
+  ],
+  "sources": [
+   "NET4 22"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe a man-in-the-middle attack.",
+  "answer": [
+   "The attacker ==positions themselves in the data path== between a user (client) and a server, e.g. via a ==fake public Wi-Fi network==.",
+   "They ==intercept/eavesdrop== on the communication and ==forward responses== so the user treats them as valid and does not notice.",
+   "They ==read the intercepted data==; if it is encrypted (HTTPS) they may use tricks to ==unlock or downgrade the security== so they can ==view and change messages in real time==."
+  ],
+  "sources": [
+   "NET4 23",
+   "NET4 25"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how data interception (packet sniffing) is carried out.",
+  "answer": [
+   "==Packet-sniffing software== is used to ==analyse data packets during transmission==.",
+   "==Information is extracted== from the packets (e.g. ==usernames, passwords, financial details==) and can be sent to a malicious third party.",
+   "The stolen information is used for ==further attacks==, e.g. accessing accounts or identity fraud."
+  ],
+  "sources": [
+   "NET4 24",
+   "NET4B 2-3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the process of a phishing attack.",
+  "answer": [
+   "The attacker sends a ==fake email, text message or website== that ==appears to come from a trusted organisation==.",
+   "The victim is persuaded to ==follow a link or open the website== and ==enter confidential information== such as usernames, passwords or bank details.",
+   "The attacker ==collects the information== and uses it to ==gain unauthorised access to accounts==, ==steal data or commit fraud==."
+  ],
+  "sources": [
+   "NET4 26-29"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe pharming.",
+  "answer": [
+   "A cyber attack that ==redirects a user to a fake website without them realising==.",
+   "It can be done by ==hacking a DNS server so it returns the IP address of the fraudulent site== (or via a phishing link to an illegitimate URL).",
+   "The user enters ==usernames, passwords (even 2FA codes)== into the fake site, and the ==hacker uses them on the real site==."
+  ],
+  "sources": [
+   "NET4B 4-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe social engineering.",
+  "answer": [
+   "==Manipulating and deceiving people== – taking advantage of ==human nature== rather than technical weaknesses.",
+   "The attacker ==gains the trust of the user==, e.g. through ==phishing, baiting (dropped USBs) or shoulder surfing==.",
+   "The victim ==reveals confidential information or carries out an action== (often a ==gift card or crypto scam==)."
+  ],
+  "sources": [
+   "NET4B 6-7",
+   "NET4B 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the aims and process of hacking.",
+  "answer": [
+   "Aim: ==gaining unauthorised access to a computer system== to ==steal, change or delete data==, ==install malware== or ==disrupt services==.",
+   "Process: ==identify a target system== and ==bypass its security measures== (e.g. ==social engineering==, ==baiting with dropped USBs==).",
+   "Once ==unauthorised access== is gained: ==view, steal or change data==, ==create admin accounts==, install malware (e.g. to build a ==botnet==)."
+  ],
+  "sources": [
+   "NET4B 8-9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe an SQL injection attack.",
+  "answer": [
+   "A website with ==no/poor validation checks== on its input fields is identified by the hacker.",
+   "The hacker ==enters SQL commands into an input field==; the malicious query is ==executed by the database==.",
+   "The hacker can then ==view private data, alter or delete records== or ==gain admin access== to the database."
+  ],
+  "sources": [
+   "NET4 30-31"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe what is meant by cross-site scripting (XSS).",
+  "answer": [
+   "An attacker ==injects their own (malicious) script into the client-side code of a trusted website==; because the site ==fails to validate or encode user input==, ==visitors' browsers execute it== as part of the site.",
+   "This lets the attacker ==steal session cookies==, ==hijack user accounts==, ==alter page content== or ==redirect users to malicious sites==."
+  ],
+  "answer_note": "This is the teacher's example question (NET4 10).",
+  "sources": [
+   "NET4 10",
+   "NET4 33"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe why unpatched software is a common network vulnerability.",
+  "answer": [
+   "Unpatched software has ==published security patches that have not been installed==, so ==known exploits remain open==.",
+   "Attackers target these ==known security flaws in outdated software== (e.g. with ==malware and cyberattacks==) to ==gain unauthorised access==, so systems stay exposed until the update is installed."
+  ],
+  "answer_note": "This is the teacher's example question (NET4 10).",
+  "sources": [
+   "NET4 10",
+   "NET4 34",
+   "NET4 58"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe what is meant by weak authentication.",
+  "answer": [
+   "Systems ==without additional safeguards to check that a user is who they say they are== (e.g. ==password only, no MFA/biometrics==).",
+   "==Storing usernames and passwords in plain text==, or ==not using salt + hash== to protect them.",
+   "==Security keys stored in insecure folders==; users choosing ==simple or reused passwords==."
+  ],
+  "sources": [
+   "NET4 35-37",
+   "NET4 63"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how a brute-force attack is carried out.",
+  "answer": [
+   "A computer ==guesses millions of password combinations quickly==, trying ==commonly used, simple passwords== first.",
+   "==Dictionary attacks== try common dictionary words; a ==botnet== can make multiple login attempts on ==many different accounts==.",
+   "==Data leaks== are exploited, because users often ==use the same password on different accounts== (credential stuffing)."
+  ],
+  "sources": [
+   "NET4 61-63"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between a DDoS attack and malware.",
+  "answer": [
+   "A DDoS attack ==floods a server with requests from many bots== to ==overload it and deny service== to legitimate users…",
+   "…whereas malware is ==malicious software installed on a device== to ==damage data, monitor users or steal information==."
+  ],
+  "answer_note": "This is the teacher's example question (NET4 10).",
+  "sources": [
+   "NET4 10",
+   "NET4 15",
+   "NET4 18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between a virus, a worm and a Trojan horse.",
+  "answer": [
+   "A ==virus== ==attaches itself to a file/program== and ==spreads when the infected file is run== (needs user action).",
+   "A ==worm== is ==standalone== and ==replicates itself across a network automatically==, without user action.",
+   "A ==Trojan horse== ==disguises itself as legitimate software==; the user installs it, and it then performs ==hidden malicious actions== (it does not self-replicate)."
+  ],
+  "answer_note": "The table on NET4 21 gives the same aims/processes as hacking and phishing on NET4 20 for the worm and Trojan horse rows (a copy error). These standard definitions are not on the slides.",
+  "sources": [
+   "NET4 21",
+   "NET4B 45"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between phishing and pharming.",
+  "answer": [
+   "Phishing ==relies on the user being tricked== by a ==fake email/message== into following a link and entering details…",
+   "…whereas pharming ==redirects the user to a fake website automatically==, e.g. by ==hacking a DNS server== to return the fraudulent IP address, even when the correct URL is typed."
+  ],
+  "sources": [
+   "NET4 26-27",
+   "NET4B 4-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between SQL injection and cross-site scripting (XSS).",
+  "answer": [
+   "SQL injection ==targets the website's database (server side)==, whereas XSS ==targets the users/visitors' browsers (client side)==.",
+   "SQL injection inserts ==SQL commands== into input fields, whereas XSS injects ==scripts (e.g. JavaScript)== into a trusted web page.",
+   "In SQL injection the ==database executes== the malicious query, whereas in XSS the ==victim's browser executes== the script as part of the page.",
+   "SQL injection lets the attacker ==view, alter or delete records or gain admin access==, whereas XSS lets them ==steal session cookies, hijack accounts or alter page content==."
+  ],
+  "sources": [
+   "NET4 30-33"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between a zero-day vulnerability, a zero-day exploit and a zero-day attack.",
+  "answer": [
+   "A zero-day ==vulnerability== is an ==unknown security flaw== (programming error) in a system, ==not yet known to the vendor==.",
+   "A zero-day ==exploit== is the ==code hackers write to target that hidden weakness== before anyone else finds it.",
+   "A zero-day ==attack== is when criminals ==use the exploit== against vulnerable systems to ==steal data or install malware== while ==no defence/patch exists==."
+  ],
+  "answer_note": "The slides are not consistent: the diagram on NET4 39 describes the exploit as hackers exploiting the flaw and the attack as hackers using stolen data to commit a crime. This answer follows the definitions on NET4 38.",
+  "sources": [
+   "NET4 38-39"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between unpatched software and a zero-day exploit as vulnerabilities.",
+  "answer": [
+   "With unpatched software, ==a fix (patch) already exists but has not been installed==…",
+   "…whereas a zero-day exploit targets a flaw ==unknown to the developers==, so ==no patch exists yet==."
+  ],
+  "sources": [
+   "NET4 34",
+   "NET4 38-39"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "A school website adds a new student's name to its database by joining the text typed into a form into the SQL statement below, without validating it. Deduce the SQL statement that is run when the name shown is entered, and what it does.",
+  "context": "```\n\"INSERT INTO Students (name) VALUES ('\" + name + \"');\"\n```\nName entered: `Robert'); DROP TABLE Students;--`",
+  "answer": [
+   "The statement becomes: ``INSERT INTO Students (name) VALUES ('Robert'); DROP TABLE Students;--');``",
+   "The quote and bracket ==close the original statement early==, so 'Robert' is inserted, then a ==second command, DROP TABLE Students==, is run – ==deleting the whole Students table==.",
+   "The `--` ==comment marker== turns the rest of the line (`');`) into a ==comment==, so no syntax error stops the attack – this is ==SQL injection== caused by ==unvalidated input=="
+  ],
+  "answer_note": "The name is from the 'Little Bobby Tables' comic on NET4 32; the SQL statement around it is illustrative, not from the slides. Checked by building the string in Python.",
+  "sources": [
+   "NET4 30-32"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why zero-day exploits are particularly dangerous.",
+  "answer": [
+   "==No patch is available==: the creators do not know the bug exists, so ==no official security update or fix== is ready.",
+   "==High success rate==: ==security software and signature-based antivirus== often ==fail to spot the attack== because it has never been seen before.",
+   "==Stealthy==: attackers can ==remain hidden inside a network for days, months or years== (e.g. ==Stuxnet==)."
+  ],
+  "sources": [
+   "NET4 39"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why releasing a security patch can make unpatched devices more vulnerable.",
+  "answer": [
+   "A published patch ==reveals that the vulnerability exists== (and roughly what it is), so ==hackers are made aware== of it…",
+   "…and can ==target the many devices that have not yet installed the patch==, so patches must be installed ==as soon as possible==."
+  ],
+  "sources": [
+   "NET4 34"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why users who reuse the same password on several websites increase the risk of their accounts being compromised.",
+  "answer": [
+   "If one website suffers a ==data leak/breach==, the attacker obtains the user's ==username and password==.",
+   "Attackers then try these ==breached credentials on other sites== (credential stuffing), often automatically with a ==botnet==.",
+   "Because the password is reused, ==all the other accounts can be accessed==, e.g. email or banking, leading to ==fraud or further compromise==."
+  ],
+  "sources": [
+   "NET4 61-64"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how an attacker could use a fake Wi-Fi hotspot at an airport to steal travellers' data.",
+  "answer": [
+   "The attacker ==sets up an unsecured Wi-Fi network mimicking the airport's== (a similar name).",
+   "Travellers ==connect to it and log into private online accounts==; all their traffic ==passes through the attacker's device== – a ==man-in-the-middle==.",
+   "The attacker uses ==packet sniffing== to ==intercept the data==, including ==account credentials==, especially from ==unencrypted protocols==.",
+   "The stolen data is used to ==access accounts and steal money== or for identity fraud."
+  ],
+  "sources": [
+   "NET4 24-25",
+   "NET4B 2-3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Identify the vulnerability shown in the scenario and explain how the attack works.",
+  "context": "A bank customer receives an email with the bank's logo saying: 'Your account will be closed in 24 hours. Click here to verify your details.' The link goes to www.bank-secure-verify.com.",
+  "answer": [
+   "This is a ==phishing== attack (it may also lead to ==pharming==).",
+   "The email ==appears to come from a trusted organisation== (the bank) and ==creates urgency== to persuade the customer to ==follow the link==.",
+   "The link opens a ==fake website== where the customer ==enters their username, password or bank details==; the attacker ==collects them== and uses them to ==access the real account== and commit fraud."
+  ],
+  "sources": [
+   "NET4 26-29",
+   "NET4B 23-24"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term content security policy (CSP).",
+  "answer": [
+   "An ==HTTP response header== (or HTML meta tag) that tells a web browser ==which dynamic resources and external files a website is allowed to load and run==…",
+   "…acting as an ==allowlist of trusted content sources==; ==all other unapproved files and inline scripts are blocked==."
+  ],
+  "sources": [
+   "NET4 41"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term multifactor authentication (MFA).",
+  "answer": [
+   "Authentication that requires the user to provide ==two or more different types of evidence (factors)== to prove their identity…",
+   "…e.g. a ==password== plus a ==code sent to their phone== or a ==biometric== – so a stolen password alone is not enough."
+  ],
+  "sources": [
+   "NET4 35-37",
+   "NET4 45"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term input validation.",
+  "answer": [
+   "The process of ==checking user-supplied data against strict rules== to decide whether it is ==valid or invalid==…",
+   "…and ==rejecting invalid entries== (e.g. checks on data type, length, range and format)."
+  ],
+  "sources": [
+   "NET4 54"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term intrusion detection system (IDS).",
+  "answer": [
+   "A system that ==monitors network traffic (and system activity)== for ==suspicious activity or known attack patterns==…",
+   "…and ==alerts administrators== (and logs the event) when an intrusion is detected – it ==does not block== the traffic itself."
+  ],
+  "answer_note": "Not on the slides: IDS is in the syllabus list (NET4 40) but has no slide. NET4B 32 only mentions wireless intrusion prevention systems (WIPS).",
+  "sources": [
+   "NET4 40",
+   "NET4B 32"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term intrusion prevention system (IPS).",
+  "answer": [
+   "A system placed ==in the path of network traffic== that ==detects suspicious activity or known attack patterns==…",
+   "…and ==automatically takes action to block it== (e.g. dropping packets, blocking the source IP)."
+  ],
+  "answer_note": "Not on the slides: IPS is in the syllabus list but has no slide. NET4B 32 describes WIPS, which scan the airspace, detect rogue access points and block malicious attacks.",
+  "sources": [
+   "NET4 40",
+   "NET4B 32"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "State",
+  "marks": 1,
+  "question": "State the most secure wireless encryption protocol.",
+  "answer": [
+   "==WPA3== (Wi-Fi Protected Access 3)."
+  ],
+  "sources": [
+   "NET4B 29"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "State",
+  "marks": 2,
+  "question": "State two network vulnerabilities that a content security policy protects against.",
+  "answer": [
+   "==Cross-site scripting (XSS)== – stops injected malicious JavaScript running.",
+   "==Clickjacking== – controls whether pages can be framed/embedded by other sites.",
+   "==Insecure (HTTP) content== – it can enforce/upgrade to ==HTTPS== for loaded assets."
+  ],
+  "answer_note": "Award [1] per vulnerability, up to [2].",
+  "sources": [
+   "NET4 42"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "State",
+  "marks": 2,
+  "question": "State the difference between an SSL certificate and a TLS certificate.",
+  "answer": [
+   "==TLS (transport layer security)== is the ==newer, more secure successor== to ==SSL (secure socket layer)==, which is ==outdated/deprecated==.",
+   "The certificates themselves do the same job (==authenticate the website and enable encryption==); certificates sold as 'SSL certificates' are in practice ==used with TLS=="
+  ],
+  "answer_note": "Not on the slides: NET4 55 treats 'SSL certificate and TLS certificate' together; the history of SSL and TLS is standard knowledge.",
+  "sources": [
+   "NET4 55",
+   "NET4 40"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Identify",
+  "marks": 2,
+  "question": "Identify two common network countermeasures.",
+  "answer": [
+   "==Content security policies==",
+   "==Complex password policies==",
+   "==DDoS mitigation tools==",
+   "==Email filtering==",
+   "==Encrypted protocols==",
+   "==Input validation==",
+   "==IDS / IPS==",
+   "==MFA==",
+   "==SSL/TLS certificates==",
+   "==Updating software==",
+   "==VPNs=="
+  ],
+  "answer_note": "This is the teacher's example question (NET4 2). Award [1] per countermeasure, up to [2].",
+  "sources": [
+   "NET4 2",
+   "NET4 40"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Identify",
+  "marks": 4,
+  "question": "Identify a secure alternative to each of the following insecure protocols.",
+  "context": "(a) FTP  (b) Telnet  (c) HTTP  (d) DNS",
+  "answer": [
+   "(a) FTP → ==SFTP== – encrypts user credentials and data.",
+   "(b) Telnet → ==SSH== (Secure Shell, port 22) – encrypted, no plain text.",
+   "(c) HTTP → ==HTTPS== – uses ==TLS== encryption.",
+   "(d) DNS → ==DNS over TLS (DoT)== on port 853 – protects DNS information from being modified in transit."
+  ],
+  "sources": [
+   "NET4 17",
+   "NET4 52"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Identify",
+  "marks": 4,
+  "question": "Identify a suitable security measure against each of the following threats.",
+  "context": "(a) DDoS  (b) Data interception  (c) Brute-force attack  (d) Phishing",
+  "answer": [
+   "(a) DDoS → a ==proxy server== / ==DDoS mitigation tools==.",
+   "(b) Data interception → ==encryption (SSL/TLS, HTTPS)==.",
+   "(c) Brute-force attack → ==strong passwords, limited login attempts, 2FA/biometrics==.",
+   "(d) Phishing → ==staff training (simulated attacks)==, ==2FA==, ==policies being followed== / email filtering."
+  ],
+  "sources": [
+   "NET4B 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how a content security policy protects users against cross-site scripting.",
+  "answer": [
+   "The server sends a ==CSP header== telling the browser ==which domains and scripts are safe== – an ==allowlist== of content sources.",
+   "The browser ==blocks all other unapproved files and inline scripts==.",
+   "So malicious ==JavaScript injected by an attacker== into the page ==is not run==, even though it appears on a trusted site."
+  ],
+  "sources": [
+   "NET4 41-42"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the features of a strong password policy.",
+  "answer": [
+   "==Minimum length==: at least ==15 characters== for single-factor login (==8== if MFA is used).",
+   "==No forced composition rules== (they make passwords predictable, e.g. P@ssword1!); encourage ==passphrases== of 5–7 random words.",
+   "==Block common passwords==: check new passwords against ==known breached credentials==, dictionary words and keyboard sequences.",
+   "==No periodic expiration==; ==allow password managers==; ==limit failed attempts== (rate limiting/lockouts); ==enforce MFA==."
+  ],
+  "sources": [
+   "NET4 43-46"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the four stages of DDoS mitigation.",
+  "answer": [
+   "==Detection==: ==abnormal traffic flows are identified==.",
+   "==Diversion==: traffic is ==redirected== (e.g. by BGP/DNS routing) away from the target, e.g. to a scrubbing centre.",
+   "==Filtering==: ==DDoS traffic is weeded out== while ==clean traffic is passed on== to the server.",
+   "==Analysis==: ==security logs are used to improve resilience== against future attacks."
+  ],
+  "sources": [
+   "NET4 47"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe two DDoS mitigation tools.",
+  "answer": [
+   "==Scrubbing centres==: traffic is ==rerouted through specialised data centres== that ==strip out malicious packets== and forward only clean traffic to the server.",
+   "==Web application firewalls (WAF)==: ==inspect incoming HTTP/HTTPS traffic== to block ==suspicious bot patterns, bad IP addresses and layer-7 application floods==.",
+   "==Behavioural analysis & AI==: establish a ==baseline of normal activity== and ==automatically throttle or drop connections== when sudden traffic anomalies occur.",
+   "==Reverse proxy==: sits in front of the server, ==hiding its real IP==, filtering bad traffic and absorbing heavy loads."
+  ],
+  "answer_note": "[1] per tool and [1] for its description, up to [4].",
+  "sources": [
+   "NET4 47-49"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how email filtering protects an organisation.",
+  "answer": [
+   "==Up-to-date email filters scan incoming mail== for ==malicious attachments==, ==phishing attempts== and ==marketing spam==.",
+   "Suspicious emails are ==blocked or quarantined== before delivery.",
+   "This ==stops the threats reaching human users==, so they ==cannot click on any malicious links== or open infected attachments."
+  ],
+  "sources": [
+   "NET4 50"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the checks that can be used for input validation.",
+  "answer": [
+   "==Data type==: confirm a value is actually an ==integer or a string==, as expected.",
+   "==Length limits==: ==restrict the character count== (e.g. to prevent buffer overflows).",
+   "==Range==: verify numbers or dates fall ==inside acceptable limits==.",
+   "==Pattern matching==: use ==regular expressions== to check formats such as ==email addresses or phone numbers==.",
+   "==Whitelisting==: ==allow only approved characters== and block everything else."
+  ],
+  "answer_note": "Award [1] per check, up to [4].",
+  "sources": [
+   "NET4 54"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe input sanitisation techniques.",
+  "answer": [
+   "==HTML entity encoding==: turn symbols such as `<` and `>` into ==safe codes== (`&lt;` and `&gt;`) to stop ==XSS==.",
+   "==Stripping tags==: ==remove HTML or JavaScript script tags== from text inputs.",
+   "==Escaping characters==: ==neutralise quotes== (`'`, `\"`) ==and slashes== (`\\`) to prevent ==SQL injection==."
+  ],
+  "sources": [
+   "NET4 54"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe an SSL/TLS certificate.",
+  "answer": [
+   "A ==digitally signed== certificate that ==verifies a website's identity== – showing the site is ==authentic==, which gives users trust.",
+   "It ==enables secure, encrypted communication between a web browser and a server== (HTTPS).",
+   "It provides ==authentication, encryption and integrity==."
+  ],
+  "sources": [
+   "NET4 55",
+   "NET4B 41"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how SSL/TLS protects data sent between a browser and a website.",
+  "answer": [
+   "A ==handshake process== establishes the secure connection between the devices.",
+   "The ==identity of the website/server is authenticated== (its certificate), so users know they are communicating with the ==correct system==.",
+   "Data is ==encrypted before transmission==, so if it is ==intercepted it cannot be understood without the key== – protecting usernames, passwords and bank details.",
+   "==Integrity== is ensured – data ==cannot be altered in transit without detection==."
+  ],
+  "sources": [
+   "NET4 56-57"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how automating software updates protects a network.",
+  "answer": [
+   "Updates are ==downloaded and installed automatically==, without the user needing to remember.",
+   "==Security patches and bug fixes are installed as soon as they are available==, so ==known vulnerabilities are fixed before attackers exploit them==.",
+   "This protects against ==malware and cyberattacks that target known flaws== in outdated software, keeping systems stable and secure."
+  ],
+  "sources": [
+   "NET4 58"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how a VPN can be used as a network countermeasure.",
+  "answer": [
+   "A VPN creates an ==encrypted tunnel== through the internet between a device and a ==secure gateway== (e.g. the company network).",
+   "Data is ==encrypted between the device and the VPN gateway==, so it ==cannot be read if intercepted== on the way – e.g. on ==public Wi-Fi== (protects against MitM/packet sniffing).",
+   "It ==masks the user's IP address==, and gives remote staff ==secure access== to internal resources."
+  ],
+  "answer_note": "NET1 11 says 'end-to-end encryption', but a VPN only encrypts as far as the VPN server; traffic beyond it is not protected by the VPN.",
+  "sources": [
+   "NET4 59",
+   "NET1 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe measures that can be used to secure a wireless network.",
+  "answer": [
+   "==Encryption==: use the strongest protocol supported, ==WPA3== (not WEP/WPA), so data sent over the air ==cannot be read==.",
+   "==Authentication==: ==Personal mode (PSK)== shared password for homes, or ==Enterprise mode (802.1X)== with a ==RADIUS server== and unique logins for large organisations; avoid ==open mode==.",
+   "==Router configuration==: ==change default admin credentials==, ==rename the SSID==, create a ==guest network== for visitors/IoT, ==disable WPS, UPnP and remote management==, ==update firmware==.",
+   "==Hardware/traffic safeguards==: ==firewalls==, ==MAC address filtering== (whitelist/blacklist) and ==wireless intrusion prevention systems (WIPS)== to detect rogue access points."
+  ],
+  "answer_note": "Award [1] per measure described, up to [4].",
+  "sources": [
+   "NET4B 29-32"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe MAC address filtering as a wireless security measure.",
+  "answer": [
+   "The access point/router ==only allows devices whose MAC addresses are on a pre-approved list== (==whitelist==) to join the Wi-Fi…",
+   "…or ==blocks specific devices== whose MAC addresses are on a ==blacklist==."
+  ],
+  "sources": [
+   "NET4B 32",
+   "NET4 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how access levels protect data on a network.",
+  "answer": [
+   "Users are given ==different permissions==, e.g. ==read only, read/write, execute, no access or administrator==.",
+   "If an account is compromised, the attacker ==only has access to what that account can access==.",
+   "This stops them ==deleting, editing or viewing confidential data== they should not, and ==installing malware== (no administrator rights)."
+  ],
+  "sources": [
+   "NET4B 12",
+   "NET4 61"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how anti-malware software protects a computer.",
+  "answer": [
+   "It ==scans files, programs, downloads and email attachments== for malicious software.",
+   "It ==detects, blocks, quarantines or deletes== infected files ==before damage is done==.",
+   "It ==alerts the user== to suspicious activity, stopping malware deleting, corrupting or encrypting data or stealing information."
+  ],
+  "sources": [
+   "NET4B 13-14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how secured backups protect an organisation against ransomware.",
+  "answer": [
+   "An ==air-gapped, offline== copy of important data is kept on a separate drive, ==encrypted== and ==stored in a safe place==.",
+   "Ransomware ==targets backups== too, so an online copy could be encrypted as well; an ==offline copy cannot be reached==.",
+   "After an attack, the organisation can ==recover its data without paying the ransom==."
+  ],
+  "sources": [
+   "NET4B 33-35"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how users can be trained to recognise phishing emails.",
+  "answer": [
+   "Check emails for ==unusual tone, poor grammar and spelling mistakes==.",
+   "Be suspicious of messages that ==create panic, urgency or pressure== to act quickly.",
+   "==Inspect URLs before clicking== – look for addresses that only ==look similar to legitimate websites==; take part in ==simulated phishing attacks==."
+  ],
+  "sources": [
+   "NET4B 11",
+   "NET4B 23-24",
+   "NET4B 27-28"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe two countermeasures that could reduce the risk of phishing in an organisation, explaining how each helps.",
+  "answer": [
+   "==Email filtering==: scans incoming mail for ==phishing attempts and malicious attachments==…",
+   "…so most phishing emails ==never reach staff== and cannot be clicked.",
+   "==Staff training (with simulated phishing attacks) and policies==: staff learn to spot ==urgency, poor grammar and look-alike URLs==…",
+   "…so they ==do not click links or enter credentials==; (also ==MFA==, so stolen passwords alone cannot be used)."
+  ],
+  "answer_note": "Adapted from the teacher's example (NET4 2: 'Describe two countermeasures to deal with this threat [4]'). [1] per countermeasure and [1] for how it helps.",
+  "sources": [
+   "NET4 2",
+   "NET4 50",
+   "NET4B 11",
+   "NET4B 23-28"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between input validation and input sanitisation.",
+  "answer": [
+   "Input validation ==checks data against strict rules== and ==rejects invalid entries==…",
+   "…whereas input sanitisation ==cleans risky characters out of the data== (encoding, stripping, escaping) ==instead of throwing it away==, keeping the core data usable."
+  ],
+  "sources": [
+   "NET4 54"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between the Open, Personal (PSK) and Enterprise (802.1X) wireless authentication modes.",
+  "answer": [
+   "==Open mode== uses ==no password or encryption== – anyone nearby can connect (public hotspots, unsafe for private data).",
+   "==Personal mode (PSK)== uses ==one shared Wi-Fi password== for all users – best for ==homes and small offices==.",
+   "==Enterprise mode (802.1X)== uses a ==central authentication server (RADIUS)== where each user logs in with ==unique credentials or certificates== – best for ==large organisations and universities==."
+  ],
+  "sources": [
+   "NET4B 30"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between an intrusion detection system (IDS) and an intrusion prevention system (IPS).",
+  "answer": [
+   "An IDS ==monitors and alerts== administrators to suspicious traffic but ==does not stop it== (passive)…",
+   "…whereas an IPS sits ==in the traffic path== and ==automatically blocks== suspicious traffic (active)."
+  ],
+  "answer_note": "Not on the slides: see the note on the IDS/IPS definitions.",
+  "sources": [
+   "NET4 40",
+   "NET4B 32"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "A comment box on a website uses HTML entity encoding. Deduce what the input below becomes after encoding, and why this stops the attack.",
+  "context": "Input: `<script>alert(1)</script>`",
+  "answer": [
+   "It becomes `&lt;script&gt;alert(1)&lt;/script&gt;` – the angle brackets are replaced by ==safe entity codes==.",
+   "The browser ==displays it as text== instead of ==running it as a script==, so the ==XSS attack fails==."
+  ],
+  "answer_note": "Checked with Python's html.escape.",
+  "sources": [
+   "NET4 54"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why forcing users to change their passwords every 30–90 days can reduce security.",
+  "answer": [
+   "Mandatory rotation leads users to make ==predictable changes/increments== to their old password (e.g. ==Spring2026! → Summer2026!==)…",
+   "…which attackers can ==easily guess==, so it is better to use ==long, unique passwords with MFA== and only change them after a breach."
+  ],
+  "sources": [
+   "NET4 43",
+   "NET4 45"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why forcing composition rules (e.g. must contain a symbol and a number) can make passwords weaker.",
+  "answer": [
+   "Forced rules make users choose ==predictable patterns== such as ==P@ssword1!==…",
+   "…which are in attackers' ==dictionaries of common passwords==; ==long passphrases== of random words are harder to crack and easier to remember."
+  ],
+  "sources": [
+   "NET4 44"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain how limiting failed login attempts protects against brute-force attacks.",
+  "answer": [
+   "A brute-force attack relies on making ==very large numbers of guesses== quickly.",
+   "==Rate-limiting or temporary account lockouts== after consecutive failed logins ==stop the attacker guessing quickly enough== to find the password."
+  ],
+  "sources": [
+   "NET4 45",
+   "NET4 62"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how multifactor authentication protects an account if the user's password is stolen.",
+  "answer": [
+   "MFA requires ==an extra factor==, such as a ==code sent to the user's phone== or a ==biometric==, as well as the password.",
+   "An attacker with only the ==stolen password cannot provide the second factor==…",
+   "…so they ==cannot log in==, giving ==an extra layer of protection== against stolen or brute-forced credentials."
+  ],
+  "sources": [
+   "NET4 36-37",
+   "NET4 45"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how a reverse proxy helps protect a web server against DDoS attacks.",
+  "answer": [
+   "It ==sits in front of the server==, so attackers only see the ==proxy's IP address== – the ==real server stays hidden==.",
+   "It ==inspects incoming traffic== and ==drops fake or harmful requests== (volumetric or application-layer floods), sending only ==clean traffic== to the server.",
+   "It has ==massive network capacity to absorb huge floods== of data that would crash a small server.",
+   "It ==caches content==, serving static files itself so the ==main server does less work==."
+  ],
+  "sources": [
+   "NET4 48-49",
+   "NET4B 22"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why whitelisting is safer than blacklisting for input validation.",
+  "answer": [
+   "A whitelist ==allows only approved characters/values== and ==blocks everything else==, so ==unexpected or new attack input is rejected by default==.",
+   "A blacklist only blocks ==known bad input==, so an attacker can ==find something not on the list== to get through."
+  ],
+  "sources": [
+   "NET4 54"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how input validation and sanitisation prevent SQL injection.",
+  "answer": [
+   "SQL injection works by ==entering SQL commands into input fields== that are passed to the database.",
+   "==Validation== (data type, length, ==whitelisted characters==) ==rejects input that does not fit the expected format==, such as a name containing quotes and SQL keywords.",
+   "==Sanitisation== ==escapes characters such as quotes and slashes==, so any SQL in the input is treated as ==plain data, not commands==."
+  ],
+  "sources": [
+   "NET4 30-32",
+   "NET4 54"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain a limitation of MAC address filtering as a wireless security measure.",
+  "answer": [
+   "MAC addresses ==can be spoofed== – an attacker can ==copy the MAC address of an approved device==…",
+   "…so they ==appear to be on the whitelist== and can join the network; it should be used ==with strong encryption (WPA3) and authentication==."
+  ],
+  "sources": [
+   "NET4 8",
+   "NET4B 32"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain the importance of regular security testing.",
+  "answer": [
+   "Networks keep changing and ==new vulnerabilities and threats appear==, so testing (e.g. by ==ethical hackers== using wireless testing tools) ==finds weaknesses before attackers do==.",
+   "It ==checks that countermeasures still work== – e.g. firewall rules are correctly configured, patches are installed.",
+   "==Simulated phishing attacks== test whether ==staff training== is working, so further training can be targeted."
+  ],
+  "answer_note": "Partly beyond the slides: NET4B 19 includes 'testing' in its title and NET4B 11 mentions simulated attacks, but the slides do not explain why regular testing matters.",
+  "sources": [
+   "NET4B 11",
+   "NET4B 19",
+   "NET4B 30"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain the importance of employee training in protecting a network.",
+  "answer": [
+   "Many attacks (==phishing, social engineering==) ==exploit human error==, not technical flaws, so technical measures alone are not enough.",
+   "Training helps staff ==recognise threats==: check ==tone, grammar and urgency== of emails and ==check URLs== before clicking.",
+   "Staff learn safe practices – ==creating strong passwords==, managing ==privacy settings==, not plugging in unknown USBs – reducing ==malware downloads== and ==accidental disclosure==.",
+   "==Policies== give consistent procedures for handling data, so training and policies ==reduce human error, unauthorised access and data breaches==."
+  ],
+  "sources": [
+   "NET4B 18-20",
+   "NET4B 23-28"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain two countermeasures against man-in-the-middle attacks.",
+  "answer": [
+   "==Encrypted protocols (HTTPS/TLS, SSH, SFTP)==: data is ==encrypted in transit==…",
+   "…so intercepted data ==cannot be read or altered== without detection; the ==SSL/TLS certificate authenticates the server==, so a fake server is detected.",
+   "==VPN==: on public Wi-Fi, all traffic goes through an ==encrypted tunnel== to a secure gateway…",
+   "…so an attacker on the same (possibly fake) hotspot ==only sees encrypted data==."
+  ],
+  "answer_note": "[1] per countermeasure and [1] for how it helps.",
+  "sources": [
+   "NET4 52-53",
+   "NET4 56-57",
+   "NET4 59",
+   "NET1 60"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why installing software updates cannot protect against a zero-day exploit, and suggest another countermeasure that can reduce its impact.",
+  "answer": [
+   "A zero-day vulnerability is ==unknown to the developer==, so ==no patch exists yet== to install.",
+   "Signature-based tools may also ==fail to recognise== the new attack.",
+   "Other measures can reduce the impact, e.g. ==behavioural analysis / IPS== that spots ==abnormal activity==, ==network segmentation== that ==limits lateral movement==, and ==access levels== that limit what a compromised account can do."
+  ],
+  "sources": [
+   "NET4 38-39",
+   "NET4 48",
+   "NET2 34-35",
+   "NET4B 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why a backup drive should be encrypted and stored in a physically safe place.",
+  "answer": [
+   "If the backup drive is ==lost or stolen==, ==encryption== means the data on it ==cannot be read without the key== – the backup does not become a new way to leak data.",
+   "Storing it ==in a safe place, separate from the main system==, protects it from ==theft, damage or an attack== on the original data, so a ==clean copy is always available== to recover from."
+  ],
+  "sources": [
+   "NET4B 33",
+   "NET4B 35"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.3",
+  "command": "Suggest",
+  "marks": 6,
+  "question": "Suggest three measures the school could use to secure its Wi-Fi network, explaining how each improves security.",
+  "context": "A school's Wi-Fi is used by staff, students and visitors. It currently uses one shared password that has not changed in three years.",
+  "answer": [
+   "Use ==WPA3 encryption==…",
+   "…so data sent over the air ==cannot be read== by anyone nearby who intercepts it.",
+   "Use ==Enterprise mode (802.1X)== with a ==RADIUS server== for staff and students…",
+   "…so each person logs in with ==unique credentials==; accounts can be removed individually, unlike a shared password.",
+   "Create a separate ==guest network== (or VLAN) for visitors and IoT devices…",
+   "…so ==untrusted devices are isolated== from school computers and files. (Also accept: change default router credentials, disable WPS/UPnP, update firmware, MAC filtering, WIPS.)"
+  ],
+  "answer_note": "[1] per measure and [1] for explaining it, up to [6].",
+  "sources": [
+   "NET4B 29-32"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term encryption.",
+  "answer": [
+   "The process of converting ==plaintext== into ==ciphertext== using an ==encryption key==…",
+   "…so the data is ==unreadable/incomprehensible without the decryption key== if it is intercepted."
+  ],
+  "sources": [
+   "NET4B 38",
+   "NET4 56"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the terms plaintext and ciphertext.",
+  "answer": [
+   "==Plaintext==: the ==original, readable (unencrypted)== message.",
+   "==Ciphertext==: the ==scrambled, encrypted== form of the message, which cannot be understood without the key."
+  ],
+  "sources": [
+   "NET4B 38"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.4",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term symmetric cryptography.",
+  "answer": [
+   "Encryption that uses ==the same key to encrypt and decrypt== the data."
+  ],
+  "sources": [
+   "NET4B 37"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term asymmetric cryptography.",
+  "answer": [
+   "Encryption that uses ==different keys to encrypt and decrypt==: a ==public key== and a matching ==private key==…",
+   "…data encrypted with the recipient's ==public key== can only be decrypted with their ==private key==."
+  ],
+  "sources": [
+   "NET4B 37"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term digital certificate.",
+  "answer": [
+   "An ==electronic document that proves ownership and authenticity== – an ==identity card for websites and online services==…",
+   "…containing the holder's ==identity details and public key==, ==issued and digitally signed by a certificate authority (CA)==."
+  ],
+  "sources": [
+   "NET4B 40"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term certificate authority (CA).",
+  "answer": [
+   "A ==trusted authority that issues and manages digital certificates==…",
+   "…which ==signs each certificate with the CA's private key== to vouch for its validity."
+  ],
+  "sources": [
+   "NET4B 40"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term encryption key management.",
+  "answer": [
+   "The ==secure process of generating, storing, rotating and destroying== the cryptographic keys used to protect sensitive data…",
+   "…so that ==keys are kept away from unauthorised users== throughout their lifecycle."
+  ],
+  "sources": [
+   "NET4B 42-43"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.4",
+  "command": "List",
+  "marks": 4,
+  "question": "List the stages of the encryption key lifecycle.",
+  "answer": [
+   "==Generation==",
+   "==Storage== (and distribution)",
+   "==Rotation==",
+   "==Revocation / destruction=="
+  ],
+  "sources": [
+   "NET4B 42-44"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.4",
+  "command": "State",
+  "marks": 3,
+  "question": "State three uses of digital certificates.",
+  "answer": [
+   "==SSL/TLS certificates== – confirm a website's identity and enable ==HTTPS==.",
+   "==Email encryption== – so only the intended recipient can read messages.",
+   "==Code signing== – verifies the software publisher and that files ==have not been altered==.",
+   "==Network access== – restricts corporate network connections to ==verified users and trusted devices=="
+  ],
+  "answer_note": "Award [1] per use, up to [3].",
+  "sources": [
+   "NET4B 41"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.4",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of code signing.",
+  "answer": [
+   "A digital certificate is used to ==verify the software publisher== (that the software really comes from them)…",
+   "…and to ensure the ==files have not been altered== since they were signed – required for software downloaded from third-party sites."
+  ],
+  "sources": [
+   "NET4B 41"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.4",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the process of encrypting and decrypting a message.",
+  "answer": [
+   "The sender takes the ==plaintext== message and applies an ==encryption key== (with an algorithm).",
+   "This produces ==ciphertext==, which is sent; if intercepted it is ==unreadable==.",
+   "The receiver applies the ==decryption key== to the ciphertext to recover the ==original plaintext=="
+  ],
+  "sources": [
+   "NET4B 38"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.4",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the use of public and private keys in asymmetric cryptography.",
+  "answer": [
+   "Each user has a ==key pair==: a ==public key==, accessible to anyone who wants to communicate securely with them, and a ==private key==, a secret known ==only to the holder==.",
+   "To send confidential data, the sender ==encrypts it with the recipient's public key==.",
+   "Only the recipient can ==decrypt it, using their own private key==.",
+   "Data ==sent (signed) using a private key can be verified using the corresponding public key==, ensuring the ==integrity and authenticity== of the data."
+  ],
+  "sources": [
+   "NET4B 37",
+   "NET4B 40"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.4",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the role of digital certificates in establishing a secure network connection.",
+  "answer": [
+   "A website's certificate contains its ==identity and public key==; the CA has checked it and ==signed it with the CA's private key==.",
+   "When a browser connects (TLS ==hello==), the server ==sends its certificate==; the browser ==verifies the CA's signature== using the CA's public key from its ==trust store==.",
+   "This ==authenticates the website== – the user knows it is the ==genuine site==, not an impostor (MitM).",
+   "The server's ==public key== is then used to ==set up the encrypted session==, giving ==encryption and integrity== (HTTPS)."
+  ],
+  "answer_note": "The CA trust-store check and the TLS hello come from the TLS diagram on NET4 55 (keystore, truststore, certificate and public key).",
+  "sources": [
+   "NET4B 40-41",
+   "NET4 55"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.4",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how a website owner obtains a digital certificate.",
+  "answer": [
+   "The owner generates a ==public/private key pair== and keeps the ==private key secret==.",
+   "The ==public key== (with the owner's identity details) is ==sent to a certificate authority==.",
+   "The CA verifies the owner and issues the certificate, ==signed with the CA's private key== to ==vouch for its validity=="
+  ],
+  "sources": [
+   "NET4B 40"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.4",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between symmetric and asymmetric cryptography.",
+  "answer": [
+   "Symmetric uses ==the same key to encrypt and decrypt==, whereas asymmetric uses ==two different but matching keys== (public and private).",
+   "In symmetric, the ==shared key must be given secretly to both parties==, whereas in asymmetric the ==public key can be given to anyone== and only the ==private key is kept secret==.",
+   "In asymmetric, data encrypted with a ==public key can only be decrypted with the matching private key==, whereas in symmetric ==anyone with the shared key== can decrypt.",
+   "Asymmetric also allows data ==signed with a private key to be verified with the public key== (integrity/authenticity), which symmetric cannot do."
+  ],
+  "sources": [
+   "NET4B 37",
+   "NET4B 40"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.4",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between a public key and a private key.",
+  "answer": [
+   "A public key is ==accessible to anyone== who wishes to communicate securely with the holder (used to ==encrypt== data for them or ==verify== their signature)…",
+   "…whereas a private key is a ==secret known only to the holder== (used to ==decrypt== data sent to them or ==sign== data)."
+  ],
+  "sources": [
+   "NET4B 37",
+   "NET4B 40"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.4",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Alice wants to send Bob a confidential message using asymmetric encryption. Deduce which key Alice uses to encrypt the message and which key Bob uses to decrypt it.",
+  "answer": [
+   "Alice encrypts with ==Bob's public key==.",
+   "Bob decrypts with ==Bob's private key== – the only key that can decrypt it."
+  ],
+  "sources": [
+   "NET4B 37"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.4",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Bob wants to prove to Alice that a message really came from him and has not been changed. Deduce which key Bob uses and which key Alice uses.",
+  "answer": [
+   "Bob ==signs the message with his own private key==.",
+   "Alice ==verifies it with Bob's public key== – if it verifies, it ==came from Bob and was not altered=="
+  ],
+  "sources": [
+   "NET4B 37"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.4",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why a message encrypted with someone's public key can only be read by that person.",
+  "answer": [
+   "The public and private keys are a ==matching pair==: data encrypted with the ==public key can only be decrypted with the matching private key==.",
+   "The private key is a ==secret known only to its holder==, so ==no one else can decrypt== the message – even though the public key is available to anyone."
+  ],
+  "sources": [
+   "NET4B 37",
+   "NET4B 40"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how signing data with a private key ensures its integrity and authenticity.",
+  "answer": [
+   "Only the ==holder has the private key==, so only they could have ==created the signature==.",
+   "Anyone can ==verify the signature using the corresponding public key==; if it verifies, the data ==came from the key holder== (authenticity).",
+   "If the data had been ==changed in transit, the verification would fail==, so the data is shown to be ==unaltered== (integrity)."
+  ],
+  "sources": [
+   "NET4B 37",
+   "NET4B 41"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.4",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain the problem of sharing keys in symmetric cryptography and how asymmetric cryptography can solve it.",
+  "answer": [
+   "In symmetric cryptography ==both parties need the same secret key==, so the key ==must be sent to the other party==.",
+   "If the key is ==intercepted== while being shared, the attacker can ==decrypt all the data==.",
+   "With asymmetric cryptography, the sender can ==encrypt the shared (symmetric) key with the recipient's public key==…",
+   "…so ==only the recipient's private key can decrypt it==, and the shared key is ==transferred securely==; both then use it for fast symmetric encryption."
+  ],
+  "answer_note": "NET4B 37 says symmetric 'uses a combination of private keys to securely transfer a shared key'. More precisely, asymmetric (public/private key) cryptography is used to transfer the shared symmetric key securely.",
+  "sources": [
+   "NET4B 37"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.4",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain the significance of encryption key management.",
+  "answer": [
+   "A system is ==only as secure as its keys==: even the strongest algorithm is ==useless if the keys are not controlled== ('leaving the key under the doormat').",
+   "==Prevents data breaches==: if an unauthorised person ==steals a key, they can decrypt and read sensitive data==.",
+   "==Business continuity==: ==losing or failing to back up keys== means ==permanently losing access to your own encrypted data==.",
+   "==Regulatory compliance== (laws require proof data is protected) and ==mitigating insider threats== – ==strict rules on who can use keys== reduce misuse."
+  ],
+  "answer_note": "Award [1] per point, up to [4].",
+  "sources": [
+   "NET4B 43-44"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.4",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why encryption keys should not be stored in a program's source code or configuration files.",
+  "answer": [
+   "Anyone who can ==read the code or config files== (other developers, or an attacker who gets a copy) would ==obtain the key== and could ==decrypt the data==.",
+   "==Centralised key management systems== ==stop developers hiding keys in source code==, keeping them away from unauthorised users (risk control)."
+  ],
+  "sources": [
+   "NET4B 42"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.4",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why encryption keys are rotated and revoked as part of key management.",
+  "answer": [
+   "==Rotating== (regularly replacing) keys ==limits how much data is exposed== if a key is ever stolen, and limits how long a stolen key is useful.",
+   "==Revoking/destroying== keys that are ==compromised or no longer needed== (e.g. when an employee leaves) means they ==can no longer be used== to decrypt data."
+  ],
+  "answer_note": "Partly beyond the slides: the slides list rotation and revocation as lifecycle stages but do not explain why.",
+  "sources": [
+   "NET4B 42-44"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A2.4.4",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain one advantage of symmetric encryption over asymmetric encryption.",
+  "answer": [
+   "Symmetric encryption is ==much faster== and needs ==less processing power==…",
+   "…so it is better for ==encrypting large amounts of data== (e.g. a whole web session or a file)."
+  ],
+  "answer_note": "Not on the slides: the speed difference is standard knowledge.",
+  "sources": [
+   "NET4B 37"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A2.4.4",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how HTTPS uses both asymmetric and symmetric encryption.",
+  "answer": [
+   "The server sends its ==digital certificate== containing its ==public key==; the browser ==verifies it with the CA== (authentication).",
+   "==Asymmetric encryption== (the server's public/private key pair) is used to ==securely agree/transfer a shared session key==.",
+   "Only the server's ==private key== can recover it, so an eavesdropper ==cannot obtain the session key==.",
+   "The rest of the session is encrypted with ==symmetric encryption== using the shared key, because it is ==faster== for large amounts of data."
+  ],
+  "answer_note": "Partly beyond the slides: NET4B 37 says a 'combination' of keys is used to transfer a shared key; the full HTTPS/TLS sequence is standard knowledge.",
+  "sources": [
+   "NET4B 37",
+   "NET4B 40-41",
+   "NET4 55"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A2.4.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a man-in-the-middle attacker who intercepts HTTPS traffic cannot read it.",
+  "answer": [
+   "The data is ==encrypted with SSL/TLS==, so the attacker only sees ==ciphertext==.",
+   "To decrypt it they would need the ==session key==, which was ==agreed securely using the server's key pair== during the handshake and ==never sent in plain text==; the attacker does not have the server's ==private key==.",
+   "If the attacker pretends to be the server, they ==cannot present a valid CA-signed certificate== for that site, so the ==browser warns the user=="
+  ],
+  "answer_note": "Simplified: modern TLS agrees the session key using a key-exchange method signed with the server's private key, so the key itself is never sent.",
+  "sources": [
+   "NET4B 36-37",
+   "NET4B 40",
+   "NET4 56-57",
+   "NET1 60"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.4.4",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain how strict control of who can access encryption keys reduces insider threats.",
+  "answer": [
+   "==Setting strict rules on who can view or use keys== means only authorised staff can decrypt sensitive data…",
+   "…which ==lowers the risk of employees misusing or accidentally exposing== sensitive data; ==audit logging== records who used each key."
+  ],
+  "sources": [
+   "NET4B 44"
+  ],
+  "beyond_slides": false
+ }
+]

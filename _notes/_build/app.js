@@ -82,7 +82,7 @@
   });
 
   /* ---------- syllabus page: filter + hide HL ---------- */
-  var sf = $('.sylfilter');
+  var sf = $('.sylfilter:not(.qfilter)');
   if (sf) {
     var stEls = $$('.stmt'), subEls = $$('.subtopic'), topEls = $$('.topic');
     var hay = stEls.map(function (el) { return el.textContent.toLowerCase(); });
@@ -110,6 +110,56 @@
       applySyl();
     });
     applySyl();
+  }
+
+  /* ---------- question bank: filter, command term, hide HL, show answers, random question ---------- */
+  var qf = $('.qfilter');
+  if (qf) {
+    var qEls = $$('.qbank .q'), qSt = $$('.qstmt'), qSub = $$('.qbank .subtopic'), qTop = $$('.qbank .topic');
+    var qOf = qEls.map(function (el) { return el.closest('.qstmt'); });
+    var qHay = qEls.map(function (el, i) { return (el.textContent + ' ' + $('.qsh', qOf[i]).textContent).toLowerCase(); });
+    var qTerm = $('.qterm'), qHL = $('.qbar .hltog input'), qAns = $('.anstog input'), qCnt = $('.qbar .sylcount'), qNo = $('.qbank .sylnone');
+    try { qHL.checked = localStorage.getItem('notes-nohl') === '1'; } catch (e) {}
+    var applyQ = function () {
+      var q = qf.value.trim().toLowerCase(), words = q.split(/\s+/).filter(Boolean), term = qTerm.value, noHL = qHL.checked, shown = 0;
+      qEls.forEach(function (el, i) {
+        var ok = !(noHL && qOf[i].classList.contains('hl')) && (!term || el.getAttribute('data-cmd') === term) &&
+          words.every(function (w) { return qHay[i].indexOf(w) >= 0; });
+        el.hidden = !ok;
+        if (ok) shown++;
+      });
+      qSt.forEach(function (s) {
+        s.hidden = (noHL && s.classList.contains('hl')) || (!!(q || term) && !s.querySelector('.q:not([hidden])'));
+      });
+      qSub.forEach(function (s) { s.hidden = !s.querySelector('.qstmt:not([hidden])'); });
+      qTop.forEach(function (t) { t.hidden = !t.querySelector('.subtopic:not([hidden])'); });
+      $$('.syltoc li').forEach(function (li) {
+        var t = document.getElementById(li.firstElementChild.getAttribute('href').slice(1));
+        li.hidden = !!(t && t.hidden);
+      });
+      qCnt.textContent = (q || term || noHL ? shown + ' of ' : '') + qEls.length + ' questions';
+      qNo.hidden = shown > 0;
+    };
+    qf.addEventListener('input', applyQ);
+    qTerm.addEventListener('change', applyQ);
+    qHL.addEventListener('change', function () {
+      try { localStorage.setItem('notes-nohl', qHL.checked ? '1' : '0'); } catch (e) {}
+      applyQ();
+    });
+    qAns.addEventListener('change', function () {
+      $$('.qbank details.ans').forEach(function (d) { d.open = qAns.checked; });
+    });
+    $('.qrand').addEventListener('click', function () {
+      var vis = qEls.filter(function (el) { return !el.hidden; });
+      if (!vis.length) return;
+      var el = vis[Math.floor(Math.random() * vis.length)];
+      var d = $('details.ans', el);
+      if (d) d.open = false;
+      el.scrollIntoView({ block: 'center' });
+      el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash');
+      history.replaceState(null, '', '#' + el.id);
+    });
+    applyQ();
   }
 
   /* ---------- lightbox ---------- */
@@ -215,9 +265,9 @@
       var html = '<div class="rinfo">' + total + ' match' + (total === 1 ? '' : 'es') + (total > 80 ? ' — showing top 80' : '') + '</div>';
       res.forEach(function (r) {
         var p = prepared[r[1]], e = p.e, f = p.f;
-        var syl = f[4] === 'syllabus';
+        var syl = f[4] === 'syllabus' || f[4] === 'questions';
         var anchor = e[1] ? (f[4] === 'pdf' ? '#p' : syl ? '#' : '#s') + e[1] : '';
-        var where = e[1] ? (syl ? 'Syllabus statement ' + e[1] : (f[4] === 'pdf' ? 'Page ' : 'Slide ') + e[1] + (e[2] ? ' — ' + e[2] : '')) : (f[3] || '');
+        var where = e[1] ? (f[4] === 'questions' ? e[2] : syl ? 'Syllabus statement ' + e[1] : (f[4] === 'pdf' ? 'Page ' : 'Slide ') + e[1] + (e[2] ? ' — ' + e[2] : '')) : (f[3] || '');
         var href = ROOT + 'p/' + f[0] + '.html?q=' + encodeURIComponent(q) + anchor;
         html += '<a class="r s-' + f[2] + '" href="' + href + '"><div class="rti"><span class="tag">' + SUBJ[f[2]] + '</span>' + escH(f[1]) + '</div>' +
           '<div class="rw">' + escH(where) + '</div><div class="rs">' + snippet(e[3] || e[2] || '', words) + '</div></a>';

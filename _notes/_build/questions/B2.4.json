@@ -1,0 +1,1950 @@
+[
+ {
+  "statement": "B2.4.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term Big O notation.",
+  "answer": [
+   "==Big O notation== measures the ==upper bound== of an algorithm's efficiency, focusing on the ==worst-case scenario==",
+   "in terms of how the ==number of operations== needed to complete a task ==grows with the size of the input== (n)"
+  ],
+  "sources": [
+   "BIGO 3",
+   "BIGO 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term time complexity.",
+  "answer": [
+   "==Time complexity== describes how the ==number of operations== (and so the ==run time==) of an algorithm",
+   "==changes as the size of the input increases== (e.g. O(n), O(n²))"
+  ],
+  "sources": [
+   "BIGO 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term space complexity.",
+  "answer": [
+   "==Space complexity== analyses the ==amount of memory== used by an algorithm",
+   "in relation to the ==size of the input== (e.g. O(1) constant space, O(n) linear space)"
+  ],
+  "sources": [
+   "BIGO 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.1",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term scalability, in relation to algorithms.",
+  "answer": [
+   "==Scalability== is how well an algorithm's ==performance== (time / memory) holds up as the ==size of the input grows== very large"
+  ],
+  "answer_note": "Not on the slides: a definition of scalability.",
+  "sources": [
+   "BIGO 3"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.4.1",
+  "command": "State",
+  "marks": 4,
+  "question": "State the name of each of the following complexities: O(1), O(log n), O(n), O(n log n), O(n²), O(n³), O(2ⁿ).",
+  "answer": [
+   "O(1): ==constant==; O(log n): ==logarithmic==",
+   "O(n): ==linear==; O(n log n): ==linearithmic==",
+   "O(n²): ==quadratic==; O(n³): ==cubic==",
+   "O(2ⁿ): ==exponential=="
+  ],
+  "answer_note": "Award [1] for each pair of correct names (and [1] for exponential), up to [4].",
+  "sources": [
+   "BIGO 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.1",
+  "command": "State",
+  "marks": 5,
+  "question": "State the typical time complexity of each of the following: (a) a single statement; (b) a single loop over n items; (c) a loop nested inside another loop, each over n items; (d) repeatedly dividing the data in half (binary search); (e) an exhaustive search such as trying every possible password combination.",
+  "answer": [
+   "(a) ==O(1)== constant",
+   "(b) ==O(n)== linear",
+   "(c) ==O(n²)== quadratic",
+   "(d) ==O(log n)== logarithmic",
+   "(e) ==O(2ⁿ)== exponential"
+  ],
+  "sources": [
+   "BIGO 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.1",
+  "command": "List",
+  "marks": 2,
+  "question": "List the complexities O(n²), O(1), O(2ⁿ), O(n log n), O(n) and O(log n) in order from the most efficient to the least efficient.",
+  "answer": [
+   "==O(1)==, ==O(log n)==, ==O(n)==",
+   "==O(n log n)==, ==O(n²)==, ==O(2ⁿ)=="
+  ],
+  "answer_note": "Award [2] for the fully correct order, [1] for one adjacent pair swapped.",
+  "sources": [
+   "BIGO 3",
+   "BIGO 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.1",
+  "command": "Outline",
+  "marks": 3,
+  "question": "Outline the steps used to calculate the Big O time complexity of an algorithm.",
+  "answer": [
+   "==Count the number of operations==: identify the ==main operations== of the algorithm and use them as the basis as the data set ==scales up==",
+   "==Ignore anything constant== or outside the algorithm (e.g. printing the result, assigning a variable), as these do not change",
+   "==Change the input size== and count the operations again: no change → O(1); changes ==proportionally== → O(n); proportional to the ==square== → O(n²); ==doubles== with each increase → O(2ⁿ); grows very slowly → O(log n)"
+  ],
+  "sources": [
+   "BIGO 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.1",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between time complexity and space complexity.",
+  "answer": [
+   "==Time complexity== describes how the ==number of operations / run time== grows as the input size increases...",
+   "...whereas ==space complexity== describes how the ==amount of memory== used grows as the input size increases"
+  ],
+  "sources": [
+   "BIGO 4",
+   "BIGO 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.1",
+  "command": "Calculate",
+  "marks": 4,
+  "question": "Calculate the approximate number of operations for an input size of n = 10 and n = 20 for algorithms of complexity O(1), O(log n), O(n), O(n log n), O(n²) and O(2ⁿ), and comment on how each scales.",
+  "answer": [
+   "| Complexity | n = 10 | n = 20 |\n|---|---|---|\n| O(1) | 1 | 1 |\n| O(log n) | ≈ 3 | ≈ 4 |\n| O(n) | 10 | 20 |\n| O(n log n) | ≈ 33 | ≈ 86 |\n| O(n²) | 100 | 400 |\n| O(2ⁿ) | 1,024 | 1,048,576 |",
+   "==O(1)== does not change; ==O(log n)== grows very ==slowly== (log₂ 10 ≈ 3.3, log₂ 20 ≈ 4.3)",
+   "==O(n)== doubles when n doubles; ==O(n²)== ==quadruples== (100 → 400)",
+   "==O(2ⁿ)== grows explosively (1,024 → over a million), so it ==does not scale=="
+  ],
+  "sources": [
+   "BIGO 3",
+   "BIGO 4",
+   "BIGO 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.1",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the maximum number of iterations a binary search needs to search a sorted list of (a) 1,000 items; (b) 1,000,000 items.",
+  "answer": [
+   "(a) 2¹⁰ = 1,024 ≥ 1,000, so at most ==10== iterations (log₂ 1,000 ≈ 9.97)",
+   "(b) 2²⁰ = 1,048,576 ≥ 1,000,000, so at most ==20== iterations"
+  ],
+  "answer_note": "The running time is proportional to log₂ n. The slide says 3 iterations for n = 8 (log₂ 8); the exact worst case is ⌊log₂ n⌋ + 1, which is 4 for 8 items but 10 and 20 for the sizes here.",
+  "sources": [
+   "BIGO 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.1",
+  "command": "Estimate",
+  "marks": 3,
+  "question": "An algorithm takes 2 seconds to process 1,000 items. Estimate how long it would take to process 2,000 items if its time complexity is (a) O(n); (b) O(n²); (c) O(1).",
+  "answer": [
+   "(a) O(n): time ==doubles== with the input → about ==4 seconds==",
+   "(b) O(n²): doubling n multiplies the time by 2² = 4 → about ==8 seconds==",
+   "(c) O(1): ==unchanged== → about ==2 seconds=="
+  ],
+  "sources": [
+   "BIGO 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.1",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the time complexity of the following code fragment, giving a reason.",
+  "context": "```python\nn = 10000\nfor i in range(0, 4):\n    print(n)\n```",
+  "answer": [
+   "==O(1)== (constant)",
+   "The loop ==always runs 4 times==: the value of n ==does not change== the amount of time the algorithm takes"
+  ],
+  "sources": [
+   "BIGO 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.1",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the time complexity of the following single loop, giving a reason.",
+  "context": "```python\nfor i in range(n):\n    print(i)\n```",
+  "answer": [
+   "==O(n)== (linear)",
+   "The value of n determines how many times the loop runs: it ==always runs n times==, so the work grows ==in proportion to n=="
+  ],
+  "sources": [
+   "BIGO 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.1",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the worst-case time complexity of the following code fragment, and how it would change if the second loop went to n instead of m.",
+  "context": "```python\nfor i in range(n):\n    print(i * n)\nfor j in range(m):\n    print(j * m)\n```",
+  "answer": [
+   "The first loop runs n times and the second runs m times, one ==after== the other (not nested), so the operations ==add==: ==O(n + m)==",
+   "If the second loop went to n, the total would be n + n = ==O(2n)==",
+   "which simplifies to ==O(n)== because ==constant factors are ignored=="
+  ],
+  "sources": [
+   "BIGO 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.1",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the worst-case time complexity of the following nested loop, in which the inner loop depends on the outer loop index.",
+  "context": "```python\nfor i in range(n):\n    for j in range(i):\n        print(j)\n```",
+  "answer": [
+   "The inner loop runs ==i times== for each i: 0 + 1 + 2 + ... + (n − 1) = ==n(n − 1)/2== operations (e.g. 45 when n = 10)",
+   "The ==dominant term== is n²/2, and the constant ½ is ignored",
+   "so the complexity is ==O(n²)== (quadratic)"
+  ],
+  "answer_note": "The teacher's note writes this as O(n × i), simplifying to O(n²).",
+  "sources": [
+   "BIGO 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.1",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the worst-case time complexity of the following code fragment: a nested loop followed by a non-nested loop.",
+  "context": "```python\nfor i in range(n):\n    for j in range(n):\n        print(j)\nfor k in range(n):\n    print(k)\n```",
+  "answer": [
+   "The nested loop performs n × n = n² operations and the following loop n operations: ==O(n² + n)==",
+   "Only the ==dominant (highest-order) term== is kept, so it is ==O(n²)=="
+  ],
+  "sources": [
+   "BIGO 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.1",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the worst-case time complexity of the following nested loop.",
+  "context": "```python\nfor i in range(n):\n    for j in range(n, i, -1):\n        print(j)\n```",
+  "answer": [
+   "For each i the inner loop counts down from n to i + 1, so it runs ==n − i== times: n + (n − 1) + ... + 1 = ==n(n + 1)/2== operations (55 when n = 10)",
+   "The dominant term is n²/2; ==constants are ignored==",
+   "so the complexity is ==O(n²)=="
+  ],
+  "sources": [
+   "BIGO 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.1",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the worst-case time complexity of the following selection statement.",
+  "context": "```python\nn = int(input())\nif n > 0:\n    print(n * 1000)\n```",
+  "answer": [
+   "==O(1)==",
+   "There is ==no loop==: whatever the value of n, at most ==one comparison and one calculation== are carried out (the size of n does not change the number of operations)"
+  ],
+  "sources": [
+   "BIGO 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.1",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the time complexity of the following loop, and state the value of `count` at the end when n starts at 64.",
+  "context": "```python\ncount = 0\nwhile n > 1:\n    n = n // 2\n    count = count + 1\n```",
+  "answer": [
+   "n is ==halved== on every iteration, so the number of iterations is about ==log₂ n==",
+   "so the complexity is ==O(log n)== (logarithmic), as in binary search",
+   "For n = 64: 64 → 32 → 16 → 8 → 4 → 2 → 1, so count = ==6== (log₂ 64 = 6)"
+  ],
+  "sources": [
+   "BIGO 7",
+   "BIGO 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.1",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the time complexity of the following code fragment.",
+  "context": "```python\nfor a in range(n):\n    for b in range(n):\n        for c in range(n):\n            total = total + 1\n```",
+  "answer": [
+   "A ==triple nested loop==: the innermost statement runs n × n × n = n³ times",
+   "so the complexity is ==O(n³)== (cubic)"
+  ],
+  "sources": [
+   "BIGO 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.1",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the worst-case time complexity of the following function, explaining your answer.",
+  "context": "```python\ndef has_duplicates(items):\n    for i in range(len(items)):\n        if items[i] in items[i + 1:]:\n            return True\n    return False\n```",
+  "answer": [
+   "The `for` loop runs up to ==n== times",
+   "Inside it, `items[i] in items[i + 1:]` is itself a ==linear search== of up to n − 1 items, i.e. a ==hidden inner loop==",
+   "In the worst case (no duplicates) this gives about n²/2 comparisons, so ==O(n²)=="
+  ],
+  "answer_note": "Not on the slides: that `in` on a list is a linear search.",
+  "sources": [
+   "BIGO 9",
+   "SRCH 2"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.4.1",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "Deduce the space complexity of each of the two code fragments below, giving a reason for each.",
+  "context": "Fragment 1:\n\n```python\ntotal = 0\nfor count in range(1, n):\n    total = total + count\n```\n\nFragment 2:\n\n```python\ndef create_list(n):\n    new_list = []\n    for i in range(n):\n        new_list.append(i)\n    return new_list\n```",
+  "answer": [
+   "Fragment 1: ==O(1)== (constant space)",
+   "It only ever uses ==a fixed number of variables== (total, count) ==regardless of n==",
+   "Fragment 2: ==O(n)== (linear space)",
+   "The list grows by one item per iteration, so the ==memory used scales linearly== with n"
+  ],
+  "sources": [
+   "BIGO 15",
+   "BIGO 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.1",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "An algorithm creates an n × n two-dimensional list (for example, a grid for a game) and fills it with zeros. Deduce its space complexity.",
+  "answer": [
+   "The grid holds n × n = n² elements",
+   "so the memory used is proportional to the ==square of the input size==: ==O(n²)== (quadratic space)"
+  ],
+  "sources": [
+   "BIGO 15",
+   "DS 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.1",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Two algorithms calculate the sum of the numbers from 1 to n (shown below). Explain which is more efficient, using Big O notation.",
+  "context": "Algorithm 1:\n\n```python\ntotal = 0\nn = int(input())\nfor count in range(1, n + 1):\n    total = total + count\n```\n\nAlgorithm 2:\n\n```python\nn = int(input())\ntotal = n * (n + 1) // 2\n```",
+  "answer": [
+   "Algorithm 1 uses a ==loop== that must process the addition ==n times==, so its time complexity is ==O(n)==",
+   "Algorithm 2 uses a ==single statement== (formula) that is processed ==only once== whatever the value of n: ==O(1)==",
+   "So Algorithm 2 is ==more efficient==; the difference ==grows== as n gets larger (for n = 1,000,000, one calculation instead of a million additions)",
+   "Both use a fixed number of variables, so both have ==O(1) space complexity=="
+  ],
+  "answer_note": "The recap slide (BIGO 13) uses `range(1, n)`, which only adds up to n − 1; `range(1, n + 1)` (as on BIGO 2) is needed to include n. The slides use `/ 2`, which gives a float; `// 2` keeps an integer.",
+  "sources": [
+   "BIGO 2",
+   "BIGO 13",
+   "BIGO 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why constants and lower-order terms are ignored when stating the Big O complexity of an algorithm.",
+  "answer": [
+   "Big O describes how the work ==grows as n becomes very large== (scalability), not the exact number of operations",
+   "For large n the ==highest-order (dominant) term== determines the growth: in n² + n, the n is tiny compared with n²",
+   "Constant factors (e.g. 2n or n²/2) do not change the ==shape of the growth==, so O(2n) simplifies to ==O(n)== and O(n² + n) to ==O(n²)=="
+  ],
+  "answer_note": "Not on the slides in words (the teacher's notes show the simplifications).",
+  "sources": [
+   "BIGO 8",
+   "BIGO 10"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.4.1",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why Big O notation focuses on the worst-case scenario.",
+  "answer": [
+   "It gives an ==upper bound==: the algorithm is ==guaranteed never to perform worse== than this",
+   "so programmers can be sure the algorithm will ==scale== to large inputs and meet ==efficiency requirements== in all cases"
+  ],
+  "answer_note": "Not on the slides: the reason (BIGO 3 states that Big O focuses on the worst case).",
+  "sources": [
+   "BIGO 3"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.4.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why an algorithm with exponential time complexity, O(2ⁿ), is unsuitable for large inputs.",
+  "answer": [
+   "The run time ==doubles with every increase== of the input size by one",
+   "so even small increases in n make the number of operations ==enormous== (2³⁰ is over a billion)",
+   "e.g. trying to break a password by ==generating all possible combinations== (exhaustive search) becomes ==impractical== for long passwords – the algorithm does ==not scale=="
+  ],
+  "sources": [
+   "BIGO 4",
+   "BIGO 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.1",
+  "command": "Discuss",
+  "marks": 6,
+  "question": "A social media company must choose between two algorithms for a task that processes its 50 million users: one with time complexity O(n²) and a more complicated one with O(n log n). Discuss the factors that should influence the choice.",
+  "answer": [
+   "==Scalability==: for n = 50 million, n² is about 2.5 × 10¹⁵ operations, whereas n log n is about 1.3 × 10⁹ – the O(n²) algorithm would take ==far too long==",
+   "==Growth==: the number of users keeps ==increasing==, and the gap between the two algorithms ==widens== as n grows",
+   "==Space complexity== must also be considered: a faster algorithm may need ==more memory==, which costs money on servers",
+   "==Complexity of the code==: the O(n log n) algorithm is harder to write, ==test and maintain==; for ==small inputs== the simpler algorithm may be fast enough",
+   "Big O is a ==worst-case== measure; the ==typical data== (e.g. nearly sorted) may affect real performance",
+   "Conclusion: with data this ==large and growing==, the ==O(n log n)== algorithm should be chosen despite its complexity"
+  ],
+  "answer_note": "Not on the slides: the scenario and figures. Award marks for a balanced range of factors and a supported conclusion, up to [6].",
+  "sources": [
+   "BIGO 3",
+   "BIGO 4",
+   "BIGO 14",
+   "BIGO 15"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.4.2",
+  "command": "State",
+  "marks": 1,
+  "question": "State the condition that a list must meet before a binary search can be used on it.",
+  "answer": [
+   "It must be ==sorted== (ordered), e.g. in ascending order"
+  ],
+  "sources": [
+   "SRCH 3",
+   "SRCH 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.2",
+  "command": "State",
+  "marks": 2,
+  "question": "State the worst-case time complexity of a linear search and of a binary search.",
+  "answer": [
+   "Linear search: ==O(n)== (may have to check every item)",
+   "Binary search: ==O(log n)== (the interval is ==halved== each time)"
+  ],
+  "sources": [
+   "BIGO 7",
+   "BIGO 14",
+   "SRCH 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.2",
+  "command": "State",
+  "marks": 1,
+  "question": "State the best-case time complexity of both linear search and binary search, and when it occurs.",
+  "answer": [
+   "==O(1)== for both: linear search when the item is the ==first== item checked; binary search when it is the ==middle== item"
+  ],
+  "answer_note": "Not on the slides: best-case complexities.",
+  "sources": [
+   "SRCH 2",
+   "SRCH 3"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.4.2",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe how a linear search finds an item in a list.",
+  "answer": [
+   "Each item is ==checked in turn==, starting from the ==first== item",
+   "until the item is ==found== or the ==end of the list== is reached (item not present)"
+  ],
+  "sources": [
+   "SRCH 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.2",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how a binary search finds an item in a list.",
+  "answer": [
+   "The list must be ==sorted== (ordered); the initial ==interval== is the ==entire list==",
+   "The ==middle item== of the interval is checked; if it is the search item, the search ends",
+   "If the search key is ==less than== the middle item, the next interval is the ==lower half==; if ==greater==, the ==upper half== (the other half is ==discarded==)",
+   "This ==repeats== until the item is ==found== or the ==interval is empty== (item not present)"
+  ],
+  "sources": [
+   "SRCH 3",
+   "SRCH 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe circumstances in which a linear search might be chosen instead of a binary search.",
+  "answer": [
+   "The data is ==not sorted== and ==sorting it first== would take longer than searching (e.g. it is only searched once)",
+   "The list is ==small==, so the difference in speed is negligible and linear search is ==simpler to code==",
+   "The data changes often (keeping it sorted is costly), or the structure ==cannot be accessed by index== (e.g. a linked list / file read in sequence)"
+  ],
+  "answer_note": "Not on the slides: these circumstances (SRCH 7 asks the question). Award [1] per circumstance, up to [3].",
+  "sources": [
+   "SRCH 7"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.4.2",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between a linear search and a binary search.",
+  "answer": [
+   "A ==linear search== checks ==each item in turn== from the start, whereas a ==binary search== repeatedly checks the ==middle== item and ==discards half== of the list",
+   "A linear search works on ==unsorted or sorted== data, whereas a binary search needs the data to be ==sorted==",
+   "A linear search is ==O(n)==, whereas a binary search is ==O(log n)== – much faster for ==large== lists",
+   "A linear search is ==simpler to code== and can be used on structures without direct access, whereas binary search needs ==direct access by index== to the middle item"
+  ],
+  "answer_note": "Award [1] per paired difference, up to [4]. Not on the slides: the direct-access point.",
+  "sources": [
+   "SRCH 2",
+   "SRCH 3",
+   "SRCH 6",
+   "BIGO 14"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.4.2",
+  "command": "Trace",
+  "marks": 4,
+  "question": "Trace a binary search for the value 70 in the sorted list shown, using the code below. Record left, right, mid and items[mid] for each iteration, and state how many iterations are needed.",
+  "context": "| Index | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Value | 1 | 4 | 15 | 26 | 54 | 67 | 70 | 74 | 88 | 91 | 95 | 97 |\n\n```python\ndef binarySearch(items, left, right, searchterm):\n    while left <= right:\n        mid = (left + right) // 2\n        # Check if the search term is present at mid\n        if items[mid] == searchterm:\n            return mid\n        # If search term is greater, ignore left half\n        elif items[mid] < searchterm:\n            left = mid + 1\n        # If search term is smaller, ignore right half\n        else:\n            right = mid - 1\n    # If we reach here, then the element was not present\n    return -1\n```",
+  "answer": [
+   "| left | right | mid | items[mid] | Action |\n|---|---|---|---|---|\n| 0 | 11 | 5 | 67 | 67 < 70: left = 6 |\n| 6 | 11 | 8 | 88 | 88 > 70: right = 7 |\n| 6 | 7 | 6 | 70 | found – return 6 |",
+   "Iteration 1: mid = (0 + 11) // 2 = ==5==; 67 < 70, so the ==lower half is discarded==",
+   "Iteration 2: mid = (6 + 11) // 2 = ==8==; 88 > 70, so the ==upper half is discarded==",
+   "Iteration 3: mid = (6 + 7) // 2 = ==6==; found at ==index 6== after ==3 iterations=="
+  ],
+  "sources": [
+   "SRCH 3",
+   "SRCH 4",
+   "SRCH 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.2",
+  "command": "Trace",
+  "marks": 5,
+  "question": "Trace a binary search for the value 60 in the same sorted list, using the same code, and state the value returned.",
+  "context": "| Index | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Value | 1 | 4 | 15 | 26 | 54 | 67 | 70 | 74 | 88 | 91 | 95 | 97 |\n\n```python\ndef binarySearch(items, left, right, searchterm):\n    while left <= right:\n        mid = (left + right) // 2\n        # Check if the search term is present at mid\n        if items[mid] == searchterm:\n            return mid\n        # If search term is greater, ignore left half\n        elif items[mid] < searchterm:\n            left = mid + 1\n        # If search term is smaller, ignore right half\n        else:\n            right = mid - 1\n    # If we reach here, then the element was not present\n    return -1\n```",
+  "answer": [
+   "| left | right | mid | items[mid] | Action |\n|---|---|---|---|---|\n| 0 | 11 | 5 | 67 | 67 > 60: right = 4 |\n| 0 | 4 | 2 | 15 | 15 < 60: left = 3 |\n| 3 | 4 | 3 | 26 | 26 < 60: left = 4 |\n| 4 | 4 | 4 | 54 | 54 < 60: left = 5 |\n| 5 | 4 |  |  | left > right: return -1 |",
+   "mid = 5 (67 > 60): right = 4",
+   "mid = 2 (15 < 60): left = 3; then mid = 3 (26 < 60): left = 4",
+   "mid = 4 (54 < 60): left = 5, so ==left > right== – the interval is ==empty==",
+   "The function returns ==−1== (not present) after ==4 comparisons=="
+  ],
+  "sources": [
+   "SRCH 6",
+   "SRCH 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.2",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace a linear search for \"Peru\" in the list below, stating the items compared and the number of comparisons needed.",
+  "context": "Argentina, Bolivia, Brazil, Chile, Colombia, Ecuador, French Guiana, Guyana, Paraguay, Peru, Suriname, Uruguay, Venezuela (indexes 0 to 12)",
+  "answer": [
+   "Compare \"Peru\" with each item ==in order==: Argentina, Bolivia, Brazil, Chile, Colombia, Ecuador, French Guiana, Guyana, Paraguay – none match",
+   "The ==10th== comparison (Peru, index 9) ==matches==",
+   "so ==10 comparisons== are needed"
+  ],
+  "sources": [
+   "SRCH 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.2",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace a binary search for \"Peru\" in the list of 13 countries below, recording left, right, mid and the item at mid, and state the number of comparisons needed.",
+  "context": "Argentina, Bolivia, Brazil, Chile, Colombia, Ecuador, French Guiana, Guyana, Paraguay, Peru, Suriname, Uruguay, Venezuela (indexes 0 to 12, in alphabetical order)",
+  "answer": [
+   "| left | right | mid | item at mid | Action |\n|---|---|---|---|---|\n| 0 | 12 | 6 | French Guiana | French Guiana < Peru: left = 7 |\n| 7 | 12 | 9 | Peru | found – return 9 |",
+   "mid = (0 + 12) // 2 = ==6== (French Guiana); \"Peru\" comes ==after== it alphabetically, so the ==lower half== is discarded",
+   "mid = (7 + 12) // 2 = ==9==: Peru is ==found==",
+   "Only ==2 comparisons== are needed (compared with 10 for the linear search)"
+  ],
+  "sources": [
+   "SRCH 7",
+   "SRCH 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.2",
+  "command": "Compare",
+  "marks": 2,
+  "question": "Compare linear search and binary search.",
+  "answer": [
+   "Both ==compare the search item with items in the list== one at a time until it is ==found== or there are no more items to check",
+   "Both return the ==position== of the item (or a value such as −1 / False when it is ==not present==), and both are worst when the item is ==absent=="
+  ],
+  "sources": [
+   "SRCH 2",
+   "SRCH 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.2",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Using the binarySearch function below and the list shown, deduce the value returned by (a) `binarySearch(items, 0, 11, 97)`; (b) `binarySearch(items, 0, 11, 3)`.",
+  "context": "| Index | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Value | 1 | 4 | 15 | 26 | 54 | 67 | 70 | 74 | 88 | 91 | 95 | 97 |\n\n```python\ndef binarySearch(items, left, right, searchterm):\n    while left <= right:\n        mid = (left + right) // 2\n        # Check if the search term is present at mid\n        if items[mid] == searchterm:\n            return mid\n        # If search term is greater, ignore left half\n        elif items[mid] < searchterm:\n            left = mid + 1\n        # If search term is smaller, ignore right half\n        else:\n            right = mid - 1\n    # If we reach here, then the element was not present\n    return -1\n```",
+  "answer": [
+   "(a) ==11== – the index of 97 (found after mid = 5, 8, 10, 11)",
+   "(b) ==−1== – 3 is ==not in the list==, so the loop ends when left > right"
+  ],
+  "sources": [
+   "SRCH 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.2",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the output of the following linear search code, and the number of comparisons made in each call.",
+  "context": "```python\ndef linear_search(items, target):\n    for i in range(len(items)):\n        if items[i] == target:\n            return i\n    return -1\n\nnames = [\"Alice\", \"Ben\", \"Arthur\", \"Jake\", \"Ava\", \"Luca\"]\nprint(linear_search(names, \"Jake\"))\nprint(linear_search(names, \"Zoe\"))\n```",
+  "answer": [
+   "`3`: \"Jake\" is found at ==index 3== after ==4 comparisons== and the function ==returns== immediately",
+   "`-1`: \"Zoe\" is ==not present==, so ==all 6 items== are compared before -1 is returned (the ==worst case==)",
+   "The list is ==unsorted==, so a linear (not binary) search must be used"
+  ],
+  "sources": [
+   "SRCH 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.2",
+  "command": "Explain",
+  "marks": 2,
+  "question": "In the binary search code, the middle position is calculated as `mid = (left + right) // 2`. Explain why integer division is used.",
+  "answer": [
+   "A list ==index must be a whole number== (integer)",
+   "`//` (DIV) ==rounds down==, so when left + right is odd the middle index is still an integer (e.g. (6 + 11) // 2 = 8); `/` would give a float such as 8.5, which cannot be used as an index"
+  ],
+  "sources": [
+   "SRCH 8",
+   "PF 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a binary search is more efficient than a linear search for a large sorted list.",
+  "answer": [
+   "Each comparison in a binary search ==halves== the number of items left to search (==O(log n)==)",
+   "A linear search may need to compare ==every item== (==O(n)==)",
+   "e.g. for 1,000,000 items a binary search needs at most about ==20== comparisons, but a linear search up to ==1,000,000=="
+  ],
+  "sources": [
+   "SRCH 6",
+   "BIGO 7",
+   "BIGO 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.2",
+  "command": "Explain",
+  "marks": 4,
+  "question": "A telephone directory database holds a list of names sorted (indexed) alphabetically, each with a phone number. Explain which search technique should be used (a) to find the phone number of a given person; (b) to find the name of the person who has a given phone number.",
+  "answer": [
+   "(a) ==Binary search==: the list is ==sorted by name==, so the search can repeatedly check the middle name and discard half",
+   "giving ==O(log n)==, which is fast even for millions of entries",
+   "(b) ==Linear search==: the list is ==not ordered by phone number==, so a binary search cannot be used",
+   "every entry may have to be checked: ==O(n)== (unless a second copy/index sorted by number is created)"
+  ],
+  "answer_note": "This is the example given in the syllabus. Not on the slides in this form.",
+  "sources": [
+   "SRCH 7"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.4.2",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "Suggest, with a reason, a suitable search technique for each situation: (a) finding a student by ID number in a sorted array of 2,000 IDs; (b) finding the first unread email in an inbox that is not sorted by read status; (c) checking whether a value is in a list of 8 items.",
+  "answer": [
+   "(a) ==binary search== – the array is ==sorted== and large, so O(log n) is much faster (about 11 comparisons)",
+   "(b) ==linear search== – the data is ==not sorted== by the property being searched for",
+   "(c) ==linear search== – the list is so ==small== that the simpler algorithm is fast enough (and it need not be sorted)"
+  ],
+  "sources": [
+   "SRCH 2",
+   "SRCH 3",
+   "SRCH 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.2",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "An online shop keeps its product catalogue sorted by product code so that it can use a binary search. Products are added and removed many times a day. Evaluate this approach.",
+  "answer": [
+   "Strength: binary search is ==O(log n)==, so finding a product among thousands or millions is ==very fast== (about 20 comparisons for a million products)",
+   "Strength: searches happen ==far more often== than updates, so the fast search benefits most requests",
+   "Limitation: the list must ==stay sorted==, so every ==insertion or deletion== must put items in the right place (moving items) or ==re-sort== the list, which takes time",
+   "Limitation: binary search is ==more complex to code== than linear search and needs ==direct (indexed) access== to the middle item",
+   "Limitation: it only helps when searching by the ==sort key== (product code); searching by name or price would still need a linear search",
+   "Conclusion: as searches greatly outnumber updates and the catalogue is large, keeping it sorted and using binary search is ==worthwhile=="
+  ],
+  "answer_note": "Not on the slides: the scenario. Award marks for strengths, limitations and a conclusion, up to [6].",
+  "sources": [
+   "SRCH 3",
+   "SRCH 6",
+   "SRCH 7",
+   "BIGO 14"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.4.3",
+  "command": "State",
+  "marks": 4,
+  "question": "State the worst-case time complexity and the space complexity of bubble sort and of selection sort.",
+  "answer": [
+   "Bubble sort time: ==O(n²)==",
+   "Selection sort time: ==O(n²)==",
+   "Bubble sort space: ==O(1)== (sorts ==in place==)",
+   "Selection sort space: ==O(1)== (sorts in place)"
+  ],
+  "answer_note": "Not on the slides as a list: the slides give \"double loop = O(n²)\" and O(1) space for a fixed number of variables.",
+  "sources": [
+   "BIGO 14",
+   "BIGO 15",
+   "SORT 7",
+   "SORT 14"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.4.3",
+  "command": "Identify",
+  "marks": 1,
+  "question": "Identify one sorting algorithm, other than bubble sort, that could be used to sort the SCORES array.",
+  "answer": [
+   "==Selection sort== (also accept insertion sort, quicksort, merge sort, shell sort)"
+  ],
+  "sources": [
+   "B2MS",
+   "SORT 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.3",
+  "command": "Outline",
+  "marks": 2,
+  "question": "In the selection sort pseudocode, the variable Smallsub is used. Outline its purpose.",
+  "answer": [
+   "Smallsub holds the ==index (subscript) of the smallest item found so far== in the unsorted part of the array",
+   "at the end of the inner loop the item at Smallsub is ==swapped== into position i"
+  ],
+  "sources": [
+   "SORT 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.3",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how a bubble sort puts a list into ascending order.",
+  "answer": [
+   "Items are ==compared in pairs== with the ==adjacent== value",
+   "If a pair is in the ==wrong order== (first > second), they are ==swapped==",
+   "The algorithm ==increments through the list== comparing each pair, so the largest value \"bubbles\" to the end in each pass",
+   "The whole process is ==repeated until no swaps are made== while going through the list"
+  ],
+  "sources": [
+   "SORT 3",
+   "SORT 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.3",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how a selection sort puts a list into ascending order.",
+  "answer": [
+   "Go through the array and ==find the smallest item==",
+   "==Move (swap) the smallest item to the first position== in the array",
+   "This becomes the ==sorted part== of the array; the search then starts from the ==next position==",
+   "==Repeat== the whole process on the unsorted part until ==all items are sorted=="
+  ],
+  "sources": [
+   "SORT 10",
+   "SORT 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.3",
+  "command": "Describe",
+  "marks": 5,
+  "question": "A teacher's application stores students' names and test scores in two arrays, NAMES and SCORES (shown below), and must output them in order of score from the highest to the lowest. Describe the steps in the bubble sort algorithm that sorts the data stored in SCORES and NAMES in order of scores.",
+  "context": "|  | [0] | [1] | [2] | [3] | [4] | [5] |\n|---|---|---|---|---|---|---|\n| NAMES | Anna | Ava | Baker | Emma | Nolan | Zara |\n| SCORES | 56 | 47 | 24 | 87 | 63 | 90 |",
+  "answer": [
+   "==Loop through== the array SCORES",
+   "==Compare each pair of adjacent elements== in SCORES",
+   "==Swap== them if they are in the ==wrong order== (the first is ==lower== than the second, for highest-to-lowest)",
+   "Also ==swap the corresponding elements in NAMES== so each name stays with its score",
+   "==Repeat== these steps until ==no swaps== are required (the array is sorted)"
+  ],
+  "answer_note": "Mark scheme: award [1] per step, up to [5].",
+  "sources": [
+   "B2MS",
+   "B2QP",
+   "SORT 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.3",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between bubble sort and selection sort.",
+  "answer": [
+   "Bubble sort ==compares adjacent pairs== and swaps them, whereas selection sort ==finds the smallest item== in the unsorted part and swaps it into place",
+   "Bubble sort may make ==many swaps in each pass==, whereas selection sort makes ==at most one swap per pass== (n − 1 swaps in total)",
+   "Bubble sort (with a flag) can ==stop early== when no swaps are made, giving O(n) on sorted data, whereas selection sort ==always makes all== n(n − 1)/2 comparisons, even if the list is already sorted",
+   "In bubble sort the ==largest== items move to the ==end== first, whereas in selection sort the sorted part grows from the ==start== with the ==smallest== items"
+  ],
+  "answer_note": "Not on the slides: the swap counts and best-case behaviour. Award [1] per paired difference, up to [4].",
+  "sources": [
+   "SORT 3",
+   "SORT 9",
+   "SORT 10",
+   "SORT 13"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.4.3",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate how many comparisons the bubble sort (version 1) code makes to sort the 6-item list, and how many lines it prints.",
+  "context": "```python\nnumList = [23, 5, 9, 3, 45, 54]\nlength = len(numList) - 1\nfor i in range(length):\n    for j in range(length - i):\n        if numList[j] > numList[j + 1]:\n            temp = numList[j]\n            numList[j] = numList[j + 1]\n            numList[j + 1] = temp\n        print(numList)\nprint(numList)\n```",
+  "answer": [
+   "The inner loop runs 5 + 4 + 3 + 2 + 1 = ==15== times, so ==15 comparisons==",
+   "It prints ==16== lines: one after ==every comparison== (15) plus the final print"
+  ],
+  "sources": [
+   "SORT 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.3",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the number of comparisons bubble sort version 2 makes when the 6-item list is already sorted, and state its best-case time complexity.",
+  "answer": [
+   "It makes ==one pass== of 5 comparisons, finds ==no swaps== and stops: ==5 comparisons== (n − 1)",
+   "so its best case is ==O(n)== (linear), compared with O(n²) for version 1"
+  ],
+  "answer_note": "Not on the slides: the best-case complexity.",
+  "sources": [
+   "SORT 9"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.4.3",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the number of comparisons a selection sort makes to sort a list of 6 items, and give the general formula for n items.",
+  "answer": [
+   "5 + 4 + 3 + 2 + 1 = ==15== comparisons",
+   "In general ==n(n − 1)/2== comparisons, which is ==O(n²)=="
+  ],
+  "sources": [
+   "SORT 13",
+   "BIGO 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.3",
+  "command": "Trace",
+  "marks": 4,
+  "question": "Trace the first pass of a bubble sort on the list 5, 3, 8, 4, 6, showing the list after each comparison.",
+  "answer": [
+   "| Compare items | Values | Action | List after |\n|---|---|---|---|\n| 1 and 2 | 5, 3 | Swap | 3, 5, 8, 4, 6 |\n| 2 and 3 | 5, 8 | Do not swap | 3, 5, 8, 4, 6 |\n| 3 and 4 | 8, 4 | Swap | 3, 5, 4, 8, 6 |\n| 4 and 5 | 8, 6 | Swap | 3, 5, 4, 6, 8 |",
+   "Each ==adjacent pair== is compared once in the pass",
+   "A pair is ==swapped== only if the first value is ==larger==",
+   "After the first pass the ==largest value (8)== has \"bubbled\" to the ==end==: 3, 5, 4, 6, 8"
+  ],
+  "sources": [
+   "SORT 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.3",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace a complete bubble sort (with a swap flag) of the list 5, 3, 8, 4, 6, showing the list after each pass and whether any swaps were made.",
+  "answer": [
+   "| Pass | List after pass | Swaps made? |\n|---|---|---|\n| 1 | 3, 5, 4, 6, 8 | Yes |\n| 2 | 3, 4, 5, 6, 8 | Yes |\n| 3 | 3, 4, 5, 6, 8 | No |",
+   "Pass 2 swaps 5 and 4, after which the list is ==sorted==",
+   "Pass 3 makes ==no swaps==, so the algorithm ==stops== (3 passes)"
+  ],
+  "sources": [
+   "SORT 3",
+   "SORT 4",
+   "SORT 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.3",
+  "command": "Trace",
+  "marks": 4,
+  "question": "Trace the first pass (i = 0) of the bubble sort code below, showing j, the comparison made and the line printed each time.",
+  "context": "```python\nnumList = [23, 5, 9, 3, 45, 54]\nlength = len(numList) - 1\nfor i in range(length):\n    for j in range(length - i):\n        if numList[j] > numList[j + 1]:\n            temp = numList[j]\n            numList[j] = numList[j + 1]\n            numList[j + 1] = temp\n        print(numList)\nprint(numList)\n```",
+  "answer": [
+   "| i | j | numList[j] > numList[j+1]? | Swap? | Printed |\n|---|---|---|---|---|\n| 0 | 0 | 23 > 5? | Yes – swap | [5, 23, 9, 3, 45, 54] |\n| 0 | 1 | 23 > 9? | Yes – swap | [5, 9, 23, 3, 45, 54] |\n| 0 | 2 | 23 > 3? | Yes – swap | [5, 9, 3, 23, 45, 54] |\n| 0 | 3 | 23 > 45? | No | [5, 9, 3, 23, 45, 54] |\n| 0 | 4 | 45 > 54? | No | [5, 9, 3, 23, 45, 54] |",
+   "j runs from ==0 to 4== (range(length − i) = range(5))",
+   "Swaps occur at j = 0, 1 and 2 (23 moves ==right== each time)",
+   "The ==largest value== 54 is already at the end; the list after the pass is ==[5, 9, 3, 23, 45, 54]=="
+  ],
+  "sources": [
+   "SORT 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.3",
+  "command": "Trace",
+  "marks": 4,
+  "question": "Trace the selection sort code below, recording i, smallIndex at the end of the inner loop, the smallest value found and the list printed after each pass.",
+  "context": "```python\nnumArr = [64, 25, 12, 22, 11]\nfor i in range(len(numArr) - 1):\n    smallIndex = i\n    for j in range(i + 1, len(numArr)):\n        if numArr[j] < numArr[smallIndex]:\n            smallIndex = j\n    temp = numArr[i]\n    numArr[i] = numArr[smallIndex]\n    numArr[smallIndex] = temp\n    print(numArr)\n```",
+  "answer": [
+   "| i | smallIndex | smallest value | Printed |\n|---|---|---|---|\n| 0 | 4 | 11 | [11, 25, 12, 22, 64] |\n| 1 | 2 | 12 | [11, 12, 25, 22, 64] |\n| 2 | 3 | 22 | [11, 12, 22, 25, 64] |\n| 3 | 3 | 25 | [11, 12, 22, 25, 64] |",
+   "Pass 0: the smallest value ==11== (index 4) is ==swapped== with 64 into position 0",
+   "Pass 1: ==12== (index 2) is swapped into position 1; pass 2: ==22== (index 3) into position 2",
+   "Pass 3: 25 is ==already in place== (smallIndex = i), so it is swapped with itself; the ==sorted part== grows from the left"
+  ],
+  "answer_note": "On the slide the selection sort code also contains the line `small = numArr[i]`, which is never used; it has been left out here.",
+  "sources": [
+   "SORT 13",
+   "SORT 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.3",
+  "command": "Trace",
+  "marks": 5,
+  "question": "Trace a bubble sort (with a swap flag) that sorts SCORES from highest to lowest and moves NAMES with them, showing both arrays after each pass.",
+  "context": "|  | [0] | [1] | [2] | [3] | [4] | [5] |\n|---|---|---|---|---|---|---|\n| NAMES | Anna | Ava | Baker | Emma | Nolan | Zara |\n| SCORES | 56 | 47 | 24 | 87 | 63 | 90 |",
+  "answer": [
+   "| Pass | SCORES after pass | NAMES after pass | Swaps? |\n|---|---|---|---|\n| 1 | 56, 47, 87, 63, 90, 24 | Anna, Ava, Emma, Nolan, Zara, Baker | Yes |\n| 2 | 56, 87, 63, 90, 47, 24 | Anna, Emma, Nolan, Zara, Ava, Baker | Yes |\n| 3 | 87, 63, 90, 56, 47, 24 | Emma, Nolan, Zara, Anna, Ava, Baker | Yes |\n| 4 | 87, 90, 63, 56, 47, 24 | Emma, Zara, Nolan, Anna, Ava, Baker | Yes |\n| 5 | 90, 87, 63, 56, 47, 24 | Zara, Emma, Nolan, Anna, Ava, Baker | Yes |\n| 6 | 90, 87, 63, 56, 47, 24 | Zara, Emma, Nolan, Anna, Ava, Baker | No |",
+   "Pairs are swapped when the first score is ==lower== than the second (==descending== order)",
+   "Each swap in SCORES is matched by the ==same swap in NAMES==",
+   "The sort stops after a pass with ==no swaps==",
+   "Final order: ==Zara 90, Emma 87, Nolan 63, Anna 56, Ava 47, Baker 24=="
+  ],
+  "sources": [
+   "B2MS",
+   "SORT 3",
+   "SORT 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.3",
+  "command": "Compare",
+  "marks": 3,
+  "question": "Compare bubble sort and selection sort.",
+  "answer": [
+   "Both have a worst-case time complexity of ==O(n²)==, because both use a ==nested (double) loop==",
+   "Both have a space complexity of ==O(1)==: they sort ==in place==, needing only a few extra variables (e.g. temp, i, j)",
+   "Both are ==comparison-based== sorts that ==swap== items using a ==temporary variable==, and both are ==simple to code== but slow for large data sets"
+  ],
+  "sources": [
+   "SORT 7",
+   "SORT 14",
+   "BIGO 14",
+   "BIGO 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.3",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce how many passes of the while loop bubble sort version 2 (below) makes for this list, and the output.",
+  "context": "```python\nnumList = [23, 5, 9, 3, 45, 54]\nlength = len(numList) - 1\nswap = True\nwhile swap:\n    swap = False\n    for j in range(length):\n        if numList[j] > numList[j + 1]:\n            temp = numList[j]\n            numList[j] = numList[j + 1]\n            numList[j + 1] = temp\n            swap = True\nprint(numList)\n```",
+  "answer": [
+   "After pass 1: [5, 9, 3, 23, 45, 54]; pass 2: [5, 3, 9, 23, 45, 54]; pass 3: [3, 5, 9, 23, 45, 54] (swaps made in each)",
+   "Pass 4 makes ==no swaps==, so `swap` stays ==False== and the loop ==ends== – ==4 passes== (20 comparisons)",
+   "Output: ==[3, 5, 9, 23, 45, 54]=="
+  ],
+  "sources": [
+   "SORT 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.3",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain why bubble sort version 1 (below) is inefficient, and how its efficiency can be improved.",
+  "context": "```python\nnumList = [23, 5, 9, 3, 45, 54]\nlength = len(numList) - 1\nfor i in range(length):\n    for j in range(length - i):\n        if numList[j] > numList[j + 1]:\n            temp = numList[j]\n            numList[j] = numList[j + 1]\n            numList[j + 1] = temp\n        print(numList)\nprint(numList)\n```",
+  "answer": [
+   "It ==continues comparing even after the array is sorted==: it always makes all the passes (15 comparisons for 6 items)",
+   "e.g. for [23, 5, 9, 3, 45, 54] the list is already sorted after the ==third== pass, but two more passes are made",
+   "Improve it by adding a ==flag== to the inner loop that records whether ==any swaps (changes)== were made",
+   "and checking it ==before the next pass== of the outer loop: if ==no swaps== were made, the list is sorted and the outer loop ==stops=="
+  ],
+  "sources": [
+   "SORT 8",
+   "SORT 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.3",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why, when the SCORES array is sorted, the corresponding elements of the NAMES array must also be swapped.",
+  "answer": [
+   "NAMES and SCORES are ==parallel arrays==: a student's name and score are linked only by having the ==same index==",
+   "if only SCORES were swapped, the scores would be ==matched to the wrong names== in the output"
+  ],
+  "sources": [
+   "B2MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.3",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why bubble sort and selection sort both have a space complexity of O(1).",
+  "answer": [
+   "They sort the list ==in place== – the items are swapped ==within the original list==, so no second list is created",
+   "They only need a ==fixed number of extra variables== (temp, i, j, a flag) whatever the size of the list, so the extra memory is ==constant=="
+  ],
+  "sources": [
+   "BIGO 15",
+   "BIGO 16",
+   "SORT 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.3",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why a selection sort may be preferred to a bubble sort when writing (swapping) data is slow, for example on some flash memory.",
+  "answer": [
+   "Selection sort makes ==at most one swap per pass== (at most n − 1 swaps in total)",
+   "whereas bubble sort can make a swap for ==almost every comparison== (up to n(n − 1)/2 swaps), so selection sort ==writes far less=="
+  ],
+  "answer_note": "Not on the slides: the number of swaps.",
+  "sources": [
+   "SORT 3",
+   "SORT 10"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.4.3",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "Suggest the most suitable algorithm for each data set, with a reason: (a) a list of 50 scores that is already almost sorted; (b) a small list where each swap is very expensive; (c) a list of 10 million records.",
+  "answer": [
+   "(a) ==bubble sort with a swap flag== – it ==stops early== when no swaps are made, so it is close to ==O(n)== on nearly sorted data",
+   "(b) ==selection sort== – it makes ==at most one swap per pass==",
+   "(c) ==neither==: both are ==O(n²)==; a faster algorithm such as ==quicksort / merge sort (O(n log n))== should be used"
+  ],
+  "answer_note": "Not on the slides: the matching of algorithms to data sets.",
+  "sources": [
+   "SORT 8",
+   "SORT 9",
+   "BIGO 14"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.4.3",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate the time and space complexities of bubble sort and selection sort for sorting data sets of different sizes.",
+  "answer": [
+   "Both have ==O(n²)== worst-case time: the number of comparisons grows with the ==square== of n (doubling n makes them about ==4 times slower==)",
+   "Both have ==O(1)== space: they sort ==in place==, so they are suitable when ==memory is limited==",
+   "Bubble sort with a flag has a best case of ==O(n)==, so it performs well on ==nearly sorted== data; selection sort always needs n(n − 1)/2 comparisons",
+   "Selection sort makes ==far fewer swaps== (at most n − 1), so it is usually faster than bubble sort on ==random== data",
+   "For ==small== data sets both are ==simple and fast enough==; for ==large== data sets (thousands to millions of items) O(n²) becomes ==impractical==",
+   "Conclusion: use them only for ==small or nearly sorted== data; large data sets need an ==O(n log n)== algorithm such as quicksort"
+  ],
+  "answer_note": "Not on the slides: the best-case and swap comparisons. Award up to [6] for strengths/limitations of both and a conclusion.",
+  "sources": [
+   "SORT 8",
+   "SORT 9",
+   "BIGO 14",
+   "BIGO 15"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.4.3",
+  "command": "To what extent",
+  "marks": 6,
+  "question": "To what extent is bubble sort a suitable algorithm for sorting the results of 500,000 candidates in a national examination?",
+  "answer": [
+   "Bubble sort is ==simple== to code and ==easy to check==, which reduces the chance of errors",
+   "It sorts ==in place== with ==O(1)== extra memory, so memory would not be a problem",
+   "However its worst-case time is ==O(n²)==: about 500,000² / 2 ≈ ==1.25 × 10¹¹ comparisons==, which would take a ==very long time==",
+   "Exam results are not ==nearly sorted==, so the early-stop flag would ==not help== much",
+   "An ==O(n log n)== algorithm (e.g. quicksort / merge sort) would need only about 500,000 × 19 ≈ ==10⁷== comparisons",
+   "Conclusion: bubble sort is ==not suitable== for a data set this large; it is only appropriate for small lists"
+  ],
+  "answer_note": "Not on the slides: the calculation and scenario. Award up to [6] for a balanced argument with a clear conclusion.",
+  "sources": [
+   "SORT 3",
+   "BIGO 14"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.4.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term recursion.",
+  "answer": [
+   "==Recursion== is ==defining something in terms of itself==: a ==recursive function calls itself==",
+   "each call works on a ==smaller instance== of the problem until the ==base case== (smallest instance) is reached"
+  ],
+  "sources": [
+   "REC 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.4",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term base case, in recursion.",
+  "answer": [
+   "The ==base case== is the ==smallest instance== of the problem, which is solved ==directly without a recursive call==, so it ==stops== the recursion (e.g. factorial(0) = 1)"
+  ],
+  "sources": [
+   "REC 7",
+   "REC 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.4",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term recursive (general) case.",
+  "answer": [
+   "The ==recursive (general) case== is where the function ==calls itself== on a ==smaller instance of the problem==, e.g. factorial(N) = N × factorial(N − 1)"
+  ],
+  "sources": [
+   "REC 7",
+   "REC 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.4",
+  "command": "State",
+  "marks": 2,
+  "question": "State the typical (average) time complexity of quicksort and its worst-case time complexity.",
+  "answer": [
+   "Average: ==O(n log n)== (linearithmic, like other effective sorting algorithms)",
+   "Worst case: ==O(n²)==, e.g. when the pivot is always the smallest or largest value (such as an already sorted list with the last element as pivot)"
+  ],
+  "answer_note": "Not on the slides: the worst case O(n²) (BIGO 14 lists quicksort as n log n).",
+  "sources": [
+   "BIGO 14",
+   "REC 35"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.4.4",
+  "command": "List",
+  "marks": 3,
+  "question": "List three benefits of recursion.",
+  "answer": [
+   "It can ==simplify code==: it uses ==less program code== than iterative solutions",
+   "It can be ==more elegant==",
+   "It is ==easier when coding mathematical problems== that are ==inherently recursive== (e.g. factorial, Fibonacci)"
+  ],
+  "sources": [
+   "REC 27"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.4",
+  "command": "List",
+  "marks": 4,
+  "question": "List four types of problem that are well suited to a recursive solution.",
+  "answer": [
+   "==Sorting algorithms== such as ==quicksort==",
+   "==Fractal image creation==",
+   "==Traversing binary trees== (or graphs)",
+   "==Towers of Hanoi== (or mathematical definitions such as factorial)"
+  ],
+  "sources": [
+   "REC 30"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.4",
+  "command": "Identify",
+  "marks": 2,
+  "question": "Identify the base case and the recursive case in the function factR shown below.",
+  "context": "```python\ndef factR(n):\n    if n <= 0:\n        return 1\n    else:\n        return n * factR(n - 1)\n```",
+  "answer": [
+   "Base case: `if n <= 0:` `return 1` (lines 2–3) – ==no recursive call==, it returns 1 because 0! = 1",
+   "Recursive case: `return n * factR(n - 1)` (line 5) – the function ==calls itself== with the ==smaller value n − 1=="
+  ],
+  "answer_note": "The slide says line 2 recognises the base case \"when n = 1\"; with this code the base case is actually reached when ==n = 0== (n <= 0), returning 1.",
+  "sources": [
+   "REC 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.4",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by winding and unwinding in a recursive function.",
+  "answer": [
+   "==Winding==: each recursive call is made (and its data ==pushed== onto the stack); the statements after the recursive call are ==not executed until the base case is reached==",
+   "==Unwinding==: once the base case is reached, each call ==returns== its result to the call before it (data ==popped== off the stack), so the pending statements are completed in ==reverse order=="
+  ],
+  "sources": [
+   "REC 7",
+   "REC 29"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.4",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the main drawbacks of recursion.",
+  "answer": [
+   "Repeated recursive calls can carry ==large overheads== in ==memory usage== and ==processor time== (each call is stored on the stack)",
+   "It can lead to a ==stack overflow error== if there are too many calls"
+  ],
+  "sources": [
+   "REC 28"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.4",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how the quicksort algorithm sorts a list.",
+  "answer": [
+   "Choose an element to be the ==pivot== (commonly the ==last element==)",
+   "==Partition== the rest of the list so that values ==lower than the pivot== go to its ==left== and ==higher values== to its ==right==",
+   "Place the pivot ==between== the two parts (its final sorted position)",
+   "Apply the same process ==recursively== to each part until every part has ==0 or 1 elements== (the base case), when the whole list is sorted"
+  ],
+  "sources": [
+   "REC 35",
+   "REC 36"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.4",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between recursion and iteration.",
+  "answer": [
+   "==Recursion== repeats by a function ==calling itself==, whereas ==iteration== repeats using a ==loop== (for / while)",
+   "Recursion stops when the ==base case== is reached, whereas iteration stops when the ==loop condition== is false / the count is complete",
+   "Each recursive call uses ==extra memory on the stack== (and processor time), whereas a loop uses ==a fixed amount of memory==",
+   "Recursion can ==overflow the stack== if too deep, whereas iteration cannot; but recursion is often ==shorter and more elegant== for inherently recursive problems"
+  ],
+  "answer_note": "Award [1] per paired difference, up to [4].",
+  "sources": [
+   "REC 13",
+   "REC 25",
+   "REC 27",
+   "REC 28"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.4",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the total number of calls to `fibonacci` (including the first) made when `fibonacci(5)` is evaluated using the recursive function below, and state the value returned.",
+  "context": "```python\ndef fibonacci(n):\n    if n < 0:\n        return \"invalid index!\"\n    if n == 0:\n        return 0\n    if n == 1:\n        return 1\n    else:\n        return fibonacci(n - 1) + fibonacci(n - 2)\n```",
+  "answer": [
+   "calls(n) = 1 + calls(n − 1) + calls(n − 2), with calls(0) = calls(1) = 1: calls(2) = 3, calls(3) = 5, calls(4) = 9, calls(5) = ==15==",
+   "The value returned is ==5== (0, 1, 1, 2, 3, 5)"
+  ],
+  "sources": [
+   "REC 14",
+   "REC 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.4",
+  "command": "Compare",
+  "marks": 3,
+  "question": "Compare the iterative function factI and the recursive function factR shown below.",
+  "context": "```python\ndef factI(n):\n    f = 1\n    for i in range(n, 0, -1):\n        f = f * i\n    return f\n```\n\n```python\ndef factR(n):\n    if n <= 0:\n        return 1\n    else:\n        return n * factR(n - 1)\n```",
+  "answer": [
+   "Both calculate the ==factorial== of n and ==return the same result== (e.g. 24 for n = 4, and 1 for n = 0)",
+   "Both ==multiply together== the values from ==n down to 1==",
+   "Both perform about ==n multiplications==, so both have ==O(n)== time complexity"
+  ],
+  "sources": [
+   "REC 9",
+   "REC 12",
+   "REC 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.4",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "The quicksort function below is called with `quick_sort1([7, 2, 9, 4, 5])`. Deduce the pivot and the lists smaller, equal and larger in the first call, and the final result.",
+  "context": "```python\ndef quick_sort1(arr):\n    # base case\n    if len(arr) <= 1:\n        return arr\n    # setting pivot as the last item of array\n    pivot = arr[len(arr) - 1]\n    smaller, equal, larger = [], [], []\n    for num in range(len(arr)):\n        if arr[num] < pivot:\n            smaller.append(arr[num])\n        elif arr[num] == pivot:\n            equal.append(arr[num])\n        else:\n            larger.append(arr[num])\n    # join the arrays into one array\n    return quick_sort1(smaller) + equal + quick_sort1(larger)\n```",
+  "answer": [
+   "The ==pivot== is the ==last item==: ==5==",
+   "smaller = ==[2, 4]==, equal = ==[5]==, larger = ==[7, 9]==",
+   "Each of smaller and larger is sorted by a ==recursive call== (e.g. [2, 4] with pivot 4 gives [2] + [4] + []); lists of length ≤ 1 are the ==base case==",
+   "The results are ==joined==: [2, 4] + [5] + [7, 9] = ==[2, 4, 5, 7, 9]=="
+  ],
+  "sources": [
+   "REC 36"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.4",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "The iterative Fibonacci function below has had a print statement added. Deduce the output of `fibonacci(7)`.",
+  "context": "```python\ndef fibonacci(n):\n    if n < 0:\n        return \"invalid index!\"\n    if n == 0:\n        return 0\n    if n == 1:\n        return 1\n    else:\n        f = [0, 1]\n        for i in range(2, n + 1):\n            f.append(f[i - 1] + f[i - 2])\n        print(f)\n        return f[-1]\n\nprint(fibonacci(7))\n```",
+  "answer": [
+   "`[0, 1, 1, 2, 3, 5, 8, 13]`: the list starts as [0, 1] and each new term is the ==sum of the two terms before it== (Fn = Fn-1 + Fn-2)",
+   "The loop runs for i = 2 to 7, ==appending one term== each time, so each term is calculated ==only once== (O(n))",
+   "`13`: `f[-1]` returns the ==last item== in the list, the 7th Fibonacci number (counting F0 = 0)"
+  ],
+  "sources": [
+   "REC 14",
+   "REC 15",
+   "REC 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.4",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how a compiler implements a recursive function using the stack.",
+  "answer": [
+   "Recursive code needs to make use of the ==stack==",
+   "With each recursive call, the object code ==pushes== the ==return address== and the values of the ==local variables== onto the stack (==winding==)",
+   "Each call therefore has its ==own copy== of the local variables, which the next call cannot overwrite",
+   "When a call finishes, the object code ==pops== the return address and local variables off the stack (==unwinding==), so execution continues where the previous call left off"
+  ],
+  "sources": [
+   "REC 29"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why recursion can cause a stack overflow error, and why a missing base case makes this certain.",
+  "answer": [
+   "Every recursive call ==pushes== a return address and local variables onto the ==stack==, and nothing is popped until the ==base case== is reached",
+   "The stack has a ==limited size==, so if there are ==too many calls== (very deep recursion) it ==runs out of memory== → ==stack overflow==",
+   "If there is ==no base case== (or it can never be reached), the function ==calls itself forever==, so the stack ==always overflows== (Python raises a RecursionError)"
+  ],
+  "answer_note": "Not on the slides: the RecursionError name.",
+  "sources": [
+   "REC 28",
+   "REC 29"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.4.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why recursion is useful for solving problems that can be broken down into smaller, similar sub-problems.",
+  "answer": [
+   "The solution to the whole problem can be ==defined in terms of the solution to a smaller instance== of the same problem (e.g. factorial(N) = N × factorial(N − 1))",
+   "so the function only needs code for ==one step== plus a ==call to itself==, giving ==shorter, more elegant== code that ==mirrors the definition==",
+   "The sub-problems get ==smaller with each call== until they reach the ==base case==, which is solved directly"
+  ],
+  "sources": [
+   "REC 1",
+   "REC 7",
+   "REC 10",
+   "REC 27"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why recursion is well suited to traversing a binary tree.",
+  "answer": [
+   "A binary tree is a ==recursive structure==: each node's ==left and right subtrees are themselves binary trees==",
+   "so traversing the tree = ==visit the node and traverse each subtree== using the ==same function== (a recursive call for the left subtree and one for the right)",
+   "The ==base case== is an ==empty subtree== (null pointer); the stack automatically remembers which nodes still have a subtree to visit"
+  ],
+  "answer_note": "Not on the slides: the explanation (REC 30 lists traversing binary trees).",
+  "sources": [
+   "REC 30"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.4.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why recursion is well suited to creating fractal images.",
+  "answer": [
+   "A fractal is ==self-similar==: each part of the image is a ==smaller copy of the whole== shape",
+   "so a recursive function can ==draw the shape== and then ==call itself== to draw ==smaller copies== at each position",
+   "A ==base case== (e.g. the size becomes smaller than a pixel / a depth limit of 0) stops the recursion"
+  ],
+  "answer_note": "Not on the slides: the explanation (REC 30 lists fractal image creation).",
+  "sources": [
+   "REC 30"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.4.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why quicksort is naturally written as a recursive algorithm.",
+  "answer": [
+   "After partitioning around the pivot, the two parts (values ==smaller== and ==larger== than the pivot) are ==unsorted lists== – ==smaller instances of the same problem==",
+   "so quicksort ==calls itself== on each part (`quick_sort1(smaller) + equal + quick_sort1(larger)`)",
+   "The ==base case== is a list of ==length 0 or 1==, which is already sorted and is returned unchanged"
+  ],
+  "sources": [
+   "REC 35",
+   "REC 36"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.4",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain why the recursive Fibonacci function is much less efficient than the iterative version that stores the terms in a list.",
+  "context": "```python\ndef fibonacci(n):\n    if n < 0:\n        return \"invalid index!\"\n    if n == 0:\n        return 0\n    if n == 1:\n        return 1\n    else:\n        return fibonacci(n - 1) + fibonacci(n - 2)\n```",
+  "answer": [
+   "Each call makes ==two recursive calls== (n − 1 and n − 2), so the number of calls ==roughly doubles== as n increases (==exponential==, about O(2ⁿ))",
+   "The ==same values are recalculated many times== (e.g. fibonacci(3) is calculated twice when finding fibonacci(5))",
+   "Every call also adds ==memory and processor overheads== on the ==stack==",
+   "The iterative version calculates each term ==only once== using a loop, so it is ==O(n)=="
+  ],
+  "answer_note": "Not on the slides: the O(2ⁿ) analysis.",
+  "sources": [
+   "REC 16",
+   "REC 17",
+   "REC 28"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.4.4",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate the use of recursion, rather than iteration, to calculate the factorial of a number.",
+  "answer": [
+   "Strength: the recursive code ==mirrors the mathematical definition== (factorial(N) = N × factorial(N − 1), factorial(0) = 1), so it is ==elegant== and easy to check",
+   "Strength: it uses ==less program code== than the iterative version",
+   "Limitation: each call ==pushes== a return address and local variables onto the ==stack==, so it uses ==O(n) memory==, whereas the loop uses O(1)",
+   "Limitation: the ==overhead== of the calls makes it ==slower==, and a large n can cause a ==stack overflow== (Python limits recursion to about 1,000 calls)",
+   "Both have O(n) time complexity, so recursion gives ==no speed advantage==",
+   "Conclusion: for factorial, ==iteration is more efficient==; recursion is better kept for problems such as ==tree traversal and quicksort== where it greatly simplifies the code"
+  ],
+  "answer_note": "Not on the slides: the recursion limit and the O(n) memory analysis. Award up to [6] for strengths, limitations and a conclusion.",
+  "sources": [
+   "REC 13",
+   "REC 27",
+   "REC 28",
+   "REC 29"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.4.4",
+  "command": "To what extent",
+  "marks": 6,
+  "question": "To what extent is recursion a better approach than iteration for solving programming problems?",
+  "answer": [
+   "Recursion ==simplifies code== and is ==more elegant== for problems that are ==inherently recursive== or can be broken into ==smaller, similar sub-problems==",
+   "It is the natural approach for ==traversing binary trees==, ==fractals==, ==Towers of Hanoi== and ==divide-and-conquer sorts== such as quicksort, where an iterative version would need an explicit stack",
+   "However, repeated calls carry ==large overheads== in ==memory== (stack frames) and ==processor time==, and deep recursion can cause a ==stack overflow==",
+   "Recursion can also be ==harder to trace and debug==, and naive recursion (e.g. Fibonacci) can be ==exponentially slower== than a loop",
+   "For simple repetition (counting, summing, factorial) ==iteration is more efficient== and just as clear",
+   "Conclusion: recursion is better only when the ==problem itself is recursive==; otherwise iteration is preferred"
+  ],
+  "answer_note": "Not on the slides: the debugging and explicit-stack points. Award up to [6] for a balanced argument with a supported conclusion.",
+  "sources": [
+   "REC 27",
+   "REC 28",
+   "REC 30"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.4.5",
+  "command": "Identify",
+  "marks": 2,
+  "question": "Identify the base case and the recursive case in the digitalSum function below.",
+  "context": "```python\ndef digitalSum(n):\n    if n <= 0:\n        return 0\n    else:\n        digit = n % 10\n        n = n // 10\n        dsum = digit + digitalSum(n)\n        return dsum\n\nprint(digitalSum(1234))\n```",
+  "answer": [
+   "Base case: `if n <= 0:` `return 0` – when ==no digits remain==, the sum is 0 and ==no further call== is made",
+   "Recursive case: `digit + digitalSum(n)` after `n = n // 10` – the function ==calls itself== on the number with its ==last digit removed== (a smaller problem)"
+  ],
+  "sources": [
+   "REC 25",
+   "REC 26"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.5",
+  "command": "Describe",
+  "marks": 3,
+  "question": "The procedure below counts down iteratively. Describe how it can be converted into a recursive procedure that produces the same output.",
+  "context": "```python\ndef countdown(n):\n    for n in range(n, 0, -1):\n        print(n)\n    print(\"Blast Off\")\n```",
+  "answer": [
+   "Add a ==base case==: if n is 0, output \"Blast Off\" (and ==make no further call==)",
+   "Otherwise (==recursive case==): output n",
+   "then ==call countdown(n − 1)==, so each call deals with a ==smaller value== and the loop is ==no longer needed=="
+  ],
+  "sources": [
+   "REC 18",
+   "REC 19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.5",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the value returned by `factR(5)` and the total number of calls to factR that are made.",
+  "context": "```python\ndef factR(n):\n    if n <= 0:\n        return 1\n    else:\n        return n * factR(n - 1)\n```",
+  "answer": [
+   "factR(5) = 5 × 4 × 3 × 2 × 1 × 1 = ==120==",
+   "Calls are made for n = 5, 4, 3, 2, 1 and 0: ==6 calls== (n + 1), so the stack holds up to 6 frames"
+  ],
+  "sources": [
+   "REC 12",
+   "REC 21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.5",
+  "command": "Trace",
+  "marks": 4,
+  "question": "Trace the recursive procedure call `countdown(3)` using a trace table with columns Call number, Procedure call, n = 0 and Output.",
+  "context": "```python\ndef countdown(n):\n    if n == 0:\n        print('Blastoff!')\n    else:\n        print(n)\n        return countdown(n - 1)\n\ncountdown(3)\n```",
+  "answer": [
+   "| Call number | Procedure call | n = 0 | Output |\n|---|---|---|---|\n| 1 | countdown(3) | FALSE | 3 |\n| 2 | countdown(2) | FALSE | 2 |\n| 3 | countdown(1) | FALSE | 1 |\n| 4 | countdown(0) | TRUE | \"Blastoff!\" |",
+   "Each call prints n and then ==calls itself with n − 1== (the ==recursive case==)",
+   "The 4th call has n = 0, the ==base case==, so it prints \"Blastoff!\" and ==no further call== is made",
+   "Output: ==3, 2, 1, Blastoff!== – printed during ==winding==, before any call returns"
+  ],
+  "sources": [
+   "REC 20"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.5",
+  "command": "Trace",
+  "marks": 5,
+  "question": "Trace the call `factR(3)` using a trace table with columns Call number, Function call, n <= 0 and x, showing both the winding and the unwinding.",
+  "context": "```python\ndef factR(n):\n    if n <= 0:\n        x = 1\n        return x\n    else:\n        x = n * factR(n - 1)\n        return x\n\nprint(factR(3))\n```",
+  "answer": [
+   "| Call number | Function call | n <= 0 | x |\n|---|---|---|---|\n| 1 | factR(3) | FALSE | 3 * factR(2) |\n| 2 | factR(2) | FALSE | 2 * factR(1) |\n| 3 | factR(1) | FALSE | 1 * factR(0) |\n| 4 | factR(0) | TRUE | 1 |\n| (3) | factR(1) |  | 1 |\n| (2) | factR(2) |  | 2 |\n| (1) | factR(3) |  | 6 |",
+   "==Winding==: calls 1–3 cannot finish because each is ==waiting== for the result of factR(n − 1)",
+   "Call 4 reaches the ==base case== (n = 0) and returns ==1==",
+   "==Unwinding==: each waiting call completes in ==reverse order==: 1 × 1 = 1, 2 × 1 = 2, 3 × 2 = 6",
+   "Output: ==6=="
+  ],
+  "sources": [
+   "REC 21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.5",
+  "command": "Trace",
+  "marks": 5,
+  "question": "Trace the call `digitalSum(1234)` using a trace table with columns Call number, Function call, n <= 0, digit, n and dsum.",
+  "context": "```python\ndef digitalSum(n):\n    if n <= 0:\n        return 0\n    else:\n        digit = n % 10\n        n = n // 10\n        dsum = digit + digitalSum(n)\n        return dsum\n\nprint(digitalSum(1234))\n```",
+  "answer": [
+   "| Call number | Function call | n <= 0 | digit | n | dsum |\n|---|---|---|---|---|---|\n| 1 | digitalSum(1234) | FALSE | 4 | 123 | 4 + digitalSum(123) |\n| 2 | digitalSum(123) | FALSE | 3 | 12 | 4 + 3 + digitalSum(12) |\n| 3 | digitalSum(12) | FALSE | 2 | 1 | 4 + 3 + 2 + digitalSum(1) |\n| 4 | digitalSum(1) | FALSE | 1 | 0 | 4 + 3 + 2 + 1 + digitalSum(0) |\n| 5 | digitalSum(0) | TRUE |  |  | 4 + 3 + 2 + 1 + 0 = 10 |",
+   "==digit = n % 10== extracts the ==last digit==",
+   "==n // 10== removes the last digit, giving the ==smaller problem== for the recursive call",
+   "digitalSum(0) is the ==base case== and returns 0",
+   "The results are added during ==unwinding==; output: ==10=="
+  ],
+  "sources": [
+   "REC 26"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.5",
+  "command": "Trace",
+  "marks": 4,
+  "question": "The user enters 507 into the program below. Trace the recursive calls, showing the values of the parameters sum and n and the value returned, and state the output.",
+  "context": "```python\ndef digitalSum(array, sum, n):\n    if n == len(array):\n        return sum\n    else:\n        sum = sum + int(array[n])\n        return digitalSum(array, sum, n + 1)\n\nnumber = input(\"Enter a number: \")\ndigits = list(number)\nprint(digitalSum(digits, 0, 0))\n```",
+  "answer": [
+   "| Call | sum (on entry) | n | n = len(array)? | Action |\n|---|---|---|---|---|\n| 1 | 0 | 0 | FALSE | sum = 0 + 5 = 5; call digitalSum(digits, 5, 1) |\n| 2 | 5 | 1 | FALSE | sum = 5 + 0 = 5; call digitalSum(digits, 5, 2) |\n| 3 | 5 | 2 | FALSE | sum = 5 + 7 = 12; call digitalSum(digits, 12, 3) |\n| 4 | 12 | 3 | TRUE | return 12 |",
+   "`digits` is the list ==[\"5\", \"0\", \"7\"]==; n is the ==index== of the next digit",
+   "The running total is ==passed as a parameter==, so the ==base case== (n = 3 = len(array)) returns the final sum",
+   "Each earlier call simply ==returns== the value it receives; output: ==12=="
+  ],
+  "sources": [
+   "REC 24"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.5",
+  "command": "Trace",
+  "marks": 4,
+  "question": "Trace the call `binary_search(myList, 42)` in the recursive binary search below, showing the list A, middle and A[middle] for each call.",
+  "context": "```python\ndef binary_search(A, item):\n    if len(A) == 0:\n        return False\n    else:\n        middle = len(A) // 2\n        if A[middle] == item:\n            return True\n        elif A[middle] > item:\n            return binary_search(A[:middle], item)\n        else:\n            return binary_search(A[middle + 1:], item)\n\nmyList = [1, 2, 3, 5, 8, 22, 34, 42, 87, 103]\nprint(binary_search(myList, 4))\nprint(binary_search(myList, 42))\n```",
+  "answer": [
+   "| Call | A | middle | A[middle] | Action |\n|---|---|---|---|---|\n| 1 | [1, 2, 3, 5, 8, 22, 34, 42, 87, 103] | 5 | 22 | 22 < 42: search A[6:] |\n| 2 | [34, 42, 87, 103] | 2 | 87 | 87 > 42: search A[:2] |\n| 3 | [34, 42] | 1 | 42 | found: return True |",
+   "Each call checks the ==middle item== and ==calls itself== on the ==half== that could contain the item (`A[:middle]` or `A[middle + 1:]`)",
+   "The third call finds 42 and returns ==True==",
+   "True is ==passed back== through the earlier calls (each `return binary_search(...)`) to the original call"
+  ],
+  "sources": [
+   "REC 33",
+   "SRCH 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.5",
+  "command": "Trace",
+  "marks": 5,
+  "question": "Trace the call `binary_search(myList, 4)` in the same recursive binary search, showing the list A, middle and A[middle] for each call, and state the value returned.",
+  "context": "```python\ndef binary_search(A, item):\n    if len(A) == 0:\n        return False\n    else:\n        middle = len(A) // 2\n        if A[middle] == item:\n            return True\n        elif A[middle] > item:\n            return binary_search(A[:middle], item)\n        else:\n            return binary_search(A[middle + 1:], item)\n\nmyList = [1, 2, 3, 5, 8, 22, 34, 42, 87, 103]\nprint(binary_search(myList, 4))\nprint(binary_search(myList, 42))\n```",
+  "answer": [
+   "| Call | A | middle | A[middle] | Action |\n|---|---|---|---|---|\n| 1 | [1, 2, 3, 5, 8, 22, 34, 42, 87, 103] | 5 | 22 | 22 > 4: search A[:5] |\n| 2 | [1, 2, 3, 5, 8] | 2 | 3 | 3 < 4: search A[3:] |\n| 3 | [5, 8] | 1 | 8 | 8 > 4: search A[:1] |\n| 4 | [5] | 0 | 5 | 5 > 4: search A[:0] |\n| 5 | [] |  |  | empty list: return False |",
+   "Call 1: 22 > 4, so the ==left half== `A[:5]` is searched",
+   "Call 2: 3 < 4, so the ==right part== `A[3:]` = [5, 8] is searched",
+   "Calls 3–4 narrow the list to [5] and then to an ==empty list==",
+   "Call 5 reaches the ==base case== (an ==empty list==, length 0) and ==False== is returned (5 calls)"
+  ],
+  "sources": [
+   "REC 33",
+   "SRCH 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.5",
+  "command": "Trace",
+  "marks": 4,
+  "question": "Trace the call `power(2, 5)` in the recursive function below, showing each call and the value it returns, and state the output.",
+  "context": "```python\ndef power(base, exp):\n    if exp == 0:\n        return 1\n    return base * power(base, exp - 1)\n\nprint(power(2, 5))\n```",
+  "answer": [
+   "| Call | exp | Returns |\n|---|---|---|\n| power(2, 5) | 5 | 2 × power(2, 4) = 32 |\n| power(2, 4) | 4 | 2 × power(2, 3) = 16 |\n| power(2, 3) | 3 | 2 × power(2, 2) = 8 |\n| power(2, 2) | 2 | 2 × power(2, 1) = 4 |\n| power(2, 1) | 1 | 2 × power(2, 0) = 2 |\n| power(2, 0) | 0 | 1 (base case) |",
+   "Each call ==reduces exp by 1== (smaller problem)",
+   "power(2, 0) is the ==base case== and returns 1",
+   "Values are multiplied during ==unwinding==; output: ==32=="
+  ],
+  "sources": [
+   "REC 21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.5",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace the call `multiply(4, 3)` in the recursive function below, showing each call and its return value, and state the output.",
+  "context": "```python\ndef multiply(a, b):\n    if b == 0:\n        return 0\n    return a + multiply(a, b - 1)\n\nprint(multiply(4, 3))\n```",
+  "answer": [
+   "| Call | b = 0? | Returns |\n|---|---|---|\n| multiply(4, 3) | FALSE | 4 + multiply(4, 2) = 12 |\n| multiply(4, 2) | FALSE | 4 + multiply(4, 1) = 8 |\n| multiply(4, 1) | FALSE | 4 + multiply(4, 0) = 4 |\n| multiply(4, 0) | TRUE | 0 |",
+   "The function multiplies by ==repeated addition==, reducing b by 1 each call",
+   "Output: ==12=="
+  ],
+  "sources": [
+   "REC 21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.5",
+  "command": "Trace",
+  "marks": 4,
+  "question": "Trace the call `gcd(48, 18)` in the recursive function below (Euclid's algorithm for the greatest common divisor), showing a, b and a % b for each call.",
+  "context": "```python\ndef gcd(a, b):\n    if b == 0:\n        return a\n    return gcd(b, a % b)\n\nprint(gcd(48, 18))\n```",
+  "answer": [
+   "| Call | a | b | a % b | Action |\n|---|---|---|---|---|\n| 1 | 48 | 18 | 12 | call gcd(18, 12) |\n| 2 | 18 | 12 | 6 | call gcd(12, 6) |\n| 3 | 12 | 6 | 0 | call gcd(6, 0) |\n| 4 | 6 | 0 |  | b is 0: return 6 |",
+   "Each call passes ==b== and the ==remainder a % b== (MOD), so the numbers get ==smaller==",
+   "gcd(6, 0) is the ==base case== and returns ==6==",
+   "The value 6 is ==returned unchanged== through each earlier call; output: ==6=="
+  ],
+  "answer_note": "Not on the slides: Euclid's algorithm (used here as a simple non-branching recursive function to trace).",
+  "sources": [
+   "REC 21",
+   "PF 6"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.4.5",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the output of the following recursive digital-sum code.",
+  "context": "```python\ndef digitalSum(n):  # function to add the values of a number\n    if n <= 0:\n        return 0\n    else:\n        digit = n % 10\n        n = n // 10\n        return digit + digitalSum(n)\n\nprint(digitalSum(12234))\nprint(digitalSum(2019))\n```",
+  "answer": [
+   "`12`: 4 + 3 + 2 + 2 + 1 (the ==sum of the digits== of 12234)",
+   "`12`: 9 + 1 + 0 + 2 (digits of 2019); each call adds the ==last digit== to the digital sum of the ==remaining digits=="
+  ],
+  "sources": [
+   "REC 22",
+   "REC 23"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.5",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the output of the recursive binary search program below.",
+  "context": "```python\ndef binary_search(A, item):\n    if len(A) == 0:\n        return False\n    else:\n        middle = len(A) // 2\n        if A[middle] == item:\n            return True\n        elif A[middle] > item:\n            return binary_search(A[:middle], item)\n        else:\n            return binary_search(A[middle + 1:], item)\n\nmyList = [1, 2, 3, 5, 8, 22, 34, 42, 87, 103]\nprint(binary_search(myList, 4))\nprint(binary_search(myList, 42))\n```",
+  "answer": [
+   "`False`: 4 is ==not in the list==, so the list eventually becomes ==empty== (the base case returning False)",
+   "`True`: 42 is found as the ==middle item== of a sub-list"
+  ],
+  "sources": [
+   "REC 33",
+   "SRCH 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.5",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the output of the following recursive function, showing the calls made.",
+  "context": "```python\ndef total(nums):\n    if len(nums) == 0:\n        return 0\n    return nums[0] + total(nums[1:])\n\nprint(total([4, 7, 1]))\n```",
+  "answer": [
+   "total([4, 7, 1]) = 4 + total([7, 1]) = 4 + 7 + total([1]) = 4 + 7 + 1 + total([])",
+   "total([]) is the ==base case== (empty list) and returns ==0==",
+   "Output: ==12== – each call adds the ==first item== to the total of the ==rest of the list=="
+  ],
+  "sources": [
+   "REC 21",
+   "REC 24"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.5",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the output of the following recursive function.",
+  "context": "```python\ndef reverse(s):\n    if len(s) <= 1:\n        return s\n    return reverse(s[1:]) + s[0]\n\nprint(reverse(\"STACK\"))\n```",
+  "answer": [
+   "reverse(\"STACK\") = reverse(\"TACK\") + \"S\" = reverse(\"ACK\") + \"T\" + \"S\" = ...",
+   "reverse(\"K\") is the ==base case== (length ≤ 1) and returns \"K\"",
+   "During ==unwinding== the first characters are added ==after== the reversed rest: output ==KCATS=="
+  ],
+  "sources": [
+   "REC 21",
+   "PF 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.5",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "Deduce the output of the following recursive procedure and explain the order of the lines.",
+  "context": "```python\ndef show(n):\n    if n > 0:\n        print(\"down\", n)\n        show(n - 1)\n        print(\"up\", n)\n\nshow(3)\n```",
+  "answer": [
+   "Output: `down 3`, `down 2`, `down 1`, `up 1`, `up 2`, `up 3`",
+   "The \"down\" lines are printed ==before== each recursive call, during ==winding== (3, 2, 1)",
+   "show(0) is the ==base case== (does nothing because n > 0 is false)",
+   "The \"up\" lines are ==after== the recursive call, so they only run during ==unwinding==, in ==reverse order== (1, 2, 3), as each call is ==popped off the stack=="
+  ],
+  "sources": [
+   "REC 7",
+   "REC 29"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.5",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the output of the following recursive function and state its purpose.",
+  "context": "```python\ndef mystery(n):\n    if n < 10:\n        return 1\n    return 1 + mystery(n // 10)\n\nprint(mystery(4096))\nprint(mystery(7))\n```",
+  "answer": [
+   "mystery(4096) = 1 + mystery(409) = 1 + 1 + mystery(40) = 1 + 1 + 1 + mystery(4) = 1 + 1 + 1 + 1 → `4`",
+   "mystery(7) is the ==base case== (n < 10) → `1`",
+   "Purpose: it ==counts the number of digits== in n (each call removes one digit with ==// 10==)"
+  ],
+  "sources": [
+   "REC 25",
+   "PF 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.4.5",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why the recursive binary search below uses more memory than the iterative binarySearch, which uses the variables left, right and mid.",
+  "context": "```python\ndef binary_search(A, item):\n    if len(A) == 0:\n        return False\n    else:\n        middle = len(A) // 2\n        if A[middle] == item:\n            return True\n        elif A[middle] > item:\n            return binary_search(A[:middle], item)\n        else:\n            return binary_search(A[middle + 1:], item)\n\nmyList = [1, 2, 3, 5, 8, 22, 34, 42, 87, 103]\nprint(binary_search(myList, 4))\nprint(binary_search(myList, 42))\n```",
+  "answer": [
+   "Each recursive call is ==pushed onto the stack== with its own ==return address and local variables==, so memory grows with the number of calls (about log₂ n)",
+   "The slices `A[:middle]` and `A[middle + 1:]` create ==new copies== of part of the list on every call, using ==extra memory== (and time to copy)",
+   "The iterative version only updates ==three integer variables== in a loop over the ==original list==, so it uses ==O(1)== extra memory"
+  ],
+  "answer_note": "Not on the slides: that slicing copies the list.",
+  "sources": [
+   "REC 29",
+   "REC 31",
+   "REC 33"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.4.5",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain what happens when `countdown(-1)` is called, using the countdown procedure below.",
+  "context": "```python\ndef countdown(n):\n    if n == 0:\n        print('Blastoff!')\n    else:\n        print(n)\n        return countdown(n - 1)\n```",
+  "answer": [
+   "n = −1 is ==not 0==, so the recursive case runs and calls countdown(−2), then countdown(−3), ...",
+   "n moves ==further away== from 0, so the ==base case is never reached== (infinite recursion)",
+   "Every call is pushed onto the stack until it is full: a ==stack overflow== (RecursionError in Python) stops the program; using `n <= 0` as the base case would prevent this"
+  ],
+  "answer_note": "Not on the slides: the RecursionError name.",
+  "sources": [
+   "REC 19",
+   "REC 28"
+  ],
+  "beyond_slides": true
+ }
+]

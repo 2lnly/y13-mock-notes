@@ -1,0 +1,1963 @@
+[
+ {
+  "statement": "A2.2.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term network topology.",
+  "answer": [
+   "The ==arrangement/layout of the nodes (devices) and the connections (links)== in a network",
+   "i.e. ==how the devices are connected== to each other, e.g. ==star, mesh or hybrid==."
+  ],
+  "answer_note": "Not on the slides: the slides describe each topology but do not define the term.",
+  "sources": [
+   "NET2 3-6"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A2.2.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term data collision.",
+  "answer": [
+   "A data collision happens when ==two devices transmit at the same time== over a ==shared connection==",
+   "so the signals ==interfere/corrupt each other== and the data has to be ==re-sent==."
+  ],
+  "answer_note": "Not on the slides: the slides rate collisions for each topology but do not define the term.",
+  "sources": [
+   "NET2 13"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A2.2.1",
+  "command": "State",
+  "marks": 3,
+  "question": "State the three network topologies in the IB syllabus.",
+  "answer": [
+   "==Star==",
+   "==Mesh==",
+   "==Hybrid=="
+  ],
+  "sources": [
+   "NET2 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.1",
+  "command": "State",
+  "marks": 5,
+  "question": "State five factors to consider when choosing a network topology.",
+  "answer": [
+   "==Reliability==",
+   "==Transmission speed==",
+   "==Scalability==",
+   "==Data collisions==",
+   "==Cost=="
+  ],
+  "sources": [
+   "NET2 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.1",
+  "command": "State",
+  "marks": 2,
+  "question": "State two advantages of a hybrid topology.",
+  "answer": [
+   "==Simple to modify nodes== – adding or removing.",
+   "==More secure== (segmentation).",
+   "==Simpler error detection==.",
+   "==Suited to large geographical areas==.",
+   "==High volume traffic handled well=="
+  ],
+  "answer_note": "Award [1] per advantage, up to [2].",
+  "sources": [
+   "NET2 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.1",
+  "command": "State",
+  "marks": 2,
+  "question": "State two disadvantages of a hybrid topology.",
+  "answer": [
+   "==Complex design, installation and maintenance==.",
+   "==Higher costs== due to the cables and other physical devices required.",
+   "==More cables and physical devices== are needed."
+  ],
+  "answer_note": "Award [1] per disadvantage, up to [2].",
+  "sources": [
+   "NET2 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.1",
+  "command": "Identify",
+  "marks": 3,
+  "question": "Identify the most suitable topology (star, mesh or hybrid) for each of the following.",
+  "context": "(a) A home with a router, two laptops, a printer and a games console.\n(b) A university with several campuses, each with buildings for different departments.\n(c) An air-traffic control system where the network must never go down.",
+  "answer": [
+   "(a) ==Star== – ideal for a small setting: lower cost, easy to install, suits a low device count.",
+   "(b) ==Hybrid== – connects multiple campuses/buildings, each with its own backbone to suit its needs.",
+   "(c) ==Mesh== – redundant paths give the high reliability that is paramount."
+  ],
+  "sources": [
+   "NET2 4-6",
+   "NET2 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.1",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe a star topology.",
+  "answer": [
+   "All nodes are ==connected to a central node / switch==, each by its ==own cable==.",
+   "The ==switch forwards messages to the destination node==; suitable for ==small homes/offices with a lower number of devices==."
+  ],
+  "answer_note": "The slide says the switch 'routes' messages; strictly a switch forwards frames within the LAN and a router routes packets between networks.",
+  "sources": [
+   "NET2 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.1",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe a mesh topology.",
+  "answer": [
+   "Each node has an ==immediate, direct connection to every other node== (fully connected).",
+   "Suited to ==large, complex systems where reliability is paramount== (governments, aviation), as there are ==redundant paths==; can also provide ==internet access in areas with limited infrastructure==."
+  ],
+  "sources": [
+   "NET2 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe a hybrid topology.",
+  "answer": [
+   "==Combines two or more other topologies== (e.g. several stars joined by a backbone).",
+   "==Each subnetwork can be organised independently==, built to the ==specific needs of that department/area==.",
+   "Can ==easily expand== – new departments are added ==without redesigning the whole system==; suited to ==larger scenarios==."
+  ],
+  "sources": [
+   "NET2 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the reliability of star, mesh and hybrid topologies.",
+  "answer": [
+   "Star: ==moderate== – if the ==central hub/switch fails, the entire network goes down==, but one broken cable only affects ==one device==.",
+   "Mesh: ==high== – ==multiple redundant paths==, so if one link or node fails the data is ==rerouted==.",
+   "Hybrid: ==high/moderate== – it ==inherits the redundancy of the topologies it is built from==; some individual areas may be affected by a failure."
+  ],
+  "sources": [
+   "NET2 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the transmission speed of star, mesh and hybrid topologies.",
+  "answer": [
+   "Star: ==fast== – normal loads travel quickly with ==few bottlenecks==, going node → hub directly, but speed ==depends on the central hub's capacity==.",
+   "Mesh: ==very fast== – ==dedicated point-to-point links== allow ==simultaneous transmission without sharing bandwidth==.",
+   "Hybrid: ==variable== – depends on the ==topologies used and the central backbone==."
+  ],
+  "sources": [
+   "NET2 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the scalability of star, mesh and hybrid topologies.",
+  "answer": [
+   "Star: ==high== – easy to add a device by ==plugging it into the hub/switch==, but ==limited by the number of available ports==.",
+   "Mesh: ==low== – every node needs ==connections to every other node==, so adding one is possible but ==a lot of work==.",
+   "Hybrid: ==high== – a new subnet can be added ==without affecting the existing segments==."
+  ],
+  "sources": [
+   "NET2 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how data collisions differ in star, mesh and hybrid topologies.",
+  "answer": [
+   "Star: ==low== – the central device (if a ==switch==) sends data ==directly to the intended destination==, managing traffic effectively.",
+   "Mesh: ==none== – ==dedicated point-to-point connections== mean communication between two nodes is effectively ==private== (in a fully connected mesh).",
+   "Hybrid: ==mixed== – varies with the complexity of the implementation; ==planning the segmentation== keeps collisions to a minimum."
+  ],
+  "sources": [
+   "NET2 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the cost of star, mesh and hybrid topologies.",
+  "answer": [
+   "Star: ==moderate== – needs a ==central device and a cable for each node==; ==low maintenance costs==, but costs increase with expansion.",
+   "Mesh: ==very high== – ==multiple cables per node==; ==installation and maintenance costs are high==.",
+   "Hybrid: ==high== – the ==complex architecture== increases the cost of hardware, installation and maintenance."
+  ],
+  "sources": [
+   "NET2 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.1",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between a star topology and a mesh topology.",
+  "answer": [
+   "In a star every node connects to a ==central switch==, whereas in a mesh every node ==connects directly to every other node==.",
+   "A star has a ==single point of failure== (the central switch), whereas a mesh has ==redundant paths== so data is ==rerouted== if a link fails.",
+   "A star is ==easy to scale== (plug into a port), whereas a mesh has ==low scalability== (each new node needs many new links).",
+   "A star has ==moderate cost==, whereas a mesh is ==very expensive== (multiple cables per node).",
+   "A star's speed ==depends on the central switch's capacity==, whereas a mesh is ==very fast== with dedicated links that don't share bandwidth."
+  ],
+  "answer_note": "Award [1] per paired difference, up to [4].",
+  "sources": [
+   "NET2 4-5",
+   "NET2 10-14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.1",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between a star topology and a hybrid topology in terms of reliability and cost.",
+  "answer": [
+   "Reliability: a star is ==moderate== – the whole network fails if the ==central switch fails==…",
+   "…whereas a hybrid ==inherits the redundancy== of its parts, so a failure usually only affects ==one area==.",
+   "Cost: a star is ==moderate== – one central device and one cable per node, with ==low maintenance costs==…",
+   "…whereas a hybrid is ==high== – its ==complex architecture== needs more cables and devices and costs more to install and maintain."
+  ],
+  "sources": [
+   "NET2 10",
+   "NET2 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.1",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between a mesh topology and a hybrid topology.",
+  "answer": [
+   "A mesh connects ==every node directly to every other node==, whereas a hybrid ==combines two or more topologies== (e.g. stars joined by a backbone).",
+   "A mesh is ==highly reliable== everywhere (redundant paths), whereas a hybrid ==inherits the redundancy of its parts==, so some areas may be affected by a failure.",
+   "A mesh has ==low scalability== (each new node needs many links), whereas a hybrid has ==high scalability== – a new subnet is added ==without affecting existing segments==.",
+   "A mesh has ==no collisions== and ==very fast== dedicated links, whereas a hybrid's speed and collisions are ==variable/mixed==, depending on its design and backbone; mesh cost is ==very high==, hybrid ==high=="
+  ],
+  "answer_note": "Award [1] per paired difference, up to [4].",
+  "sources": [
+   "NET2 5-6",
+   "NET2 10-14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.1",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the number of connections needed to link 6 devices in (a) a fully connected mesh topology and (b) a star topology. Show your working.",
+  "answer": [
+   "(a) Mesh: each device connects to every other: ==n(n − 1) / 2== = 6 × 5 / 2 = ==15 connections==.",
+   "(b) Star: one cable from each device to the central switch = ==6 connections==."
+  ],
+  "answer_note": "Not on the slides: the n(n − 1)/2 formula. The slides only say a mesh needs multiple cables per node. Checked: 6 × 5 / 2 = 15.",
+  "sources": [
+   "NET2 4-5",
+   "NET2 14"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A2.2.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a mesh topology is more reliable than a star topology.",
+  "answer": [
+   "In a mesh there are ==multiple redundant paths== between nodes because each node connects directly to every other node.",
+   "If one ==link or node fails==, data is ==rerouted== along another path, so communication continues.",
+   "In a star, all traffic passes through the ==central switch==; if it ==fails, the entire network goes down== (a single point of failure).",
+   "This is why mesh is used where ==reliability is paramount== (government, aviation), even though its ==cost is very high=="
+  ],
+  "answer_note": "Award [1] per point, up to [3].",
+  "sources": [
+   "NET2 5",
+   "NET2 10",
+   "NET2 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.1",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why a fully connected mesh topology has no data collisions.",
+  "answer": [
+   "Every pair of nodes has a ==dedicated point-to-point connection==…",
+   "…so their communication is effectively ==private== – no other node ==shares that link==, so transmissions cannot collide."
+  ],
+  "sources": [
+   "NET2 11",
+   "NET2 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.1",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain why a star topology is ideal for a home or small office.",
+  "answer": [
+   "It is ==lower cost== – one central device and one cable per node – with ==low maintenance costs==.",
+   "It is ==easy to install== and ==easy to add devices== by plugging them into the switch, which suits a ==low device count==.",
+   "It gives ==high bandwidth/fast transmission== with ==low collisions==, because the switch sends data straight to the destination.",
+   "A failed cable only affects ==one device==; the switch is the only single point of failure."
+  ],
+  "sources": [
+   "NET2 4",
+   "NET2 10-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a mesh topology would be unsuitable for a small office.",
+  "answer": [
+   "It is ==very expensive== – ==multiple cables per node== and high ==installation and maintenance costs==.",
+   "It has ==low scalability== – every new device needs connections to ==every other device==.",
+   "Its extreme ==redundancy is not needed== in a small office, so a cheaper ==star== gives enough reliability and speed."
+  ],
+  "sources": [
+   "NET2 12",
+   "NET2 14-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.1",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain why a hybrid topology is suitable for a college campus with several buildings.",
+  "answer": [
+   "It ==combines topologies==, e.g. a ==star in each building== joined by a ==backbone==, so ==multiple buildings/campuses can be connected==.",
+   "==Each area can be designed independently== to suit the ==needs of its department==.",
+   "It is ==highly scalable== – a new building or department can be added ==without affecting existing segments== or redesigning the network.",
+   "==Segmentation== improves ==security==, ==contains collisions== and handles ==high-volume traffic== well; a failure usually affects only ==one area==."
+  ],
+  "sources": [
+   "NET2 6-7",
+   "NET2 12",
+   "NET2 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.1",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain the effect on a star network of the central switch failing, compared with one cable failing.",
+  "answer": [
+   "If the ==central switch fails==, ==no node can communicate== – the ==entire network goes down==, because all traffic passes through it.",
+   "If ==one cable fails==, only ==the device on that cable== is cut off; the rest of the network carries on."
+  ],
+  "sources": [
+   "NET2 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a star topology works well for the individual subnets of a large network but is not used as the backbone of the whole network.",
+  "answer": [
+   "As the backbone, the ==central device would be a single point of failure== – if it failed, the ==entire network would go down==.",
+   "Its ==speed depends on the central device's capacity== and it is ==limited by the number of ports==, so it would become a ==bottleneck== for a large organisation.",
+   "As individual subnets (e.g. one star per department or floor) it is ==cheap, fast and easy to expand==, and a failure only affects ==that subnet==; the subnets are joined by a more ==reliable backbone== (hybrid)."
+  ],
+  "sources": [
+   "NET2 10-12",
+   "NET2 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.1",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "Suggest a suitable topology for the hospital's critical patient-monitoring network and justify your choice.",
+  "context": "A hospital network connects monitors at patients' beds to the nurses' stations. If the network goes down, alarms could be missed.",
+  "answer": [
+   "A ==mesh== (or a hybrid with a ==meshed backbone==)…",
+   "…because ==reliability is paramount==: ==redundant paths== mean data is ==rerouted== if a link or device fails, so monitoring is never interrupted.",
+   "Dedicated links are ==very fast== with ==no collisions==, so alerts arrive without delay; the ==high cost== is justified by the importance of the data."
+  ],
+  "sources": [
+   "NET2 5",
+   "NET2 10-14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.1",
+  "command": "Justify",
+  "marks": 3,
+  "question": "Justify the choice of a star topology for the café's network.",
+  "context": "A small café has two tills, an office PC, a receipt printer, a card reader and a few staff tablets, and offers Wi-Fi to customers.",
+  "answer": [
+   "The café's tills, office PC and printer can plug into ==one central switch/router==, and customers' phones join through a ==WAP== attached to it – only ==one device to buy and manage==, keeping ==cost low== for a small business.",
+   "New devices (e.g. another till) are added by ==plugging into a free port== or joining the Wi-Fi, so no redesign is needed for such a ==low device count==.",
+   "If one till's cable fails ==only that till is affected==; the switch is a single point of failure, but a short outage in a café is an ==acceptable risk== compared with the very high cost of a mesh."
+  ],
+  "sources": [
+   "NET2 4",
+   "NET2 10-15",
+   "NET1 36"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.2",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term reliability, in the context of servers.",
+  "answer": [
+   "The ability of a system to ==continue providing its service consistently== with ==minimal failures or downtime==."
+  ],
+  "sources": [
+   "NET2 19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term server.",
+  "answer": [
+   "A computer (or program) on a network that ==provides services or resources to other devices (clients)==…",
+   "…by ==processing their requests and sending back the requested resources==, e.g. web pages, files, email or IP addresses."
+  ],
+  "sources": [
+   "NET2 16",
+   "NET2 23"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.2",
+  "command": "List",
+  "marks": 2,
+  "question": "List two types of server.",
+  "answer": [
+   "==DNS server==",
+   "==DHCP server==",
+   "==File server==",
+   "==Mail server==",
+   "==Proxy server==",
+   "==Web server=="
+  ],
+  "answer_note": "Award [1] per server, up to [2].",
+  "sources": [
+   "NET2 2",
+   "NET2 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.2",
+  "command": "State",
+  "marks": 4,
+  "question": "State four factors to consider when describing servers.",
+  "answer": [
+   "==Function==",
+   "==Scalability==",
+   "==Reliability==",
+   "==Security=="
+  ],
+  "sources": [
+   "NET2 1",
+   "NET2 16-19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.2",
+  "command": "Identify",
+  "marks": 1,
+  "question": "Identify a server that allows for multi-user collaboration on shared files and data.",
+  "answer": [
+   "A ==file server== – ==centralised storage== on the network that allows ==file sharing and collaboration==."
+  ],
+  "answer_note": "Adapted from the teacher's example on NET2 2 ('multi-user collaboration on a database'). The six servers on the syllabus do not include a database server; the file server is the one described as allowing sharing and collaboration.",
+  "sources": [
+   "NET2 2",
+   "NET2 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.2",
+  "command": "Identify",
+  "marks": 4,
+  "question": "Identify the type of server described in each of the following.",
+  "context": "(a) Translates www.example.com into an IP address.\n(b) Sits between users and the internet, caching web pages and filtering content.\n(c) Automatically gives each new device on the network an IP address.\n(d) Sends, receives and stores email messages using SMTP.",
+  "answer": [
+   "(a) ==DNS server==.",
+   "(b) ==Proxy server==.",
+   "(c) ==DHCP server==.",
+   "(d) ==Mail server=="
+  ],
+  "sources": [
+   "NET2 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.2",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe the function of a DHCP server.",
+  "answer": [
+   "==Automatically assigns IP addresses and network settings== to devices ==when they join a network==.",
+   "This ==saves time== (no ==manual configuration==) and ==addresses can be reused==."
+  ],
+  "sources": [
+   "NET2 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.2",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe the function of a DNS server.",
+  "answer": [
+   "==Translates domain names== (the host part of a URL, e.g. www.example.com) ==into IP addresses==…",
+   "…using a ==distributed, hierarchical system of servers==, helping to ==route mail== and ==connect devices on global networks==."
+  ],
+  "answer_note": "The slide says DNS translates 'URLs'; strictly it translates the domain name part of a URL.",
+  "sources": [
+   "NET2 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the function of a proxy server.",
+  "answer": [
+   "Acts as a ==middleman between a device and the internet== – ==all requests go via it==.",
+   "==Hides the user's IP address==, as only the ==proxy's IP== is shared with websites.",
+   "Allows ==caching of web pages==, ==content filtering== and ==controlling network traffic==."
+  ],
+  "sources": [
+   "NET2 16",
+   "NET4B 21-22"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the function of a file server.",
+  "answer": [
+   "==Centralised storage== on a network that keeps ==all data in one place== rather than across many hard drives.",
+   "Allows ==file sharing and collaboration== between users.",
+   "Simplifies ==backup, recovery, security and access controls==."
+  ],
+  "sources": [
+   "NET2 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the function of a web server.",
+  "answer": [
+   "==Stores, processes and delivers web page files== – it stores the content for the pages.",
+   "Handles ==HTTP(S) requests== sent from ==client web browsers== and returns the requested pages.",
+   "Uses ==security and encryption== (HTTPS) when sending data."
+  ],
+  "sources": [
+   "NET2 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the function of a mail server.",
+  "answer": [
+   "A ==digital post office== used to ==send, receive and store email messages== across a network.",
+   "Uses protocols such as ==SMTP== and ==routes mail using DNS==.",
+   "Allows users to ==access their mail across multiple devices==."
+  ],
+  "sources": [
+   "NET2 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.2",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe a security consideration for a DNS server.",
+  "answer": [
+   "It must be protected against ==attackers changing DNS records==…",
+   "…which would ==redirect users to malicious/fake sites== (e.g. ==pharming==)."
+  ],
+  "sources": [
+   "NET2 17",
+   "NET4B 4-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.2",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe a security consideration for a DHCP server.",
+  "answer": [
+   "The network must ==prevent rogue DHCP servers==…",
+   "…from giving devices ==false network settings== (e.g. a fake gateway or DNS server that redirects their traffic)."
+  ],
+  "sources": [
+   "NET2 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how a file server can be kept secure.",
+  "answer": [
+   "==Permissions/access controls== so users can only open the files they are allowed to.",
+   "==Authentication== so only verified users can log in.",
+   "==Encryption== of stored files, and regular ==backups== so data can be recovered."
+  ],
+  "sources": [
+   "NET2 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how a web server can be kept secure.",
+  "answer": [
+   "Use ==HTTPS== to encrypt data transmitted to and from browsers.",
+   "Use ==authentication== for administrators/users and ==firewalls== to filter traffic.",
+   "Install ==security updates== to fix known vulnerabilities."
+  ],
+  "sources": [
+   "NET2 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how a mail server can be kept secure.",
+  "answer": [
+   "==Spam filters== to block unwanted/phishing emails.",
+   "==Malware scanning== of attachments.",
+   "==Authentication== of users and ==encryption== of messages."
+  ],
+  "sources": [
+   "NET2 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.2",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe the scalability of DNS servers.",
+  "answer": [
+   "DNS is ==highly scalable== because of its ==distributed, hierarchical structure==…",
+   "…so huge numbers of domain names and requests are ==handled across many DNS servers==."
+  ],
+  "sources": [
+   "NET2 18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.2",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe the scalability of a DHCP server.",
+  "answer": [
+   "DHCP ==scales well== because it ==automatically assigns IP addresses== to increasing numbers of devices…",
+   "…rather than each new device having to be ==configured manually==."
+  ],
+  "sources": [
+   "NET2 18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.2",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe how the scalability of a web server can be managed as a website becomes more popular.",
+  "answer": [
+   "As traffic increases the server must handle ==more simultaneous requests==…",
+   "…so ==more powerful== web servers or ==additional web servers== are used to cope with the demand."
+  ],
+  "sources": [
+   "NET2 18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.2",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe the scalability of file and mail servers as an organisation grows.",
+  "answer": [
+   "More users means ==more storage and access demands== on the file server, and ==more messages, accounts and stored email== on the mail server.",
+   "==Storage and processing capacity can be increased== or ==additional servers added== to cope."
+  ],
+  "sources": [
+   "NET2 18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.2",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe the reliability of a DHCP server.",
+  "answer": [
+   "If the DHCP server fails, ==new devices may be unable to obtain valid network settings== (IP addresses) and cannot use the network.",
+   "==Backup or redundant DHCP servers== can improve reliability."
+  ],
+  "sources": [
+   "NET2 19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.2",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between a DNS server and a DHCP server.",
+  "answer": [
+   "A DNS server ==translates domain names into IP addresses== (of other computers)…",
+   "…whereas a DHCP server ==assigns IP addresses and network settings to devices== when they join the network."
+  ],
+  "sources": [
+   "NET2 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.2",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between a file server and a web server.",
+  "answer": [
+   "A file server provides ==centralised storage== so users on the network can ==share, collaborate on and back up files==…",
+   "…whereas a web server ==stores and delivers web pages==, responding to ==HTTP(S) requests from web browsers==."
+  ],
+  "sources": [
+   "NET2 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.2",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why DNS is a reliable service.",
+  "answer": [
+   "DNS is ==distributed across multiple servers==…",
+   "…so ==if one DNS server fails, another can still resolve the domain name==, keeping services available."
+  ],
+  "sources": [
+   "NET2 19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a single proxy server can become a bottleneck as the number of users grows.",
+  "answer": [
+   "==All requests go via the proxy==, so as users increase it must handle ==more requests and network traffic==.",
+   "If it cannot keep up, requests ==queue==, slowing everyone's internet access – a ==bottleneck==.",
+   "==More powerful or additional proxy servers== may be needed to avoid this."
+  ],
+  "sources": [
+   "NET2 16",
+   "NET2 18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how a proxy server can improve security for users on a network.",
+  "answer": [
+   "It ==hides users' IP addresses== – external websites only see the ==proxy's IP==.",
+   "It ==filters== content, ==blocking access to malicious or inappropriate websites==.",
+   "It ==monitors and controls== internet traffic, so suspicious activity can be spotted and blocked."
+  ],
+  "sources": [
+   "NET2 17",
+   "NET4B 21-22"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.2",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain how a proxy server can improve network performance.",
+  "answer": [
+   "It ==caches web pages==…",
+   "…so repeated requests for the same page are served from the cache, ==reducing the need to fetch pages again== from the internet (less traffic, faster response)."
+  ],
+  "sources": [
+   "NET2 16",
+   "NET4B 22"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how the reliability of a web server can be improved.",
+  "answer": [
+   "If a single web server fails, the ==website becomes unavailable==.",
+   "Using ==multiple servers / redundancy== means another server can take over.",
+   "==Load balancing== spreads requests across servers so none is overloaded, reducing failures."
+  ],
+  "sources": [
+   "NET2 19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain the impact on a company if its single mail server or file server fails, and how this risk can be reduced.",
+  "answer": [
+   "If the mail server fails, users ==cannot send, receive or access email==; if the file server fails, ==shared files become unavailable== (and data could be lost).",
+   "This is a ==single point of failure== – work that depends on it stops.",
+   "==Backup servers, redundant storage and regular backups== keep the service available and ==prevent data loss==."
+  ],
+  "sources": [
+   "NET2 19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.2",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how a DHCP server and a DNS server are both used when a student's laptop joins the school network and then opens a website.",
+  "answer": [
+   "When the laptop joins, the ==DHCP server automatically assigns it an IP address== and settings (subnet mask, gateway, ==DNS server address==).",
+   "This means the laptop can communicate on the network ==without manual configuration==.",
+   "When the student types a URL, the laptop asks the ==DNS server to translate the domain name into the web server's IP address==.",
+   "The laptop can then ==send its HTTP(S) request to that IP address==."
+  ],
+  "sources": [
+   "NET2 16",
+   "NET1 67",
+   "NET1 69"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a school would use a proxy server.",
+  "answer": [
+   "==Content filtering== – blocks students from ==inappropriate or malicious websites==.",
+   "==Monitoring and controlling== internet usage, as ==all requests go via the proxy==.",
+   "==Caching== commonly used pages ==reduces internet traffic==, and ==hiding internal IP addresses== adds security."
+  ],
+  "sources": [
+   "NET2 16",
+   "NET4B 21-22"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.2",
+  "command": "Suggest",
+  "marks": 2,
+  "question": "Suggest how the company could improve the reliability of its internet access.",
+  "context": "All 300 employees of a company access the internet through a single proxy server. When it crashed last week, nobody could use the internet.",
+  "answer": [
+   "Add a ==redundant/backup proxy server==…",
+   "…so that if one proxy fails the other takes over, removing the ==single point of failure== (load balancing between them also avoids a bottleneck)."
+  ],
+  "sources": [
+   "NET2 18-19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.3",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the client-server model.",
+  "answer": [
+   "==Clients send requests to a central server== (often all connected via a switch)…",
+   "…and the ==server processes the requests and sends back the requested resources==."
+  ],
+  "sources": [
+   "NET2 21",
+   "NET2 23"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.3",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the peer-to-peer (P2P) model.",
+  "answer": [
+   "A ==direct connection between different devices (peers)== with ==no central server==…",
+   "…it is ==decentralised== – each peer ==uses and shares its own resources== (e.g. files, processing) with other peers."
+  ],
+  "sources": [
+   "NET2 22",
+   "NET2 25-26"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.3",
+  "command": "State",
+  "marks": 2,
+  "question": "State two benefits of the client-server model.",
+  "answer": [
+   "==Centralised control / security==.",
+   "==Scalability== – more powerful servers or more clients can be added.",
+   "==Easier backups==.",
+   "==Better performance== from dedicated servers."
+  ],
+  "answer_note": "Award [1] per benefit, up to [2].",
+  "sources": [
+   "NET2 24"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.3",
+  "command": "State",
+  "marks": 2,
+  "question": "State two drawbacks of peer-to-peer models.",
+  "answer": [
+   "==Less centralised control/security==.",
+   "==Harder to manage==.",
+   "==Harder to back up==.",
+   "==Security risk== – peers have different levels of security.",
+   "==Inconsistent performance==.",
+   "==More difficult to administer as it grows=="
+  ],
+  "answer_note": "Award [1] per drawback, up to [2].",
+  "sources": [
+   "NET2 20",
+   "NET2 26"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.3",
+  "command": "Identify",
+  "marks": 4,
+  "question": "Identify the most suitable networking model (client-server or peer-to-peer) for each of the following applications.",
+  "context": "(a) Web browsing.\n(b) Online banking.\n(c) A cryptocurrency blockchain.\n(d) Sharing large files directly between users' computers.",
+  "answer": [
+   "(a) ==Client-server== – browsers request pages from a ==web server==.",
+   "(b) ==Client-server== – ==centralised control and security== of account data on the bank's servers.",
+   "(c) ==Peer-to-peer== – decentralised; many independent nodes hold copies and verify blocks.",
+   "(d) ==Peer-to-peer== – peers ==share files directly== using their own resources."
+  ],
+  "sources": [
+   "NET2 16",
+   "NET2 20",
+   "NET2 24-26"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.3",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe two benefits of the client-server model over the peer-to-peer model.",
+  "answer": [
+   "==Centralised control/security==: systems, user profiles, data, firewalls and policies can be ==updated in one place==…",
+   "…whereas in P2P each peer must be configured and secured separately.",
+   "==Easier backups==: ==centralised data storage== makes backing up simpler…",
+   "…whereas P2P data is spread across many peers.",
+   "==Better performance==: ==dedicated, powerful servers== handle specific workloads, whereas peers' performance is ==inconsistent==."
+  ],
+  "answer_note": "This is the teacher's example question (NET2 20). [1] per benefit and [1] for its description, up to [4].",
+  "sources": [
+   "NET2 20",
+   "NET2 24",
+   "NET2 26"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.3",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe two drawbacks of the client-server model.",
+  "answer": [
+   "==Single point of failure==: if the central server fails, the ==whole network is affected==.",
+   "==Single point of risk==: if the central server is ==compromised, all the other devices are exposed==.",
+   "==Complex maintenance==: a ==specialised IT team== is needed for set-up, maintenance and problem solving.",
+   "==Cost==: ==expensive hardware== is needed for the central server to cope with demand.",
+   "==Limited growth==: clients can only be added until ==all connections (ports) are used==, and more hardware costs more."
+  ],
+  "answer_note": "[1] per drawback and [1] for its description, up to [4].",
+  "sources": [
+   "NET2 24"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.3",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe two benefits of the peer-to-peer model.",
+  "answer": [
+   "==No central point of failure==: if one peer fails, the ==others can continue to communicate==.",
+   "==Lower cost==: ==no expensive dedicated server== is needed – peers use their own resources.",
+   "==Easy to set up==: suitable for small networks ==without dedicated server infrastructure==.",
+   "==Resource sharing / distributed workload==: peers share files and processing ==directly==, rather than relying on one central server.",
+   "==Scalability==: ==adding peers also adds resources== such as processing power or storage."
+  ],
+  "answer_note": "[1] per benefit and [1] for its description, up to [4].",
+  "sources": [
+   "NET2 26"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.3",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between how the client-server and peer-to-peer models are organised.",
+  "answer": [
+   "In client-server, ==clients send requests to a central server==, whereas in P2P devices ==connect directly to each other==.",
+   "In client-server, ==dedicated servers provide the resources==, whereas in P2P ==each peer provides its own resources== (both client and server).",
+   "Client-server is ==centralised== (one place for control, security, data), whereas P2P is ==decentralised==.",
+   "Client-server needs ==expensive server hardware and an IT team==, whereas P2P ==needs no dedicated server== and is easy to set up."
+  ],
+  "answer_note": "Award [1] per paired difference, up to [4].",
+  "sources": [
+   "NET2 23-26"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.3",
+  "command": "Compare and contrast",
+  "marks": 6,
+  "question": "Compare and contrast the client-server and peer-to-peer networking models.",
+  "answer": [
+   "Similarity: both let devices ==share resources and data across a network== (e.g. files).",
+   "Similarity: both can ==grow by adding devices== – more clients, or more peers (which also add resources).",
+   "Difference: client-server is ==centralised==, with control, security and updates managed ==in one place==, whereas P2P has ==no central control== and each peer is managed separately.",
+   "Difference: client-server has a ==single point of failure/risk== (the server), whereas in P2P ==failure of one peer does not stop the others==.",
+   "Difference: client-server needs ==expensive dedicated servers and specialist staff==, whereas P2P is ==cheaper and easy to set up==.",
+   "Difference: client-server has ==easier centralised backups== and ==consistent performance==, whereas P2P is ==harder to back up== and performance is ==inconsistent== between peers."
+  ],
+  "answer_note": "Award up to [2] for similarities and up to [4] for differences.",
+  "sources": [
+   "NET2 23-26"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.3",
+  "command": "Compare and contrast",
+  "marks": 4,
+  "question": "Compare and contrast client-server and peer-to-peer as a solution for an email service.",
+  "answer": [
+   "Similarity: both could ==transfer messages between users' devices over the network==.",
+   "Client-server: a ==mail server== acts as a ==digital post office== that ==stores messages== until the recipient connects, and users can ==access mail from multiple devices==; P2P has no central store, so the ==recipient's device would have to be online== to receive a message.",
+   "Client-server: ==spam filters, malware scanning and authentication== can be applied ==centrally==; in P2P, peers have ==different levels of security==.",
+   "Client-server: ==centralised backups== of mailboxes; in P2P messages are ==spread across peers== and harder to back up – so client-server is more suitable for email."
+  ],
+  "answer_note": "This is the teacher's example question (NET2 20), which uses 'Compare'.",
+  "sources": [
+   "NET2 16-17",
+   "NET2 20",
+   "NET2 24-26"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.3",
+  "command": "Compare and contrast",
+  "marks": 4,
+  "question": "Compare and contrast the client-server and peer-to-peer models in terms of scalability and security.",
+  "answer": [
+   "Scalability – similarity: both can grow by ==adding more devices==.",
+   "Scalability – difference: client-server grows by adding a ==more powerful server== or clients, but only ==until the ports are used== and at ==extra hardware cost==; in P2P ==adding peers also adds resources==, but the network becomes ==more difficult to administer as it grows==.",
+   "Security – client-server has ==centralised control==: firewalls, policies and updates are set ==in one place==, but the server is a ==single point of risk== – if it is exposed, all devices are exposed.",
+   "Security – P2P has ==no central server controlling accounts, permissions or updates==, and peers have ==different levels of security==, so consistent protection is ==harder to maintain==."
+  ],
+  "answer_note": "The teacher's exam-tip version (NET2 2) asks about 'scalability and data collisions'; the slides do not cover data collisions for these models, so this version uses security.",
+  "sources": [
+   "NET2 24",
+   "NET2 26"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.3",
+  "command": "Sketch",
+  "marks": 3,
+  "question": "Sketch and label a diagram showing a client-server model in a school, with a file server, a switch and four client computers.",
+  "answer": [
+   "The ==file server== and ==four clients== are each connected to a central ==switch== (star layout).",
+   "All devices are ==labelled== (server, switch, client 1–4).",
+   "Arrows/labels show ==clients sending requests== to the server and the ==server returning the requested resources==."
+  ],
+  "answer_note": "Adapted from the teacher's example (NET2 20).",
+  "sources": [
+   "NET2 2",
+   "NET2 20-21",
+   "NET2 23"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a peer-to-peer model is suitable for a blockchain.",
+  "answer": [
+   "A blockchain is ==decentralised== – there is ==no central server== that controls it; peers connect ==directly==.",
+   "==Every peer holds a copy== of the data and helps ==verify blocks==, sharing the workload (==distributed workload==).",
+   "There is ==no central point of failure== – if some peers fail, the others continue."
+  ],
+  "answer_note": "This is the teacher's example question (NET2 20).",
+  "sources": [
+   "NET2 20",
+   "NET2 25-26",
+   "NET1 19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.3",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why a single point of failure is a drawback of the client-server model.",
+  "answer": [
+   "All clients ==depend on the central server== for resources…",
+   "…so if the ==server fails, the whole network is affected== – no client can get its data or services."
+  ],
+  "sources": [
+   "NET2 24"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.3",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why backups are easier in the client-server model than in the peer-to-peer model.",
+  "answer": [
+   "In client-server the data is ==stored centrally== on the server, so it can be ==backed up in one place==…",
+   "…whereas in P2P data is ==distributed across different peers==, so each would need backing up."
+  ],
+  "sources": [
+   "NET2 24",
+   "NET2 26"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.3",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why a peer-to-peer network can have inconsistent performance.",
+  "answer": [
+   "Peers have ==different processing power, storage and connection speeds==…",
+   "…so the speed of a download or task ==depends on which peers are providing the resource==."
+  ],
+  "sources": [
+   "NET2 26"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why security is harder to maintain in a peer-to-peer network than in a client-server network.",
+  "answer": [
+   "There is ==no central server controlling accounts, permissions, security policies or updates==.",
+   "Each peer must be ==configured and updated separately==, and peers may have ==different levels of security==.",
+   "One ==poorly secured peer== can expose the shared resources, so ==consistent protection== is hard."
+  ],
+  "sources": [
+   "NET2 26"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a VoIP (internet phone call) application might connect callers using a peer-to-peer model.",
+  "answer": [
+   "Once the call is set up, voice data can travel ==directly between the two callers' devices==, with ==no central server== in the path.",
+   "This ==reduces delay== (latency), which matters for a real-time conversation, and ==avoids a bottleneck== at a central server.",
+   "The ==workload is distributed== – each peer uses its own resources – so the provider needs ==less expensive server infrastructure==."
+  ],
+  "answer_note": "Not on the slides: VoIP is a syllabus example application, but the slides do not discuss it. Many VoIP services still use a central server to find users and set up the call.",
+  "sources": [
+   "NET2 25-26"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A2.2.3",
+  "command": "Justify",
+  "marks": 2,
+  "question": "Justify the choice of the client-server model for online banking.",
+  "answer": [
+   "==Centralised control/security==: the bank can apply firewalls, policies and updates to protect customers' accounts ==in one place==.",
+   "==Dedicated, powerful servers== give ==better performance== and ==easier centralised backups== of financial data, so no transactions are lost."
+  ],
+  "answer_note": "This is the teacher's example question (NET2 20).",
+  "sources": [
+   "NET2 20",
+   "NET2 24"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.3",
+  "command": "Justify",
+  "marks": 4,
+  "question": "Justify the choice to use a peer-to-peer model in a network with limited data transfer speed.",
+  "answer": [
+   "In client-server, ==every request and response passes through the central server==, so its connection becomes a ==bottleneck== on a slow network.",
+   "In P2P, peers ==share resources directly with each other==, so traffic is ==spread across many links== instead of one.",
+   "The ==workload is distributed== between peers, so no single device or link has to carry all the data.",
+   "There is ==no central point of failure==, and ==adding peers adds resources== that can serve data to others."
+  ],
+  "answer_note": "This is the teacher's example question (NET2 2). The slides list the benefits; applying them to a slow network is the reasoning expected.",
+  "sources": [
+   "NET2 2",
+   "NET2 24",
+   "NET2 26"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.3",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate the use of a peer-to-peer network for a small design business.",
+  "context": "A design business has five employees who share project files and one printer.",
+  "answer": [
+   "Strength: ==lower cost== – no expensive dedicated server is needed, as each computer uses its own resources.",
+   "Strength: ==easy to set up== for a small network ==without server infrastructure== or a specialised IT team.",
+   "Strength: ==no central point of failure== – if one computer fails, the others can still share files.",
+   "Limitation: ==harder to back up== – design files are spread across different computers rather than in one place.",
+   "Limitation: ==less centralised security== – each computer has its own permissions and updates, so protection may be ==inconsistent==.",
+   "Limitation: ==inconsistent performance== – the computers have different processing power, storage and connection speeds, so opening large design files from a slow peer may lag.",
+   "Conclusion: with only five staff, the ==low cost and simplicity== make P2P suitable, provided the business sets up a ==regular backup routine== and keeps every machine updated; as it grows, ==client-server== would become better."
+  ],
+  "answer_note": "Award up to [5] for strengths and limitations (at least 2 on each side) and [1] for a reasoned conclusion.",
+  "sources": [
+   "NET2 24-26"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term network segmentation.",
+  "answer": [
+   "The process of ==dividing a larger network into smaller, separate sections called segments==…",
+   "…and ==controlling how traffic moves between them==."
+  ],
+  "sources": [
+   "NET2 28"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term subnetting.",
+  "answer": [
+   "==Dividing a large IP network into smaller logical subnets==…",
+   "…by using a ==subnet mask / CIDR notation== to ==borrow bits from the host portion== and turn them into network bits."
+  ],
+  "sources": [
+   "NET2 41"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term virtual local area network (VLAN).",
+  "answer": [
+   "A ==logical grouping of devices== that forms a ==smaller, separate broadcast domain==…",
+   "…even when those devices ==use the same physical switches== (or are on different switches)."
+  ],
+  "sources": [
+   "NET2 43"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term network congestion.",
+  "answer": [
+   "When the ==amount of traffic competing for network capacity becomes excessive==…",
+   "…resulting in ==delays, queuing, packet loss or reduced performance==."
+  ],
+  "sources": [
+   "NET2 36"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the principle of least privilege, as applied to network segmentation.",
+  "answer": [
+   "An approach to security where only the ==bare-minimum access== is given…",
+   "…so systems and users can ==only communicate with the addresses, ports and services required for their tasks==."
+  ],
+  "sources": [
+   "NET2 34"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "State",
+  "marks": 2,
+  "question": "State two benefits of network segmentation.",
+  "answer": [
+   "==Improved security==.",
+   "==Improved performance==.",
+   "==Contains cyber threats==.",
+   "==Ensures compliance==.",
+   "==Reduced congestion==."
+  ],
+  "answer_note": "Award [1] per benefit, up to [2].",
+  "sources": [
+   "NET2 27",
+   "NET2 29"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "State",
+  "marks": 2,
+  "question": "State two ways in which devices might be grouped into the same network segment.",
+  "answer": [
+   "By ==common purpose==, e.g. printers.",
+   "By ==user group== (e.g. students, staff).",
+   "By ==location==.",
+   "By ==security requirement== (e.g. confidential servers).",
+   "By ==traffic type=="
+  ],
+  "answer_note": "Award [1] per way, up to [2].",
+  "sources": [
+   "NET2 28"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "State",
+  "marks": 2,
+  "question": "State the two parts of an IP address used in subnetting.",
+  "answer": [
+   "The ==network portion== – identifies the main network/subnet.",
+   "The ==host portion== – identifies the specific device."
+  ],
+  "sources": [
+   "NET2 41"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "State",
+  "marks": 1,
+  "question": "State the subnet mask equivalent to the CIDR prefix /24.",
+  "answer": [
+   "==255.255.255.0=="
+  ],
+  "sources": [
+   "NET2 41",
+   "NET2 47"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Outline",
+  "marks": 4,
+  "question": "Outline the steps involved in subnetting a network.",
+  "answer": [
+   "==Take a network==, e.g. ==192.168.1.0/24==.",
+   "==Borrow bits== from the ==host portion== (making the prefix longer).",
+   "==Create subnets== – divide the network into smaller subnets.",
+   "==Assign and use== the subnets for departments, locations or devices."
+  ],
+  "sources": [
+   "NET2 33"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how temporary access improves security in a segmented network.",
+  "answer": [
+   "==Permissions and communication paths are granted only for a short time== (for a specific task)…",
+   "…and ==removed when the task ends==, so there are ==fewer open paths== an attacker or malware could use later."
+  ],
+  "sources": [
+   "NET2 35"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe how congestion is reduced by segmentation.",
+  "answer": [
+   "==Broadcasts are contained== within the smaller segment, so ==fewer devices receive and process each broadcast==.",
+   "==Local traffic stays local== and ==high-traffic groups are separated== (e.g. CCTV), so there is less ==competition for bandwidth== elsewhere."
+  ],
+  "answer_note": "This is the teacher's example question (NET2 27).",
+  "sources": [
+   "NET2 27",
+   "NET2 36-37"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how network segmentation affects security.",
+  "answer": [
+   "Segmentation ==creates boundaries between groups of devices==; communication across a boundary is ==checked by a router, firewall or access-control list==.",
+   "==Access control==: e.g. ==students can be blocked from admin servers==; ==sensitive resources== (finance, HR, assessment systems) go in restricted segments.",
+   "==Isolation/containment==: ==untrusted guest devices== are separated from managed devices, and ==malware in one segment has fewer paths== to the rest – it ==limits lateral movement==.",
+   "==Monitoring==: traffic crossing a boundary can be ==logged and inspected==, making ==auditing== easier and giving a ==smaller attack surface==."
+  ],
+  "answer_note": "This is the teacher's example question (NET2 27).",
+  "sources": [
+   "NET2 27",
+   "NET2 33-35"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe two benefits of using VLANs.",
+  "answer": [
+   "==One physical switch can support several user groups== that must ==remain logically separate==…",
+   "…so a school does not need separate switches/cabling for students, staff and guests.",
+   "==Users in different locations can belong to the same group== (devices on different switches in the same VLAN), and the network can be ==reorganised without changing cabling==…",
+   "…and ==broadcasts stay within each VLAN==; traffic between VLANs passes through a ==router/firewall where rules can be applied==."
+  ],
+  "answer_note": "This is the teacher's example question (NET2 27). [1] per benefit and [1] for its description.",
+  "sources": [
+   "NET2 27",
+   "NET2 43-44"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the drawbacks of using VLANs.",
+  "answer": [
+   "A ==poorly designed VLAN can cause bottlenecks== (e.g. all inter-VLAN traffic through one router).",
+   "==Increased complexity== increases ==maintenance and troubleshooting== work.",
+   "More VLANs means ==more addressing, routing and firewall rules== to manage."
+  ],
+  "sources": [
+   "NET2 45"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the benefits of subnetting.",
+  "answer": [
+   "==Saves IP addresses==: stops large blocks of addresses going to waste when only a small group of devices needs them.",
+   "==Improves performance==: ==cuts down broadcast traffic== because data stays in its subnet.",
+   "==Improves security==: isolates sensitive areas (e.g. ==guest Wi-Fi separated from a company database==).",
+   "==Easier management==: devices organised by department, floor or function, making ==troubleshooting simpler==."
+  ],
+  "answer_note": "Award [1] per point, up to [3].",
+  "sources": [
+   "NET2 42"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between physical segmentation and logical segmentation.",
+  "answer": [
+   "Physical segmentation uses ==separate switches, cables, wireless systems or routers==, whereas logical segmentation uses ==VLANs, subnets, firewall zones or software-defined boundaries==.",
+   "Physical segmentation gives ==strong isolation==, whereas logical segmentation ==depends on correct configuration and enforcement==.",
+   "Physical segmentation ==requires additional hardware and cabling==, whereas logical segmentation is ==more flexible== – groups can be changed without rewiring.",
+   "Example: a completely separate ==high-security network== (physical) versus ==VLAN 20 for staff== on shared switches (logical)."
+  ],
+  "answer_note": "[1] per paired difference up to [3]; [1] for a valid example of each.",
+  "sources": [
+   "NET2 28",
+   "NET2 39-40",
+   "NET2 47"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between subnetting and VLANs.",
+  "answer": [
+   "Subnetting is a ==division of the IP address space==, whereas a VLAN is a ==logical division of a switched LAN==.",
+   "Subnetting works at the ==internet layer== (OSI layer 3 – IP addresses), whereas a VLAN works at the ==network interface layer== (OSI layer 2 – switches, MAC addresses, frames).",
+   "A subnet is defined by its ==IP prefix/subnet mask==, whereas a VLAN is defined by ==VLAN membership/ID== on the switch ports.",
+   "Subnetting's purpose is to ==organise addressing and routing==, whereas a VLAN's is to ==create separate broadcast domains== – e.g. ==192.168.20.0/24 for staff== versus ==VLAN 20 for staff==."
+  ],
+  "answer_note": "The slides use OSI layer numbers: 'Layer 3' = the TCP/IP internet layer, 'Layer 2' = the data-link part of the TCP/IP network interface layer.",
+  "sources": [
+   "NET2 29",
+   "NET2 47"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between segmentation, subnetting and VLANs.",
+  "answer": [
+   "Segmentation is the ==overall division of a network==; subnetting is the ==division of the IP address space==; a VLAN is a ==logical division of a switched LAN==.",
+   "Segmentation ==can involve several layers==; subnetting works at the ==internet layer (OSI layer 3)==; a VLAN works at the ==network interface layer (OSI layer 2)==.",
+   "A segment's boundary can be ==physical or logical==; a subnet is defined by its ==IP prefix/subnet mask==; a VLAN by its ==VLAN membership/ID==.",
+   "Segmentation's purpose is to ==create manageable or secure sections==; subnetting's is to ==organise addressing and routing==; a VLAN's is to ==create separate broadcast domains==.",
+   "Traffic between segments is controlled ==depending on the design==; between subnets and between VLANs it must pass through a ==router (layer 3 device)==.",
+   "Examples: ==separating guest and internal networks== (segmentation); ==192.168.20.0/24 for staff== (subnet); ==VLAN 20 for staff== (VLAN)."
+  ],
+  "answer_note": "Based on the summary table on NET2 47, which uses OSI layer numbers. Award [1] per row of differences, up to [4].",
+  "sources": [
+   "NET2 47"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the subnet mask, in dotted decimal, for a network with the prefix /28. Show your working.",
+  "answer": [
+   "/28 means the first ==28 bits are network bits== (1s) and the remaining 4 are host bits (0s): 11111111.11111111.11111111.==11110000==.",
+   "11110000 = 128 + 64 + 32 + 16 = 240, so the mask is ==255.255.255.240==."
+  ],
+  "answer_note": "Checked against the CIDR conversion table on NET2 42.",
+  "sources": [
+   "NET2 41-42"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the number of IP addresses in a /29 subnet, and the number of these that can be given to hosts.",
+  "answer": [
+   "Host bits = 32 − 29 = 3, so the subnet has 2³ = ==8 addresses==.",
+   "Two are reserved (the ==network address== and the ==broadcast address==), so ==6 usable host addresses==."
+  ],
+  "answer_note": "The CIDR table on NET2 42 gives 8 'hosts' for /29 – this counts all addresses. Not on the slides: subtracting the network and broadcast addresses to get usable hosts.",
+  "sources": [
+   "NET2 42"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the network address and the broadcast address (the first and last addresses) of the subnet 192.168.5.16/28.",
+  "answer": [
+   "A /28 has 32 − 28 = 4 host bits, so ==16 addresses==; the first (==network==) address is ==192.168.5.16==.",
+   "The last (==broadcast==) address is 16 + 15 = ==192.168.5.31== (the table's '+0.0.0.15')."
+  ],
+  "answer_note": "The first and last usable host addresses are 192.168.5.17 and 192.168.5.30. Checked with Python's ipaddress module: 192.168.5.16/28 spans 192.168.5.16–192.168.5.31.",
+  "sources": [
+   "NET2 42"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Calculate",
+  "marks": 4,
+  "question": "The network 192.168.1.0/24 is divided into four equal subnets. Calculate the new prefix, the subnet mask and the address range of each subnet.",
+  "answer": [
+   "Four subnets need 2 borrowed bits (2² = 4), so the new prefix is ==/26==.",
+   "Subnet mask: 11111111.11111111.11111111.11000000 = ==255.255.255.192==.",
+   "Each subnet has 2⁶ = ==64 addresses==.",
+   "Ranges: ==192.168.1.0–63==, ==192.168.1.64–127==, ==192.168.1.128–191==, ==192.168.1.192–255=="
+  ],
+  "answer_note": "The slides show the steps (take a network, borrow bits, create subnets) but no worked example. Checked with Python's ipaddress module.",
+  "sources": [
+   "NET2 33",
+   "NET2 41-42"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Calculate",
+  "marks": 3,
+  "question": "A department needs a subnet for 50 devices. Calculate the smallest suitable CIDR prefix and its subnet mask.",
+  "answer": [
+   "Need 2ʰ − 2 ≥ 50 usable hosts: 2⁵ − 2 = 30 is too few, 2⁶ − 2 = ==62== is enough, so ==6 host bits==.",
+   "Prefix = 32 − 6 = ==/26==.",
+   "Mask = 11111111.11111111.11111111.11000000 = ==255.255.255.192=="
+  ],
+  "answer_note": "Not on the slides: sizing a subnet; it uses the CIDR table idea from NET2 42. Checked with Python.",
+  "sources": [
+   "NET2 41-42"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the number of usable host addresses in the staff subnet 192.168.20.0/24.",
+  "answer": [
+   "Host bits = 32 − 24 = 8, so 2⁸ = ==256 addresses==.",
+   "Minus the network and broadcast addresses = ==254 usable host addresses=="
+  ],
+  "answer_note": "Not on the slides: the reserved network and broadcast addresses. Checked with Python.",
+  "sources": [
+   "NET2 29",
+   "NET2 47"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Compare",
+  "marks": 4,
+  "question": "Compare subnetting and VLANs.",
+  "answer": [
+   "Both are forms of ==logical segmentation== – they divide one network into ==smaller groups== without needing separate cabling.",
+   "Both ==reduce broadcast traffic== – broadcasts stay within the subnet/VLAN, improving performance.",
+   "Both ==improve security== by isolating groups, e.g. ==separating guest devices from internal systems==.",
+   "Both need a ==router== (an internet-layer / OSI layer 3 device) for traffic to pass ==between== groups, where ==rules can be applied==; they are often used together (VLAN 20 ↔ 192.168.20.0/24)."
+  ],
+  "answer_note": "This is the teacher's example question (NET2 27). Compare = similarities; differences are asked with Distinguish.",
+  "sources": [
+   "NET2 27",
+   "NET2 39",
+   "NET2 42-44",
+   "NET2 47"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce whether a student laptop with IP address 192.168.10.21/24 and a teacher PC with IP address 192.168.20.31/24 are in the same subnet, and what this means for communication between them.",
+  "answer": [
+   "With /24 the ==network portion is the first three octets==: ==192.168.10== versus ==192.168.20== – they are ==different subnets==.",
+   "So data between them ==must pass through a router== (an internet-layer / OSI layer 3 device); they cannot talk directly."
+  ],
+  "sources": [
+   "NET2 41-42",
+   "NET3 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how network segmentation improves network performance.",
+  "answer": [
+   "Dividing the network into ==smaller broadcast domains== means ==fewer devices must receive and process each broadcast==, so ==less irrelevant broadcast traffic== reaches each device.",
+   "==Bandwidth is not consumed== carrying broadcasts to ==unrelated groups==, and devices ==do less work processing frames== not meant for them.",
+   "==Particularly busy device groups== can be separated from other users, so their traffic does not compete with everyone else's.",
+   "Faults such as ==broadcast storms== are ==contained within a smaller area==."
+  ],
+  "sources": [
+   "NET2 31"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why network segmentation does not increase the physical speed of a network.",
+  "answer": [
+   "Segmentation ==does not change the bandwidth== of any link; it only ==reduces unnecessary traffic and competition== for the bandwidth available.",
+   "Traffic crossing segments must be ==routed==, so ==poor routing or firewall design can introduce a bottleneck==."
+  ],
+  "sources": [
+   "NET2 32"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how network resources can be efficiently managed by segmentation.",
+  "answer": [
+   "==Hosts with high levels of mutual communication are placed together== in their own segment/LAN, so most of their traffic ==stays local==.",
+   "The ==reduced broadcast scope reduces congestion==, so bandwidth is available where it is needed.",
+   "Administrators can apply ==traffic/quality-of-service policies== to particular groups, and devices organised ==by department or function== are ==easier to manage and troubleshoot==."
+  ],
+  "answer_note": "This is the teacher's example question (NET2 27).",
+  "sources": [
+   "NET2 27",
+   "NET2 36",
+   "NET2 38",
+   "NET2 42"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how segmentation would improve network performance for this media class.",
+  "context": "A media class transfers very large video files between workstations and a media server. At present this traffic shares the same part of the school network as administrative PCs, printers and guest devices.",
+  "answer": [
+   "The ==media workstations and the media server are placed in a dedicated segment==.",
+   "Most of the ==large video traffic stays local to that segment== instead of crossing the whole network.",
+   "This ==reduces unnecessary competition== for bandwidth with administrative PCs, printers and guest devices elsewhere."
+  ],
+  "sources": [
+   "NET2 32"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how placing the cameras in their own network segment would benefit the school.",
+  "context": "A school has 80 network cameras that continuously send video to a recording server.",
+  "answer": [
+   "The ==cameras and the recording server use a CCTV segment==, so the ==continuous video traffic is kept separate== from student and staff traffic – ==reducing congestion==.",
+   "==Camera broadcasts are not delivered to every classroom laptop==, so laptops do less unnecessary processing.",
+   "==Security rules== at the segment boundary can ==prevent camera devices from initiating connections to staff systems==.",
+   "If a camera is ==compromised==, the attacker ==cannot move laterally== into other parts of the network."
+  ],
+  "sources": [
+   "NET2 36-37",
+   "NET2 35"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how network segmentation limits the spread of malware.",
+  "answer": [
+   "Segmentation ==limits unauthorised lateral movement== – communication between segments is ==checked by a router/firewall==.",
+   "Malware that compromises one segment has ==fewer direct paths== to other subnets – it ==cannot send data to or infect computers outside its subnet==.",
+   "The ==exploited subnet can be isolated==, so the ==blast radius== of the incident is small and critical services elsewhere stay available."
+  ],
+  "sources": [
+   "NET2 30",
+   "NET2 33-35"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain how network segmentation helps an organisation meet regulatory compliance requirements.",
+  "answer": [
+   "==Sensitive data and systems are separated== into restricted segments with ==access controls==…",
+   "…which ==reduces the scope of monitoring and audits== – only those segments need the strictest checks."
+  ],
+  "sources": [
+   "NET2 30"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why devices in different subnets cannot communicate without a router.",
+  "answer": [
+   "Devices ==inside the same subnet talk to each other directly==; a different subnet has a ==different network portion== of the IP address…",
+   "…so the data must be ==routed== – passed to a ==router== (an internet-layer / OSI layer 3 device) that forwards it to the other subnet."
+  ],
+  "sources": [
+   "NET2 42",
+   "NET2 47"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain how two devices connected to the same switch can be in different VLANs.",
+  "answer": [
+   "A VLAN is a ==logical grouping==: each switch port is assigned a ==VLAN membership/ID==, regardless of the physical switch.",
+   "So ports on one switch can belong to ==different broadcast domains==, and traffic between the two devices ==must be routed== (through a router – an internet-layer / OSI layer 3 device)."
+  ],
+  "sources": [
+   "NET2 43-44",
+   "NET2 47"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why subnetting helps to save IP addresses.",
+  "answer": [
+   "Without subnetting, a ==large block of addresses== might be given to a group that only needs a few, so ==most addresses go to waste==.",
+   "Subnetting ==splits one big block into smaller subnets== sized to each group, so the spare addresses can be used elsewhere."
+  ],
+  "sources": [
+   "NET2 41-42"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Explain",
+  "marks": 6,
+  "question": "Explain how dividing the school's network into VLANs/subnets for students, staff, guests and servers would improve its security and performance.",
+  "context": "A school has a flat network: student laptops, staff laptops, guest devices, printers and the school server are all connected through one switch into one large broadcast domain.",
+  "answer": [
+   "Security: traffic between the groups must pass through the ==router/firewall==, where ==policies are enforced== – e.g. ==students can be blocked from the admin servers==.",
+   "Security: ==untrusted guest devices are isolated== from managed school devices and servers.",
+   "Security: malware on one student laptop has ==fewer paths to other segments==, so it is ==contained== (no lateral movement); traffic crossing boundaries can be ==logged==.",
+   "Performance: each VLAN is a ==smaller broadcast domain==, so ==fewer devices receive each broadcast== and ==bandwidth is not wasted==.",
+   "Performance: ==busy groups== are separated, so e.g. guest streaming does not slow staff traffic and ==congestion is reduced==.",
+   "Management: devices organised by group (e.g. 192.168.10.0/24 students, 192.168.20.0/24 staff) are ==easier to manage and troubleshoot==."
+  ],
+  "sources": [
+   "NET2 29",
+   "NET2 31",
+   "NET2 33-35",
+   "NET2 42"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.2.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how network segmentation improves incident response and operational resilience.",
+  "answer": [
+   "Security teams can ==contain suspicious activity within a defined segment== instead of the whole network.",
+   "They can ==focus investigation and remediation== on that segment ==without disrupting the entire network==.",
+   "==Targeted isolation== of the affected segment means ==critical services in other segments stay available== during the incident."
+  ],
+  "sources": [
+   "NET2 30"
+  ],
+  "beyond_slides": false
+ }
+]

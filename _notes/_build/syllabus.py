@@ -408,6 +408,11 @@ def build(items, page, search_files=None, search_entries=None):
             return ''
         return f'<div class="xref"><span class="xl">Practice &amp; extra</span>{"".join(links)}</div>'
 
+    def qlink(c):
+        n = qcount.get(c)
+        return (f'<div class="xref"><span class="xl">Practice</span><a href="questions.html#{c}"><span class="ic">?</span>'
+                f'{n} exam question{"s" if n != 1 else ""} with answers</a></div>') if n else ''
+
     known_sub = {s for _, _, subs in TOPICS for s, _ in subs}
     topics = [list(t) for t in TOPICS]
     other = sorted({c.rsplit('.', 1)[0] for c in stmts} - known_sub, key=code_key)
@@ -418,6 +423,11 @@ def build(items, page, search_files=None, search_entries=None):
             topics.append(top)
         top[2] = sorted(list(top[2]) + [(sub, '')], key=lambda x: code_key(x[0]))
 
+    try:
+        import questions
+        qcount = questions.counts()
+    except Exception:
+        qcount = {}
     toc, body, entries = [], [], []
     n_total = n_hl = 0
     for tcode, tname, subs in topics:
@@ -444,7 +454,7 @@ def build(items, page, search_files=None, search_entries=None):
                 hl = '<span class="hlb">HL only</span>' if st['hl'] else ''
                 arts.append(f'<article class="stmt{" hl" if st["hl"] else ""}" id="{c}"><a class="code" href="#{c}">{c}</a>'
                             f'<div class="stm"><p class="stext">{esc(text)}{hl}</p>{subs_html}'
-                            f'<div class="refs">{refs}{ref_extra(EXTRA.get(c, []))}</div>{where}</div></article>')
+                            f'<div class="refs">{refs}{ref_extra(EXTRA.get(c, []))}{qlink(c)}</div>{where}</div></article>')
                 entries.append([c, text, '\n'.join(t for _, t in st['subs'])])
             nums = sorted(int(c.rsplit('.', 1)[1]) for c in codes)
             gaps = [f'{scode}.{k}' for k in range(1, nums[-1]) if k not in nums]

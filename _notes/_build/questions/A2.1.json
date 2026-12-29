@@ -1,0 +1,1978 @@
+[
+ {
+  "statement": "A2.1.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term local area network (LAN).",
+  "answer": [
+   "A network that ==interconnects devices== over a ==small geographical area==",
+   "such as a ==home, an office or a campus== (a single site)."
+  ],
+  "sources": [
+   "NET1 4-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term wide area network (WAN).",
+  "answer": [
+   "A network that connects devices across a ==large geographical area== (a city, a country or globally)",
+   "often formed by ==combining many LANs== – e.g. ==the internet==."
+  ],
+  "sources": [
+   "NET1 6-7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term personal area network (PAN).",
+  "answer": [
+   "A network that connects an ==individual's personal devices==",
+   "over the ==small range== around one person, typically about ==10 metres==, e.g. using ==Bluetooth== or USB."
+  ],
+  "sources": [
+   "NET1 8-9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term virtual private network (VPN).",
+  "answer": [
+   "A ==secure, encrypted connection== (a ==tunnel==) across a public network such as the ==internet==",
+   "that gives ==remote access== to a private/corporate network ==as if the user were directly connected== to it."
+  ],
+  "sources": [
+   "NET1 10-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.1",
+  "command": "State",
+  "marks": 2,
+  "question": "State two items of hardware typically found in a LAN.",
+  "answer": [
+   "==Switch==",
+   "==Router==",
+   "==Network interface card (NIC)==",
+   "==Server(s)=="
+  ],
+  "answer_note": "Award [1] per item, up to [2]. The slide notes the hardware depends on what the network is for.",
+  "sources": [
+   "NET1 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.1",
+  "command": "State",
+  "marks": 1,
+  "question": "State the typical internal bandwidth of a LAN.",
+  "answer": [
+   "==100 Mbps to 10 Gbps== – high enough to cope with most networking demands."
+  ],
+  "sources": [
+   "NET1 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.1",
+  "command": "Identify",
+  "marks": 4,
+  "question": "Identify the type of network (LAN, WAN, PAN or VPN) being used in each of the following situations.",
+  "context": "(a) A smartwatch connected to a student's phone using Bluetooth.\n(b) The computers and printers in one school building.\n(c) A company network linking its offices in Singapore, London and New York.\n(d) An employee at home securely accessing files on their company's network over the internet.",
+  "answer": [
+   "(a) ==PAN== – personal devices of one person within about 10 m, over Bluetooth.",
+   "(b) ==LAN== – devices in one building / small area.",
+   "(c) ==WAN== – connects sites across a large geographical area (several continents).",
+   "(d) ==VPN== – secure remote access to a private network over the internet."
+  ],
+  "sources": [
+   "NET1 4-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of a LAN.",
+  "answer": [
+   "Lets devices in one place ==communicate and share data== quickly (high bandwidth, low latency), e.g. ==sharing files== between computers",
+   "and ==share resources== such as ==printers, servers and one internet connection==."
+  ],
+  "sources": [
+   "NET1 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of a WAN.",
+  "answer": [
+   "Allows ==sharing of data== across a city, town or large campus, and ==sharing of resources== across a company spread ==across continents==",
+   "and provides ==global communications== – the internet itself is a WAN."
+  ],
+  "sources": [
+   "NET1 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of a VPN.",
+  "answer": [
+   "Lets staff ==work remotely== and use the organisation's ==internal resources== (files, servers) ==as if they were in the office==",
+   "while ==protecting the data== crossing the public internet from ==hackers and interception==."
+  ],
+  "sources": [
+   "NET1 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the characteristics of a LAN.",
+  "answer": [
+   "==High internal bandwidth== (about ==100 Mbps to 10 Gbps==), enough for most networking demands.",
+   "==Low latency== for data transfer, because of the ==small geographical range== of the network.",
+   "Can be ==wired== (==Ethernet== cables), ==wireless== (WLAN) or ==both==.",
+   "Typical hardware: ==switches, routers, NICs and servers==."
+  ],
+  "answer_note": "Award [1] per point, up to [3].",
+  "sources": [
+   "NET1 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the characteristics of a WAN.",
+  "answer": [
+   "Covers a ==large geographical area== and is often a ==combination of many LANs==.",
+   "May have its own ==dedicated networking infrastructure==, such as ==fibre-optic== or ==point-to-point microwave== links.",
+   "Or uses ==existing high-speed infrastructure== (the internet) together with a ==VPN==.",
+   "==More bottlenecks== because of the extra hardware: similar data transfer speeds but ==greater latency== than a LAN."
+  ],
+  "answer_note": "Award [1] per point, up to [3].",
+  "sources": [
+   "NET1 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the characteristics of a PAN.",
+  "answer": [
+   "Connects the ==personal devices of one individual== within a small range, typically about ==10 m==.",
+   "Usually ==wireless, using Bluetooth==, which has a ==lower data transfer speed==.",
+   "Can also use ==USB==; the latest technologies such as ==Thunderbolt== reach about ==40 Gbps==.",
+   "==No fixed location== – the network moves with the user."
+  ],
+  "answer_note": "Award [1] per point, up to [3].",
+  "sources": [
+   "NET1 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the characteristics of a VPN.",
+  "answer": [
+   "==Encrypts all data in the tunnel== between the device and the ==VPN gateway/server==, hiding the user's ==IP address and data== from hackers.",
+   "Uses ==tunnelling== and ==gateways== to build a ==private path== between the device and the remote server.",
+   "==Masks the IP address==, so the server does not see the user's real location.",
+   "Can be built directly into a ==router== or run as a ==software application== (client software) on the device."
+  ],
+  "answer_note": "Award [1] per point, up to [3]. The slide says 'end-to-end'; strictly, a VPN encrypts between the two ends of the tunnel (the device and the VPN server), not all the way to the final destination.",
+  "sources": [
+   "NET1 10-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.1",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe one benefit and one limitation of a PAN.",
+  "answer": [
+   "Benefit: there is ==no fixed location== for access…",
+   "…giving ==flexibility== – e.g. wireless earbuds or a smartwatch stay connected to a phone as the user moves around, without cables.",
+   "Limitation: ==limited range== – devices must stay within about ==10 m== of each other…",
+   "…and ==interference== from other wireless signals can ==disrupt the connection== or reduce speed."
+  ],
+  "answer_note": "[1] for each benefit/limitation identified and [1] for describing it.",
+  "sources": [
+   "NET1 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.1",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe one benefit and one limitation for a company of using a VPN.",
+  "answer": [
+   "Benefit: it ==reduces the need for dedicated end-to-end corporate infrastructure==…",
+   "…because staff and offices can communicate securely over the ==existing internet==, even over ==long distances==.",
+   "Limitation: ==cost==…",
+   "…the company must pay for the ==VPN software/hardware== (e.g. VPN-capable routers, client licences) and its set-up."
+  ],
+  "answer_note": "[1] for each benefit/limitation identified and [1] for describing it.",
+  "sources": [
+   "NET1 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.1",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between a LAN and a WAN.",
+  "answer": [
+   "A LAN covers a ==small geographical area== (home/office/campus), whereas a WAN covers a ==large geographical area== (city, country, global).",
+   "A LAN has ==low latency==, whereas a WAN has ==greater latency== because of the distance and the ==extra hardware/bottlenecks==.",
+   "A LAN uses the organisation's ==own cabling and Wi-Fi== (Ethernet, WLAN), whereas a WAN uses ==dedicated long-distance links== (fibre, microwave) or ==existing infrastructure with a VPN==.",
+   "A LAN is a single local network, whereas a WAN is often a ==combination of many LANs==."
+  ],
+  "answer_note": "Award [1] per paired difference, up to [4].",
+  "sources": [
+   "NET1 5",
+   "NET1 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.1",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between a LAN and a PAN.",
+  "answer": [
+   "A LAN covers a ==building or campus==, whereas a PAN covers only about ==10 m around one person==.",
+   "A LAN connects ==many users' devices== (with switches, routers and servers), whereas a PAN connects ==one individual's personal devices==.",
+   "A LAN has ==high bandwidth== (100 Mbps–10 Gbps), whereas a PAN using ==Bluetooth== has a ==lower data transfer speed==."
+  ],
+  "sources": [
+   "NET1 5",
+   "NET1 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a WAN usually has a greater latency than a LAN.",
+  "answer": [
+   "Data in a WAN travels over a much ==larger geographical distance==, so it ==takes longer to arrive==.",
+   "It passes through ==more hardware== (routers and links between networks), each of which adds delay and can create ==bottlenecks==.",
+   "In a LAN the ==small range== and few devices between sender and receiver keep ==latency low==."
+  ],
+  "sources": [
+   "NET1 5",
+   "NET1 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.1",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how a VPN allows an employee working from home to access their company's network securely.",
+  "answer": [
+   "==Client software== on the employee's device (or a VPN-enabled router) connects to the company's ==VPN gateway / network access server==.",
+   "A ==tunnel== – a private path – is created ==through the internet== between the device and the company network.",
+   "All data in the tunnel is ==encrypted== between the device and the VPN server, so if it is ==intercepted== on the internet it ==cannot be read==.",
+   "The device is treated ==as if directly connected== to the company network, so the employee can ==use internal resources== (files, servers).",
+   "The user's ==IP address is masked==, hiding their real location."
+  ],
+  "answer_note": "Award [1] per point, up to [4].",
+  "sources": [
+   "NET1 10-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a hospital would use a VPN, rather than building its own dedicated network links, to let doctors view patient records from home.",
+  "context": "A hospital wants doctors to be able to view patient records when they are working from home.",
+  "answer": [
+   "Building ==dedicated end-to-end infrastructure== to every doctor's home would be ==very expensive/impractical==; a VPN uses the ==existing internet==.",
+   "Patient records are ==confidential==; the VPN ==encrypts== the data so it ==cannot be read if intercepted==.",
+   "Doctors connect through a ==tunnel== to the hospital's ==network access server== and can use the records ==as if they were inside the hospital network==."
+  ],
+  "sources": [
+   "NET1 10-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.1",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "Suggest the most suitable type of network for a student who wants to connect wireless earbuds, a smartwatch and a fitness tracker to their phone. Justify your answer.",
+  "answer": [
+   "A ==PAN== (personal area network)…",
+   "…because the devices belong to ==one individual== and are always within about ==10 m== of the phone…",
+   "…and they can connect ==wirelessly via Bluetooth==, giving ==flexibility== as the student moves around."
+  ],
+  "sources": [
+   "NET1 8-9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term cloud computing.",
+  "answer": [
+   "Services such as ==servers/infrastructure, storage, databases and applications== made available ==on demand==",
+   "which are ==rented/paid for== and ==accessed remotely over the internet== instead of being owned and installed locally."
+  ],
+  "sources": [
+   "NET1 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term distributed system.",
+  "answer": [
+   "A system of ==independent computers/nodes== that ==work together for a common goal==",
+   "with ==tasks divided among the nodes==, which ==communicate over a network==."
+  ],
+  "sources": [
+   "NET1 19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term edge computing.",
+  "answer": [
+   "==Processing data where it is collected== (at the 'edge' – on or near the IoT device)",
+   "instead of ==sending it to a central server/cloud== to be processed."
+  ],
+  "sources": [
+   "NET1 21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term mobile network.",
+  "answer": [
+   "A communications link with ==no wires end to end==, using ==radio waves and microwaves==",
+   "with coverage provided by ==cells== – ==fixed-location transceivers / base stations==."
+  ],
+  "sources": [
+   "NET1 23"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.2",
+  "command": "State",
+  "marks": 3,
+  "question": "State the three service models of cloud computing.",
+  "answer": [
+   "==Software as a Service (SaaS)== – used by end-users.",
+   "==Platform as a Service (PaaS)== – used by software developers.",
+   "==Infrastructure as a Service (IaaS)== – used by IT administrators."
+  ],
+  "answer_note": "Award [1] per model; the user group is not required.",
+  "sources": [
+   "NET1 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.2",
+  "command": "State",
+  "marks": 2,
+  "question": "State two benefits of the internet.",
+  "answer": [
+   "==Breadth of information== available.",
+   "==Connectedness / global connectivity==.",
+   "==Instantaneous== access and communication.",
+   "==Less isolation== for users."
+  ],
+  "answer_note": "Award [1] per benefit, up to [2].",
+  "sources": [
+   "NET1 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.2",
+  "command": "State",
+  "marks": 2,
+  "question": "State two limitations of the internet.",
+  "answer": [
+   "==Expensive to access== for some users.",
+   "==Limited access== from different countries.",
+   "==Physical attacks on infrastructure==.",
+   "Exposure to ==viruses, phishing, hacking, DDoS== attacks.",
+   "==Fake news / fake information / bias==.",
+   "==Cyberbullying==."
+  ],
+  "answer_note": "Award [1] per limitation, up to [2].",
+  "sources": [
+   "NET1 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.2",
+  "command": "State",
+  "marks": 1,
+  "question": "State the hardware that provides network coverage in a mobile network.",
+  "answer": [
+   "==Cells== – ==fixed-location transceivers / base stations==."
+  ],
+  "sources": [
+   "NET1 23"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.2",
+  "command": "Identify",
+  "marks": 4,
+  "question": "Identify the most suitable modern digital infrastructure (the internet, cloud computing, distributed system, edge computing or mobile network) for each of the following.",
+  "context": "(a) Smart traffic lights that must react instantly to data from their sensors.\n(b) A cryptocurrency blockchain where many computers verify each new block.\n(c) A small company that wants to rent storage and software instead of buying its own servers.\n(d) Delivery drivers who need to receive new orders while driving around a city.",
+  "answer": [
+   "(a) ==Edge computing== – data processed where it is collected for an instant reaction.",
+   "(b) ==Distributed system== – independent nodes working together for a common goal (verifying blocks).",
+   "(c) ==Cloud computing== – services rented on demand and accessed over the internet.",
+   "(d) ==Mobile network== – wireless access to data on the move."
+  ],
+  "sources": [
+   "NET1 17-23"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of the internet.",
+  "answer": [
+   "A ==global network== connecting private, public and government networks as ==one massive interconnected network==",
+   "providing ==near-instant access to information and services== and ==immediate communication==."
+  ],
+  "sources": [
+   "NET1 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.2",
+  "command": "Outline",
+  "marks": 3,
+  "question": "Outline the roles of the edge, fog and cloud levels in an edge computing system.",
+  "answer": [
+   "==Edge==: billions of ==IoT devices== where data is ==collected and processed==.",
+   "==Fog==: millions of ==intermediate nodes== between the devices and the cloud, which ==cache/process== data.",
+   "==Cloud==: thousands of ==data centres== that receive ==summaries== of the data for central storage/processing."
+  ],
+  "answer_note": "Based on the slides' cloud–fog–edge pyramid diagram.",
+  "sources": [
+   "NET1 20-21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the purpose of cloud computing.",
+  "answer": [
+   "To make services such as ==infrastructure/servers for storage== and ==applications== available to ==use, rent or pay for==.",
+   "So companies and users ==do not have to purchase physical devices or software==.",
+   "Allowing ==remote access via the internet== using the users' ==own devices==."
+  ],
+  "sources": [
+   "NET1 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the characteristics of cloud computing.",
+  "answer": [
+   "==On-demand== use of hosted services – databases, servers, networking, software – ==over the internet==.",
+   "==Device independent== – the services can be accessed from many different devices.",
+   "==No need to install software== locally – it is run and accessed ==in the cloud==.",
+   "The hardware is ==servers rented from a provider== and accessed via the internet."
+  ],
+  "answer_note": "Award [1] per point, up to [3].",
+  "sources": [
+   "NET1 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.2",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe two benefits of cloud computing for a small business.",
+  "answer": [
+   "==Easy to scale up or down== ==based on demand==…",
+   "…so the business only pays for the resources it needs, e.g. more storage in a busy period.",
+   "==Saves money on IT services and maintenance==…",
+   "…because the business does not have to buy, house or maintain its own servers.",
+   "==Accessible remotely== across ==many different devices==.",
+   "==Backups are taken care of== by the provider."
+  ],
+  "answer_note": "[1] for each benefit and [1] for describing it, up to [4].",
+  "sources": [
+   "NET1 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.2",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe two limitations of cloud computing.",
+  "answer": [
+   "==Security and privacy concerns==…",
+   "…because data is stored on ==third-party hardware== outside the organisation's control.",
+   "A ==reliable internet connection is required==…",
+   "…without it the data and software ==cannot be accessed==.",
+   "It can become ==expensive== as ==more storage/resources== are required."
+  ],
+  "answer_note": "[1] for each limitation and [1] for describing it, up to [4].",
+  "sources": [
+   "NET1 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.2",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe one benefit and one limitation of a distributed system.",
+  "answer": [
+   "Benefit: ==more fault tolerant== than other systems…",
+   "…because there are ==multiple paths of connectivity== and ==multiple copies of the data== on different devices, so one failure does not stop the system.",
+   "Limitation: ==highly complex to design, manage and maintain==…",
+   "…especially ==ensuring data consistency== across all the different nodes."
+  ],
+  "sources": [
+   "NET1 19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the purpose of edge computing.",
+  "answer": [
+   "To ==process data where it is collected==, so it does not need to be sent to a server.",
+   "This allows ==instant reactions== by machines with ==minimal latency/delay==.",
+   "It ==saves internet traffic==; used e.g. in ==self-driving cars, smart factories, traffic and street lights and farming==."
+  ],
+  "answer_note": "The slide says 'no latency'; in practice latency is minimal rather than zero.",
+  "sources": [
+   "NET1 21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the benefits of edge computing.",
+  "answer": [
+   "==Works offline== – it is not dependent on internet access, servers or other hardware.",
+   "==Less delay== because the data is ==processed locally==.",
+   "==More security of data==, as only ==summaries of the data== are sent to the central server.",
+   "==Saves internet traffic== / bandwidth."
+  ],
+  "answer_note": "Award [1] per point, up to [3].",
+  "sources": [
+   "NET1 21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the limitations of edge computing.",
+  "answer": [
+   "==Increased security issues== with the ==intermediate (fog) nodes== that ==cache data==.",
+   "==Increased maintenance complexity== – many devices processing data in many places.",
+   "==Increased expense== for the =='fog' intermediate nodes==."
+  ],
+  "sources": [
+   "NET1 21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.2",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe the purpose of mobile networks.",
+  "answer": [
+   "To provide a ==communications link with no wires== end to end, giving ==remote access to data== and connectivity ==on the move==.",
+   "Especially where ==infrastructure may be difficult to install== (e.g. remote areas)."
+  ],
+  "sources": [
+   "NET1 23"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.2",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe one benefit and one limitation of mobile networks.",
+  "answer": [
+   "Benefit: the infrastructure is ==simpler to install== than ==underground cabling==…",
+   "…which matters in ==remote areas== or where digging would be challenging; it also supports ==access to data on the move== with high data transfer rates (up to ==10 Gbps with 5G==).",
+   "Limitation: ==dead zones== – areas with ==no coverage==…",
+   "…and ==signal strength and bandwidth may be inconsistent== because of a number of factors (e.g. distance from the base station, obstacles)."
+  ],
+  "sources": [
+   "NET1 23"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the characteristics of a distributed system.",
+  "answer": [
+   "Tasks are ==divided among multiple independent nodes== that ==communicate over a network== – e.g. ==verifying blocks in a blockchain==, or ==e-commerce== with separate payment, inventory and order systems.",
+   "Can be built with ==peer-to-peer networking tools==, ==blockchains== or be ==client-server based==.",
+   "==Not reliant on (central) servers==: connections between nodes can be ==direct or over other infrastructure==.",
+   "==Multiple copies of data== are held on different devices, with ==multiple paths of connectivity=="
+  ],
+  "answer_note": "Award [1] per point, up to [3].",
+  "sources": [
+   "NET1 19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.2",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between cloud computing and edge computing.",
+  "answer": [
+   "In cloud computing data is ==sent to remote data centres/servers== for processing, whereas in edge computing data is ==processed where it is collected==.",
+   "Cloud computing ==requires a reliable internet connection==, whereas edge computing ==can work offline==.",
+   "Cloud processing adds ==latency== because data must travel to the server and back, whereas edge computing allows an ==instant reaction==.",
+   "Cloud computing sends ==all the data== over the internet, whereas edge computing sends ==only summaries==, ==saving internet traffic==."
+  ],
+  "sources": [
+   "NET1 17",
+   "NET1 21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.2",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between the internet and the World Wide Web (WWW).",
+  "answer": [
+   "The ==internet== is the ==global network of interconnected networks== – the ==hardware infrastructure== (cables, routers, servers)…",
+   "…whereas the ==WWW== is a ==service that runs on the internet==: a collection of ==linked web pages/hypermedia documents== that browsers request from web servers using ==HTTP/HTTPS==."
+  ],
+  "answer_note": "Not on the slides: the slides only list the WWW as an example. NET1 15 describes the internet as 'the hardware infrastructure'; NET1 58-59 describe HTTP transferring hypermedia documents.",
+  "sources": [
+   "NET1 15",
+   "NET1 58-59"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A2.1.2",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain why edge computing is suitable for smart traffic lights.",
+  "context": "A city installs smart traffic lights that use sensors and cameras to detect queues of cars and pedestrians.",
+  "answer": [
+   "Sensor/camera data is ==processed at the traffic light== where it is collected, so the light can ==react instantly== (minimal latency) to changing traffic.",
+   "Sending the data to a ==distant server== and waiting for a reply would add ==delay==, causing congestion or danger.",
+   "The lights ==keep working offline== if the internet connection fails.",
+   "Only ==summaries== (e.g. traffic counts) are sent to the central server, ==saving internet traffic== and ==improving data security==."
+  ],
+  "sources": [
+   "NET1 21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why self-driving cars process their sensor data using edge computing rather than sending it to the cloud.",
+  "answer": [
+   "The car must ==react instantly== (e.g. brake for a pedestrian); edge computing processes the data ==in the car== with ==minimal latency==.",
+   "Sending data to a cloud server and waiting for the result would cause a ==delay==, which could be ==dangerous==.",
+   "The car may pass through ==dead zones== with no mobile coverage; edge computing ==works offline==."
+  ],
+  "sources": [
+   "NET1 21",
+   "NET1 23"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a cryptocurrency blockchain is run as a distributed system.",
+  "answer": [
+   "Many ==independent nodes== work together for a ==common goal==: ==verifying each new block== of transactions.",
+   "==Multiple copies of the data== are held on different nodes with ==multiple paths of connectivity==, so it is ==fault tolerant== – no single failure stops it.",
+   "There is ==no central server==; the nodes communicate directly (==peer-to-peer==) over a network."
+  ],
+  "sources": [
+   "NET1 19",
+   "NET2 25"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why mobile networks are suitable for providing internet access in remote rural areas.",
+  "answer": [
+   "A mobile network needs ==no wires end to end==; coverage comes from ==cells/base stations==.",
+   "This is ==simpler to install== than ==digging underground cables== over long distances or difficult ground.",
+   "People can then ==access data remotely and on the move== (e.g. farmers in their fields) at high data rates (==5G==)."
+  ],
+  "sources": [
+   "NET1 23"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.2",
+  "command": "Explain",
+  "marks": 6,
+  "question": "Explain two benefits and one limitation for the school of using cloud computing.",
+  "context": "A school is considering moving its students' coursework storage and its office software to cloud computing.",
+  "answer": [
+   "Benefit: students and teachers can ==access files from any device==…",
+   "…at school or ==at home==, because the services are ==accessed over the internet== and are ==device independent==.",
+   "Benefit: the school ==saves money on IT services and maintenance==…",
+   "…because it no longer has to buy and maintain its ==own servers==; storage can be ==scaled on demand== (e.g. at coursework deadlines) and ==backups are taken care of==.",
+   "Limitation: a ==reliable internet connection is required==…",
+   "…if the connection fails, students cannot reach their coursework; also student data is stored on ==third-party hardware==, raising ==privacy/security concerns==."
+  ],
+  "answer_note": "[1] for each benefit/limitation and [1] for explaining it in the school context.",
+  "sources": [
+   "NET1 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.3",
+  "command": "State",
+  "marks": 1,
+  "question": "State what the word 'modem' stands for.",
+  "answer": [
+   "==Modulator–demodulator==."
+  ],
+  "sources": [
+   "NET1 30"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.3",
+  "command": "State",
+  "marks": 5,
+  "question": "State the layer of the TCP/IP model that each of the following devices maps to: router, switch, network interface card (NIC), wireless access point (WAP), modem.",
+  "answer": [
+   "Router: ==internet layer==.",
+   "Switch: ==network interface layer==.",
+   "NIC: ==network interface layer==.",
+   "WAP: ==network interface layer==.",
+   "Modem: ==network interface layer=="
+  ],
+  "answer_note": "The title of NET1 34 says 'Router – Network Interface Layer', but the mapping table (NET1 46) and the internet layer slide correctly put the router at the internet layer: it uses IP addresses to forward packets.",
+  "sources": [
+   "NET1 46"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.3",
+  "command": "State",
+  "marks": 2,
+  "question": "State the TCP/IP layers that a gateway and a hardware firewall map to.",
+  "answer": [
+   "Gateway: ==internet and application layers== (translating IP addresses, ports and protocols).",
+   "Hardware firewall: ==internet and transport layers== (filtering traffic on IP addresses and ports)."
+  ],
+  "sources": [
+   "NET1 46",
+   "NET1 26",
+   "NET1 28"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.3",
+  "command": "Identify",
+  "marks": 5,
+  "question": "Identify the network device described in each of the following.",
+  "context": "(a) Maintains a routing table and forwards packets between networks.\n(b) Forwards frames to the correct device within a LAN using MAC addresses.\n(c) Gives a device a unique MAC address and allows it to connect to a network.\n(d) Converts digital signals to analogue signals so data can travel along a telephone line.\n(e) Allows wireless devices to join a network and can act as a range extender.",
+  "answer": [
+   "(a) ==Router==.",
+   "(b) ==Switch==.",
+   "(c) ==Network interface card (NIC)==.",
+   "(d) ==Modem==.",
+   "(e) ==Wireless access point (WAP)=="
+  ],
+  "sources": [
+   "NET1 30-38"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.3",
+  "command": "Identify",
+  "marks": 1,
+  "question": "Identify the network hardware device that acts as a bridge so digital systems can communicate over transmission media, and as the internet gateway for internet traffic.",
+  "answer": [
+   "==Modem== – it ==converts digital ⇄ analogue== signals for the transmission medium and ==acts as the bridge between the ISP and the home network==."
+  ],
+  "answer_note": "This is the teacher's example question (NET1 2). Accept 'gateway' if it is described as a combined modem/router unit (NET1 5, 26).",
+  "sources": [
+   "NET1 2",
+   "NET1 30",
+   "NET1 33"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.3",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline why a home 'gateway' device is described as an all-in-one solution.",
+  "answer": [
+   "It ==combines a modem== (which connects the home to the internet/ISP) ==and a router== (which connects and manages the home's wired and Wi-Fi devices) ==in a single unit==.",
+   "It also performs ==protocol translation== between the home network and the ISP's network."
+  ],
+  "sources": [
+   "NET1 5",
+   "NET1 26"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.3",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe the function of a router.",
+  "answer": [
+   "==Directs the path== that ==packets== take ==between networks==.",
+   "==Inspects the packet header== to find the ==destination (IP) address==.",
+   "Uses rules to send the packet on the ==optimal route==.",
+   "Maintains a ==routing table== of known addresses.",
+   "In a home, it ==creates the local network== and ==distributes the internet connection== to multiple devices."
+  ],
+  "answer_note": "Award [1] per point, up to [2].",
+  "sources": [
+   "NET1 33-34"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.3",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe the function of a switch.",
+  "answer": [
+   "==Connects devices== within a ==single segment== of a network – it creates the network and is the ==central node in a star== network.",
+   "Receives incoming ==frames/packets== and sends them only to the ==destination device== within the LAN using its ==MAC address==."
+  ],
+  "sources": [
+   "NET1 38"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.3",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe the function of a modem.",
+  "answer": [
+   "==Modulator–demodulator==: ==converts digital signals to analogue== and ==analogue back to digital==.",
+   "This allows data to be transmitted across an ==analogue medium== such as ==telephone lines==, ==connecting the home/LAN to the ISP==.",
+   "For fibre connections, an ==Optical Network Terminal (ONT)== does this job."
+  ],
+  "answer_note": "Award [1] per point, up to [2].",
+  "sources": [
+   "NET1 30",
+   "NET1 33"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.3",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe the function of a network interface card (NIC).",
+  "answer": [
+   "==Allows a device to connect to a network== (as an Ethernet, wireless or fibre NIC), ==translating data== so the device can communicate with network devices such as switches and routers.",
+   "Has a ==unique MAC address== so that ==data frames== are sent to the correct device on a local network."
+  ],
+  "sources": [
+   "NET1 31-32"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.3",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe the function of a wireless access point (WAP).",
+  "answer": [
+   "Allows ==wireless devices to access a network== from anywhere ==within range==.",
+   "Does for wireless devices what a ==switch== does for physical (wired) connections.",
+   "Can act as a ==range extender== for wireless signals."
+  ],
+  "answer_note": "Award [1] per point, up to [2].",
+  "sources": [
+   "NET1 36"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.3",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe the function of a gateway.",
+  "answer": [
+   "Provides the connection ==between two networks==, such as a ==LAN and the internet==.",
+   "==Performs translation to convert between the protocols== used on the two networks (translating IP addresses, ports and protocols).",
+   "A home gateway often ==combines a modem and a router== in one unit."
+  ],
+  "answer_note": "Award [1] per point, up to [2].",
+  "sources": [
+   "NET1 26",
+   "NET1 46"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.3",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe the function of a hardware firewall.",
+  "answer": [
+   "==Monitors incoming and outgoing network traffic== and uses ==predetermined security rules== to ==allow or deny packets==.",
+   "Rules can be based on ==whitelists/blacklists==, ==MAC addresses==, allowed ==ports== and ==IP addresses==."
+  ],
+  "sources": [
+   "NET1 28",
+   "NET1 46"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.3",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between a router and a switch.",
+  "answer": [
+   "A router ==connects different networks== and moves traffic between them, whereas a switch ==connects devices within one network/segment==.",
+   "A router forwards ==packets== using ==IP addresses==, whereas a switch forwards ==frames== using ==MAC addresses==.",
+   "A router keeps a ==routing table== to choose the ==best route/next hop==, whereas a switch sends data straight to the ==port of the destination device== on the LAN.",
+   "A router maps to the ==internet layer==, whereas a switch maps to the ==network interface layer== of the TCP/IP model."
+  ],
+  "sources": [
+   "NET1 34",
+   "NET1 38",
+   "NET1 46",
+   "NET3 33"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.3",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between a modem and a router.",
+  "answer": [
+   "A modem ==connects the home to the internet== (a bridge between the ==ISP== and the network), whereas a router ==distributes the internet connection to multiple devices== and creates the local network.",
+   "A modem ==converts digital ⇄ analogue== signals for the transmission medium, whereas a router ==directs packets between networks== using IP addresses.",
+   "A modem usually has ==one port== for a ==single connection to the ISP==, whereas a router has ==multiple LAN ports and Wi-Fi antennas== for wired and wireless devices.",
+   "A modem maps to the ==network interface layer==, whereas a router maps to the ==internet layer==."
+  ],
+  "sources": [
+   "NET1 30",
+   "NET1 33-34",
+   "NET1 46"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.3",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between a switch and a wireless access point (WAP).",
+  "answer": [
+   "A switch connects devices using ==wired (Ethernet) connections==, whereas a WAP connects devices ==wirelessly== using ==radio frequencies==.",
+   "A WAP can also act as a ==range extender== for wireless signals, whereas a switch only reaches devices ==cabled to its ports==."
+  ],
+  "sources": [
+   "NET1 36",
+   "NET1 38",
+   "NET1 46"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.3",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between a gateway and a router.",
+  "answer": [
+   "A gateway ==translates between the different protocols== used on two networks (working up to the ==application layer==)…",
+   "…whereas a router ==forwards packets between networks== using their ==IP addresses== and a ==routing table== (==internet layer==), without converting protocols."
+  ],
+  "sources": [
+   "NET1 26",
+   "NET1 34",
+   "NET1 46"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.3",
+  "command": "Sketch",
+  "marks": 4,
+  "question": "Sketch and label a diagram showing how the following devices in a home LAN are connected: modem, router, switch, wireless access point (WAP), desktop PC, games console, laptop, two tablets, a wireless printer and five smartphones.",
+  "answer": [
+   "The ==modem== is connected to the ==ISP/internet== through the wall socket (DSL, cable or fibre).",
+   "The ==router== is connected to the modem through its ==WAN port== (or modem and router are one ==gateway== unit).",
+   "The ==switch== is connected to a router LAN port; the ==desktop PC and games console== are connected to the switch with ==Ethernet cables==.",
+   "The ==WAP== is connected to the switch/router; the ==laptop, tablets, smartphones and wireless printer== connect ==wirelessly== to the WAP.",
+   "All devices are ==labelled== and wired / wireless links are clearly distinguished."
+  ],
+  "answer_note": "Award [1] per correctly connected and labelled element, up to [4]. A star arrangement with the router/switch at the centre is expected.",
+  "sources": [
+   "NET1 5",
+   "NET1 39-40"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.3",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why a router maps to the internet layer of the TCP/IP model.",
+  "answer": [
+   "A router uses the ==(logical) IP address== in the packet header to ==forward packets between networks==…",
+   "…and the ==internet layer== is the layer responsible for ==logical addressing and routing== packets across networks."
+  ],
+  "sources": [
+   "NET1 46",
+   "NET1 72"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why switches, NICs and wireless access points map to the network interface layer of the TCP/IP model.",
+  "answer": [
+   "The network interface layer handles the ==physical transmission== of data and ==hardware (MAC) addressing==.",
+   "A ==switch forwards frames== using ==MAC addresses==; a ==NIC== handles the ==physical signals== and holds the device's ==MAC address==.",
+   "A ==WAP== transmits the data as ==radio frequencies== – physical transmission over the medium."
+  ],
+  "sources": [
+   "NET1 46",
+   "NET1 73"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.3",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why a hardware firewall maps to both the internet layer and the transport layer.",
+  "answer": [
+   "It ==filters traffic on IP addresses==, and IP addressing is handled at the ==internet layer==.",
+   "It also filters on ==port numbers== (which identify applications), and ports are part of the ==transport layer== (TCP/UDP headers)."
+  ],
+  "sources": [
+   "NET1 28",
+   "NET1 46",
+   "NET1 49-50"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.3",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why a gateway maps to the application layer as well as the internet layer.",
+  "answer": [
+   "A gateway ==translates IP addresses== between the networks, which is done at the ==internet layer==…",
+   "…and it ==converts between the protocols== used on each network, which requires it to understand the data at the ==application layer==."
+  ],
+  "sources": [
+   "NET1 26",
+   "NET1 46"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.3",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why every network interface card has a unique MAC address.",
+  "answer": [
+   "Devices on a local network are ==identified by their MAC address== at the network interface layer…",
+   "…so the ==switch/router can send each frame to the correct device== on the LAN."
+  ],
+  "sources": [
+   "NET1 32",
+   "NET1 69"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a modem is needed when a home network connects to the internet over a telephone line.",
+  "answer": [
+   "Computers produce ==digital== signals, but the telephone line is an ==analogue medium==.",
+   "The modem ==modulates== outgoing data (==digital → analogue==) so it can travel along the line…",
+   "…and ==demodulates== incoming signals (==analogue → digital==) so the computer can use them."
+  ],
+  "sources": [
+   "NET1 30"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.3",
+  "command": "Suggest",
+  "marks": 2,
+  "question": "Suggest which network device a café should install so that customers' phones and laptops can connect to its network, and explain why.",
+  "answer": [
+   "A ==wireless access point (WAP)==…",
+   "…because it lets ==wireless devices access the network from anywhere in range== without cables, and can ==extend the range== to cover the whole café."
+  ],
+  "sources": [
+   "NET1 36"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term protocol.",
+  "answer": [
+   "A ==set of rules==…",
+   "…that governs ==how data is sent and received== between devices (e.g. the format of the data, how a connection is set up, how errors are handled)."
+  ],
+  "sources": [
+   "NET1 69"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term stateless protocol, as used to describe HTTP.",
+  "answer": [
+   "Each request/command is ==executed independently of previous commands==…",
+   "…the server ==keeps no record of earlier requests== from the client."
+  ],
+  "sources": [
+   "NET1 58-59"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.4",
+  "command": "State",
+  "marks": 1,
+  "question": "State the layer of the TCP/IP model at which TCP and UDP operate.",
+  "answer": [
+   "The ==transport layer==."
+  ],
+  "sources": [
+   "NET1 49"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.4",
+  "command": "State",
+  "marks": 2,
+  "question": "State the default port numbers used by HTTP and HTTPS.",
+  "answer": [
+   "HTTP: ==port 80== (TCP).",
+   "HTTPS: ==port 443== (TCP)."
+  ],
+  "sources": [
+   "NET1 50"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.4",
+  "command": "State",
+  "marks": 2,
+  "question": "State the transport protocol and the port numbers used by DHCP.",
+  "answer": [
+   "==UDP==.",
+   "Ports ==67== (server) and ==68== (client)."
+  ],
+  "answer_note": "The port table on NET1 50 labels 67 as 'Server to Client' and 68 as 'Client to Server'; in fact the DHCP server listens on UDP 67 and the client on UDP 68 (client→server messages go to port 67).",
+  "sources": [
+   "NET1 50",
+   "NET1 63"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.4",
+  "command": "State",
+  "marks": 1,
+  "question": "State the port number used by DNS.",
+  "answer": [
+   "Port ==53== (UDP, and TCP)."
+  ],
+  "answer_note": "The slide's port table lists DNS as port 55, but DNS uses port 53.",
+  "sources": [
+   "NET1 50"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.4",
+  "command": "State",
+  "marks": 2,
+  "question": "State two fields found in a TCP header that are not found in a UDP header.",
+  "answer": [
+   "==Sequence number==",
+   "==Acknowledgement number==",
+   "==Flags== (e.g. SYN, ACK)",
+   "==Window size==",
+   "==Data offset==",
+   "==Urgent pointer==",
+   "==Options=="
+  ],
+  "answer_note": "Award [1] per field, up to [2]. A UDP header only has source port, destination port, length and checksum.",
+  "sources": [
+   "NET1 49"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.4",
+  "command": "Identify",
+  "marks": 4,
+  "question": "Identify whether TCP or UDP is the more appropriate transport protocol for each of the following.",
+  "context": "(a) A live video stream of a football match.\n(b) Downloading a software update.\n(c) An online multiplayer game.\n(d) Loading a web page.",
+  "answer": [
+   "(a) ==UDP== – real-time; speed matters more than an occasional lost frame.",
+   "(b) ==TCP== – every byte must arrive correctly and in order.",
+   "(c) ==UDP== – real-time gaming needs speed / up-to-date data.",
+   "(d) ==TCP== – HTTP web pages need reliable, ordered delivery."
+  ],
+  "sources": [
+   "NET1 51",
+   "NET1 56-57"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.4",
+  "command": "Identify",
+  "marks": 3,
+  "question": "Identify the protocol used at each stage of the following.",
+  "context": "A customer joins a café's Wi-Fi network on their laptop and then logs in to their online banking website.\n(a) The laptop is automatically given an IP address.\n(b) The banking web page is requested and sent securely and encrypted.\n(c) The transport protocol that carries the secure web traffic so that it arrives complete and in order.",
+  "answer": [
+   "(a) ==DHCP== (carried by UDP) – gives the laptop an IP address when it joins the network.",
+   "(b) ==HTTPS== – HTTP with SSL/TLS encryption and certificate authentication.",
+   "(c) ==TCP== – reliable, connection-oriented transport for HTTPS."
+  ],
+  "sources": [
+   "NET1 51",
+   "NET1 60",
+   "NET1 62-67"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.4",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of port numbers.",
+  "answer": [
+   "They identify the ==application/service== that data is for, so the ==host operating system== can send ==inbound traffic to the correct application== for processing.",
+   "This lets ==multiple applications share one network connection== at once; the numbers are ==standardised== by industry (e.g. 80 for HTTP, 443 for HTTPS)."
+  ],
+  "sources": [
+   "NET1 49-50"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.4",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the renewal and release phases of DHCP.",
+  "answer": [
+   "Renewal: before the ==lease expires==, the client sends a ==DHCP Renew== asking to keep the ==same IP address== for another lease period, and the server replies with a ==DHCP ACK== (repeated many times).",
+   "Release: when finished, the client sends a ==DHCP Release== so the address is given back and ==returns to the pool==."
+  ],
+  "sources": [
+   "NET1 62"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.4",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the transmission control protocol (TCP).",
+  "answer": [
+   "==Connection-oriented== – it establishes and maintains an active connection (==SYN, SYN-ACK, ACK== handshake) until the applications at both ends finish exchanging messages.",
+   "Ensures data is ==delivered in order==, ==without errors==, with ==acknowledgements== on receipt.",
+   "==Packets are re-sent== if there are errors in receipt (lost or corrupted).",
+   "==Sequence numbers== in the header are used to ==assemble the data correctly==.",
+   "A ==checksum== is used to ensure data is ==not corrupted== during transmission."
+  ],
+  "answer_note": "Award [1] per point, up to [4].",
+  "sources": [
+   "NET1 51-52"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.4",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the user datagram protocol (UDP).",
+  "answer": [
+   "==Connectionless== – data is sent ==without first establishing a connection== (no handshake).",
+   "==No guarantee of reliability or order of delivery== – no acknowledgements and no re-sending.",
+   "==Fast== with low overhead, so used for ==real-time== applications such as ==video streaming and gaming==, where an occasional missing frame matters less than ==speed== and staying up to date."
+  ],
+  "sources": [
+   "NET1 56-57"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.4",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the TCP three-way handshake.",
+  "answer": [
+   "The ==client== sends a ==SYN== (synchronise) to the server to request a connection.",
+   "The ==server== replies with a ==SYN-ACK==, acknowledging the request.",
+   "The client replies with an ==ACK==; the ==connection is established== and data can be sent."
+  ],
+  "sources": [
+   "NET1 51-52"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.4",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the hypertext transfer protocol (HTTP).",
+  "answer": [
+   "The protocol used to transmit ==hypermedia documents== such as ==HTML, JS and CSS== and the media on them (images, text, sound).",
+   "Works by ==request and response==: the ==web browser/client sends a request== to a ==web server==, which ==responds with the requested resource==.",
+   "==Stateless== – each command is executed ==independently of previous commands==.",
+   "Requests and replies are ==human-readable text strings== (Unicode), sent ==unencrypted==."
+  ],
+  "answer_note": "Award [1] per point, up to [3].",
+  "sources": [
+   "NET1 58-59",
+   "NET4 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.4",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe hypertext transfer protocol secure (HTTPS).",
+  "answer": [
+   "==HTTP + encryption==: data between client and server is ==encrypted using SSL or TLS==.",
+   "Protects against ==interception/eavesdropping== and ==man-in-the-middle attacks==.",
+   "==Authentication==: the website proves its identity with a ==digitally signed certificate==.",
+   "==Integrity==: ensures data is ==not altered in transit==."
+  ],
+  "answer_note": "Award [1] per point, up to [3].",
+  "sources": [
+   "NET1 60"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.4",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the dynamic host configuration protocol (DHCP).",
+  "answer": [
+   "A ==network management protocol== used mostly ==when a device joins a network==.",
+   "It ==automatically assigns a valid IP address== from an ==available pool==, together with settings such as the ==subnet mask, router (gateway) and DNS server==.",
+   "Addresses are ==leased==: they must be ==renewed== when the lease expires, and can be ==reused==; some addresses are reserved for internal use.",
+   "It is usually built into the ==home router==."
+  ],
+  "answer_note": "Award [1] per point, up to [3].",
+  "sources": [
+   "NET1 62-67"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.4",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the four stages of the DHCP 'DORA' process.",
+  "answer": [
+   "==Discover==: the client ==broadcasts== a DHCP Discover message (to ==255.255.255.255==) including its ==MAC address== – asking for an IP address.",
+   "==Offer==: a DHCP server replies with an ==offer of an available IP address== from its pool, with subnet and router information.",
+   "==Request==: the client ==broadcasts a request for the offered IP address==.",
+   "==Acknowledge==: the server sends a ==DHCP ACK== ==confirming the assignment== and the ==lease details==."
+  ],
+  "sources": [
+   "NET1 62-63",
+   "NET1 67"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.4",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between TCP and UDP.",
+  "answer": [
+   "TCP is ==connection-oriented== (handshake first), whereas UDP is ==connectionless==.",
+   "TCP ==guarantees delivery== with ==acknowledgements== and ==re-sends== lost/corrupted packets, whereas UDP gives ==no guarantee== and does not re-send.",
+   "TCP uses ==sequence numbers== to deliver data ==in order==, whereas UDP ==does not guarantee the order==.",
+   "TCP is ==slower== (more overhead, larger header), whereas UDP is ==faster==.",
+   "TCP is used where accuracy matters (web pages, email, file transfer), whereas UDP is used for ==real-time media== (video streaming, gaming)."
+  ],
+  "answer_note": "Award [1] per paired difference, up to [4].",
+  "sources": [
+   "NET1 49",
+   "NET1 51",
+   "NET1 56-57"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.4",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between HTTP and HTTPS.",
+  "answer": [
+   "HTTP sends data as ==plain text==, whereas HTTPS ==encrypts== the data using ==SSL/TLS==.",
+   "HTTP does not ==authenticate== the server, whereas HTTPS uses a ==digitally signed certificate== to verify the website's identity.",
+   "HTTP uses ==port 80==, whereas HTTPS uses ==port 443==.",
+   "HTTP is open to ==interception/MitM== attacks, whereas HTTPS protects ==confidentiality and integrity== of the data in transit."
+  ],
+  "answer_note": "Award [1] per paired difference, up to [3].",
+  "sources": [
+   "NET1 50",
+   "NET1 58-60",
+   "NET4 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.4",
+  "command": "Compare",
+  "marks": 3,
+  "question": "Compare TCP and UDP.",
+  "answer": [
+   "Both operate at the ==transport layer== of the TCP/IP model.",
+   "Both are carried inside the ==data portion of an IP packet==.",
+   "Both are responsible for getting data ==from one application to another==, using ==source and destination port numbers==.",
+   "Both allow ==multiple applications to share== a common network connection at once.",
+   "Both headers include a ==checksum== for detecting errors."
+  ],
+  "answer_note": "Compare = similarities only. Award [1] per similarity, up to [3].",
+  "sources": [
+   "NET1 49"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why UDP is used for live video streaming.",
+  "answer": [
+   "UDP is ==connectionless==, with ==no acknowledgements or re-sending==, so it has ==less overhead and delay==.",
+   "In a live stream, ==speed== and ==staying up to date with the broadcast== matter more than receiving every frame.",
+   "An ==occasional missing frame== is hardly noticed, whereas waiting for lost packets to be ==re-sent== (as TCP does) would cause ==lag/buffering==."
+  ],
+  "sources": [
+   "NET1 56-57"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why TCP is used when downloading a file or loading a web page.",
+  "answer": [
+   "Every part of the file/page must arrive ==correctly and in order==, otherwise it would be ==corrupted== or unusable.",
+   "TCP uses ==acknowledgements== and ==re-sends lost or corrupted packets==.",
+   "==Sequence numbers== let the receiver ==reassemble the data in the correct order==, and a ==checksum== detects corruption."
+  ],
+  "sources": [
+   "NET1 51"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.4",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain why an online shop should use HTTPS rather than HTTP for its checkout pages.",
+  "answer": [
+   "Customers enter ==card details and passwords==; with HTTP these are sent as ==plain text== and could be ==intercepted== (eavesdropping).",
+   "HTTPS ==encrypts== the data with ==SSL/TLS==, so intercepted data ==cannot be read==.",
+   "The shop's ==digitally signed certificate authenticates== the site, so customers know they are on the ==real shop==, not a fake site / man-in-the-middle.",
+   "HTTPS ensures ==integrity== – order and payment details ==cannot be altered in transit== – which builds ==customer trust==."
+  ],
+  "sources": [
+   "NET1 60",
+   "NET4 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a school network uses DHCP rather than configuring each device's IP address manually.",
+  "answer": [
+   "Hundreds of devices (students' laptops, phones, guests) ==join and leave== the network; DHCP ==assigns a valid IP address automatically== when each joins.",
+   "This ==saves time== – the technician does not have to ==configure every device manually==.",
+   "Addresses are ==leased and reused== when devices leave, so the ==pool is not used up==, and ==conflicts== from incorrect manual entries are avoided."
+  ],
+  "sources": [
+   "NET1 67",
+   "NET2 16",
+   "NET3 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.4",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why DHCP leases IP addresses for a limited time rather than giving them out permanently.",
+  "answer": [
+   "When the ==lease expires== the address must be ==renewed==; if the device has left the network, the address ==returns to the pool== and can be ==reused== by another device.",
+   "It also allows the network settings to be ==reconfigured== when the lease is renewed."
+  ],
+  "sources": [
+   "NET1 62",
+   "NET1 67"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how port numbers allow a computer to run a web browser and an email client over the same network connection at the same time.",
+  "answer": [
+   "Both applications ==share one network connection / IP address==.",
+   "Each TCP/UDP header contains ==source and destination port numbers== that identify the ==application== the data belongs to.",
+   "The ==host operating system== uses the port number to ==differentiate between applications== and pass inbound web data to the browser and email data to the email client."
+  ],
+  "sources": [
+   "NET1 49-50"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.5",
+  "command": "List",
+  "marks": 4,
+  "question": "List the four layers of the TCP/IP model, from top to bottom.",
+  "answer": [
+   "==Application==",
+   "==Transport==",
+   "==Internet==",
+   "==Network interface=="
+  ],
+  "answer_note": "[1] per layer in the correct position.",
+  "sources": [
+   "NET1 68",
+   "NET1 70-73"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.5",
+  "command": "State",
+  "marks": 2,
+  "question": "State two protocols used at the application layer of the TCP/IP model.",
+  "answer": [
+   "==HTTP==",
+   "==HTTPS==",
+   "==FTP==",
+   "==SMTP==",
+   "==POP3==",
+   "==DNS==",
+   "==TLS=="
+  ],
+  "answer_note": "Award [1] per protocol, up to [2].",
+  "sources": [
+   "NET1 70"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.5",
+  "command": "State",
+  "marks": 2,
+  "question": "State two technologies used at the network interface layer of the TCP/IP model.",
+  "answer": [
+   "==Ethernet==",
+   "==Wi-Fi=="
+  ],
+  "answer_note": "NET1 73 lists 'Protocols: IP' for the network interface layer – this is copied from the internet layer slide. IP belongs to the internet layer; the network interface layer uses technologies such as Ethernet and Wi-Fi (NET3 32 also lists PPP, HDLC).",
+  "sources": [
+   "NET1 73",
+   "NET3 32"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.5",
+  "command": "State",
+  "marks": 3,
+  "question": "State the name of the unit of data at the transport, internet and network interface layers.",
+  "answer": [
+   "Transport layer: ==segment== (a ==datagram== for UDP).",
+   "Internet layer: ==packet==.",
+   "Network interface layer: ==frame=="
+  ],
+  "sources": [
+   "NET1 69",
+   "NET1 71",
+   "NET3 32"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.5",
+  "command": "Identify",
+  "marks": 4,
+  "question": "Identify the layer of the TCP/IP model responsible for each of the following.",
+  "context": "(a) Adding source and destination IP addresses and choosing the route across networks.\n(b) Adding MAC addresses and transmitting the data over Ethernet or Wi-Fi.\n(c) Splitting data into segments and re-sending lost or corrupted segments.\n(d) Forming an HTTP request for a web page.",
+  "answer": [
+   "(a) ==Internet layer==.",
+   "(b) ==Network interface layer==.",
+   "(c) ==Transport layer==.",
+   "(d) ==Application layer=="
+  ],
+  "sources": [
+   "NET1 69-73"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.5",
+  "command": "Identify",
+  "marks": 5,
+  "question": "Identify the layer of the TCP/IP model at which each of the following protocols operates: HTTP, UDP, IP, Ethernet, DNS.",
+  "answer": [
+   "HTTP: ==application layer==.",
+   "UDP: ==transport layer==.",
+   "IP: ==internet layer==.",
+   "Ethernet: ==network interface layer==.",
+   "DNS: ==application layer=="
+  ],
+  "sources": [
+   "NET1 70-73",
+   "NET3 32"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.5",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the role of the application layer.",
+  "answer": [
+   "==Interfaces directly with software== to provide user services such as ==web browsing and email==; it is the ==top-most layer==.",
+   "Responsible for ==correctly forming messages== using application protocols such as ==HTTP, HTTPS, FTP, SMTP, POP3 and DNS==."
+  ],
+  "sources": [
+   "NET1 70"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.5",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the role of the transport layer.",
+  "answer": [
+   "==Breaks data== received from the application layer into smaller ==segments==.",
+   "Manages ==end-to-end communication==, ensuring data gets from the ==source application to the correct target application==.",
+   "Uses ==TCP== for reliable delivery – ==error detection and correction==, ==retransmitting lost or corrupted packets== – or ==UDP== for connectionless streaming.",
+   "Passes the segments (datagrams) to the ==internet layer==."
+  ],
+  "answer_note": "Award [1] per point, up to [3].",
+  "sources": [
+   "NET1 71"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.5",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the role of the internet layer.",
+  "answer": [
+   "Handles ==logical addressing== (==IP addresses==) and ==routes packets across different networks==; its protocol is ==IP==.",
+   "Data from the transport layer is ==encapsulated into packets== with the ==source and destination IP addresses==.",
+   "The ==best route== across the network is decided so packets reach the ==correct destination==.",
+   "Packets are forwarded to the ==network interface layer==."
+  ],
+  "answer_note": "Award [1] per point, up to [3].",
+  "sources": [
+   "NET1 69",
+   "NET1 72"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.5",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the role of the network interface layer.",
+  "answer": [
+   "Manages the ==physical transmission== of data over the ==network hardware== and the ==transmission medium== (e.g. ==Ethernet or Wi-Fi==).",
+   "Handles ==hardware addressing== using ==MAC addresses==.",
+   "Packets are placed in ==frames== with the source and destination MAC addresses for the next local link; it is often referred to as the ==physical layer==."
+  ],
+  "sources": [
+   "NET1 69",
+   "NET1 73"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.5",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how data is encapsulated as it passes down the layers of the TCP/IP model before transmission.",
+  "answer": [
+   "Application layer: the application ==creates the data/message== using a protocol such as ==HTTP==.",
+   "Transport layer: the data is split into ==segments== and a ==transport header== (port numbers, sequence number) is added.",
+   "Internet layer: an ==IP header== with the ==source and destination IP addresses== is added, forming a ==packet==.",
+   "Network interface layer: the packet is put in a ==frame== with a ==frame header (MAC addresses)== and a ==trailer (CRC)==, then sent as ==bits/signals== over the medium."
+  ],
+  "sources": [
+   "NET1 69-73",
+   "NET3 30-32"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.5",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe what happens to a frame as it moves up the layers of the TCP/IP model at the receiving device.",
+  "answer": [
+   "Network interface layer: the device checks the ==frame== is addressed to its ==MAC address==, ==removes the frame header/trailer== and passes up the packet.",
+   "Internet layer: the ==IP header is removed== and the segment is passed up.",
+   "Transport layer: segments are ==checked and reassembled in order== (TCP sequence numbers) and passed to the ==correct application== using the port number.",
+   "Application layer: the application uses the data, e.g. the ==browser displays the web page==."
+  ],
+  "answer_note": "Award [1] per point, up to [3].",
+  "sources": [
+   "NET1 69",
+   "NET3 29-32"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.5",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between the roles of the transport layer and the internet layer.",
+  "answer": [
+   "The transport layer manages ==end-to-end communication between applications==, whereas the internet layer ==moves packets across networks to the destination device==.",
+   "The transport layer uses ==port numbers==, whereas the internet layer uses ==IP addresses==.",
+   "The transport layer creates ==segments==, whereas the internet layer creates ==packets==.",
+   "The transport layer handles ==error detection/correction and retransmission== (TCP), whereas the internet layer decides the ==best route== (routing)."
+  ],
+  "sources": [
+   "NET1 71-72",
+   "NET3 32"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.5",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between how IP addresses and MAC addresses are used in the TCP/IP model.",
+  "answer": [
+   "IP addresses are ==logical addresses== used at the ==internet layer==, whereas MAC addresses are ==hardware addresses== used at the ==network interface layer==.",
+   "IP addresses identify the source and destination ==across different networks== (end to end), whereas MAC addresses deliver ==frames between devices on the same local network== (hop to hop)."
+  ],
+  "sources": [
+   "NET1 69",
+   "NET1 72-73",
+   "NET3 32"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.5",
+  "command": "Explain",
+  "marks": 6,
+  "question": "Explain how the layers of the TCP/IP model interact when a user requests a web page.",
+  "context": "A user types youtube.com into the address bar of their web browser.",
+  "answer": [
+   "Application layer: once ==DNS== has found the server's IP address, the browser ==creates an HTTP request== for the page – on the local computer, nothing is sent yet.",
+   "Transport layer: ==TCP== sets up a connection with the server, ==splits the request into segments== and adds ==port and sequence numbers==; the server must ==acknowledge== the data it receives.",
+   "Internet layer: each segment is bundled with the ==source and destination IP addresses== to form a ==packet== that can be ==routed== across networks.",
+   "Network interface layer: the packet is wrapped in a ==frame== with the ==MAC addresses== of the computer's NIC and the ==router==, and sent through the switch to the router.",
+   "The router ==removes the frame==, reads the ==destination IP address== and ==forwards the packet== towards the server in a new frame for the next link.",
+   "At the server the process is ==reversed== (frame and packet removed, segments ==reassembled==); the web page is sent back the same way and the ==browser displays it=="
+  ],
+  "answer_note": "Award [1] per point, up to [6]. NET1 69 uses the OSI names 'network layer' and 'data link layer'; in the TCP/IP model these are the internet layer and the network interface layer.",
+  "sources": [
+   "NET1 69-73"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.5",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how the layers of the TCP/IP model work together to ensure reliable data transmission over a network.",
+  "answer": [
+   "The ==transport layer (TCP)== gives each segment a ==sequence number==, so data can be ==reassembled in the correct order== even if packets arrive out of order.",
+   "TCP uses ==checksums== to detect corrupted data and ==acknowledgements== to confirm receipt; ==lost or corrupted packets are retransmitted==.",
+   "The ==internet layer== ==routes== each packet to the correct destination using its ==IP address==, choosing the ==best route== across networks.",
+   "The ==network interface layer== delivers ==frames== over each physical link using ==MAC addresses==; the ==frame trailer (CRC)== lets errors on each link be detected.",
+   "Each layer ==passes data to the layer above or below==, so each problem is dealt with by the layer responsible for it."
+  ],
+  "answer_note": "Award [1] per point, up to [4].",
+  "sources": [
+   "NET1 69-73",
+   "NET3 30"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.5",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a router must take the packet out of its incoming frame and place it in a new frame before forwarding it.",
+  "answer": [
+   "Ethernet devices such as NICs and switches ==only understand MAC addresses==, and a frame only carries data across ==one local link== (hop to hop).",
+   "The router ==deconstructs the frame== to get the ==packet== and read its ==destination IP address==, which it uses to decide where to send it.",
+   "It then ==places the packet in a new frame== with the MAC addresses for the ==next link==, while the ==IP addresses stay the same== end to end."
+  ],
+  "sources": [
+   "NET1 69",
+   "NET3 32-33"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.1.5",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why the TCP/IP model is organised into separate layers.",
+  "answer": [
+   "Each layer has a ==specific role== and only ==communicates with the layers directly above and below==, which ==simplifies the design== of network software.",
+   "A protocol in one layer can be ==changed or replaced== (e.g. ==Wi-Fi instead of Ethernet==) ==without affecting the other layers==.",
+   "==Standardised== layers let hardware and software from ==different manufacturers work together== (==interoperability==), and ==troubleshooting== is easier because a problem can be traced to one layer."
+  ],
+  "answer_note": "Not on the slides: the reasons for layering are standard IB knowledge; the slides describe the role of each layer.",
+  "sources": [
+   "NET1 69-73"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A2.1.5",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how the transport layer and the internet layer interact when a TCP packet is lost on its way across a network.",
+  "answer": [
+   "The ==internet layer== only ==routes each packet== towards the destination IP address; it does not check that packets arrive.",
+   "At the destination, the ==transport layer (TCP)== notices the missing data from the ==sequence numbers== and does not ==acknowledge== it.",
+   "The sender's transport layer ==retransmits the lost segment==, which the internet layer routes again as a new packet, so the data is ==complete and in order== before it is passed to the application."
+  ],
+  "sources": [
+   "NET1 51",
+   "NET1 71-72",
+   "NET3 28"
+  ],
+  "beyond_slides": false
+ }
+]

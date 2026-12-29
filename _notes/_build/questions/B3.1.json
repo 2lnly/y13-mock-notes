@@ -1,0 +1,2676 @@
+[
+ {
+  "statement": "B3.1.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term object-oriented programming (OOP).",
+  "answer": [
+   "An idea for ==organising programs== around ==objects== / ==classes==;",
+   "where each object combines its own ==data (attributes)== with the ==methods== that act on that data;",
+   "it is not a completely different type of programming: it ==builds on procedural programming== techniques;"
+  ],
+  "answer_note": "Award [1] per point, up to [2].",
+  "sources": [
+   "OOP1 3",
+   "OOP1 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term object.",
+  "answer": [
+   "An ==abstract entity== that is a ==representation of a real-world entity== (e.g. a book, car or student);",
+   "each object has its own ==data (attributes / properties)== and the ==operations (methods)== it can perform on that data;"
+  ],
+  "sources": [
+   "OOP1 6",
+   "FARM 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term class.",
+  "answer": [
+   "A ==template / blueprint== for creating ==objects==;",
+   "it identifies what needs to be stored for its objects (==fields / attributes==) and the ==methods (actions)== available to access this data;"
+  ],
+  "sources": [
+   "OOP1 6",
+   "FARM 2",
+   "OOP1 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.1",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term method.",
+  "answer": [
+   "A programmed ==procedure or function== that is ==defined as part of a class== and included in any object of that class / the ==actions== associated with an object;"
+  ],
+  "sources": [
+   "OOP1 4",
+   "OOP1 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.1",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term attribute in OOP.",
+  "answer": [
+   "A piece of ==data / property== stored by an object that ==describes== it (its ==state==), e.g. the breed and age of a Dog object;"
+  ],
+  "sources": [
+   "OOP1 6",
+   "OOP1 5",
+   "FARM 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.1",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term identifier.",
+  "answer": [
+   "A ==name== that ==identifies an entity== (e.g. the name of a class, object, attribute or method);"
+  ],
+  "sources": [
+   "OOP1 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.1",
+  "command": "List",
+  "marks": 4,
+  "question": "List the four pillars of object-oriented programming.",
+  "answer": [
+   "==Abstraction==;",
+   "==Encapsulation==;",
+   "==Inheritance==;",
+   "==Polymorphism==;"
+  ],
+  "sources": [
+   "OOP1 32"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.1",
+  "command": "State",
+  "marks": 2,
+  "question": "State two real-world entities that the farm simulation models as classes.",
+  "answer": [
+   "==Crops== (e.g. the Crop class, with Potato and Wheat);",
+   "==Animals== (Animal class, with Cow and Sheep);",
+   "==Fields== to place the animals / crops in;",
+   "==Stores== / places to store crops;",
+   "the ==weather==;"
+  ],
+  "answer_note": "Award [1] each for any two.",
+  "sources": [
+   "FARM 4",
+   "FARM 37"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.1",
+  "command": "Identify",
+  "marks": 4,
+  "question": "Identify the class, the attributes and the methods shown in this diagram.",
+  "context": "A slide shows a \"Dog class\" box with Properties: Breed, Age and Methods: Eat(), Sleep(). Three arrows lead to Object1 (Breed: Bulldog, Age: 4), Object2 (Breed: Chihuahua, Age: 2) and Object3 (Breed: Husky, Age: 6).",
+  "answer": [
+   "==Class==: Dog;",
+   "==Attributes / properties==: breed and age;",
+   "==Methods==: eat() and sleep();",
+   "Object1, Object2 and Object3 are ==objects / instances== of the Dog class, each with its own attribute values (e.g. Bulldog, 4);"
+  ],
+  "sources": [
+   "OOP1 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how a real-world entity is modelled as an object.",
+  "answer": [
+   "The entity's ==characteristics== that matter to the problem are stored as ==attributes== (its data / state);",
+   "the things it can do, or that can be done to it, are written as ==methods== (its behaviour);",
+   "only the attributes we ==care about== are included, e.g. a crop's growth but not its colour;"
+  ],
+  "answer_note": "Award [1] per point, up to [2].",
+  "sources": [
+   "OOP1 6",
+   "FARM 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by encapsulation.",
+  "answer": [
+   "==Attributes and methods== are ==wrapped into a single entity== (the class / object);",
+   "the data is ==hidden== inside the class and accessed from outside only through its ==methods== (accessor / mutator methods);"
+  ],
+  "sources": [
+   "FARM 2",
+   "OOP1 33"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by inheritance.",
+  "answer": [
+   "One class (the ==subclass / child==) ==inherits the features== (states and behaviours: attributes and methods) of another class (the ==superclass / parent==);",
+   "the subclass can also have ==its own== extra attributes and methods / it ==extends== the parent (\"is a\" relationship);"
+  ],
+  "sources": [
+   "OOP1 24",
+   "OOP1 21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by polymorphism.",
+  "answer": [
+   "Something that can ==take many forms== (poly = many, morph = change form);",
+   "the ==same method name== can behave differently, through ==overriding== (a child class redefines a parent method) or ==overloading== (one method accepting different parameters);"
+  ],
+  "sources": [
+   "OOP1 35",
+   "OOP2 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline why OOP is described as \"an idea for organising programs\" rather than a completely different type of programming.",
+  "answer": [
+   "OOP still ==builds on procedural programming== techniques: the code inside methods still uses sequence, selection, iteration and subprograms;",
+   "what OOP changes is how the program is ==organised==: data and the procedures that act on it are grouped into ==classes / objects==;"
+  ],
+  "sources": [
+   "OOP1 3",
+   "OOP1 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline one way in which OOP concepts relate to the design of a relational database.",
+  "answer": [
+   "A ==class== corresponds to an ==entity / table==, and each ==object== corresponds to a ==record / row==;",
+   "the class's ==attributes== correspond to the table's ==fields / columns==, and relationships between classes (e.g. aggregation) correspond to ==relationships between tables== (foreign keys);"
+  ],
+  "answer_note": "Not on the slides: linking question (A3). The mapping class-table, object-record, attribute-field is standard IB knowledge.",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B3.1.1",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how the farm simulation uses OOP concepts to model a farm.",
+  "answer": [
+   "Each thing on the farm (crops, animals, fields, stores, weather) is represented by a ==class==;",
+   "many ==instances / objects== of a class can be created, e.g. several crops, each tracking its own growth;",
+   "each Crop object stores its own ==attributes== (growth, days_growing, growth_rate, light_need, water_need, status, type) and has ==methods== (needs, report, update_status, grow);",
+   "attributes are ==private== and used only through the methods (==encapsulation==);",
+   "specific crops such as Potato ==inherit== from Crop (==inheritance==);",
+   "Potato ==overrides== grow() to grow at a different rate (==polymorphism==);"
+  ],
+  "answer_note": "Award [1] per point, up to [4].",
+  "sources": [
+   "FARM 3-6",
+   "FARM 15",
+   "FARM 21",
+   "FARM 34-35"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.1",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how the OOP concepts class, object, inheritance, encapsulation and polymorphism are used to model the car parking system.",
+  "answer": [
+   "==Classes== Vehicle and ParkingArea are blueprints; each real vehicle and each car park is an ==object / instance== (e.g. `v1 = Vehicle(\"X1234567\")`);",
+   "==Encapsulation==: attributes such as `__reg` and `__colour` are ==private== and used through methods such as getReg() and setColour();",
+   "==Inheritance==: Car and Motorbike ==extend Vehicle==, reusing its attributes and methods (\"is a\" Vehicle);",
+   "==Polymorphism==: Car ==overrides pay()== to add the hourly fee to the admin fee from Vehicle's pay(), so the same call gives a different result for each type;"
+  ],
+  "answer_note": "Award [1] per concept correctly linked to the system, up to [4].",
+  "sources": [
+   "CARP",
+   "OOP1 6",
+   "OOP1 33-35"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.1",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between a class and an object.",
+  "answer": [
+   "A ==class== is a ==template / blueprint== (a definition of objects that share structure, properties and behaviours), whereas an ==object== is a ==concrete instance== created from a class;",
+   "a class is ==defined once==, whereas ==many objects== can be created from one class, each with its ==own attribute values== (e.g. Lassie is an instance of Dog);",
+   "classes ==do not occupy memory== space in a program, whereas each object is ==allocated memory== when it is instantiated and only exists at ==runtime==;"
+  ],
+  "sources": [
+   "OOP1 5-6",
+   "OOP1 8-9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.1",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between a function and a method, with reference to the two versions of the calculator code.",
+  "context": "```python\n# Functions with parameters\ndef add(num1, num2):\n    ans = num1 + num2\n    return ans\n\ndef sub(num1, num2):\n    ans = num1 - num2\n    return ans\n\n# Class with methods\nclass Calculator:\n    def __init__(self, num1, num2):\n        self.num1 = num1\n        self.num2 = num2\n\n    def add(self):\n        return self.num1 + self.num2\n\n    def sub(self):\n        return self.num1 - self.num2\n\n    def times(self):\n        return self.num1 * self.num2\n\n    def divide(self):\n        return self.num1 / self.num2\n```",
+  "answer": [
+   "A ==function== (e.g. `add(num1, num2)`) is ==stand-alone==: it is not part of a class and gets its data through its ==parameters==;",
+   "whereas a ==method== (e.g. `add(self)`) is ==defined as part of a class== and included in every object of that class, so it works on the object's own ==attributes== (`self.num1`, `self.num2`);"
+  ],
+  "sources": [
+   "OOP1 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why simulations are a good use of OOP.",
+  "answer": [
+   "A simulation needs ==many instances== of the same kind of thing (e.g. many crops or animals), and a class lets us ==create as many objects as needed== from one blueprint;",
+   "each object keeps ==its own state== (attributes), so we can ==track how each object reacts== to different things (e.g. different light and water);",
+   "each real-world part of the system (crops, animals, fields, stores, weather) maps naturally onto ==its own class==, which makes the model easier to build and extend;"
+  ],
+  "sources": [
+   "FARM 3-4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how OOP increases modularity and why this helps with large code bases.",
+  "answer": [
+   "Code is designed around ==data and the methods that manipulate it==, grouped into ==classes==;",
+   "objects can be ==created and modified independently== of each other, so a change in one class does not ripple through the program;",
+   "this makes ==large code bases easier to manage==, test and maintain, and lets projects ==scale== in size while remaining maintainable;"
+  ],
+  "sources": [
+   "OOP1 36"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how OOP supports code reusability.",
+  "answer": [
+   "A class, ==once written==, can be ==imported into other projects== and ==reused many times== (e.g. `from Rectangle import Rectangle`);",
+   "through ==inheritance==, a subclass reuses the attributes and methods of its parent instead of rewriting them (e.g. Square reuses Rectangle's getArea());",
+   "so less code is written and tested, which ==reduces development time== and errors;"
+  ],
+  "sources": [
+   "OOP1 36",
+   "OOP1 31",
+   "OOP1 34"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how encapsulation helps to build secure programs.",
+  "answer": [
+   "The data is ==hidden within the objects== (private attributes);",
+   "so it can only be changed through the class's own ==methods==, which ==prevents interference from external systems== / other code;",
+   "this helps ==prevent unintended consequences== that could result from managing the data directly (e.g. invalid values being stored);"
+  ],
+  "sources": [
+   "OOP1 36",
+   "OOP1 33"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how OOP makes collaboration between programmers easier.",
+  "answer": [
+   "OOP increases ==modularity==: the program is split into separate classes;",
+   "so different classes / parts of the project can be ==delegated== to different programmers;",
+   "programmers only need to know each other's ==public methods== (the interface), not the internal details, so they can work ==independently== at the same time;"
+  ],
+  "sources": [
+   "OOP1 36",
+   "FARM 14",
+   "OOP2 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why an OOP approach may be unsuitable for a small, simple program.",
+  "answer": [
+   "The ==overhead== of creating an object-oriented solution (designing classes, constructors, getters and setters) is often ==excessive for simpler programs==;",
+   "a small problem where a ==procedural approach would suffice== can become ==unnecessarily complex== in a purely OOP approach;",
+   "this extra complexity can make the program ==harder to debug and maintain== and take longer to write;"
+  ],
+  "sources": [
+   "OOP1 37"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why OOP may not be the best choice for a performance-critical application.",
+  "answer": [
+   "The focus of OOP is on providing ==abstractions to improve modularity==, not on efficiency;",
+   "organising code into classes and objects is ==not the most efficient structure for the CPU== (==lack of optimisation==), and object-oriented programs are ==large in size==, which can ==slow execution==;",
+   "so in performance-critical applications, ==lower-level paradigms== may be more suitable;"
+  ],
+  "sources": [
+   "OOP1 37"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.1",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why OOP is said to have a steep learning curve.",
+  "answer": [
+   "The ==modular nature== of the code (behaviour spread across many classes, inheritance hierarchies, objects calling each other) ;",
+   "can make programs ==complex to understand==, especially for ==novice programmers==;"
+  ],
+  "sources": [
+   "OOP1 37"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.1",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "A bank wants to model its customers' accounts in an OOP program. Suggest how a bank account could be modelled as an object.",
+  "answer": [
+   "A ==class== BankAccount acts as the blueprint, and each customer's account is an ==object / instance== of it;",
+   "==attributes== (private) such as accountNumber, ownerName, balance;",
+   "==methods== such as deposit(amount), withdraw(amount), getBalance();",
+   "the balance is changed only through deposit() / withdraw() (==encapsulation==), which can check the amount is valid;"
+  ],
+  "answer_note": "Award [1] per point, up to [3]. Accept any sensible attributes and methods.",
+  "sources": [
+   "OOP1 6",
+   "OOP1 33"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.1",
+  "command": "Discuss",
+  "marks": 6,
+  "question": "Discuss whether object-oriented programming is an appropriate paradigm for solving complex problems.",
+  "answer": [
+   "For: complex problems can be broken into ==classes== that model ==real-world entities==, which makes the problem easier to understand and design (==modularity==);",
+   "For: ==encapsulation== hides internal details, so each part can be changed without affecting others, making large systems ==easier to maintain==;",
+   "For: ==inheritance== and ==polymorphism== allow ==code reuse== and extension, so complex systems can ==scale== while remaining maintainable;",
+   "For: modularity makes it easier to ==delegate== parts of a complex project to a team (==collaboration==);",
+   "Against: OOP adds ==overhead== and ==complexity==; the ==steep learning curve== can make programs harder to understand and debug;",
+   "Against: there is a ==lack of optimisation==; for ==performance-critical== problems lower-level paradigms may be better;",
+   "Conclusion: OOP is ==appropriate for complex, large or long-lived problems== with many interacting entities, but not necessary for ==small problems== where a procedural approach suffices;"
+  ],
+  "answer_note": "Guiding question of B3. Award up to [4] for a balanced range of arguments and up to [2] for a supported conclusion.",
+  "sources": [
+   "OOP1 36-37",
+   "OOP1 32-35"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.1",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "A software company is developing a large school management system (students, teachers, classes, timetables, reports) with a team of programmers. Evaluate the use of OOP for this project.",
+  "answer": [
+   "Strength: ==modularity==: each entity (Student, Teacher, Course, Timetable) becomes its own class, so a large code base is easier to manage; objects can be created and modified independently;",
+   "Strength: ==code reusability==: classes can be reused and extended, e.g. Student and Teacher could ==inherit== from a Person class;",
+   "Strength: ==encapsulation==: sensitive data such as grades is hidden inside objects and only changed through methods, helping build ==secure== programs;",
+   "Strength: ==collaboration and scale==: different classes can be delegated to different team members, and the project can grow while remaining maintainable;",
+   "Limitation: ==overhead==: designing many classes takes time and OOP programs are large, which can ==slow execution==;",
+   "Limitation: ==steep learning curve / complexity==: new programmers may find the many interacting classes hard to understand and debug;",
+   "Conclusion: because the system is ==large, long-lived and built by a team==, the benefits of modularity, reuse and encapsulation ==outweigh== the overhead, so OOP is ==appropriate==;"
+  ],
+  "answer_note": "Award up to [4] for strengths and limitations (at least one of each for full marks) and [2] for a reasoned conclusion that refers to the scenario.",
+  "sources": [
+   "OOP1 36-37",
+   "OOP1 33-34"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.1",
+  "command": "Evaluate",
+  "marks": 5,
+  "question": "A student needs a short program that converts a temperature entered in Celsius to Fahrenheit and prints the result. Evaluate the use of an OOP approach for this program.",
+  "answer": [
+   "Strength: a class (e.g. a Converter class) could be ==reused== later in other projects;",
+   "Strength: ==encapsulation== could protect the stored value / validate input in a method;",
+   "Limitation: the ==overhead== of creating an object-oriented solution is ==excessive for such a simple program==;",
+   "Limitation: it adds ==unnecessary complexity== (class, constructor, methods) where a ==procedural approach would suffice==, making it slower to write and harder to read;",
+   "Conclusion: the task is ==small and single-purpose==, so a ==procedural== solution (one function) is more appropriate than OOP;"
+  ],
+  "answer_note": "Award up to [3] for strengths/limitations (at least one of each) and up to [2] for a reasoned conclusion.",
+  "sources": [
+   "OOP1 36-37"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.1",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate the use of OOP to develop the farm simulation.",
+  "answer": [
+   "Strength: the farm needs to simulate ==multiple instances== of crops, animals, fields, stores and weather; each is a ==class== and many ==objects== can be created from it;",
+   "Strength: each object keeps ==its own state==, so the program can ==track how each crop / animal reacts== to different light and water;",
+   "Strength: ==inheritance== lets Potato and Wheat ==reuse== the Crop code, and Cow and Sheep reuse Animal, with ==polymorphism== (overridden grow()) giving each its own growth rule;",
+   "Strength: ==private attributes== mean growth can only change through grow(), keeping the status consistent (==encapsulation==);",
+   "Limitation: it takes more ==design and code overhead== (class diagrams, constructors, methods) than a simple procedural script;",
+   "Limitation: the program is ==more complex== to understand and ==debug== for novice programmers (e.g. accessing private parent attributes needs `self._Crop__growth`);",
+   "Conclusion: as the simulation has ==many interacting, repeated entities== that will be extended over time, OOP is a ==good choice== despite the overhead;"
+  ],
+  "answer_note": "Award up to [4] for strengths and limitations (at least one of each) and up to [2] for a reasoned conclusion.",
+  "sources": [
+   "FARM 3-4",
+   "FARM 34-35",
+   "OOP1 36-37"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.1",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "An engineering company is writing the control software for a car's anti-lock braking system, which must respond within microseconds on a small embedded processor. Evaluate the use of OOP for this software.",
+  "answer": [
+   "Strength: OOP gives ==modularity==: sensors, valves and controllers could each be a class, developed and tested independently;",
+   "Strength: ==encapsulation== protects the state of each component from unintended changes, which supports ==reliability==;",
+   "Limitation: OOP has a ==lack of optimisation==: code is organised for abstraction, not for ==CPU efficiency==;",
+   "Limitation: object-oriented programs are ==large in size== and the ==overhead== can ==slow execution==, which matters on a small processor with strict timing;",
+   "Limitation: ==added complexity== can make it harder to verify / debug safety-critical behaviour;",
+   "Conclusion: because the system is ==performance-critical==, a ==lower-level / procedural paradigm== is likely more suitable, possibly with OOP only for less time-critical parts;"
+  ],
+  "answer_note": "Award up to [4] for strengths and limitations (at least one of each) and up to [2] for a reasoned conclusion. Accept a conclusion either way if it is justified by the performance requirement.",
+  "sources": [
+   "OOP1 36-37"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.1",
+  "command": "To what extent",
+  "marks": 6,
+  "question": "To what extent is OOP necessary for all programming, rather than only for modelling complex situations?",
+  "answer": [
+   "OOP is ==well suited== to modelling complex situations with many ==real-world entities==, e.g. a farm simulation with many crops and animals, because each entity becomes a class with its own state;",
+   "its ==modularity, reusability and encapsulation== help large projects ==scale== and be shared across a team;",
+   "however, for ==small problems== a ==procedural approach would suffice==, and OOP adds ==unnecessary complexity== and ==overhead==;",
+   "OOP ==builds on procedural programming== anyway: the code inside methods is still procedural, so it is a way of organising programs rather than a requirement;",
+   "in ==performance-critical== programs, ==lower-level paradigms== may be more suitable because of OOP's ==lack of optimisation==;",
+   "Conclusion: OOP is ==not necessary for all programming==; it is most valuable when the problem is ==large or complex== enough for its organisation to pay off;"
+  ],
+  "answer_note": "Linking question (B2). Award up to [4] for arguments and up to [2] for a clear, supported conclusion.",
+  "sources": [
+   "OOP1 3",
+   "OOP1 36-37",
+   "FARM 3-4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term association, as a relationship between classes.",
+  "answer": [
+   "The objects are ==separate entities== that ==can exist without each other==;",
+   "but they ==associate and interact== with each other in a relationship that may be ==one-to-one, one-to-many or many-to-many==;"
+  ],
+  "sources": [
+   "OOP1 21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term dependency (\"uses\"), as a relationship between classes.",
+  "answer": [
+   "The ==implementation of an object depends on one or more other objects==;",
+   "this occurs when one class ==links to / uses== one or more other classes; it is a ==form of association==;"
+  ],
+  "sources": [
+   "OOP1 21-22"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term aggregation (\"has\"), as a relationship between classes.",
+  "answer": [
+   "A ==special kind of association== where one object ==belongs to / is contained in== another object (e.g. a library object contains a book object);",
+   "but the two objects ==can also exist independently== of each other;"
+  ],
+  "sources": [
+   "OOP1 21",
+   "OOP1 23"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "State",
+  "marks": 1,
+  "question": "State what UML stands for.",
+  "answer": [
+   "==Unified Modelling Language==;"
+  ],
+  "sources": [
+   "OOP1 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "State",
+  "marks": 3,
+  "question": "State the three sections of a UML class diagram.",
+  "answer": [
+   "The ==class name==;",
+   "the ==variables / attributes== (the state of the object) and their ==types==;",
+   "the ==methods== (actions and behaviours of the object), with their ==parameters== and ==return types==;"
+  ],
+  "sources": [
+   "OOP1 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "State",
+  "marks": 3,
+  "question": "State the meaning of the symbols +, - and # in a UML class diagram.",
+  "answer": [
+   "==+== denotes ==public==;",
+   "==-== denotes ==private==;",
+   "==#== denotes ==protected==;"
+  ],
+  "sources": [
+   "OOP1 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "State",
+  "marks": 1,
+  "question": "State how a static (class) variable is shown in a UML class diagram.",
+  "answer": [
+   "It is ==underlined== (e.g. <u>numBooksLoaned: integer</u> in the Loan class);"
+  ],
+  "answer_note": "The slide shows numBooksLoaned underlined in the Loan class but does not state the rule.",
+  "sources": [
+   "OOP2 21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "State",
+  "marks": 4,
+  "question": "State the UML notation used for each of these relationships: association, aggregation, dependency, inheritance.",
+  "answer": [
+   "==Association==: a ==plain solid line== between the two classes (may be labelled, e.g. \"related\");",
+   "==Aggregation==: a solid line with a ==hollow (unfilled) diamond== at the ==container== end;",
+   "==Dependency==: a ==dashed line with an arrow== pointing from the dependent class to the ==required== class;",
+   "==Inheritance==: a solid line with a ==hollow triangle arrowhead== pointing to the ==superclass==;"
+  ],
+  "sources": [
+   "OOP1 18",
+   "OOP1 21-24"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "Identify",
+  "marks": 2,
+  "question": "Identify the type of relationship shown in this UML diagram and how it is shown.",
+  "context": "| Rectangle |\n| --- |\n| # width: real<br># height: real |\n| +Rectangle(width: real, height: real)<br>+getArea(): real<br>+getPerimeter(): real |\n\n| Square |\n| --- |\n| |\n| +Square(length: real) |\n\n| Box |\n| --- |\n| - length: real |\n| +Box(width: real, height: real, length: real)<br>+getArea(): real<br>+getPerimeter(): real<br>+getVolume(): real<br>+getSurfaceArea: real |\n\nSquare and Box are each joined to Rectangle by a line with a hollow triangle arrowhead at the Rectangle end.",
+  "answer": [
+   "==Inheritance== (\"is a\"): Square and Box are ==subclasses / children== of Rectangle;",
+   "shown by solid lines with ==hollow triangle arrowheads== pointing to the ==superclass== Rectangle;"
+  ],
+  "sources": [
+   "OOP1 30"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "Identify",
+  "marks": 3,
+  "question": "Identify the type of relationship between Student and Loan in this UML diagram, and state what it means.",
+  "context": "| Student |\n| --- |\n| - studentID: int<br>- studentName: string<br>- booksBorrowed: Loan[ ]<br>- numBooks: int |\n| + Student(studentID: int, studentName: string)<br>+ getLoan(x: int): Loan<br>+ addLoan(book: Loan)<br>+ getStudentID(): int<br>+ getStudentName(): string |\n\n| Loan |\n| --- |\n| - bookID: int<br>- bookTitle: string<br>- d: Date<br>+ <u>numBooksLoaned: integer</u> |\n| + Loan(bookID: int, bookTitle: string)<br>+ getBookID(): integer<br>+ getBookTitle(): string<br>+ getDate(): Date<br>+ setBookID(id: int)<br>+ setBookTitle(title: string)<br>+ setDate(d: Date) |\n\nA line joins the two classes, labelled \"has\", with a hollow (unfilled) diamond at the Student end.",
+  "answer": [
+   "==Aggregation== (a \"has\" relationship): shown by the ==hollow diamond== at the Student end;",
+   "a Student ==has== / contains ==Loan== objects (booksBorrowed: Loan[ ]), ==one to many==;",
+   "Loan objects ==can exist independently== of the Student (deleting a student does not delete the loans / books);"
+  ],
+  "sources": [
+   "OOP2 19-21",
+   "OOP1 23"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the meaning of the UML entry \"+ getLoan(x: int): Loan\".",
+  "context": "| Student |\n| --- |\n| - studentID: int<br>- studentName: string<br>- booksBorrowed: Loan[ ]<br>- numBooks: int |\n| + Student(studentID: int, studentName: string)<br>+ getLoan(x: int): Loan<br>+ addLoan(book: Loan)<br>+ getStudentID(): int<br>+ getStudentName(): string |\n\n| Loan |\n| --- |\n| - bookID: int<br>- bookTitle: string<br>- d: Date<br>+ <u>numBooksLoaned: integer</u> |\n| + Loan(bookID: int, bookTitle: string)<br>+ getBookID(): integer<br>+ getBookTitle(): string<br>+ getDate(): Date<br>+ setBookID(id: int)<br>+ setBookTitle(title: string)<br>+ setDate(d: Date) |\n\nA line joins the two classes, labelled \"has\", with a hollow (unfilled) diamond at the Student end.",
+  "answer": [
+   "getLoan is a ==public== method (==+==);",
+   "it takes one ==integer parameter== x and ==returns a Loan object==;"
+  ],
+  "sources": [
+   "OOP2 19",
+   "OOP1 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the meaning of the UML entry \"- booksBorrowed: Loan[ ]\".",
+  "context": "| Student |\n| --- |\n| - studentID: int<br>- studentName: string<br>- booksBorrowed: Loan[ ]<br>- numBooks: int |\n| + Student(studentID: int, studentName: string)<br>+ getLoan(x: int): Loan<br>+ addLoan(book: Loan)<br>+ getStudentID(): int<br>+ getStudentName(): string |\n\n| Loan |\n| --- |\n| - bookID: int<br>- bookTitle: string<br>- d: Date<br>+ <u>numBooksLoaned: integer</u> |\n| + Loan(bookID: int, bookTitle: string)<br>+ getBookID(): integer<br>+ getBookTitle(): string<br>+ getDate(): Date<br>+ setBookID(id: int)<br>+ setBookTitle(title: string)<br>+ setDate(d: Date) |\n\nA line joins the two classes, labelled \"has\", with a hollow (unfilled) diamond at the Student end.",
+  "answer": [
+   "booksBorrowed is a ==private== attribute (==-==), so it can only be accessed inside the Student class;",
+   "its type is an ==array / list of Loan objects==, so one Student can hold ==many Loans==;"
+  ],
+  "sources": [
+   "OOP2 19",
+   "OOP1 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline why UML class diagrams are used when designing an OOP program.",
+  "answer": [
+   "They let the programmer ==plan== the classes, their ==attributes==, ==methods== and ==relationships== ==before writing code==, to ==aid effective software design and planning==;",
+   "they give a ==clear, standard (unified) picture== of the design that the ==team== can share and discuss, and that can be turned directly into code;"
+  ],
+  "answer_note": "Partly not on the slides: the slides show how to read and draw UML; the reasons come from the syllabus wording (\"to aid effective software design and planning\") and standard IB knowledge.",
+  "sources": [
+   "OOP1 17",
+   "OOP1 25-30"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "Outline",
+  "marks": 4,
+  "question": "Outline the purpose of each of the four methods in the Crop class design.",
+  "context": "The Crop class in the farm simulation has these attributes and methods:\n\n| Crop |\n| --- |\n| growth, days_growing, growth_rate, light_need, water_need, status, type |\n| needs, report, update_status, grow |\n\n- `needs` returns the light_need and water_need of the crop\n- `report` returns the type, status, growth and number of days_growing of the crop\n- `update_status` alters the status attribute depending on the value of growth\n- `grow` grows the crop based on light and water values that are passed as parameters",
+  "answer": [
+   "==needs== ==returns== the light_need and water_need of the crop;",
+   "==report== ==returns== the type, status, growth and number of days_growing of the crop;",
+   "==update_status== ==alters the status attribute== depending on the value of growth;",
+   "==grow== grows the crop based on the ==light and water values passed as parameters==;"
+  ],
+  "sources": [
+   "FARM 15",
+   "FARM 21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline one advantage and one disadvantage of a dependency between classes.",
+  "answer": [
+   "Advantage: it allows ==code reuse==, ==reducing the amount of code== and ==implementation time== / objects are better organised as data is stored where it belongs;",
+   "Disadvantage: ==increased dependencies== mean a change to one class ==involves more changes in other programs / classes==;"
+  ],
+  "sources": [
+   "OOP1 22"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the structure of a UML class diagram, using the Student class as an example.",
+  "answer": [
+   "The top section holds the ==class name== (Student);",
+   "the middle section lists the ==variables / attributes== (the state) with their ==types== and visibility, e.g. ==- name: String==, - house: Char, - year: Int;",
+   "the bottom section lists the ==methods== (actions / behaviours) with ==parameters== and ==return types==, e.g. ==+ getYear(): Int==, + getName(): String;"
+  ],
+  "sources": [
+   "OOP1 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "Describe",
+  "marks": 5,
+  "question": "Describe, without writing code, the changes required to the addVehicle method and the ParkingArea class to make the new voucher scheme work.",
+  "context": "A car park company keeps track of vehicles with the classes ParkingArea and Vehicle; ParkingArea has a method addVehicle(v) that adds a vehicle to the first empty space. The management will launch a new scheme to give every 50th car driver and every 60th motorcyclist a free coffee voucher. The code for printing this voucher has already been created and is activated by calling the static method `Vouchers.printCoffeeVoucher()`. A `getKind()` method has already been added to the Vehicle class, which returns a char value indicating whether it is a car (c) or a motorbike (m).",
+  "answer": [
+   "Declare ==two variables==, one for the ==total cars== and one for the ==total motorbikes==, at ==class level== in ParkingArea (==private==);",
+   "==Initialise== both variables (to 0), either when declaring, in the ==constructor==, or by calling a mutator method;",
+   "In addVehicle, use ==getKind()== to decide whether the vehicle is a car or a motorbike and ==increment the appropriate counter==;",
+   "==Decide whether== the car is the ==50th== (car total divisible by 50) or the motorbike is the ==60th== (motorbike total divisible by 60);",
+   "If so, ==print the voucher== by calling ==Vouchers.printCoffeeVoucher()==;"
+  ],
+  "answer_note": "Mark scheme: award [5 max]. Do not award marks for simply adding mutator or accessor methods for the motorbike / car totals.",
+  "sources": [
+   "CARP"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between association and aggregation.",
+  "answer": [
+   "In ==association==, the objects are ==separate entities== that interact with each other (one-to-one, one-to-many or many-to-many), but neither ==contains== the other;",
+   "whereas ==aggregation== is a ==special kind of association== where one object ==contains / \"has\"== the other (e.g. a library has books), although both can still ==exist independently==;"
+  ],
+  "sources": [
+   "OOP1 21",
+   "OOP1 23"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Construct a UML class diagram for the Rectangle class.",
+  "context": "```python\nclass Rectangle:\n    def __init__(self, width, height):\n        self.__width = width\n        self.__height = height\n\n    def getArea(self):\n        return self.__width*self.__height\n\n    def getPerimeter(self):\n        return 2 * (self.__width + self.__height)\n```",
+  "answer": [
+   "Class name: ==Rectangle==;",
+   "Attributes: ==- width: real==, ==- height: real== (private);",
+   "Constructor: ==+ Rectangle(width: real, height: real)==;",
+   "Methods: ==+ getArea(): real==, ==+ getPerimeter(): real==;"
+  ],
+  "answer_note": "Award [1] for the class name, [1] for both attributes with - and a type, [1] for the constructor, [1] for both methods with + and return types.",
+  "sources": [
+   "OOP1 25-26"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "Construct",
+  "marks": 6,
+  "question": "Construct a UML class diagram for the classes Rectangle, Square and Box, showing their attributes, methods and relationships.",
+  "context": "```python\nclass Rectangle:\n    def __init__(self, width, height):\n        self.__width = width\n        self.__height = height\n\n    def getArea(self):\n        return self.__width*self.__height\n\n    def getPerimeter(self):\n        return 2 * (self.__width + self.__height)\n\nclass Square(Rectangle):\n    def __init__(self, length):\n        super().__init__(length, length)\n\nclass Box(Rectangle):\n    def __init__(self, width, height, length):\n        super().__init__(width, height)\n        self.__length = length\n\n    def getArea(self):\n        return 2 * (self.__width * self.__height + self.__width * self.__length + self.__length * self.__height)\n\n    def getPerimeter(self):\n        peri = super().getPerimeter()\n        return 2 * peri + 4 * self.__length\n\n    def getVolume(self):\n        return self.__length * super().getArea()\n```",
+  "answer": [
+   "==Rectangle==: attributes ==# width: real==, ==# height: real== (protected, so subclasses can use them; - private is also accepted);",
+   "Rectangle methods: ==+ Rectangle(width: real, height: real)==, ==+ getArea(): real==, ==+ getPerimeter(): real==;",
+   "==Square==: no attributes of its own; method ==+ Square(length: real)==;",
+   "==Box==: attribute ==- length: real==;",
+   "Box methods: ==+ Box(width: real, height: real, length: real)==, + getArea(): real, + getPerimeter(): real, ==+ getVolume(): real==;",
+   "Square and Box each joined to Rectangle by a line with a ==hollow triangle arrowhead== at Rectangle (==inheritance==);"
+  ],
+  "answer_note": "Award [1] per point, up to [6]. The slide's answer diagram also lists +getSurfaceArea for Box, which is not in the code (the code's Box.getArea() returns the surface area).",
+  "sources": [
+   "OOP1 27-30"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "Construct",
+  "marks": 6,
+  "question": "Construct a UML class diagram for the Vehicle class.",
+  "context": "```python\nclass Vehicle():\n    BLACK = 1\n    WHITE = 2\n    BLUE = 3\n    RED = 4\n    GREEN = 5\n    ADMIN_FEE = 3\n    def __init__(self, reg, colour=0):\n        self.__reg = reg\n        self.__colour = colour\n        self.__broken = False\n\n    def setBroken(self, broke):\n        self.__broken = broke\n\n    def setColour(self, colour):\n        self.__colour = colour\n\n    def getBroken(self):\n        return self.__broken\n\n    def getColour(self):\n        return self.__colour\n\n    def getReg(self):\n        return self.__reg\n\n    def pay(self, hours):\n        pass\n        # code to return admin fee - only if applicable\n```",
+  "answer": [
+   "Class name ==Vehicle==;",
+   "Static (class) constants, shown ==underlined==: ==+ BLACK: int==, + WHITE: int, + BLUE: int, + RED: int, + GREEN: int, + ADMIN_FEE: int;",
+   "Private attributes: ==- reg: String==, ==- colour: int==, ==- broken: boolean==;",
+   "Constructor: ==+ Vehicle(reg: String, colour: int)==;",
+   "Mutators: ==+ setBroken(broke: boolean)==, ==+ setColour(colour: int)==;",
+   "Accessors: ==+ getBroken(): boolean==, ==+ getColour(): int==, ==+ getReg(): String==; and ==+ pay(hours: int): real==;"
+  ],
+  "answer_note": "Award [1] per point, up to [6]. Accept any sensible types (e.g. integer/int, String/string, real/float).",
+  "sources": [
+   "CARP",
+   "OOP1 17",
+   "OOP2 21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Two further classes, Car and Motorbike, are created as subclasses of Vehicle. A ParkingArea holds a list of Vehicle objects. Construct a UML diagram that shows the relationships between the ParkingArea, Vehicle, Motorbike and Car classes. There is no need to include the attributes or methods of each class.",
+  "answer": [
+   "All ==four classes== shown (ParkingArea, Vehicle, Car, Motorbike);",
+   "Links in the correct places: ParkingArea to Vehicle, Car to Vehicle, Motorbike to Vehicle;",
+   "ParkingArea to Vehicle shown as ==aggregation==: a line with a ==hollow diamond== at the ==ParkingArea== end;",
+   "Car to Vehicle and Motorbike to Vehicle shown as ==inheritance==: lines with ==hollow triangle arrowheads== pointing to ==Vehicle==;"
+  ],
+  "answer_note": "Mark scheme: award [1] for all four classes; [1] for links in the correct place (any arrow or line is acceptable); [1] for distinguishing the ParkingArea-Vehicle relationship; [1] for distinguishing the Car/Motorbike-Vehicle relationships.",
+  "sources": [
+   "CARP"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "Construct",
+  "marks": 6,
+  "question": "Construct a UML class diagram for the Crop class, including visibility, data types, parameters and return types.",
+  "context": "The Crop class in the farm simulation has these attributes and methods:\n\n| Crop |\n| --- |\n| growth, days_growing, growth_rate, light_need, water_need, status, type |\n| needs, report, update_status, grow |\n\n- `needs` returns the light_need and water_need of the crop\n- `report` returns the type, status, growth and number of days_growing of the crop\n- `update_status` alters the status attribute depending on the value of growth\n- `grow` grows the crop based on light and water values that are passed as parameters",
+  "answer": [
+   "Class name ==Crop==;",
+   "All attributes ==private (-)==: ==- growth: real==, ==- days_growing: int==, ==- growth_rate: real==;",
+   "==- light_need: int==, ==- water_need: int==, ==- status: String==, ==- crop_type: String==;",
+   "Constructor: ==+ Crop(growth: real, water: int, light: int, crop_type: String)==;",
+   "==+ needs(): Dictionary== and ==+ report(): Dictionary== (public, return values in dictionary format);",
+   "==+ update_status()== and ==+ grow(light: int, water: int)== (no return value);"
+  ],
+  "answer_note": "Award [1] per point, up to [6]. Accept int or real for growth / growth_rate; the farm slides' own diagram shows names only, so the types and visibility are applied from the UML conventions on OOP1 17 and \"attributes should always be private, methods public\" (FARM 8).",
+  "sources": [
+   "FARM 6",
+   "FARM 8",
+   "FARM 10",
+   "FARM 15-26"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "Construct",
+  "marks": 5,
+  "question": "Construct a UML class diagram for the Animal, Cow and Sheep classes described below.",
+  "context": "The farm simulation needs an Animal class with the attributes weight (the growth of the animal), days_growing, growth_rate, food_need (how much food the animal needs each day), water_need, status, type and name, and the methods needs, report, update_status and grow. Cow and Sheep are kinds of Animal that each override type and grow.",
+  "answer": [
+   "==Animal== class with private attributes, e.g. ==- weight: real==, - days_growing: int, - growth_rate: real, ==- food_need: int==, - water_need: int, - status: String, - type: String, - name: String;",
+   "Animal public methods: ==+ needs(): Dictionary==, ==+ report(): Dictionary==, ==+ update_status()==, ==+ grow(food: int, water: int)==;",
+   "==Cow== class showing ==type (overridden)== and ==grow (overridden)==;",
+   "==Sheep== class showing ==type (overridden)== and ==grow (overridden)==;",
+   "Cow and Sheep joined to Animal with ==hollow triangle arrowheads== pointing to Animal (==inheritance==);"
+  ],
+  "answer_note": "Award [1] per point, up to [5]. Accept sensible parameter names and types for grow().",
+  "sources": [
+   "FARM 37",
+   "OOP1 17",
+   "OOP1 24"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "Construct",
+  "marks": 8,
+  "question": "Construct a UML class diagram for the classes Student and Loan in the library system described below, showing the relationship between them.",
+  "context": "A school library lends books to students. Each student has an ID number and a name, and keeps a record of the books they have borrowed and how many there are. Each loan records the book's ID, its title and the date it was borrowed; the loan details can be read and changed, and the program must count the total number of books loaned. A student must be able to add a loan and look up a loan by its position.",
+  "answer": [
+   "==Student== class with ==- studentID: int==, ==- studentName: string==;",
+   "==- booksBorrowed: Loan[ ]== and ==- numBooks: int==;",
+   "Student methods: ==+ Student(studentID: int, studentName: string)==, ==+ addLoan(book: Loan)==, ==+ getLoan(x: int): Loan==, + getStudentID(): int, + getStudentName(): string;",
+   "==Loan== class with ==- bookID: int==, ==- bookTitle: string==, ==- d: Date==;",
+   "a ==static== counter ==+ numBooksLoaned: integer== (==underlined==);",
+   "Loan methods: ==+ Loan(bookID: int, bookTitle: string)==, getters ==+ getBookID(): integer==, + getBookTitle(): string, + getDate(): Date;",
+   "setters ==+ setBookID(id: int)==, + setBookTitle(title: string), + setDate(d: Date);",
+   "==Aggregation==: a line labelled \"has\" with a ==hollow diamond at the Student end== (one Student has many Loans);"
+  ],
+  "answer_note": "Based on IB May 2015 (the class task on OOP2 19-21). Award [1] per point, up to [8].",
+  "sources": [
+   "OOP2 19-21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "Construct",
+  "marks": 5,
+  "question": "Construct a UML class diagram for a Product class for the online shop described below.",
+  "context": "An online shop sells products. Each product has a product code, a name, a price and a quantity in stock. Staff must be able to read each value, change the price, and reduce the stock when an item is sold (but stock must never go below zero).",
+  "answer": [
+   "Class name ==Product==;",
+   "Private attributes: ==- productCode: String==, ==- name: String==, ==- price: real==, ==- stock: int==;",
+   "Constructor ==+ Product(productCode: String, name: String, price: real, stock: int)==;",
+   "Accessors ==+ getProductCode(): String==, + getName(): String, ==+ getPrice(): real==, ==+ getStock(): int==;",
+   "Mutators ==+ setPrice(price: real)== and ==+ sell(quantity: int): boolean== (or reduceStock), which ==checks stock does not go below zero==;"
+  ],
+  "answer_note": "Award [1] per point, up to [5]. Accept any sensible names and types; attributes must be private and methods public.",
+  "sources": [
+   "OOP1 17",
+   "OOP1 14",
+   "FARM 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "Construct",
+  "marks": 3,
+  "question": "Construct a UML class diagram for the Dog class, which has the properties breed and age and the methods eat() and sleep().",
+  "answer": [
+   "Class name ==Dog==;",
+   "Attributes ==- breed: String== and ==- age: int==;",
+   "Methods ==+ eat()== and ==+ sleep()== (no return value);"
+  ],
+  "sources": [
+   "OOP1 5",
+   "OOP1 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "Construct",
+  "marks": 3,
+  "question": "Construct a UML class diagram for the Calculator class.",
+  "context": "```python\n# Functions with parameters\ndef add(num1, num2):\n    ans = num1 + num2\n    return ans\n\ndef sub(num1, num2):\n    ans = num1 - num2\n    return ans\n\n# Class with methods\nclass Calculator:\n    def __init__(self, num1, num2):\n        self.num1 = num1\n        self.num2 = num2\n\n    def add(self):\n        return self.num1 + self.num2\n\n    def sub(self):\n        return self.num1 - self.num2\n\n    def times(self):\n        return self.num1 * self.num2\n\n    def divide(self):\n        return self.num1 / self.num2\n```",
+  "answer": [
+   "Class name ==Calculator==;",
+   "Attributes ==num1: real== and ==num2: real== (public in the code, so ==+==; - private is also accepted as good practice);",
+   "Methods ==+ Calculator(num1: real, num2: real)==, ==+ add(): real==, + sub(): real, + times(): real, + divide(): real;"
+  ],
+  "sources": [
+   "OOP1 4",
+   "OOP1 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "Construct",
+  "marks": 5,
+  "question": "Construct a UML class diagram for a TreasureChest class, using the data file shown.",
+  "context": "The class resource file TreasureChestData.txt stores five treasure chests, three lines per chest (question, answer, points):\n\n```\n2*2\n4\n10\n100/10\n10\n15\n1000*4\n4000\n20\n125/25\n5\n30\n3000+4000\n7000\n18\n```\n\nA quiz game must show each question, check the player's answer, and award the chest's points (fewer points if the player needs more attempts).",
+  "answer": [
+   "Class name ==TreasureChest==;",
+   "private attributes ==- question: String==, ==- answer: int==, ==- points: int== (one object per chest);",
+   "constructor ==+ TreasureChest(question: String, answer: int, points: int)==;",
+   "accessor ==+ getQuestion(): String==;",
+   "methods such as ==+ checkAnswer(userAnswer: int): boolean== and ==+ getPoints(attempts: int): int==;"
+  ],
+  "answer_note": "The class file gives only the data. Accept any sensible method names; attributes must be private with types, methods public with parameters and return types.",
+  "sources": [
+   "TREAS",
+   "OOP1 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce which attributes a Box object holds and which of them it can use directly in its own methods.",
+  "context": "| Rectangle |\n| --- |\n| # width: real<br># height: real |\n| +Rectangle(width: real, height: real)<br>+getArea(): real<br>+getPerimeter(): real |\n\n| Box |\n| --- |\n| - length: real |\n| +Box(width: real, height: real, length: real)<br>+getArea(): real<br>+getPerimeter(): real<br>+getVolume(): real |\n\nBox is joined to Rectangle by a line with a hollow triangle arrowhead at Rectangle.",
+  "answer": [
+   "A Box object holds ==width== and ==height== (inherited from Rectangle) and ==length== (its own attribute);",
+   "width and height are ==protected (#)==, so Box's methods ==can access them directly==;",
+   "length is ==private (-)== to Box, so only Box's own methods can use it;"
+  ],
+  "sources": [
+   "OOP1 30",
+   "OOP1 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Using the UML diagram, deduce how many Loan objects a Student can hold, and what happens to the Loan objects if a Student object is deleted.",
+  "context": "| Student |\n| --- |\n| - studentID: int<br>- studentName: string<br>- booksBorrowed: Loan[ ]<br>- numBooks: int |\n| + Student(studentID: int, studentName: string)<br>+ getLoan(x: int): Loan<br>+ addLoan(book: Loan)<br>+ getStudentID(): int<br>+ getStudentName(): string |\n\n| Loan |\n| --- |\n| - bookID: int<br>- bookTitle: string<br>- d: Date<br>+ <u>numBooksLoaned: integer</u> |\n| + Loan(bookID: int, bookTitle: string)<br>+ getBookID(): integer<br>+ getBookTitle(): string<br>+ getDate(): Date<br>+ setBookID(id: int)<br>+ setBookTitle(title: string)<br>+ setDate(d: Date) |\n\nA line joins the two classes, labelled \"has\", with a hollow (unfilled) diamond at the Student end.",
+  "answer": [
+   "booksBorrowed has the type ==Loan[ ]== (an array / list), so one Student can hold ==many Loan objects== (==one-to-many==);",
+   "the relationship is ==aggregation== (hollow diamond, \"has\");",
+   "so the Loan objects ==can exist independently== and are ==not deleted== when the Student is deleted;"
+  ],
+  "sources": [
+   "OOP2 21",
+   "OOP1 23"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why, in a class design, attributes are usually shown with \"-\" and methods with \"+\".",
+  "answer": [
+   "\"-\" means ==private== and \"+\" means ==public==;",
+   "attributes are made private so they ==can only be accessed through the class's methods== (==encapsulation==);",
+   "methods are public so ==other classes / programmers can use the object== through this ==public interface==, while the data stays protected from invalid changes;"
+  ],
+  "sources": [
+   "FARM 8",
+   "OOP1 17",
+   "FARM 11",
+   "OOP1 33"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "In the farm simulation, the report() method returns its values as a dictionary, e.g. {'type': 'generic', 'status': 'mature', 'growth': 12, 'days growing': 22}. Explain why a dictionary was chosen instead of a list.",
+  "answer": [
+   "With a ==list==, the programmer would have to ==remember which data is stored at each index position==;",
+   "with a ==dictionary==, each value is stored with a ==descriptive key== (e.g. 'status'), so it can be looked up by name;",
+   "this makes the output ==easier and simpler to use== and less error-prone for other programmers;"
+  ],
+  "sources": [
+   "FARM 17-18",
+   "FARM 20"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "Explain",
+  "marks": 2,
+  "question": "The farm slides say that a crop's attributes are \"only the things we care about\", e.g. not its colour. Explain why a class design should only include attributes relevant to the problem.",
+  "answer": [
+   "Attributes should ==describe the object== only as far as the ==application requirements== need (here, ==how the crop grows==);",
+   "leaving out irrelevant detail (==abstraction==) keeps the class ==simpler==, uses less memory and makes the design easier to understand and maintain;"
+  ],
+  "sources": [
+   "FARM 6",
+   "OOP2 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "Suggest",
+  "marks": 4,
+  "question": "The farm simulation must also simulate the weather. Suggest a design for a Weather class, giving its attributes and methods.",
+  "answer": [
+   "Class ==Weather==;",
+   "private ==attributes== such as ==- light: int== (amount of sun) and ==- rain: int== (amount of water) for the current day, maybe - season: String;",
+   "==methods== such as ==+ generate()== / new_day() to ==randomly generate== the light and rain for a day, and ==+ getLight(): int==, ==+ getRain(): int==;",
+   "the values returned can be ==passed as parameters to grow(light, water)== of each Crop object;"
+  ],
+  "answer_note": "Award [1] per point, up to [4]. Accept any sensible design that links to the crop's grow(light, water).",
+  "sources": [
+   "FARM 4",
+   "FARM 24",
+   "FARM 27-28"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "Suggest",
+  "marks": 4,
+  "question": "The farm simulation needs fields to place animals and crops in. Suggest a design for a Field class, including its relationship with the Crop and Animal classes.",
+  "answer": [
+   "Class ==Field== with attributes such as ==- crops: Crop[ ]==, ==- animals: Animal[ ]== and ==- size / capacity: int==;",
+   "methods such as ==+ addCrop(crop: Crop)==, ==+ addAnimal(animal: Animal)==, + removeCrop(...), + report();",
+   "the relationship between Field and Crop / Animal is ==aggregation== (hollow diamond at Field);",
+   "because crops and animals ==can exist independently== of a field (e.g. animals can move fields, crops can be harvested into a store);"
+  ],
+  "answer_note": "Award [1] per point, up to [4].",
+  "sources": [
+   "FARM 4",
+   "OOP1 21-23"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.2",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "A hospital wants a program to store its patients. Suggest three attributes and three methods for a Patient class.",
+  "answer": [
+   "Attributes (private), e.g. ==- patientID: String==, ==- name: String==, ==- dateOfBirth: Date==, - bloodType: String, - allergies: String[ ];",
+   "Methods (public), e.g. ==+ getName(): String==, ==+ addAllergy(allergy: String)==, ==+ getAge(): int==, + setWard(ward: String);",
+   "attributes are ==private== and accessed through ==public methods==, protecting the patient's data;"
+  ],
+  "answer_note": "Award [1] for three sensible attributes with visibility, [1] for three sensible methods, [1] for correct use of private / public.",
+  "sources": [
+   "OOP1 17",
+   "FARM 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.3",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term instance variable (non-static variable).",
+  "answer": [
+   "A variable / property that ==each instantiated object has its own separate copy of== (something the object knows about itself);",
+   "every instance can ==alter its own instance variables without affecting other instances==, even if some values are identical;"
+  ],
+  "sources": [
+   "OOP1 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.3",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term static variable.",
+  "answer": [
+   "A variable ==belonging to the class== rather than to an instance of the class;",
+   "there is ==only one copy==, which is ==shared between all instances== of the class;"
+  ],
+  "sources": [
+   "OOP1 11",
+   "OOP1 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.3",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term static method.",
+  "answer": [
+   "A method that ==belongs to the class== rather than to an object, and is ==called through the class name== (e.g. `Student.displaylogo()`);",
+   "it does not take `self`, so it ==can only access static variables== / cannot access instance variables directly without an object reference;"
+  ],
+  "sources": [
+   "OOP1 16",
+   "OOP1 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.3",
+  "command": "State",
+  "marks": 1,
+  "question": "State where a static variable is declared in a Python class.",
+  "answer": [
+   "Inside the class but ==before the `__init__` method== / outside any method, as a ==class variable== (e.g. `nextStuID = 1000`);"
+  ],
+  "sources": [
+   "OOP1 11-12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.3",
+  "command": "State",
+  "marks": 1,
+  "question": "State how a static variable should be accessed.",
+  "answer": [
+   "Through the ==class name== (not the instance name), e.g. ==`Student.nextStuID`==;"
+  ],
+  "sources": [
+   "OOP1 11-12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.3",
+  "command": "State",
+  "marks": 2,
+  "question": "State how a static method is created and how it is called in Python.",
+  "answer": [
+   "Created with the ==`@staticmethod` decorator== above the method definition, with ==no `self` parameter== (e.g. `def displaylogo():`);",
+   "called through the ==class name==, e.g. ==`Student.displaylogo()`==;"
+  ],
+  "answer_note": "The slide says static methods are \"included by passing in the name of the class as a parameter rather than self\", but its own example (and Python) uses @staticmethod with no self and no class parameter; a method that receives the class (cls) is a class method.",
+  "sources": [
+   "OOP1 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.3",
+  "command": "State",
+  "marks": 2,
+  "question": "State when a static variable is initialised and how long it keeps its value.",
+  "answer": [
+   "It is ==initialised once==, at the ==start of execution== (when the class is defined), not each time an object is created;",
+   "it ==retains its value throughout the program's run==;"
+  ],
+  "sources": [
+   "OOP1 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.3",
+  "command": "Identify",
+  "marks": 3,
+  "question": "Identify the static variable and the instance variables in this class, and state how the static variable is accessed.",
+  "context": "```python\nclass Student:\n    nextStuID = 1000 #static variable\n    def __init__(self, studentName):\n        self.__studentName = studentName  # private attribute\n        # Use the class name as a prefix to access the static variables\n        self.__studentID = Student.nextStuID  # private attribute\n        Student.nextStuID += 1\n        self.__booksBorrowed = [] # private attribute\n        self.__numBooks = 0 # private attribute\n```",
+  "answer": [
+   "Static variable: ==nextStuID== (declared before `__init__`);",
+   "Instance variables: ==`__studentName`==, ==`__studentID`==, ==`__booksBorrowed`==, ==`__numBooks`== (one copy per object, through `self`);",
+   "the static variable is accessed through the ==class name==: `Student.nextStuID`;"
+  ],
+  "sources": [
+   "OOP1 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.3",
+  "command": "Identify",
+  "marks": 3,
+  "question": "Identify the static variables and the instance variables of the Vehicle class.",
+  "context": "```python\nclass Vehicle():\n    BLACK = 1\n    WHITE = 2\n    BLUE = 3\n    RED = 4\n    GREEN = 5\n    ADMIN_FEE = 3\n    def __init__(self, reg, colour=0):\n        self.__reg = reg\n        self.__colour = colour\n        self.__broken = False\n\n    def setBroken(self, broke):\n        self.__broken = broke\n\n    def setColour(self, colour):\n        self.__colour = colour\n\n    def getBroken(self):\n        return self.__broken\n\n    def getColour(self):\n        return self.__colour\n\n    def getReg(self):\n        return self.__reg\n\n    def pay(self, hours):\n        pass\n        # code to return admin fee - only if applicable\n```",
+  "answer": [
+   "Static (class) variables: ==BLACK, WHITE, BLUE, RED, GREEN== and ==ADMIN_FEE==;",
+   "they are declared at class level, before `__init__`, and are the ==same for every vehicle==;",
+   "Instance variables: ==`__reg`==, ==`__colour`== and ==`__broken`==, set through `self` in the constructor, so ==each vehicle has its own==;"
+  ],
+  "sources": [
+   "CARP",
+   "OOP1 10-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.3",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline one effect of using static variables.",
+  "answer": [
+   "Static means the value is the ==same for all instances== of the class;",
+   "because it is contained in the ==class== rather than in an instance / it is ==defined at the class level==;",
+   "Static means that ==less memory== is taken up;",
+   "as only ==one memory allocation== is created for all instances, rather than one per instance;"
+  ],
+  "answer_note": "Mark scheme: award [2 max], [1] for an effect and [1] for its reason.",
+  "sources": [
+   "CARP",
+   "OOP1 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.3",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline one use of a static method.",
+  "answer": [
+   "A task that ==does not depend on any one object's data==, so it can be called through the class without creating an object;",
+   "e.g. ==validation of data entered==, displaying a logo (`Student.displaylogo()`), printing a voucher (`Vouchers.printCoffeeVoucher()`), or creating objects in a factory (`VehicleFactory.create_vehicle()`);"
+  ],
+  "sources": [
+   "OOP1 16",
+   "FARM 12",
+   "CARP",
+   "DP 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.3",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how the static variable nextStuID is used to give each student a unique ID.",
+  "context": "```python\nclass Student:\n    nextStuID = 1000 #static variable\n    def __init__(self, studentName):\n        self.__studentName = studentName  # private attribute\n        # Use the class name as a prefix to access the static variables\n        self.__studentID = Student.nextStuID  # private attribute\n        Student.nextStuID += 1\n        self.__booksBorrowed = [] # private attribute\n        self.__numBooks = 0 # private attribute\n```",
+  "answer": [
+   "nextStuID is a ==static variable== initialised ==once== to ==1000== and ==shared by all== Student objects;",
+   "when a Student is created, the ==constructor copies the current value== of `Student.nextStuID` into the new object's ==private instance variable== `__studentID`;",
+   "it then ==increments `Student.nextStuID` by 1==, so the next object created gets the next number (1000, 1001, 1002 ...), so no two students share an ID;"
+  ],
+  "sources": [
+   "OOP1 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.3",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between static and non-static (instance) variables.",
+  "answer": [
+   "A ==static variable== ==belongs to the class==, whereas an ==instance variable== ==belongs to each object==;",
+   "there is ==only one copy== of a static variable, ==shared by all instances==, whereas ==every object has its own copy== of each instance variable;",
+   "changing a static variable ==affects every object==, whereas an object can ==alter its own instance variables without affecting other instances==;",
+   "a static variable is ==accessed through the class name== (`Student.nextStuID`), whereas an instance variable is accessed through the ==object / self== (`self.__studentName`);",
+   "a static variable is ==initialised once at the start of execution== and kept for the whole run, whereas instance variables are created ==each time an object is instantiated== (by the constructor);"
+  ],
+  "answer_note": "Award [1] per paired difference, up to [4].",
+  "sources": [
+   "OOP1 10-12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.3",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between static and non-static (instance) methods.",
+  "answer": [
+   "A ==static method== belongs to the ==class==, whereas a ==non-static method== belongs to / is called on an ==object==;",
+   "a static method is ==called through the class name== (`Student.displaylogo()`), whereas an instance method is called ==through an object== (`newStudent.getStudentName()`);",
+   "a static method has ==no `self` parameter== (marked `@staticmethod`), whereas an instance method takes ==`self`== as its first parameter;",
+   "a static method ==can only access static variables== (not instance variables without an object reference), whereas an instance method can ==use both the object's instance variables and static variables==;"
+  ],
+  "answer_note": "Award [1] per paired difference, up to [4].",
+  "sources": [
+   "OOP1 16",
+   "OOP1 7",
+   "OOP1 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.3",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between the scope of a static variable and the scope of an instance variable.",
+  "answer": [
+   "A static variable is ==class-wide==: it is ==shared and visible to all instances== and can be used through the class name even ==before any object exists==;",
+   "whereas an instance variable is ==tied to one object==: it can only be reached ==through that object== (`self`) and ==exists only as long as the object does==;"
+  ],
+  "sources": [
+   "OOP1 10-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.3",
+  "command": "Trace",
+  "marks": 4,
+  "question": "Trace the Student code below, which creates three students, and state its output.",
+  "context": "```python\nclass Student:\n    nextStuID = 1000 #static variable\n    def __init__(self, studentName):\n        self.__studentName = studentName\n        self.__studentID = Student.nextStuID\n        Student.nextStuID += 1\n\n    def getStudentID(self):\n        return self.__studentID\n\n    @staticmethod\n    def displaylogo():\n        print(\"---LOGO----\")\n\na = Student(\"Smith\")\nb = Student(\"Jones\")\nc = Student(\"Lee\")\nprint(a.getStudentID(), b.getStudentID(), c.getStudentID())\nprint(Student.nextStuID)\nStudent.displaylogo()\n```",
+  "answer": [
+   "`a` gets ID ==1000==, then nextStuID becomes 1001; `b` gets ==1001==, nextStuID 1002; `c` gets ==1002==, nextStuID 1003;",
+   "Line 1 of output: ==1000 1001 1002==;",
+   "Line 2 of output: ==1003== (the ==shared static variable== has been incremented three times);",
+   "Line 3 of output: ==---LOGO----== (the static method is called through the class name);"
+  ],
+  "answer_note": "Output checked by running the code.",
+  "sources": [
+   "OOP1 12",
+   "OOP1 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.3",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace the Student and Loan code below and state its output.",
+  "context": "```python\nclass Student():\n    def __init__(self, id, name):\n        self.__studentID = id\n        self.__studentName = name\n        self.__booksBorrowed = []\n        self.__numBooks = 0\n\n    def addLoan(self, book):\n        self.__booksBorrowed.append(book)\n        self.__numBooks += 1\n\n    def getNumBooks(self):\n        return self.__numBooks\n\nclass Loan():\n    numbooksLoaned = 0\n    def __init__(self, id, title, date):\n        self.__bookID = id\n        self.__bookTitle = title\n        self.__d = date  #borrowing date\n        Loan.numbooksLoaned += 1\n\nbob = Student(1000, \"Bob\")\nbook1 = Loan(3000, \"Butter\", \"02/11/2025\")\nbook2 = Loan(3001, \"Book of Dust\", \"03/11/2025\")\nbob.addLoan(book1)\nbob.addLoan(book2)\namy = Student(1001, \"Amy\")\nbook3 = Loan(3002, \"Holes\", \"04/11/2025\")\namy.addLoan(book3)\nprint(Loan.numbooksLoaned, amy.getNumBooks(), bob.getNumBooks())\n```",
+  "answer": [
+   "numbooksLoaned is a ==static variable==, incremented by ==every== Loan constructor call: 3 Loan objects are created, so `Loan.numbooksLoaned` is ==3==;",
+   "`__numBooks` is an ==instance variable==: amy has ==1== loan and bob has ==2==;",
+   "Output: ==3 1 2==;"
+  ],
+  "answer_note": "Adapted from the class code on OOP2 20 (getNumBooks() added). Output checked by running the code.",
+  "sources": [
+   "OOP2 20",
+   "OOP1 10-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.3",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the output of the Pupil code below.",
+  "context": "```python\nclass Pupil:\n    school = \"ISL\"\n    def __init__(self, name):\n        self.name = name\n\np1 = Pupil(\"Ann\")\np2 = Pupil(\"Bo\")\nPupil.school = \"IST\"\np2.name = \"Ben\"\nprint(p1.name, p1.school, p2.name, p2.school)\n```",
+  "answer": [
+   "Line 1: ==Ann IST Ben IST==;",
+   "school is a ==static (class) variable==; changing it through the ==class name== (`Pupil.school = \"IST\"`) changes it for ==every instance==, so both pupils show IST;",
+   "name is an ==instance variable==; changing p2's name to Ben ==does not affect p1==;"
+  ],
+  "answer_note": "Output checked by running the code.",
+  "sources": [
+   "OOP1 10-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.3",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "Deduce the output of this code, and explain why `a.count` is different from `Counter.count`.",
+  "context": "```python\nclass Counter:\n    count = 0\n    def __init__(self):\n        Counter.count += 1\n\na = Counter()\nb = Counter()\na.count = 10\nprint(Counter.count, a.count, b.count)\nc = Counter()\nprint(Counter.count, a.count, b.count, c.count)\n```",
+  "answer": [
+   "First line: ==2 10 2==;",
+   "Second line: ==3 10 3 3==;",
+   "`Counter.count` is the ==static variable==, increased by each constructor call (3 objects);",
+   "`a.count = 10` assigns ==through the instance==, which ==creates a new instance variable== called count on `a` only; it ==hides== the class variable for `a` and ==does not change== `Counter.count`;"
+  ],
+  "answer_note": "Not on the slides: assigning to a class variable through an instance creates a separate instance variable in Python. This is why the slides say a static variable should be accessed through the class name. Output checked by running the code.",
+  "sources": [
+   "OOP1 10-11"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B3.1.3",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce what happens when the Temp code below runs.",
+  "context": "```python\nclass Temp:\n    unit = \"C\"\n    def __init__(self, v):\n        self.v = v\n\n    @staticmethod\n    def toF(c):\n        return c * 9 / 5 + 32\n\n    @staticmethod\n    def show():\n        return self.v\n\nprint(Temp.toF(100))\nprint(Temp.show())\n```",
+  "answer": [
+   "Line 1 prints ==212.0==: the static method toF only uses its ==parameter==, so it works when called through the ==class name==;",
+   "Line 2 causes an ==error== (NameError: self is not defined);",
+   "because a static method has ==no `self`== / no object reference, so it ==cannot access instance variables== such as `v`;"
+  ],
+  "answer_note": "Output checked by running the code.",
+  "sources": [
+   "OOP1 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why ADMIN_FEE in the Vehicle class should be a static variable.",
+  "answer": [
+   "The admin fee is the ==same for every vehicle==, so it belongs to the ==class== rather than to each object;",
+   "as a static variable there is ==only one copy==, so it ==uses less memory== than storing it in every Vehicle object;",
+   "if the fee changes, it only needs ==changing once== (`Vehicle.ADMIN_FEE`) and ==every instance== immediately uses the new value, so the values cannot become inconsistent;"
+  ],
+  "sources": [
+   "CARP",
+   "OOP1 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why the registration plate in the Vehicle class must be an instance variable rather than a static variable.",
+  "answer": [
+   "Each vehicle has its ==own unique registration plate==, so the value must be stored ==separately in each object==;",
+   "if it were ==static==, there would be ==only one copy shared by all vehicles==;",
+   "so setting the plate for one vehicle would ==overwrite it for every vehicle==, and vehicles could no longer be identified;"
+  ],
+  "sources": [
+   "CARP",
+   "OOP1 10-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a static method cannot access instance variables directly.",
+  "answer": [
+   "A static method ==belongs to the class== and is called through the class name, ==not on a particular object==;",
+   "it has ==no `self` parameter / object reference==;",
+   "so there is ==no particular object== whose instance variables it could use; it can only use ==static variables== (or an object passed to it as a parameter);"
+  ],
+  "sources": [
+   "OOP1 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.3",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain when a programmer should use instance variables instead of class (static) variables.",
+  "answer": [
+   "Use ==instance variables== when ==each object needs its own value== that describes that object, e.g. a student's name or a crop's growth;",
+   "because each object can then ==change its own value without affecting other objects==;",
+   "use ==class (static) variables== only for values that are ==shared by every object==, e.g. a counter of objects created (nextStuID) or constants (Vehicle.BLACK, ADMIN_FEE);",
+   "because one shared copy ==saves memory== and keeps the value ==consistent== across all instances;"
+  ],
+  "sources": [
+   "OOP1 10-12",
+   "CARP"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "In the factory pattern example, create_vehicle() in VehicleFactory is a static method. Explain why it is suitable as a static method.",
+  "answer": [
+   "create_vehicle() only uses its ==parameter== (vehicle_type) to decide which object to create;",
+   "it ==does not need any instance variables== of a VehicleFactory object;",
+   "so it can be ==called through the class name== (`VehicleFactory.create_vehicle(\"car\")`) ==without instantiating== a factory object;"
+  ],
+  "sources": [
+   "DP 8",
+   "OOP1 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.3",
+  "command": "Suggest",
+  "marks": 2,
+  "question": "Suggest one static variable and one instance variable that could be added to the Crop class in the farm simulation, giving a reason for each.",
+  "answer": [
+   "Static: e.g. ==totalCrops== / number of crops planted, because it is ==one value shared by the whole class==, increased in the constructor;",
+   "Instance: e.g. ==growth== (or days_growing / status), because ==each crop grows by a different amount== and needs its own value;"
+  ],
+  "answer_note": "Accept any sensible pair with a matching reason.",
+  "sources": [
+   "FARM 6",
+   "OOP1 10-12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term constructor.",
+  "answer": [
+   "A ==special method== that is ==called (executed) automatically when an object is instantiated==;",
+   "so that it ==initialises the object's data / attributes with specific values==;"
+  ],
+  "sources": [
+   "OOP1 7",
+   "FARM 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term instantiation.",
+  "answer": [
+   "==Creating an object== (an ==instance==) ==from a class== blueprint;",
+   "the instance is ==allocated memory== to hold the object, so the object only exists during ==runtime==;"
+  ],
+  "sources": [
+   "OOP1 8",
+   "FARM 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term instance.",
+  "answer": [
+   "A ==concrete object created from a certain class== (e.g. Lassie is an instance of Dog);"
+  ],
+  "sources": [
+   "OOP1 9",
+   "OOP1 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term parameter variable.",
+  "answer": [
+   "==Data items passed to and from actions (methods)==;",
+   "they are ==only accessible inside the methods that declare them==;"
+  ],
+  "sources": [
+   "OOP1 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term local variable.",
+  "answer": [
+   "A variable ==declared inside a block of code==, such as inside a method, and used within that block;",
+   "it is ==only visible within the block== in which it is declared;"
+  ],
+  "sources": [
+   "OOP1 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term accessor method.",
+  "answer": [
+   "A special kind of method that is called to ==read a specific data value of an object== (a ==getter==);",
+   "e.g. ==`getAge()`== returns the value of the age property of a Person object;"
+  ],
+  "sources": [
+   "OOP1 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term mutator method.",
+  "answer": [
+   "A special kind of method that is called to ==modify a specific data value of an object== (a ==setter==);",
+   "e.g. ==`setAge(self, age)`== sets the age property of a Person object to the age provided;"
+  ],
+  "sources": [
+   "OOP1 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "State",
+  "marks": 1,
+  "question": "State the name of the constructor method in Python.",
+  "answer": [
+   "==`__init__()`==;"
+  ],
+  "sources": [
+   "OOP1 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "State",
+  "marks": 2,
+  "question": "State how many times a constructor runs for each object, and what it returns.",
+  "answer": [
+   "It runs ==only once==, ==when the object is created==;",
+   "it ==does not have a return type== / returns nothing;"
+  ],
+  "sources": [
+   "OOP1 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "State",
+  "marks": 1,
+  "question": "State the line of code from the class slides that instantiates a Student object, and the values it passes to the constructor.",
+  "answer": [
+   "==`newStudent = Student(93003, \"Smith\")`==: it passes the ID ==93003== and the name ==\"Smith\"== to the constructor's parameters studentID and studentName;"
+  ],
+  "sources": [
+   "OOP1 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Identify",
+  "marks": 4,
+  "question": "Identify the parameter variables, the local variable and the instance variables (attributes) in the constructor of the ParkingArea class.",
+  "context": "```python\nclass ParkingArea():\n    def __init__(self, name, capacity):\n        if capacity > 300:\n            capacity = 300\n        self.__name = name\n        self.__capacity = capacity\n        self.__vehicles = []\n        for i in range(capacity):\n            self.__vehicles.append(None)\n\n    def getName(self):\n        return self.__name\n\n    def getCapacity(self):\n        return self.__capacity\n\n    def findVehicle(self, reg):\n        pass\n        # find where the vehicle is located in the array and\n        # return the index  (not yet written)\n```",
+  "answer": [
+   "==Parameter variables==: name and capacity (and self);",
+   "==Local variable==: i (the loop variable);",
+   "==Instance variables==: `__name`, `__capacity` and `__vehicles` (set through ==self==);",
+   "the parameter and local variables ==only exist while the constructor runs==, whereas the instance variables ==stay with the object==;"
+  ],
+  "sources": [
+   "CARP",
+   "OOP1 10",
+   "OOP1 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline why it is necessary to use the keyword self in the setBroken method of the Vehicle class.",
+  "context": "```python\nclass Vehicle():\n    BLACK = 1\n    WHITE = 2\n    BLUE = 3\n    RED = 4\n    GREEN = 5\n    ADMIN_FEE = 3\n    def __init__(self, reg, colour=0):\n        self.__reg = reg\n        self.__colour = colour\n        self.__broken = False\n\n    def setBroken(self, broke):\n        self.__broken = broke\n\n    def setColour(self, colour):\n        self.__colour = colour\n\n    def getBroken(self):\n        return self.__broken\n\n    def getColour(self):\n        return self.__colour\n\n    def getReg(self):\n        return self.__reg\n\n    def pay(self, hours):\n        pass\n        # code to return admin fee - only if applicable\n```",
+  "answer": [
+   "To ==distinguish between two variables with the same name== (the parameter and the attribute);",
+   "`self.__broken` ==allows the instance variable== of this particular object ==to be set to the parameter== value;"
+  ],
+  "answer_note": "Mark scheme: award [2 max]. Award [1] if the incorrect technical terms for variables are given but the idea of distinguishing between 2 types of variables with the same name is expressed. (In this code the attribute is `__broken` and the parameter is `broke`; self still marks which object's attribute is set.)",
+  "sources": [
+   "CARP"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Outline",
+  "marks": 3,
+  "question": "Outline what happens in memory when an object is instantiated.",
+  "answer": [
+   "The new ==instance is allocated memory== to hold the object;",
+   "a section of ==RAM is \"zoned off\"== for ==all the states== (attributes) that may be recorded in that object, whether they have data in them or not;",
+   "the ==class itself does not occupy memory== in the same way: memory is used ==per object, at runtime==;"
+  ],
+  "sources": [
+   "OOP1 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the role of the constructor in initialising an object's state.",
+  "answer": [
+   "It ==runs automatically when the object is created== and ==sets the initial values of its attributes==;",
+   "so the object starts in a ==defined, valid condition== (e.g. a new crop has growth 0, days_growing 0 and status \"seed\");"
+  ],
+  "sources": [
+   "OOP1 7",
+   "FARM 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of a docstring in a class and how it can be displayed.",
+  "answer": [
+   "A docstring is a ==string at the start of the class== (in triple quotes) that ==explains what the class is about==;",
+   "it is stored in the class's ==`__doc__`== attribute, so `print(Crop.__doc__)` displays it;"
+  ],
+  "sources": [
+   "FARM 7",
+   "FARM 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Outline",
+  "marks": 3,
+  "question": "Outline the guidelines for organising classes into files in Python.",
+  "answer": [
+   "Saving all the classes in one file is ==not good practice==: ==each class is saved in its own file==, or classes that are closely linked are saved together;",
+   "the ==filename is the same as the class name== (e.g. Rectangle.py), or classes are instantiated in a separate file;",
+   "the class is then ==imported== where it is needed, e.g. ==`from Rectangle import Rectangle`== or `from Rectangle import *`;"
+  ],
+  "sources": [
+   "OOP1 31",
+   "FARM 34"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of the auto_grow() function in the farm simulation.",
+  "answer": [
+   "It ==tests the crop over a long period== of time: it is given the ==number of days== as a parameter;",
+   "for each day it ==randomly generates== the light and water values and ==calls the grow() method== of the crop object that was passed in;"
+  ],
+  "sources": [
+   "FARM 27-28"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how a class is defined in Python, using the Crop class as an example.",
+  "answer": [
+   "The ==`class` keyword== is followed by the class name (`class Crop():`), and a ==docstring== can explain the class;",
+   "a ==constructor `__init__(self, ...)`== is defined, with ==parameters== for the values that differ between objects (growth, water, light, crop_type);",
+   "inside the constructor, ==attributes== are created through ==`self`== and given initial values (`self.__growth = 0`); two underscores make them ==private==;",
+   "==methods== are defined inside the class with `def` and ==`self` as the first parameter== (e.g. `def grow(self, light, water):`) so they can use the object's attributes;"
+  ],
+  "sources": [
+   "FARM 7",
+   "FARM 10",
+   "FARM 26",
+   "OOP1 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how an object is created from a class in Python.",
+  "answer": [
+   "A ==variable is assigned== the result of calling the ==class name like a function==, e.g. `newStudent = Student(93003, \"Smith\")`;",
+   "enough ==arguments== must be given for the ==constructor== to run; they are passed to its parameters;",
+   "the ==constructor (`__init__`) runs automatically==, sets up the attributes, and the variable then ==refers to the new instance==;"
+  ],
+  "sources": [
+   "OOP1 8",
+   "FARM 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the role of the constructor in the ParkingArea class.",
+  "context": "```python\nclass ParkingArea():\n    def __init__(self, name, capacity):\n        if capacity > 300:\n            capacity = 300\n        self.__name = name\n        self.__capacity = capacity\n        self.__vehicles = []\n        for i in range(capacity):\n            self.__vehicles.append(None)\n\n    def getName(self):\n        return self.__name\n\n    def getCapacity(self):\n        return self.__capacity\n\n    def findVehicle(self, reg):\n        pass\n        # find where the vehicle is located in the array and\n        # return the index  (not yet written)\n```",
+  "answer": [
+   "It runs when a ParkingArea object is created and ==initialises its state==;",
+   "it ==validates== the capacity: if it is ==greater than 300== it is ==set to 300==;",
+   "it stores the ==name== and ==capacity== in private attributes;",
+   "it creates the `__vehicles` list and fills it with ==`None`== for every space, so the car park ==starts empty== with the right number of spaces;"
+  ],
+  "sources": [
+   "CARP",
+   "OOP1 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how the farm simulation uses the functions manual_grow() and auto_grow() and a management menu to test a Crop object.",
+  "answer": [
+   "==manual_grow(crop)== lets the tester ==enter specific light and water values== to check that the crop ==accepts the appropriate range of values== and behaves as expected; it grows the crop over a ==single day==;",
+   "it uses ==try and except== so only ==valid values (1 to 10)== are accepted, prompting the user to enter the value again after an error;",
+   "==auto_grow(crop, days)== ==randomly generates== light and water for each day and calls ==crop.grow()== for the given number of days, testing the crop ==over a long period==;",
+   "the ==management menu== (grow manually over 1 day, grow automatically over 30 days, report status, exit) gives easy access to these test functions and shows the result of calling them on a ==particular crop instance== (e.g. `print(crop.report())`);"
+  ],
+  "sources": [
+   "FARM 27-33"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between a parameter variable, a local variable and an instance variable.",
+  "answer": [
+   "A ==parameter variable== holds ==data passed into a method== and is only accessible inside that method;",
+   "a ==local variable== is ==declared inside a block of code== (e.g. a loop counter in a method) and is only visible ==within that block==;",
+   "whereas an ==instance variable== belongs to the ==object==: it is ==accessible to all the object's methods through `self`== and ==keeps its value for as long as the object exists==;"
+  ],
+  "answer_note": "Partly not on the slides: the lifetime of local/parameter variables (they disappear when the method ends) is standard IB knowledge.",
+  "sources": [
+   "OOP1 10",
+   "OOP1 13"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between an accessor method and a mutator method.",
+  "answer": [
+   "An ==accessor (getter)== ==reads / returns== a specific data value of an object without changing it (e.g. `getAge()`);",
+   "whereas a ==mutator (setter)== ==modifies== a specific data value of an object, usually to a value passed as a ==parameter== (e.g. `setAge(self, age)`);"
+  ],
+  "sources": [
+   "OOP1 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between a constructor and an ordinary method.",
+  "answer": [
+   "A ==constructor== is ==called automatically== when an object is ==instantiated==, whereas an ordinary method is ==called explicitly== on an existing object (e.g. `crop.grow(4, 5)`);",
+   "a constructor ==runs only once per object==, whereas a method can be called ==any number of times==;",
+   "a constructor has a special name (==`__init__`==) and ==no return type==, whereas a method has its own name and ==may return a value==;"
+  ],
+  "sources": [
+   "OOP1 7",
+   "OOP1 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Trace",
+  "marks": 5,
+  "question": "Trace the code, giving the values of growth, days_growing and status after each call to grow(), and state the output.",
+  "context": "```python\nimport random\nclass Crop():\n    '''This is a class to describe the state of some crops'''\n    def __init__(self, growth, water, light, crop_type):\n        self.__growth = 0 #private attribute\n        self.__days_growing = 0 #private attribute\n        self.__water_need = water\n        self.__light_need = light\n        # parameter growth is passed through when the object is created\n        self.__growth_rate = growth #private attribute\n        self.__status = \"seed\"\n        self.__crop_type = crop_type\n\n    def needs(self):\n        return {\"Light need\": self.__light_need, \"Water need\": self.__water_need}\n\n    def report(self):\n        return {\"type\": self.__crop_type, \"status\": self.__status,\n                \"growth\": self.__growth, \"days growing\": self.__days_growing}\n\n    def update_status(self):\n        if self.__growth > 15:\n            self.__status = \"old\"\n        elif self.__growth > 10:\n            self.__status = \"mature\"\n        elif self.__growth > 5:\n            self.__status = \"young\"\n        elif self.__growth > 0:\n            self.__status = \"seedling\"\n        else:\n            self.__status = \"seed\"\n\n    def grow(self, light, water):\n        if light >= self.__light_need and water >= self.__water_need:\n            self.__growth += self.__growth_rate\n        self.__days_growing += 1\n        self.update_status()\n\nc = Crop(3, 5, 4, \"wheat\")\nprint(c.needs())\nc.grow(4, 5)\nc.grow(3, 9)\nc.grow(6, 7)\nc.grow(10, 4)\nc.grow(5, 5)\nprint(c.report())\n```",
+  "answer": [
+   "Line 1 of output: =={'Light need': 4, 'Water need': 5}== (constructor order is growth rate 3, water 5, light 4);",
+   "| call | light ≥ 4 and water ≥ 5? | growth | days_growing | status |\n| --- | --- | --- | --- | --- |\n| grow(4, 5) | yes | 3 | 1 | seedling |\n| grow(3, 9) | no (light) | 3 | 2 | seedling |\n| grow(6, 7) | yes | 6 | 3 | young |\n| grow(10, 4) | no (water) | 6 | 4 | young |\n| grow(5, 5) | yes | 9 | 5 | young |",
+   "==days_growing increases every day==, but ==growth only increases when both needs are met==;",
+   "status is set by ==update_status()==: growth 3 is ==greater than 0== (seedling); 6 and 9 are ==greater than 5== but not greater than 10 (young);",
+   "Line 2 of output: =={'type': 'wheat', 'status': 'young', 'growth': 9, 'days growing': 5}==;"
+  ],
+  "answer_note": "Award [1] per correct row / point, up to [5]. The needs() and report() methods are written here to match the formats on FARM 16-17 (the code on FARM 19 returns slightly different values). Output checked by running the code.",
+  "sources": [
+   "FARM 10",
+   "FARM 19",
+   "FARM 22-26"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Trace",
+  "marks": 4,
+  "question": "Trace the code below, in which a crop with growth rate 5 grows for four days, and state its output.",
+  "context": "```python\nimport random\nclass Crop():\n    '''This is a class to describe the state of some crops'''\n    def __init__(self, growth, water, light, crop_type):\n        self.__growth = 0 #private attribute\n        self.__days_growing = 0 #private attribute\n        self.__water_need = water\n        self.__light_need = light\n        # parameter growth is passed through when the object is created\n        self.__growth_rate = growth #private attribute\n        self.__status = \"seed\"\n        self.__crop_type = crop_type\n\n    def needs(self):\n        return {\"Light need\": self.__light_need, \"Water need\": self.__water_need}\n\n    def report(self):\n        return {\"type\": self.__crop_type, \"status\": self.__status,\n                \"growth\": self.__growth, \"days growing\": self.__days_growing}\n\n    def update_status(self):\n        if self.__growth > 15:\n            self.__status = \"old\"\n        elif self.__growth > 10:\n            self.__status = \"mature\"\n        elif self.__growth > 5:\n            self.__status = \"young\"\n        elif self.__growth > 0:\n            self.__status = \"seedling\"\n        else:\n            self.__status = \"seed\"\n\n    def grow(self, light, water):\n        if light >= self.__light_need and water >= self.__water_need:\n            self.__growth += self.__growth_rate\n        self.__days_growing += 1\n        self.update_status()\n\nc2 = Crop(5, 1, 1, \"x\")\nfor i in range(4):\n    c2.grow(1, 1)\n    print(c2.report()[\"growth\"], c2.report()[\"status\"])\n```",
+  "answer": [
+   "==5 seedling== (5 > 0 but not > 5);",
+   "==10 young== (10 > 5 but not > 10);",
+   "==15 mature== (15 > 10 but not > 15);",
+   "==20 old== (20 > 15);"
+  ],
+  "answer_note": "The light and water needs are 1, so the crop grows by its growth rate (5) every day. Boundary values: update_status() uses strict \">\" so exactly 5, 10 or 15 stay in the lower status. Output checked by running the code.",
+  "sources": [
+   "FARM 22-26"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Trace",
+  "marks": 5,
+  "question": "Trace the ParkingArea code below and state its output.",
+  "context": "```python\nclass Vehicle():\n    def __init__(self, reg, colour=0):\n        self.__reg = reg\n        self.__colour = colour\n        self.__broken = False\n\n    def getReg(self):\n        return self.__reg\n\nclass ParkingArea():\n    def __init__(self, name, capacity):\n        if capacity > 300:\n            capacity = 300\n        self.__name = name\n        self.__capacity = capacity\n        self.__vehicles = []\n        for i in range(capacity):\n            self.__vehicles.append(None)\n\n    def addVehicle(self, v):\n        found = False\n        index = 0\n        while not found and index < self.__capacity:\n            if self.__vehicles[index] == None:\n                self.__vehicles[index] = v\n                found = True\n            else:\n                index += 1\n        if not found:\n            return -1\n        else:\n            return index\n\n    def staffRemoveCar(self, reg):\n        found = False\n        index = 0\n        while not found and index < self.__capacity:\n            if self.__vehicles[index].getReg() == reg:\n                v = self.__vehicles[index]\n                self.__vehicles[index] = None\n                found = True\n            else:\n                index += 1\n        if not found:\n            return None\n        else:\n            return v\n\npa = ParkingArea(\"Central\", 3)\nc1 = Vehicle(\"A1111111\")\nm1 = Vehicle(\"B2222222\")\nc2 = Vehicle(\"C3333333\")\nc3 = Vehicle(\"D4444444\")\nprint(pa.addVehicle(c1), pa.addVehicle(m1), pa.addVehicle(c2), pa.addVehicle(c3))\nprint(pa.staffRemoveCar(\"B2222222\").getReg())\nprint(pa.addVehicle(c3))\n```",
+  "answer": [
+   "`pa` is created with ==3 spaces==, all `None`;",
+   "c1 goes in index ==0==, m1 in index ==1==, c2 in index ==2==; c3 finds ==no empty space== so addVehicle returns ==-1==; Line 1: ==0 1 2 -1==;",
+   "staffRemoveCar(\"B2222222\") finds m1 at index 1, ==sets that space to None== and ==returns the Vehicle object==; Line 2: ==B2222222==;",
+   "addVehicle(c3) now finds the ==first empty space==, index 1; Line 3: ==1==;"
+  ],
+  "answer_note": "Output checked by running the code.",
+  "sources": [
+   "CARP"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Trace",
+  "marks": 5,
+  "question": "Trace the TreasureChest code below and state its output.",
+  "context": "```python\nclass TreasureChest:\n    def __init__(self, question, answer, points):\n        self.__question = question\n        self.__answer = answer\n        self.__points = points\n\n    def getQuestion(self):\n        return self.__question\n\n    def checkAnswer(self, userAnswer):\n        return userAnswer == self.__answer\n\n    def getPoints(self, attempts):\n        if attempts == 1:\n            return self.__points\n        elif attempts == 2:\n            return self.__points // 2\n        elif attempts <= 4:\n            return self.__points // 4\n        else:\n            return 0\n\nlines = [\"2*2\", \"4\", \"10\", \"100/10\", \"10\", \"15\", \"1000*4\", \"4000\", \"20\",\n         \"125/25\", \"5\", \"30\", \"3000+4000\", \"7000\", \"18\"]   # TreasureChestData.txt\narrayTreasure = []\nfor i in range(0, len(lines), 3):\n    arrayTreasure.append(TreasureChest(lines[i], int(lines[i + 1]), int(lines[i + 2])))\n\nprint(len(arrayTreasure))\nchest = arrayTreasure[2]\nprint(chest.getQuestion(), chest.checkAnswer(4000), chest.checkAnswer(400))\nprint(chest.getPoints(1), chest.getPoints(2), chest.getPoints(3), chest.getPoints(5))\nprint(arrayTreasure[3].getPoints(4))\n```",
+  "answer": [
+   "The loop takes the lines ==three at a time== and ==instantiates one TreasureChest object per chest==: Line 1: ==5==;",
+   "arrayTreasure[2] is the ==third object==: question \"1000*4\", answer 4000, points 20; Line 2: ==1000*4 True False==;",
+   "Line 3: ==20 10 5 0== (full points on the 1st attempt, ==integer division== by 2 on the 2nd, by 4 on the 3rd and 4th, 0 after that);",
+   "arrayTreasure[3] has 30 points; 30 // 4 = ==7==; Line 4: ==7==;",
+   "each object keeps its ==own attribute values==, set by the ==constructor== from the arguments;"
+  ],
+  "answer_note": "The TreasureChest class is written for this question from the class data file (TREAS). Output checked by running the code.",
+  "sources": [
+   "TREAS",
+   "OOP1 7-8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the value returned by `ParkingArea(\"Big\", 500).getCapacity()`, giving a reason.",
+  "context": "```python\nclass ParkingArea():\n    def __init__(self, name, capacity):\n        if capacity > 300:\n            capacity = 300\n        self.__name = name\n        self.__capacity = capacity\n        self.__vehicles = []\n        for i in range(capacity):\n            self.__vehicles.append(None)\n\n    def getName(self):\n        return self.__name\n\n    def getCapacity(self):\n        return self.__capacity\n\n    def findVehicle(self, reg):\n        pass\n        # find where the vehicle is located in the array and\n        # return the index  (not yet written)\n```",
+  "answer": [
+   "==300==;",
+   "the ==constructor validates== the capacity parameter: any value ==greater than 300 is replaced by 300== before it is stored;"
+  ],
+  "sources": [
+   "CARP"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "A Vehicle object is created with `v1 = Vehicle(\"X1234567\")`. Deduce the initial state of v1, then the value returned by `v1.getColour()` after `v1.setColour(Vehicle.BLACK)` is called.",
+  "context": "```python\nclass Vehicle():\n    BLACK = 1\n    WHITE = 2\n    BLUE = 3\n    RED = 4\n    GREEN = 5\n    ADMIN_FEE = 3\n    def __init__(self, reg, colour=0):\n        self.__reg = reg\n        self.__colour = colour\n        self.__broken = False\n\n    def setBroken(self, broke):\n        self.__broken = broke\n\n    def setColour(self, colour):\n        self.__colour = colour\n\n    def getBroken(self):\n        return self.__broken\n\n    def getColour(self):\n        return self.__colour\n\n    def getReg(self):\n        return self.__reg\n\n    def pay(self, hours):\n        pass\n        # code to return admin fee - only if applicable\n```",
+  "answer": [
+   "==`__reg`== is \"X1234567\" (passed to the constructor);",
+   "==`__colour`== is ==0== because colour has a ==default parameter value== of 0, and ==`__broken`== is ==False==;",
+   "after `setColour(Vehicle.BLACK)`, getColour() returns ==1== (the value of the ==static constant== BLACK);"
+  ],
+  "answer_note": "Values checked by running the code.",
+  "sources": [
+   "CARP"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "After this code runs, deduce the value of each attribute of newStudent.",
+  "context": "```python\nclass Student:\n    def __init__(self, studentID, studentName):\n        self.__studentID = studentID  # private attribute\n        self.__studentName = studentName  # private attribute\n        self.__booksBorrowed = [] # private attribute\n        self.__numBooks = 0 # private attribute\n\n    def getStudentName(self):\n        return self.__studentName\n\nnewStudent = Student(93003, \"Smith\")\n```",
+  "answer": [
+   "`__studentID` = ==93003== and `__studentName` = ==\"Smith\"== (from the ==arguments== passed to the constructor);",
+   "`__booksBorrowed` = ==[ ]== (an ==empty list==);",
+   "`__numBooks` = ==0== (initial values ==set by the constructor==, not passed in);"
+  ],
+  "sources": [
+   "OOP1 7-8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "Deduce the output of the Rectangle code below.",
+  "context": "```python\nclass Rectangle:\n    def __init__(self, width, height):\n        self.__width = width\n        self.__height = height\n\n    def getArea(self):\n        return self.__width*self.__height\n\n    def getPerimeter(self):\n        return 2 * (self.__width + self.__height)\n\nrect1 = Rectangle(3, 4)\nprint(rect1.getArea())\nprint(rect1.getPerimeter())\nprint(Rectangle(5, 5).getArea())\n```",
+  "answer": [
+   "`rect1 = Rectangle(3, 4)` sets width 3 and height 4;",
+   "`print(rect1.getArea())` outputs ==12== (3 × 4);",
+   "`print(rect1.getPerimeter())` outputs ==14== (2 × (3 + 4));",
+   "the two objects are ==independent instances==: `Rectangle(5, 5).getArea()` outputs ==25== and does not change rect1;"
+  ],
+  "answer_note": "Output checked by running the code.",
+  "sources": [
+   "OOP1 25-26"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "Deduce the output of the Calculator code below.",
+  "context": "```python\n# Functions with parameters\ndef add(num1, num2):\n    ans = num1 + num2\n    return ans\n\ndef sub(num1, num2):\n    ans = num1 - num2\n    return ans\n\n# Class with methods\nclass Calculator:\n    def __init__(self, num1, num2):\n        self.num1 = num1\n        self.num2 = num2\n\n    def add(self):\n        return self.num1 + self.num2\n\n    def sub(self):\n        return self.num1 - self.num2\n\n    def times(self):\n        return self.num1 * self.num2\n\n    def divide(self):\n        return self.num1 / self.num2\n\nc = Calculator(10, 4)\nprint(c.add())\nprint(c.sub())\nprint(c.times())\nprint(c.divide())\n```",
+  "answer": [
+   "==14== (10 + 4);",
+   "==6== (10 - 4);",
+   "==40== (10 × 4);",
+   "==2.5== (10 / 4: `/` gives a real result);"
+  ],
+  "answer_note": "Output checked by running the code.",
+  "sources": [
+   "OOP1 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce what happens when the last line of this code runs, and suggest how the method could be corrected, without writing code.",
+  "context": "```python\nclass Vehicle():\n    def __init__(self, reg, colour=0):\n        self.__reg = reg\n        self.__colour = colour\n        self.__broken = False\n\n    def getReg(self):\n        return self.__reg\n\nclass ParkingArea():\n    def __init__(self, name, capacity):\n        if capacity > 300:\n            capacity = 300\n        self.__name = name\n        self.__capacity = capacity\n        self.__vehicles = []\n        for i in range(capacity):\n            self.__vehicles.append(None)\n\n    def addVehicle(self, v):\n        found = False\n        index = 0\n        while not found and index < self.__capacity:\n            if self.__vehicles[index] == None:\n                self.__vehicles[index] = v\n                found = True\n            else:\n                index += 1\n        if not found:\n            return -1\n        else:\n            return index\n\n    def staffRemoveCar(self, reg):\n        found = False\n        index = 0\n        while not found and index < self.__capacity:\n            if self.__vehicles[index].getReg() == reg:\n                v = self.__vehicles[index]\n                self.__vehicles[index] = None\n                found = True\n            else:\n                index += 1\n        if not found:\n            return None\n        else:\n            return v\n\npa2 = ParkingArea(\"P2\", 3)\npa2.addVehicle(Vehicle(\"A1111111\"))\nprint(pa2.staffRemoveCar(\"Z9999999\"))\n```",
+  "answer": [
+   "The loop reaches index 1, where the space is ==`None`==, and calls `.getReg()` on it, which causes a ==runtime error== (AttributeError: 'NoneType' object has no attribute 'getReg');",
+   "the method does not ==check that the space is not empty (not None)== before calling getReg();",
+   "correction: inside the loop, first ==check the element is not None==, and only then ==compare its registration== using getReg(); if the loop ends without a match, ==return None==;"
+  ],
+  "answer_note": "The class answer document's version of this method (staffRemoveCar) has this bug; its own mark scheme awards a mark for \"checking if not null\". Checked by running the code.",
+  "sources": [
+   "CARP"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why the Crop constructor sets growth, days_growing and status itself instead of taking them as parameters.",
+  "answer": [
+   "==Every new crop starts in the same condition==: no growth (0), 0 days growing and status \"seed\";",
+   "the constructor's role is to set the ==initial values== that define the object's ==condition at the time of creation==, so these are ==fixed starting values==;",
+   "only values that ==differ between crops== (growth rate, water need, light need, crop type) are ==passed as parameters==, which also stops a crop being created in an invalid state (e.g. \"mature\" with 0 growth);"
+  ],
+  "sources": [
+   "FARM 10",
+   "OOP1 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why classes do not occupy memory in a program but objects do.",
+  "answer": [
+   "A class is only a ==template / blueprint== that describes what objects will store; it holds no attribute values itself;",
+   "memory is ==allocated when an object is instantiated== at ==runtime==, to hold the states (attribute values) of ==that object==;"
+  ],
+  "answer_note": "Static variables are an exception: they are stored once for the class.",
+  "sources": [
+   "OOP1 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why auto_grow() is written as a function rather than as a method of the Crop class.",
+  "answer": [
+   "auto_grow() is a ==test tool for the program==, not a behaviour of a crop, so it is defined ==outside the class== (the slides add it as a function \"to the program\");",
+   "it receives a ==crop object as a parameter== and ==uses the object's public method grow()==;",
+   "so it does not need to access the ==private attributes== directly, and the Crop class stays focused on what a crop does;"
+  ],
+  "sources": [
+   "FARM 27-28",
+   "OOP1 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.4",
+  "command": "Explain",
+  "marks": 2,
+  "question": "In the car parking code, the colour of a vehicle is set with `v1.setColour(Vehicle.BLACK)` rather than `v1.setColour(1)`. Explain this choice.",
+  "answer": [
+   "`Vehicle.BLACK` is a ==named static constant== accessed through the ==class name==, so the code is ==easier to read== and understand;",
+   "if the code for a colour ever changes, it only changes ==in one place== (the class), and the programmer cannot mistype a wrong number;"
+  ],
+  "answer_note": "CARP mark scheme for the code version: [1] for calling the correct method on the correct instance variable name; [1] for using the constant correctly, i.e. Vehicle.BLACK.",
+  "sources": [
+   "CARP",
+   "OOP1 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.5",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term encapsulation.",
+  "answer": [
+   "==Wrapping attributes and methods into a single entity== (a class);",
+   "and ==hiding the structure and representation of the data== within the class, making it accessible outside the class only via ==accessor (and mutator) methods==;"
+  ],
+  "sources": [
+   "FARM 2",
+   "OOP1 33"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.5",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term information hiding.",
+  "answer": [
+   "==Hiding the internal workings== of a class (how its data is stored and how its methods work) from the rest of the program;",
+   "so that other code can only use the object through its ==public interface== (its public methods) / outside the object, ==only its behaviour is apparent==;"
+  ],
+  "sources": [
+   "OOP1 33",
+   "FARM 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.5",
+  "command": "List",
+  "marks": 4,
+  "question": "List four advantages of encapsulation.",
+  "answer": [
+   "Data in a class can be made ==read-only or write-only==;",
+   "a class ==restricts the ways that its data and actions can be altered or called==;",
+   "a class can ==hide the way that data is stored==;",
+   "==easier to maintain==: changes to data and actions inside a class are not apparent outside, as long as they can still be accessed the same way;",
+   "==increase in usability==;"
+  ],
+  "answer_note": "Award [1] each, up to [4].",
+  "sources": [
+   "OOP1 33"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.5",
+  "command": "State",
+  "marks": 3,
+  "question": "State the meaning of the access modifiers private, protected and public.",
+  "answer": [
+   "==Private==: the member is ==only accessible within the same class== in which it is declared;",
+   "==Protected==: allows access from ==within the package (project)== in which it is created and from ==subclasses==;",
+   "==Public==: allows access from ==outside the class== / ==unlimited access==;"
+  ],
+  "sources": [
+   "OOP1 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.5",
+  "command": "State",
+  "marks": 2,
+  "question": "State how a private attribute and a protected attribute are written in Python.",
+  "answer": [
+   "Private: a name starting with ==two underscores==, e.g. ==`self.__growth`==;",
+   "Protected: a name starting with ==one underscore==, e.g. ==`_instance`==;"
+  ],
+  "sources": [
+   "FARM 26",
+   "DP 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.5",
+  "command": "Identify",
+  "marks": 3,
+  "question": "Identify which members of the Vehicle class are private and which are public.",
+  "context": "```python\nclass Vehicle():\n    BLACK = 1\n    WHITE = 2\n    BLUE = 3\n    RED = 4\n    GREEN = 5\n    ADMIN_FEE = 3\n    def __init__(self, reg, colour=0):\n        self.__reg = reg\n        self.__colour = colour\n        self.__broken = False\n\n    def setBroken(self, broke):\n        self.__broken = broke\n\n    def setColour(self, colour):\n        self.__colour = colour\n\n    def getBroken(self):\n        return self.__broken\n\n    def getColour(self):\n        return self.__colour\n\n    def getReg(self):\n        return self.__reg\n\n    def pay(self, hours):\n        pass\n        # code to return admin fee - only if applicable\n```",
+  "answer": [
+   "==Private==: the attributes ==`__reg`, `__colour`, `__broken`== (two underscores);",
+   "==Public==: the methods ==setBroken, setColour, getBroken, getColour, getReg, pay== (and the constructor);",
+   "also ==public==: the static constants BLACK, WHITE, BLUE, RED, GREEN and ADMIN_FEE (no underscores), so they can be used as `Vehicle.BLACK`;"
+  ],
+  "sources": [
+   "CARP",
+   "FARM 8",
+   "FARM 26"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.5",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by describing an encapsulated object as a \"black box\".",
+  "answer": [
+   "Encapsulation ==separates the object's behaviour from its implementation== by ==restricting access to data and actions==;",
+   "outside the object, ==only its behaviour is apparent==, so its ==internal workings are hidden and protected==;"
+  ],
+  "sources": [
+   "OOP1 33"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.5",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how the string method .format() is an example of encapsulation.",
+  "answer": [
+   ".format() is a ==method of the string class== that lets the programmer ==perform a task== (insert values into a string);",
+   "==without being able to alter the attributes== of the string class / without knowing how it works internally;"
+  ],
+  "sources": [
+   "FARM 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.5",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how accessor and mutator methods are used to control access to private attributes.",
+  "answer": [
+   "Attributes are declared ==private==, so they ==cannot be accessed directly== from outside the class;",
+   "a public ==accessor (getter)==, e.g. getAge(), ==returns== the value so other code can ==read== it;",
+   "a public ==mutator (setter)==, e.g. setAge(age), ==changes== the value, and can ==check / validate== the new value first;",
+   "leaving out a setter makes the attribute ==read-only==; leaving out a getter makes it ==write-only==;"
+  ],
+  "sources": [
+   "OOP1 14",
+   "OOP1 33",
+   "FARM 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.5",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe what is meant by \"controlling access to class members\".",
+  "answer": [
+   "Each attribute and method (==class member==) is given an ==access modifier== (private, protected or public);",
+   "this decides ==which code can use it==: only the class itself, the class and its subclasses / package, or any code;",
+   "the class designer exposes only what other code ==needs== (usually public methods) and keeps the rest ==hidden==;"
+  ],
+  "sources": [
+   "OOP1 15",
+   "FARM 8",
+   "FARM 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.5",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between private and public attributes.",
+  "answer": [
+   "A ==private== attribute ==can only be accessed through the class's own methods==: other programmers ==cannot directly access it== if they import the class;",
+   "whereas a ==public== attribute can be ==accessed directly== by another programmer / from ==outside the class== (==unlimited access==);"
+  ],
+  "sources": [
+   "FARM 11",
+   "OOP1 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.5",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between private and protected access.",
+  "answer": [
+   "A ==private== member is accessible ==only within the class in which it is declared== (not even subclasses can use it directly);",
+   "whereas a ==protected== member can also be accessed from ==subclasses== and from within the ==package (project)== in which it is created;"
+  ],
+  "sources": [
+   "OOP1 15",
+   "OOP1 30"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.5",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between encapsulation and information hiding.",
+  "answer": [
+   "==Encapsulation== is ==bundling== the data (attributes) and the methods that act on it ==into a single unit==, the class;",
+   "whereas ==information hiding== is ==restricting access== to the internal details of that unit (e.g. making attributes private) so only the public interface can be used; encapsulation is the mechanism that makes information hiding possible;"
+  ],
+  "answer_note": "Not on the slides as a distinction: the slides define encapsulation to include the hiding. The bundling vs restricting distinction is standard IB knowledge.",
+  "sources": [
+   "FARM 2",
+   "OOP1 33"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B3.1.5",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between the public interface of a class and its implementation details.",
+  "answer": [
+   "The ==public interface== is the set of ==public methods== that other programmers use (e.g. needs(), report(), grow());",
+   "whereas the ==implementation details== are the ==private attributes and internal code== that make those methods work, which ==may change== in future versions without affecting other programs;"
+  ],
+  "sources": [
+   "FARM 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.5",
+  "command": "Deduce",
+  "marks": 5,
+  "question": "Deduce the output of the BankAccount code below.",
+  "context": "```python\nclass BankAccount:\n    def __init__(self, owner, balance):\n        self.__owner = owner\n        self.__balance = balance\n\n    def getBalance(self):\n        return self.__balance\n\n    def deposit(self, amount):\n        if amount > 0:\n            self.__balance += amount\n\n    def withdraw(self, amount):\n        if 0 < amount <= self.__balance:\n            self.__balance -= amount\n            return True\n        return False\n\nacc = BankAccount(\"Kim\", 100)\nacc.deposit(50)\nprint(acc.withdraw(200))\nacc.deposit(-30)\nprint(acc.withdraw(70))\nprint(acc.getBalance())\nacc.__balance = 1000000\nprint(acc.getBalance())\n```",
+  "answer": [
+   "After deposit(50), the balance is 150; ==withdraw(200)== is more than the balance, so it is rejected: Line 1 ==False==;",
+   "==deposit(-30)== is rejected by the ==validation== (amount must be > 0), so the balance stays 150;",
+   "==withdraw(70)== succeeds, balance 80: Line 2 ==True==;",
+   "Line 3: ==80==;",
+   "`acc.__balance = 1000000` outside the class does ==not change the private attribute== (it creates a separate, new attribute), so Line 4 is still ==80==;"
+  ],
+  "answer_note": "Partly not on the slides: in Python, `__balance` written inside the class is stored under a mangled name (_BankAccount__balance), so assigning `acc.__balance` from outside creates an unrelated attribute. Output checked by running the code.",
+  "sources": [
+   "OOP1 33",
+   "OOP1 14"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B3.1.5",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the output of the Crop code below, which tries to print a private attribute from outside the class.",
+  "context": "```python\nimport random\nclass Crop():\n    '''This is a class to describe the state of some crops'''\n    def __init__(self, growth, water, light, crop_type):\n        self.__growth = 0 #private attribute\n        self.__days_growing = 0 #private attribute\n        self.__water_need = water\n        self.__light_need = light\n        # parameter growth is passed through when the object is created\n        self.__growth_rate = growth #private attribute\n        self.__status = \"seed\"\n        self.__crop_type = crop_type\n\n    def needs(self):\n        return {\"Light need\": self.__light_need, \"Water need\": self.__water_need}\n\n    def report(self):\n        return {\"type\": self.__crop_type, \"status\": self.__status,\n                \"growth\": self.__growth, \"days growing\": self.__days_growing}\n\n    def update_status(self):\n        if self.__growth > 15:\n            self.__status = \"old\"\n        elif self.__growth > 10:\n            self.__status = \"mature\"\n        elif self.__growth > 5:\n            self.__status = \"young\"\n        elif self.__growth > 0:\n            self.__status = \"seedling\"\n        else:\n            self.__status = \"seed\"\n\n    def grow(self, light, water):\n        if light >= self.__light_need and water >= self.__water_need:\n            self.__growth += self.__growth_rate\n        self.__days_growing += 1\n        self.update_status()\n\nc = Crop(2, 3, 3, \"corn\")\nc.grow(5, 5)\nprint(c.report()[\"growth\"])\nprint(c.__growth)\n```",
+  "answer": [
+   "Line 1: ==2== (light 5 ≥ 3 and water 5 ≥ 3, so growth increases by the growth rate 2);",
+   "the last line causes an ==error== (AttributeError: 'Crop' object has no attribute '__growth');",
+   "because `__growth` is ==private==: it can only be ==accessed inside the class==; outside code must use a ==public method== such as report();"
+  ],
+  "answer_note": "Output checked by running the code.",
+  "sources": [
+   "FARM 8",
+   "FARM 11",
+   "FARM 26"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.5",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why attributes should be declared private and methods public.",
+  "answer": [
+   "Private attributes ==can only be accessed through the class methods==, so ==other code cannot change them directly==;",
+   "the public methods form the ==interface== through which other programmers use the object in the way it was ==designed==;",
+   "so the methods can ==control and check== every change, keeping the object's ==state valid== and allowing the internal details to change without breaking other code;"
+  ],
+  "sources": [
+   "FARM 8",
+   "FARM 11",
+   "FARM 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.5",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain the importance of limiting access to an object's attributes to maintain the integrity and security of its state.",
+  "answer": [
+   "If attributes were public, any code could ==set them to invalid or inconsistent values== (e.g. a negative bank balance, or growth changed without updating status);",
+   "by making them ==private== and providing mutators, the class ==restricts the ways its data can be altered== and can ==validate== every change;",
+   "data can be made ==read-only== (getter only) so it cannot be altered at all from outside;",
+   "the data is ==hidden within the object==, which ==prevents interference from external systems== and the ==unintended consequences== of managing data directly, helping build ==secure== programs;"
+  ],
+  "sources": [
+   "OOP1 33",
+   "OOP1 36",
+   "FARM 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.5",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how encapsulation makes a class easier to maintain.",
+  "answer": [
+   "==Changes to data and actions inside a class== can take place ==without being apparent on the outside==;",
+   "as long as the data and actions ==can still be accessed in the same way== (the same public methods);",
+   "so other code that uses the class ==does not need to be changed== when its internal implementation is improved;"
+  ],
+  "sources": [
+   "OOP1 33",
+   "FARM 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.5",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Another programmer imports your class and uses one of its private attributes directly in their program. Explain the problem this could cause, and how sticking to the public interface avoids it.",
+  "answer": [
+   "If you ==remove or change that private attribute in a future version== of your code, ==their program will stop working==;",
+   "by sticking to the ==public interface== (public methods), they ==do not rely on implementation details that may change==;",
+   "so their program ==continues to work== as long as you make the ==same methods available==;"
+  ],
+  "sources": [
+   "FARM 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.5",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how changing the channel with a TV remote control is an example of encapsulation.",
+  "answer": [
+   "Changing channel actually ==changes the frequency== of the TV (the internal data);",
+   "we are ==not allowed to access the frequency directly==;",
+   "instead we use the ==remote as a \"method\"== (a public interface): we type the channel number and the TV changes the frequency for us;"
+  ],
+  "sources": [
+   "FARM 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.5",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why the growth attribute of the Crop class should be private.",
+  "answer": [
+   "growth should only change according to the ==rules in grow()==: only when the light and water ==needs are met==, by the ==growth rate==;",
+   "grow() also ==calls update_status()==, so the ==status stays consistent== with the growth;",
+   "if growth were public, other code could ==set it directly== (e.g. to a negative value, or without updating status), leaving the object in an ==invalid state==;"
+  ],
+  "sources": [
+   "FARM 8",
+   "FARM 22-26"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.5",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain how a class can make one of its attributes read-only to other code.",
+  "answer": [
+   "Make the attribute ==private== so it cannot be accessed directly;",
+   "provide a ==public accessor (getter)== but ==no mutator (setter)==, so other code can ==read but not change== it (e.g. Student has getStudentName() but no setter);"
+  ],
+  "sources": [
+   "OOP1 33",
+   "OOP1 7",
+   "OOP1 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.5",
+  "command": "Explain",
+  "marks": 4,
+  "question": "A hospital stores patient records as Patient objects. Explain how encapsulation and access modifiers can be applied to protect the patients' data.",
+  "answer": [
+   "Sensitive attributes such as ==diagnosis, medication and date of birth== are declared ==private==, so ==no other class can read or change them directly==;",
+   "access is only through ==public methods== (getters / setters) that can ==validate== input, e.g. reject an impossible date of birth or dosage;",
+   "some data can be ==read-only== (e.g. patientID has a getter but no setter), so it can never be altered after creation;",
+   "the internal storage is ==hidden==, which ==prevents interference from external systems== and accidental misuse, helping keep the records ==secure and consistent==;"
+  ],
+  "sources": [
+   "OOP1 15",
+   "OOP1 33",
+   "OOP1 36"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.5",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how the principles of encapsulation and information hiding could be applied to secure network communication.",
+  "answer": [
+   "A class such as a SecureConnection ==bundles== the connection's data (keys, session state) with the methods that use it (send(), receive());",
+   "the ==encryption keys and session data are private==, so other parts of the program ==cannot read or tamper with them==;",
+   "other code can only use the ==public methods==, which always ==encrypt / validate== data before it is sent, so communication cannot bypass the security checks;"
+  ],
+  "answer_note": "Not on the slides: linking question (A2/A3). The encapsulation principles are from the slides; their application to network security is standard knowledge.",
+  "sources": [
+   "OOP1 33",
+   "OOP1 36"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B3.1.5",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "Suggest how a mutator for the colour of a vehicle could protect the integrity of the object's state.",
+  "answer": [
+   "The colour attribute is kept ==private== and only changed through ==setColour()==;",
+   "setColour() ==validates== the new value: it only accepts one of the ==defined colour constants== (e.g. 1 to 5, BLACK to GREEN, or 0 for unknown);",
+   "an ==invalid value is rejected== (not stored, or an error / False returned), so the object can never hold a meaningless colour;"
+  ],
+  "answer_note": "Accept any sensible validation linked to the context.",
+  "sources": [
+   "CARP",
+   "OOP1 14",
+   "OOP1 33"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.1.5",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate the use of private attributes with accessor and mutator methods, compared with making all attributes public.",
+  "answer": [
+   "Strength: ==integrity==: mutators can ==validate== data, so the object cannot be put into an invalid state;",
+   "Strength: data can be made ==read-only or write-only==, and the class ==restricts the ways its data can be altered==;",
+   "Strength: ==maintainability==: the internal representation can change ==without affecting other code== that uses the same methods;",
+   "Strength: ==security==: data is hidden within the object, preventing interference from external code;",
+   "Limitation: ==more code / overhead==: a getter and setter for every attribute makes classes longer and slower to write;",
+   "Limitation: a setter that simply sets any value gives ==little real protection==; and in Python, privacy is only enforced by ==name mangling==, so it can still be bypassed (e.g. `self._Crop__growth`);",
+   "Conclusion: for classes whose data must stay ==valid and secure== (bank accounts, patient records), private attributes with methods are ==worth the extra code==; for small, simple data classes the benefit is smaller;"
+  ],
+  "answer_note": "Award up to [4] for strengths and limitations (at least one of each) and up to [2] for a reasoned conclusion.",
+  "sources": [
+   "OOP1 33",
+   "OOP1 36-37",
+   "FARM 8",
+   "FARM 14",
+   "FARM 35"
+  ],
+  "beyond_slides": false
+ }
+]

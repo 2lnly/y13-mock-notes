@@ -1,0 +1,2006 @@
+[
+ {
+  "statement": "B3.2.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term inheritance in OOP.",
+  "answer": [
+   "A mechanism where a ==child class (subclass)== ==inherits the attributes and methods== of a ==parent class (superclass)==;",
+   "forming a ==hierarchical (\"is a\") relationship== in which the child is a ==specialised form== of the parent;"
+  ],
+  "sources": [
+   "OOP2 3",
+   "OOP1 21",
+   "OOP1 24"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the terms superclass and subclass.",
+  "answer": [
+   "==Superclass (parent)==: the class ==whose features are inherited== by another class;",
+   "==Subclass (child)==: the class that ==inherits the states and behaviours== of the superclass ==as well as having its own== (it ==extends== the superclass);"
+  ],
+  "sources": [
+   "OOP1 24"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.1",
+  "command": "List",
+  "marks": 4,
+  "question": "List four advantages of inheritance.",
+  "answer": [
+   "==Extensibility==;",
+   "==Reusability==;",
+   "==Information hiding==;",
+   "==Overriding of actions==;"
+  ],
+  "answer_note": "Award [1] each. A follow-up Outline question asks what each means.",
+  "sources": [
+   "OOP1 34"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.1",
+  "command": "State",
+  "marks": 1,
+  "question": "State how a Python class definition shows that one class inherits from another.",
+  "answer": [
+   "The ==parent class name is written in brackets== after the child class name, e.g. ==`class Square(Rectangle):`== (in Java the keyword is `extends`);"
+  ],
+  "sources": [
+   "OOP1 27",
+   "OOP1 21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.1",
+  "command": "State",
+  "marks": 2,
+  "question": "State the purpose of calling `super().__init__(...)` in a subclass constructor.",
+  "answer": [
+   "It ==calls the parent class's constructor==;",
+   "so the ==inherited attributes are initialised== by the parent, giving the child access to the parent's attributes and methods (e.g. `super().__init__(length, length)` in Square);"
+  ],
+  "sources": [
+   "OOP1 27",
+   "OOP2 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.1",
+  "command": "Identify",
+  "marks": 2,
+  "question": "Identify the superclass and the subclasses in the car parking system, where Car and Motorbike are both declared as `class Car(Vehicle):` and `class Motorbike(Vehicle):`.",
+  "answer": [
+   "Superclass (parent): ==Vehicle==;",
+   "Subclasses (children): ==Car== and ==Motorbike==;"
+  ],
+  "sources": [
+   "CARP"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.1",
+  "command": "Outline",
+  "marks": 4,
+  "question": "Outline the four advantages of inheritance: extensibility, reusability, information hiding and overriding of actions.",
+  "answer": [
+   "==Extensibility==: all child classes ==inherit the actions and data of the parent==, and may ==add new functionality==, extending the parent's actions and data;",
+   "==Reusability==: when parent actions are ==upgraded==, all child classes ==automatically use the new version==, so an action ==only needs changing once== (==reduces maintenance overheads==);",
+   "==Information hiding==: the ==parent class determines what actions and data are available== to the child classes;",
+   "==Overriding of actions==: child classes may ==override parent actions== to implement meaningful actions for their needs / improve on parent actions;"
+  ],
+  "sources": [
+   "OOP1 34"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline why Vehicle is a valid type for a list that stores instances of the Car or Motorbike class.",
+  "answer": [
+   "Cars and Motorbikes ==are also Vehicles== as they ==extend the Vehicle class== / Vehicle is the ==superclass== and Car / Motorbike are ==subclasses==;",
+   "the subclasses can be ==treated as / referred to as Vehicle==, their superclass, so they can be stored in a list of type Vehicle;"
+  ],
+  "answer_note": "Mark scheme: award [2 max].",
+  "sources": [
+   "CARP"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by the \"is a\" relationship in inheritance.",
+  "answer": [
+   "The ==subclass is a specialised form of the superclass==, e.g. a Car ==is a== Vehicle, a Cow ==is an== Animal;",
+   "so anything that can be done with the superclass can also be done with the subclass, which ==inherits its attributes and methods==;"
+  ],
+  "sources": [
+   "OOP1 21",
+   "CARP"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the hierarchical relationship between parent and child classes in inheritance.",
+  "answer": [
+   "The ==parent class== defines ==general== attributes and methods ==shared by all subclasses== (e.g. Vehicle has speed and move());",
+   "the ==child classes extend or specialise== the parent: they ==inherit its members==;",
+   "and can ==optionally override== inherited methods or ==add new ones== (e.g. Car adds fuel_type, Bicycle adds pedal_type);"
+  ],
+  "sources": [
+   "OOP2 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.1",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how the Aeroplane class extends the Vehicle class.",
+  "context": "```python\nclass Vehicle():\n    def __init__(self, fuelType, capacity, maxRange):\n        self.__fuelType = fuelType\n        self.__capacity = capacity\n        self.__maxRange = maxRange\n\n    def getFuelType(self):\n        return self.__fuelType\n\n    def getCapacity(self):\n        return self.__capacity\n\n    def getMaxRange(self):\n        return self.__maxRange\n\n    def __str__(self):\n        return \"Fuel Type \" + self.__fuelType + \",Capacity \" + str(self.__capacity) + \", Max Range \" + str(self.__maxRange)\n\nclass Aeroplane(Vehicle):\n    def __init__(self, fuelType, capacity, maxRange, commercial):\n        super().__init__(fuelType, capacity, maxRange)\n        self.__commercial = commercial\n\n    def getCommercial(self):\n        return self.__commercial\n\n    def __str__(self):\n        return super().__str__() + \", Commercial:\" + str(self.__commercial)\n```",
+  "answer": [
+   "`class Aeroplane(Vehicle)` makes Aeroplane a ==subclass== that ==inherits== the attributes fuelType, capacity, maxRange and the methods getFuelType(), getCapacity(), getMaxRange();",
+   "its constructor calls ==`super().__init__(fuelType, capacity, maxRange)`== so the ==parent initialises the inherited attributes==;",
+   "it ==adds its own attribute== `__commercial` and ==its own method== getCommercial();",
+   "it ==overrides `__str__()`==, ==reusing== the parent's version through `super().__str__()` and adding the commercial value;"
+  ],
+  "sources": [
+   "OOP2 4-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.1",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the impact of inheritance on a subclass's access to parent class members with each access modifier: public, protected, private and default.",
+  "answer": [
+   "==Public== members of the parent are ==inherited and accessible== in the subclass (and anywhere else);",
+   "==Protected== members are ==accessible in the subclass== (and within the package) but ==not to unrelated outside code==; this is why the Rectangle diagram uses # width so Box can use it;",
+   "==Private== members are ==only accessible inside the parent class==: the subclass ==cannot access them directly== and must use the parent's ==public / protected methods== (getters, `super()`);",
+   "==Default== (no modifier, Java) members are accessible to classes ==in the same package==, so a subclass ==in the same package== can access them but a subclass ==in a different package cannot==;"
+  ],
+  "answer_note": "Not on the slides: default (package-private) access; the slides define only private, protected, public and static. In Python, privacy is by naming convention: a subclass can only reach a parent's private (__) attribute through its mangled name, e.g. self._Crop__growth (FARM 35).",
+  "sources": [
+   "OOP1 15",
+   "OOP1 30",
+   "OOP1 34",
+   "FARM 35"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B3.2.1",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between private and protected parent class members, in terms of inheritance.",
+  "answer": [
+   "A ==private== member of the parent ==cannot be accessed directly by the subclass==; the subclass must use the parent's ==methods== (e.g. getters or `super().getArea()`);",
+   "whereas a ==protected== member ==can be accessed directly in the subclass== while still being hidden from unrelated classes;"
+  ],
+  "sources": [
+   "OOP1 15",
+   "OOP1 30"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.1",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace the code below and state its output.",
+  "context": "```python\nclass Rectangle:\n    def __init__(self, width, height):\n        self.__width = width\n        self.__height = height\n\n    def getArea(self):\n        return self.__width*self.__height\n\n    def getPerimeter(self):\n        return 2 * (self.__width + self.__height)\n\nclass Square(Rectangle):\n    def __init__(self, length):\n        super().__init__(length, length)\n\nclass Box(Rectangle):\n    def __init__(self, width, height, length):\n        super().__init__(width, height)\n        self.__length = length\n        self.__width = width\n        self.__height = height\n\n    def getArea(self):\n        return 2 * (self.__width * self.__height + self.__width * self.__length + self.__length * self.__height)\n\n    def getPerimeter(self):\n        peri = super().getPerimeter()\n        return 2 * peri + 4 * self.__length\n\n    def getVolume(self):\n        return self.__length * super().getArea()\n\nsq = Square(5)\nprint(sq.getArea(), sq.getPerimeter())\nbx = Box(2, 3, 4)\nprint(bx.getArea(), bx.getPerimeter(), bx.getVolume())\n```",
+  "answer": [
+   "Line 1: ==25 20== (Square(5) passes 5 as both width and height to Rectangle's constructor; area 5 × 5, perimeter 2 × (5 + 5));",
+   "Line 2: ==52 36 24==;",
+   "Box getArea() = 2 × (2×3 + 2×4 + 4×3) = ==52== (surface area); getPerimeter() = 2 × 10 + 4 × 4 = ==36==; getVolume() = 4 × Rectangle.getArea() = 4 × 6 = ==24==;"
+  ],
+  "answer_note": "This is the Box version from OOP1 31, which defines width and height inside Box. Output checked by running the code.",
+  "sources": [
+   "OOP1 27-31"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.1",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Construct a UML class diagram showing an inheritance hierarchy for people in a school, with a Person superclass and Student and Teacher subclasses. Include at least one attribute and one method in each class.",
+  "answer": [
+   "==Person== class with common attributes, e.g. ==# name: String==, # dateOfBirth: Date, and methods + getName(): String;",
+   "==Student== class with its own attributes / methods, e.g. - studentID: int, - yearGroup: int, + getYearGroup(): int;",
+   "==Teacher== class with its own attributes / methods, e.g. - staffID: int, - subject: String, + getSubject(): String;",
+   "Student and Teacher joined to Person by lines with ==hollow triangle arrowheads pointing to Person== (inheritance);"
+  ],
+  "answer_note": "Award [1] per point. Common attributes must be in Person only, not repeated in the subclasses.",
+  "sources": [
+   "OOP1 17",
+   "OOP1 24",
+   "OOP1 30"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.1",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "Deduce the output when the code below runs, and explain the error it produces.",
+  "context": "```python\nclass Rectangle:\n    def __init__(self, width, height):\n        self.__width = width\n        self.__height = height\n\n    def getArea(self):\n        return self.__width*self.__height\n\n    def getPerimeter(self):\n        return 2 * (self.__width + self.__height)\n\nclass Square(Rectangle):\n    def __init__(self, length):\n        super().__init__(length, length)\n\nclass Box(Rectangle):\n    def __init__(self, width, height, length):\n        super().__init__(width, height)\n        self.__length = length\n\n    def getArea(self):\n        return 2 * (self.__width * self.__height + self.__width * self.__length + self.__length * self.__height)\n\n    def getPerimeter(self):\n        peri = super().getPerimeter()\n        return 2 * peri + 4 * self.__length\n\n    def getVolume(self):\n        return self.__length * super().getArea()\n\nbx = Box(2, 3, 4)\nprint(bx.getPerimeter())\nprint(bx.getVolume())\nprint(bx.getArea())\n```",
+  "answer": [
+   "Line 1: ==36== (getPerimeter uses `super().getPerimeter()` and Box's own `__length`);",
+   "Line 2: ==24== (getVolume uses `super().getArea()` and `__length`);",
+   "Line 3: an ==AttributeError== ('Box' object has no attribute '_Box__width');",
+   "because `__width` and `__height` are ==private to Rectangle==: Python stores them as `_Rectangle__width`, so ==Box's own methods cannot access them directly== (private members are not directly accessible to a subclass);"
+  ],
+  "answer_note": "The slide OOP1 31 says you only need to define width and height inside Box \"if you are separating your work across different files\", but the error happens even when all classes are in one file, because of Python's private name mangling. Output checked by running the code.",
+  "sources": [
+   "OOP1 29",
+   "OOP1 31",
+   "FARM 35"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.1",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "Deduce the output of the Aeroplane and Vehicle code below.",
+  "context": "```python\nclass Vehicle():\n    def __init__(self, fuelType, capacity, maxRange):\n        self.__fuelType = fuelType\n        self.__capacity = capacity\n        self.__maxRange = maxRange\n\n    def getFuelType(self):\n        return self.__fuelType\n\n    def getCapacity(self):\n        return self.__capacity\n\n    def getMaxRange(self):\n        return self.__maxRange\n\n    def __str__(self):\n        return \"Fuel Type \" + self.__fuelType + \",Capacity \" + str(self.__capacity) + \", Max Range \" + str(self.__maxRange)\n\nclass Aeroplane(Vehicle):\n    def __init__(self, fuelType, capacity, maxRange, commercial):\n        super().__init__(fuelType, capacity, maxRange)\n        self.__commercial = commercial\n\n    def getCommercial(self):\n        return self.__commercial\n\n    def __str__(self):\n        return super().__str__() + \", Commercial:\" + str(self.__commercial)\n\nplane1 = Aeroplane(\"petrol\", 89, 31, True)\nprint(plane1.__str__())\nprint(plane1.getCapacity(), plane1.getCommercial())\nv = Vehicle(\"diesel\", 5, 600)\nprint(v)\nprint(v.getCommercial())\n```",
+  "answer": [
+   "Line 1: ==Fuel Type petrol,Capacity 89, Max Range 31, Commercial:True== (the overridden `__str__` reuses the parent's with `super()`);",
+   "Line 2: ==89 True== (getCapacity() is ==inherited== from Vehicle);",
+   "Line 3: ==Fuel Type diesel,Capacity 5, Max Range 600== (Vehicle's own `__str__`);",
+   "Line 4: an ==error== (AttributeError): getCommercial() is defined only in the ==child class==, and a ==parent object does not inherit from its child==;"
+  ],
+  "answer_note": "Output checked by running the code.",
+  "sources": [
+   "OOP2 4-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.1",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "In the farm simulation, `class Potato(Crop)` has a constructor that calls `Crop.__init__(self, 1, 3, 6, 'Potato')`. Crop's constructor is `__init__(self, growth, water, light, crop_type)`. Deduce the values given to a new Potato object.",
+  "answer": [
+   "growth rate ==1==, water need ==3==, light need ==6==, type ==\"Potato\"== (from the ==parameter order== growth, water, light, crop_type);",
+   "and, as for every crop, growth ==0==, days_growing ==0==, status ==\"seed\"== (set by the inherited Crop constructor);"
+  ],
+  "sources": [
+   "FARM 34",
+   "FARM 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.1",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how inheritance promotes code reusability.",
+  "answer": [
+   "Common attributes and methods are written ==once in the parent class== and ==shared by all subclasses==, which ==inherit== them instead of rewriting them;",
+   "e.g. Square ==reuses Rectangle's getArea() and getPerimeter()== without any code of its own; Potato reuses needs(), report() and update_status() from Crop;",
+   "subclasses only add / override what is ==different==, so ==less code is written and tested==;",
+   "when a parent action is ==upgraded, every child automatically uses the new version==, so it only needs changing once (==lower maintenance cost==);"
+  ],
+  "sources": [
+   "OOP2 3",
+   "OOP1 34",
+   "OOP1 27-28",
+   "CARP"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why the Rectangle class diagram was changed so that width and height are shown as \"# width: real\" and \"# height: real\" when Square and Box were added.",
+  "answer": [
+   "\"#\" means ==protected==, whereas the original \"-\" meant ==private==;",
+   "a ==private== attribute can ==only be accessed in Rectangle itself==, so the subclasses could not use width and height directly (e.g. in Box.getArea());",
+   "making them ==protected== lets the ==subclasses Square and Box access them==, while still ==hiding them from unrelated classes==;"
+  ],
+  "sources": [
+   "OOP1 26",
+   "OOP1 30",
+   "OOP1 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why the Potato class's grow() method uses names such as `self._Crop__growth` instead of `self.__growth`.",
+  "answer": [
+   "`__growth` is a ==private attribute of Crop==; Python ==renames (mangles)== it to ==`_Crop__growth`==;",
+   "inside Potato, `self.__growth` would be renamed `_Potato__growth`, an attribute that ==does not exist==, causing an error;",
+   "so ==private members are not directly accessible in the subclass==; using the mangled name (or a protected attribute / getter) is needed to reach the parent's data;"
+  ],
+  "answer_note": "Partly not on the slides: the slide highlights _Crop but does not explain name mangling.",
+  "sources": [
+   "FARM 35",
+   "FARM 26",
+   "OOP1 15"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B3.2.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how inheritance is used to create the Potato class in the farm simulation.",
+  "answer": [
+   "`class Potato(Crop)` makes Potato a ==subclass== of Crop, so it ==inherits all of Crop's attributes and methods== (needs, report, update_status, grow);",
+   "its constructor ==calls the parent constructor== `Crop.__init__(self, 1, 3, 6, 'Potato')`, so the growth rate, water need, light need and type are ==set by the class== instead of being given when it is instantiated;",
+   "it then ==overrides grow()== so potatoes grow at a different rate, ==extending== the parent's behaviour without rewriting the rest;"
+  ],
+  "sources": [
+   "FARM 34-35"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "In the car parking system, the Car class's pay(hours) method is written as `return super().pay(hours) + Car.hourlyFee * hours`. Explain how this uses inheritance.",
+  "answer": [
+   "Car ==overrides== the pay() method it inherits from Vehicle;",
+   "==`super().pay(hours)`== ==calls the parent (Vehicle) version==, which returns the ==admin fee== (if the stay is 5 hours or less);",
+   "the Car version ==reuses== that result and ==extends== it by adding the car's ==hourly charge== (hourlyFee × hours), so the admin fee rule is written ==only once== in Vehicle;"
+  ],
+  "answer_note": "CARP mark scheme for the code version: [1] for super.pay(hours); [1] for returning the result of the correct formula (adding on hourlyFee*hours).",
+  "sources": [
+   "CARP",
+   "OOP1 34"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.1",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "A game has Warrior and Mage characters. Suggest how inheritance could be used to design these classes.",
+  "answer": [
+   "Create a ==parent class Character== holding what all characters share, e.g. attributes name, health, level and methods move(), attack();",
+   "==Warrior and Mage inherit from Character== (`class Warrior(Character)`), so the shared code is ==written once and reused==;",
+   "each subclass ==adds its own attributes / methods== (e.g. Warrior strength, Mage mana, castSpell()) and can ==override attack()== for its own style;"
+  ],
+  "sources": [
+   "OOP2 3",
+   "OOP2 12",
+   "OOP1 34"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.1",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate the use of inheritance in the design of the farm simulation.",
+  "answer": [
+   "Strength: ==code reuse==: Potato and Wheat inherit needs(), report() and update_status() from Crop, and Cow and Sheep inherit from Animal, so shared code is ==written once==;",
+   "Strength: ==extensibility==: new crop types can be added by ==extending Crop== and ==overriding grow()==, without changing existing code;",
+   "Strength: ==maintenance==: a fix or upgrade to Crop is ==automatically used by every subclass==;",
+   "Limitation: subclasses ==depend on the parent==: a change to Crop (e.g. renaming a private attribute) can ==break every subclass== (Potato uses `_Crop__growth`);",
+   "Limitation: ==private parent attributes are not directly accessible==, so subclasses need protected attributes, getters or awkward mangled names, adding ==complexity==;",
+   "Limitation: some languages allow ==only one superclass==, so a class cannot inherit from two parents;",
+   "Conclusion: the farm has ==many similar entities that differ only in a few behaviours==, so inheritance is ==appropriate==, provided the parent is designed carefully (e.g. protected attributes);"
+  ],
+  "answer_note": "Award up to [4] for strengths and limitations (at least one of each) and up to [2] for a reasoned conclusion. Partly not on the slides: tight coupling between parent and child is standard IB knowledge; \"only 1 superclass\" is from the CARP mark scheme.",
+  "sources": [
+   "FARM 34-37",
+   "OOP1 34",
+   "CARP"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B3.2.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term polymorphism.",
+  "answer": [
+   "Something that can ==take many forms== (poly = many, morph = change form), a term taken from biology;",
+   "in OOP, it allows objects of ==different classes== to be treated as instances of a ==common superclass==, with methods ==behaving differently== based on the ==actual object type==;"
+  ],
+  "sources": [
+   "OOP1 35",
+   "OOP2 6-7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term method overriding.",
+  "answer": [
+   "When a ==child class== creates a method (or property) with the ==same name== as one in the ==parent class==;",
+   "thereby ==overriding it==: the subclass provides its ==own specific implementation== of the parent's method;"
+  ],
+  "sources": [
+   "OOP1 35",
+   "OOP2 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term method overloading.",
+  "answer": [
+   "When ==one method can take multiple forms==: the ==same method name== is available ==with different parameters== (combination / number / types);",
+   "so it achieves the ==same purpose while accepting different inputs==;"
+  ],
+  "sources": [
+   "OOP1 35",
+   "OOP2 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.2",
+  "command": "State",
+  "marks": 2,
+  "question": "State the two ways of getting polymorphic behaviour when programming with objects.",
+  "answer": [
+   "==Overriding==;",
+   "==Overloading==;"
+  ],
+  "sources": [
+   "OOP1 35",
+   "OOP2 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.2",
+  "command": "State",
+  "marks": 2,
+  "question": "State when dynamic polymorphism and static polymorphism are resolved.",
+  "answer": [
+   "==Dynamic== polymorphism (overriding) is resolved at ==runtime==;",
+   "==Static== polymorphism (overloading) is resolved at ==compile time==;"
+  ],
+  "sources": [
+   "OOP2 8-9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how static polymorphism can be achieved in Python.",
+  "answer": [
+   "Python ==does not support traditional method overloading== because of its ==dynamic typing==;",
+   "so it is ==simulated== using ==default arguments== (e.g. `def add(self, a, b, c=0)`) or ==variable-length arguments==, so one method can be called with different numbers of arguments;"
+  ],
+  "sources": [
+   "OOP2 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how polymorphism is implemented using inheritance.",
+  "answer": [
+   "A ==common method is defined in a superclass== and ==overridden in subclasses== to give each its specific behaviour;",
+   "the method is then ==called on superclass references==, allowing ==dynamic dispatch== to the appropriate subclass implementation;"
+  ],
+  "sources": [
+   "OOP2 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe dynamic polymorphism.",
+  "answer": [
+   "It is achieved through ==method overriding==: a ==subclass provides a specific implementation== of a method defined in its superclass;",
+   "when a method is ==called on a superclass reference==, the ==actual object's class determines which overridden method executes==;",
+   "the choice is made ==at runtime== (e.g. make_sound() returns \"Bark\" for a Dog and \"Meow\" for a Cat in the same loop);"
+  ],
+  "sources": [
+   "OOP2 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe static polymorphism.",
+  "answer": [
+   "It is achieved through ==method overloading== (or function overloading);",
+   "==multiple methods with the same name but different parameters== exist, and the correct one is ==chosen based on the arguments==;",
+   "the choice is made at ==compile time== (less common in Python, where it is ==simulated with default or variable-length arguments==);"
+  ],
+  "sources": [
+   "OOP2 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.2",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between method overriding and method overloading.",
+  "answer": [
+   "==Overriding== happens ==between a parent and a child class== (needs inheritance), whereas ==overloading== happens ==within one class== / one method name;",
+   "an overriding method has the ==same name and same parameters== as the parent's method, whereas overloaded methods have the ==same name but different parameters==;",
+   "overriding ==replaces / specialises the parent's behaviour== for the subclass, whereas overloading lets the ==same function name achieve the same purpose with different inputs==;",
+   "overriding gives ==dynamic== polymorphism (resolved at ==runtime==), whereas overloading gives ==static== polymorphism (resolved at ==compile time==);"
+  ],
+  "sources": [
+   "OOP1 35",
+   "OOP2 6-9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.2",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between static and dynamic polymorphism.",
+  "answer": [
+   "==Static== polymorphism is achieved by ==overloading==, whereas ==dynamic== polymorphism is achieved by ==overriding==;",
+   "static is ==resolved at compile time== from the arguments given, whereas dynamic is ==resolved at runtime== from the ==actual type of the object==;",
+   "static polymorphism ==avoids runtime resolution== (more efficient), whereas dynamic polymorphism gives ==flexibility==: new subclasses can be handled without changing the calling code;"
+  ],
+  "sources": [
+   "OOP2 8-9",
+   "OOP2 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.2",
+  "command": "Trace",
+  "marks": 4,
+  "question": "Trace the Animal code below and state its output.",
+  "context": "```python\nclass Animal:\n    def make_sound(self):\n        return \"Some generic sound\"\n\nclass Dog(Animal):\n    def make_sound(self): # Override method\n        return \"Bark\"\n\nclass Cat(Animal):\n    def make_sound(self): # Override method\n        return \"Meow\"\n\nclass Cow(Animal):\n    pass\n\n# Polymorphic behavior\nanimals = [Dog(), Cat()]\nfor animal in animals:\n    print(animal.make_sound())\n\nfor animal in [Cat(), Animal(), Cow(), Dog()]:\n    print(animal.make_sound())\n```",
+  "answer": [
+   "First loop: ==Bark==, ==Meow== (each object's own ==overridden== make_sound() runs);",
+   "Second loop: ==Meow==;",
+   "==Some generic sound== (an Animal object uses the superclass version);",
+   "==Some generic sound== (Cow does ==not override== make_sound(), so it ==inherits== Animal's), then ==Bark==;"
+  ],
+  "answer_note": "The first loop is the slide's example; the second loop is added. Output checked by running the code.",
+  "sources": [
+   "OOP2 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.2",
+  "command": "Trace",
+  "marks": 2,
+  "question": "Trace the Calculator code below and state its output.",
+  "context": "```python\nclass Calculator:\n    def add(self, a, b, c=0): # Simulate overloading with default argument\n        return a + b + c\n\ncalc = Calculator()\nprint(calc.add(2, 3))\nprint(calc.add(2, 3, 4))\n```",
+  "answer": [
+   "==5== (c takes its ==default value 0==: 2 + 3 + 0);",
+   "==9== (all three arguments used: 2 + 3 + 4);"
+  ],
+  "answer_note": "Output checked by running the code.",
+  "sources": [
+   "OOP2 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.2",
+  "command": "Trace",
+  "marks": 5,
+  "question": "Trace the polymorphic pay() code below and state its output.",
+  "context": "```python\nclass Vehicle():\n    ADMIN_FEE = 3\n    def __init__(self, reg, colour=0):\n        self.__reg = reg\n        self.__colour = colour\n\n    def getReg(self):\n        return self.__reg\n\n    def pay(self, hours):\n        if hours <= 5:\n            return Vehicle.ADMIN_FEE\n        else:\n            return 0\n\nclass Car(Vehicle):\n    hourlyFee = 3.5\n    def pay(self, hours):\n        return super().pay(hours) + Car.hourlyFee * hours\n\nclass Motorbike(Vehicle):\n    hourlyFee = 2.5\n    def pay(self, hours):\n        return super().pay(hours) + Motorbike.hourlyFee * hours\n\nvehicles = [Car(\"A1111111\"), Motorbike(\"B2222222\"), Vehicle(\"C3333333\")]\nfor v in vehicles:\n    print(v.getReg(), v.pay(2), v.pay(6))\n```",
+  "answer": [
+   "For the Car: pay(2) = 3 + 3.5 × 2 = ==10.0==; pay(6) = 0 + 3.5 × 6 = ==21.0== (no admin fee over 5 hours);",
+   "Line 1: ==A1111111 10.0 21.0==;",
+   "For the Motorbike: pay(2) = 3 + 2.5 × 2 = ==8.0==; pay(6) = 0 + 15 = ==15.0==; Line 2: ==B2222222 8.0 15.0==;",
+   "For the plain Vehicle, the ==parent version== runs: Line 3: ==C3333333 3 0==;",
+   "the ==same call v.pay()== runs a ==different method== depending on the ==actual type of each object== (dynamic polymorphism);"
+  ],
+  "answer_note": "Based on the CARP classes; Motorbike.pay() is written here in the same way as Car.pay(). Output checked by running the code.",
+  "sources": [
+   "CARP",
+   "OOP2 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.2",
+  "command": "Trace",
+  "marks": 6,
+  "question": "Trace the Wheat grow method, giving growth, days_growing and status after each call.",
+  "context": "A Wheat object has growth_rate 4, light_need 5 and water_need 4, and starts with growth 0, days_growing 0 and status \"Seed\". Its grow method is:\n\n```\nMETHOD grow(light: integer, water: integer)\n    IF light >= light_need AND water >= water_need THEN\n        IF status = \"Seedling\" THEN\n            growth <- growth + growth_rate * 1.5\n        ELSE IF status = \"Young\" THEN\n            growth <- growth + growth_rate * 1.25\n        ELSE IF status = \"Old\" THEN\n            growth <- growth + growth_rate / 2\n        ELSE\n            growth <- growth + growth_rate\n        END IF\n    END IF\n    days_growing <- days_growing + 1\n    CALL update_status()\nEND METHOD\n```\n\nupdate_status() sets status to \"Old\" if growth > 15, else \"Mature\" if growth > 10, else \"Young\" if growth > 5, else \"Seedling\" if growth > 0, else \"Seed\".\n\ngrow is called six times with (light, water) = (6, 5), (5, 4), (7, 6), (3, 8), (9, 9), (5, 4).",
+  "answer": [
+   "| call | status before | growth added | growth | days | status after |\n| --- | --- | --- | --- | --- | --- |\n| (6, 5) | Seed | 4 | 4 | 1 | Seedling |\n| (5, 4) | Seedling | 4 × 1.5 = 6 | 10 | 2 | Young |\n| (7, 6) | Young | 4 × 1.25 = 5 | 15 | 3 | Mature |\n| (3, 8) | Mature | 0 (light 3 < 5) | 15 | 4 | Mature |\n| (9, 9) | Mature | 4 | 19 | 5 | Old |\n| (5, 4) | Old | 4 / 2 = 2 | 21 | 6 | Old |",
+   "the ==multiplier depends on the status before the call== (Seedling ×1.5, Young ×1.25, Old /2, otherwise ×1);",
+   "growth 10 is ==not > 10==, so status stays ==Young== after call 2; 15 is not > 15, so ==Mature== after call 3;",
+   "on call 4 the ==light need is not met==, so growth does not change but ==days_growing still increases==;",
+   "final values: growth ==21==, days_growing ==6==, status ==Old==;"
+  ],
+  "answer_note": "The growth rate and needs are chosen for this question; the slide gives only the pseudocode. Award marks for correct rows. Checked by running an equivalent Python version.",
+  "sources": [
+   "FARM 36",
+   "FARM 22-25"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.2",
+  "command": "Compare",
+  "marks": 2,
+  "question": "Compare method overriding and method overloading.",
+  "answer": [
+   "Both are ways of getting ==polymorphic behaviour==: the ==same method name== is used for ==different behaviour==;",
+   "both let programmers ==reuse one meaningful name== for the same purpose, making code ==more flexible and readable== than many differently named methods;"
+  ],
+  "sources": [
+   "OOP1 35",
+   "OOP2 6-9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.2",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "Deduce the output of the Potato code below, and identify the logic error in the overridden grow() method.",
+  "context": "```python\nimport random\nclass Crop():\n    '''This is a class to describe the state of some crops'''\n    def __init__(self, growth, water, light, crop_type):\n        self.__growth = 0 #private attribute\n        self.__days_growing = 0 #private attribute\n        self.__water_need = water\n        self.__light_need = light\n        # parameter growth is passed through when the object is created\n        self.__growth_rate = growth #private attribute\n        self.__status = \"seed\"\n        self.__crop_type = crop_type\n\n    def needs(self):\n        return {\"Light need\": self.__light_need, \"Water need\": self.__water_need}\n\n    def report(self):\n        return {\"type\": self.__crop_type, \"status\": self.__status,\n                \"growth\": self.__growth, \"days growing\": self.__days_growing}\n\n    def update_status(self):\n        if self.__growth > 15:\n            self.__status = \"old\"\n        elif self.__growth > 10:\n            self.__status = \"mature\"\n        elif self.__growth > 5:\n            self.__status = \"young\"\n        elif self.__growth > 0:\n            self.__status = \"seedling\"\n        else:\n            self.__status = \"seed\"\n\n    def grow(self, light, water):\n        if light >= self.__light_need and water >= self.__water_need:\n            self.__growth += self.__growth_rate\n        self.__days_growing += 1\n        self.update_status()\n\nclass Potato(Crop):\n    def __init__(self):\n        Crop.__init__(self, 1, 3, 6, 'Potato')\n\n    def grow(self, light, water):\n        if light >= self._Crop__light_need and water >= self._Crop__water_need:\n            if self._Crop__status == \"Seedling\" and water > self._Crop__water_need:\n                self._Crop__growth += self._Crop__growth_rate * 1.5\n            elif self._Crop__status == \"Young\" and water > self._Crop__water_need:\n                self._Crop__growth += self._Crop__growth_rate * 1.25\n            else:\n                self._Crop__growth += self._Crop__growth_rate\n\n        self._Crop__days_growing += 1\n        self.update_status()\n\np = Potato()\nprint(p.needs())\np.grow(6, 3)\np.grow(7, 5)\np.grow(5, 9)\np.grow(8, 4)\nprint(p.report())\n```",
+  "answer": [
+   "Line 1: =={'Light need': 6, 'Water need': 3}==;",
+   "Growth after each call: 1 (status seedling), 2, 2 (light 5 < 6, no growth), 3; Line 2: =={'type': 'Potato', 'status': 'seedling', 'growth': 3, 'days growing': 4}==;",
+   "Logic error: grow() compares the status with ==\"Seedling\"== and ==\"Young\"== (capital letters), but update_status() stores ==\"seedling\"== and ==\"young\"== (lower case);",
+   "so the comparisons are ==never true==: the ×1.5 and ×1.25 bonuses never apply and the potato always grows by the plain growth rate (with matching case, growth would be 4.0);"
+  ],
+  "answer_note": "The slide FARM 35 compares with \"Seedling\" / \"Young\" while FARM 23 sets lower-case statuses, so the potato's faster growth never happens. Output checked by running the code.",
+  "sources": [
+   "FARM 35",
+   "FARM 23",
+   "FARM 34"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.2",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the output of the Calc2 code below, which tries to overload add().",
+  "context": "```python\nclass Calc2:\n    def add(self, a, b):\n        return a + b\n\n    def add(self, a, b, c):\n        return a + b + c\n\nprint(Calc2().add(2, 3, 4))\nprint(Calc2().add(2, 3))\n```",
+  "answer": [
+   "Line 1: ==9==;",
+   "Line 2: an ==error== (TypeError: missing 1 required positional argument 'c');",
+   "because Python ==does not support traditional overloading==: the ==second definition of add replaces the first==, so only the three-parameter version exists (use a ==default argument== instead);"
+  ],
+  "answer_note": "Partly not on the slides: the slide says Python does not support traditional overloading; that a later def replaces an earlier one is standard Python behaviour. Output checked by running the code.",
+  "sources": [
+   "OOP2 9"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B3.2.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how polymorphism contributes to code flexibility.",
+  "answer": [
+   "It enables code to work with objects of ==various subclasses== through a ==single interface== (one method name);",
+   "the ==behaviour adapts dynamically== to the actual object type, e.g. one loop calls calculate_area() on Circles and Rectangles and each computes its own area;",
+   "so ==new subclasses== can be added ==without changing the code== that calls the method;"
+  ],
+  "sources": [
+   "OOP2 7",
+   "OOP2 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how polymorphism contributes to code reusability.",
+  "answer": [
+   "==Common methods are defined in a superclass== and ==implemented differently in subclasses==;",
+   "code that calls those methods (e.g. auto_grow(crop, days) calling crop.grow()) is ==written once and reused== for every subclass;",
+   "subclasses only override what differs and ==reuse everything else== they inherit;"
+  ],
+  "sources": [
+   "OOP2 7",
+   "FARM 27-28",
+   "FARM 35"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how static polymorphism can be used to maximise code efficiency.",
+  "answer": [
+   "With overloading, the ==correct method is chosen at compile time== from the arguments;",
+   "so there is ==no runtime resolution== / no decision about which method to run while the program executes;",
+   "and ==one method name== serves the same purpose for different inputs (e.g. add(a, b) and add(a, b, c) using a default parameter), avoiding several differently named methods;"
+  ],
+  "sources": [
+   "OOP2 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how the overridden grow() method in the Potato class is an example of polymorphism.",
+  "answer": [
+   "Potato ==inherits grow() from Crop== but ==overrides== it with the ==same name and parameters== (light, water);",
+   "its version grows the crop at a ==different rate== (growth rate × 1.5 for seedlings, × 1.25 for young plants);",
+   "when grow() is called on an object (e.g. by auto_grow()), ==the actual object's class decides which version runs==, so the same call works for both Crop and Potato objects;"
+  ],
+  "sources": [
+   "FARM 35",
+   "FARM 27-28",
+   "OOP2 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how the Shape example demonstrates polymorphism.",
+  "answer": [
+   "A ==Shape superclass== defines a ==calculate_area()== method;",
+   "the subclasses ==Circle and Rectangle override it==, each computing area differently (π r² and width × height);",
+   "code can treat every object ==as a Shape== and call calculate_area(); at runtime ==each object's own version runs== (dynamic dispatch);"
+  ],
+  "sources": [
+   "OOP2 7",
+   "OOP2 14-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "In the farm simulation, Cow and Sheep both override the type attribute and the grow() method of Animal. Explain why overriding is used here.",
+  "answer": [
+   "Cows and sheep ==share most of their data and behaviour==, which they ==inherit from Animal== (needs, report, update_status);",
+   "but each ==grows in its own way== and has its own type, so each ==overrides grow()== (and type) with its specific implementation;",
+   "the rest of the simulation can call ==grow() on any Animal== and get the right behaviour for each animal ==without checking its type==;"
+  ],
+  "sources": [
+   "FARM 37",
+   "OOP2 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.2",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "A game has several types of enemy (e.g. Orc and Troll) that each attack in a different way. Suggest how polymorphism could be used in the game's code.",
+  "answer": [
+   "Create an ==Enemy superclass== with an ==attack()== method;",
+   "each subclass (==Orc, Troll==) ==overrides attack()== with its own behaviour;",
+   "the game keeps all enemies in ==one list of Enemy objects== and calls ==enemy.attack()== in a loop; each object runs its ==own version at runtime==, and new enemy types can be added without changing the loop;"
+  ],
+  "sources": [
+   "OOP2 7-8",
+   "OOP2 12",
+   "DP 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.2",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate the use of polymorphism in an OOP program.",
+  "answer": [
+   "Strength: ==flexibility==: one interface (method name) works with objects of many subclasses, and behaviour adapts at runtime;",
+   "Strength: ==reusability / extensibility==: calling code is written once; ==new subclasses can be added without changing it==;",
+   "Strength: overloading lets one method name serve the ==same purpose with different inputs==, and static resolution ==avoids runtime resolution==;",
+   "Limitation: with dynamic polymorphism it can be ==harder to tell which method will actually run==, making code ==harder to trace and debug==;",
+   "Limitation: dynamic dispatch is resolved at ==runtime==, which adds a small ==overhead==; and ==Python does not support traditional overloading==, so it must be simulated;",
+   "Conclusion: for programs with ==families of related classes== (shapes, animals, vehicles), polymorphism's flexibility and reuse ==outweigh== the debugging cost, so it is worth using;"
+  ],
+  "answer_note": "Award up to [4] for strengths and limitations (at least one of each) and up to [2] for a reasoned conclusion. Partly not on the slides: the debugging difficulty of dynamic dispatch is standard knowledge.",
+  "sources": [
+   "OOP2 7-9",
+   "OOP1 35",
+   "OOP1 37"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B3.2.3",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term abstraction in OOP.",
+  "answer": [
+   "The process of ==hiding complex implementation details== / all ==non-essential details== from the user;",
+   "and ==exposing only the essential features or interfaces==, which simplifies interaction with objects;"
+  ],
+  "sources": [
+   "OOP2 10-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.3",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term abstract class.",
+  "answer": [
+   "A class that ==cannot be instantiated directly==;",
+   "designed to ==serve as a blueprint for subclasses== (to be ==extended==), defining ==common methods or attributes that subclasses must implement==;"
+  ],
+  "sources": [
+   "OOP2 10",
+   "OOP2 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.3",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term abstract method.",
+  "answer": [
+   "A method ==declared in an abstract class without an implementation== (in Python, marked with ==`@abstractmethod`== and containing only `pass`);",
+   "that ==every subclass must implement== (override) before it can be instantiated, e.g. calculate_area() in Shape;"
+  ],
+  "sources": [
+   "OOP2 12",
+   "OOP2 13-14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.3",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term dynamic binding.",
+  "answer": [
+   "A ==runtime polymorphism technique== used with abstract classes;",
+   "==choosing the specific subclass method to run at runtime==, based on the ==guarantees from the abstract class== that the method exists;"
+  ],
+  "sources": [
+   "OOP2 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.3",
+  "command": "List",
+  "marks": 3,
+  "question": "List three benefits of abstract classes.",
+  "answer": [
+   "They ==enforce a contract== for subclasses, guaranteeing that key methods are implemented;",
+   "they ==support polymorphism== by allowing objects of different subclasses to be ==treated uniformly== through the abstract class interface;",
+   "they ==simplify code maintenance== by ==centralising shared behaviour== or requirements in the abstract class;"
+  ],
+  "sources": [
+   "OOP2 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.3",
+  "command": "State",
+  "marks": 2,
+  "question": "State what must be imported, and which decorator is used, to create an abstract class in Python.",
+  "answer": [
+   "Import ==ABC (abstract base class)== and ==abstractmethod== from the ==abc== module (`from abc import ABC, abstractmethod`), and the class ==inherits ABC== (`class Shape(ABC):`);",
+   "each abstract method is marked with the ==`@abstractmethod`== decorator;"
+  ],
+  "sources": [
+   "OOP2 13-14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.3",
+  "command": "Identify",
+  "marks": 2,
+  "question": "Identify the abstract method and the concrete method in the Shape class.",
+  "context": "```python\nfrom abc import ABC, abstractmethod\n\n# Abstract class\nclass Shape(ABC):\n    @abstractmethod\n    def calculate_area(self):\n        \"\"\"Calculate the area of the shape.\"\"\"\n        pass\n\n    def display(self): # Concrete method\n        return f\"Area: {self.calculate_area()}\"\n\n# Subclass implementing abstract method\nclass Circle(Shape):\n    def __init__(self, radius):\n        self.radius = radius\n\n    def calculate_area(self): # Override abstract method\n        import math\n        return math.pi * self.radius ** 2\n\n# Subclass implementing abstract method\nclass Rectangle(Shape):\n    def __init__(self, width, height):\n        self.width = width\n        self.height = height\n\n    def calculate_area(self): # Override abstract method\n        return self.width * self.height\n```",
+  "answer": [
+   "Abstract method: ==calculate_area()== (marked `@abstractmethod`, no implementation, every subclass must implement it);",
+   "Concrete method: ==display()== (has its own code and is ==reused by all subclasses==);"
+  ],
+  "sources": [
+   "OOP2 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.3",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of abstraction.",
+  "answer": [
+   "It ==reduces complexity==;",
+   "allowing developers to ==focus on high-level functionality== without needing to understand the ==internal workings==;"
+  ],
+  "sources": [
+   "OOP2 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.3",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of an abstract class.",
+  "answer": [
+   "To ==ensure a consistent interface across related classes==;",
+   "by ==enforcing the implementation of specific methods== in every subclass, while ==allowing flexibility in how they are implemented==;"
+  ],
+  "sources": [
+   "OOP2 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.3",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the role of an abstract class at compile time and at runtime.",
+  "answer": [
+   "Using an abstract class is a technique called ==dynamic binding== (runtime polymorphism);",
+   "during the ==compile phase==, the compiler looks to the ==abstract class== to ==check that the methods being called exist==;",
+   "the abstract class acts as a ==guarantee== that they are there, so no problem will occur;",
+   "at ==runtime==, the abstract class is ignored and the ==method of the actual class of the object runs==;"
+  ],
+  "sources": [
+   "OOP2 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.3",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how an abstract class is created in Python.",
+  "answer": [
+   "==Import ABC and abstractmethod== from the abc module, otherwise it will not work;",
+   "the class ==inherits ABC== through the class parameter brackets, e.g. `class Shape(ABC):`;",
+   "each method that subclasses must implement is marked with the ==`@abstractmethod` decorator== (its body is just `pass`);"
+  ],
+  "sources": [
+   "OOP2 13-14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.3",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between an abstract class and a concrete class.",
+  "answer": [
+   "An ==abstract class cannot be instantiated==, whereas a ==concrete class can be used to create objects== (e.g. Circle(5));",
+   "an abstract class can contain ==abstract methods with no implementation==, whereas a concrete class must ==implement every method== (including all inherited abstract methods);",
+   "an abstract class is ==designed to be extended== as a generic template for subclasses, whereas a concrete class represents a ==specific kind of object==;"
+  ],
+  "sources": [
+   "OOP2 10",
+   "OOP2 12",
+   "OOP2 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.3",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between an abstract method and a concrete method.",
+  "answer": [
+   "An ==abstract method== has ==no implementation== in the abstract class and ==must be implemented by each subclass== (e.g. calculate_area());",
+   "whereas a ==concrete method== ==has its own code== and is ==inherited and reused== by all subclasses as it is (e.g. display());"
+  ],
+  "sources": [
+   "OOP2 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.3",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between abstraction and encapsulation.",
+  "answer": [
+   "==Abstraction== ==hides complex implementation details== and exposes only the ==essential features / interface==, so the user only sees ==what== an object does;",
+   "whereas ==encapsulation== ==wraps the data and methods into one unit== and ==restricts access to the data== (private attributes with accessor methods), protecting ==how== it is stored;"
+  ],
+  "sources": [
+   "OOP2 10-11",
+   "OOP1 33",
+   "FARM 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.3",
+  "command": "Trace",
+  "marks": 2,
+  "question": "Trace the Shape code below and state its output.",
+  "context": "```python\nfrom abc import ABC, abstractmethod\n\n# Abstract class\nclass Shape(ABC):\n    @abstractmethod\n    def calculate_area(self):\n        \"\"\"Calculate the area of the shape.\"\"\"\n        pass\n\n    def display(self): # Concrete method\n        return f\"Area: {self.calculate_area()}\"\n\n# Subclass implementing abstract method\nclass Circle(Shape):\n    def __init__(self, radius):\n        self.radius = radius\n\n    def calculate_area(self): # Override abstract method\n        import math\n        return math.pi * self.radius ** 2\n\n# Subclass implementing abstract method\nclass Rectangle(Shape):\n    def __init__(self, width, height):\n        self.width = width\n        self.height = height\n\n    def calculate_area(self): # Override abstract method\n        return self.width * self.height\n\n# Usage\nshapes = [Circle(5), Rectangle(4, 6)]\nfor shape in shapes:\n    print(shape.display())\n```",
+  "answer": [
+   "==Area: 78.53981633974483== (Circle: π × 5²);",
+   "==Area: 24== (Rectangle: 4 × 6); each object's ==own calculate_area()== is called by the inherited display() method;"
+  ],
+  "answer_note": "Output checked by running the code.",
+  "sources": [
+   "OOP2 14-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.3",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "Deduce what happens when each of the last three lines of the code below runs.",
+  "context": "```python\nfrom abc import ABC, abstractmethod\n\n# Abstract class\nclass Shape(ABC):\n    @abstractmethod\n    def calculate_area(self):\n        \"\"\"Calculate the area of the shape.\"\"\"\n        pass\n\n    def display(self): # Concrete method\n        return f\"Area: {self.calculate_area()}\"\n\n# Subclass implementing abstract method\nclass Circle(Shape):\n    def __init__(self, radius):\n        self.radius = radius\n\n    def calculate_area(self): # Override abstract method\n        import math\n        return math.pi * self.radius ** 2\n\n# Subclass implementing abstract method\nclass Rectangle(Shape):\n    def __init__(self, width, height):\n        self.width = width\n        self.height = height\n\n    def calculate_area(self): # Override abstract method\n        return self.width * self.height\n\nclass Triangle(Shape):\n    def __init__(self, base, height):\n        self.base = base\n        self.height = height\n\nclass Square(Rectangle):\n    def __init__(self, side):\n        super().__init__(side, side)\n\nprint(Square(3).display())\ns = Shape()\nt = Triangle(3, 4)\n```",
+  "answer": [
+   "`print(Square(3).display())` outputs ==Area: 9==: Square ==inherits calculate_area()== from Rectangle (3 × 3);",
+   "`s = Shape()` causes an ==error== (TypeError): Shape is an ==abstract class and cannot be instantiated==;",
+   "`t = Triangle(3, 4)` also causes an ==error==;",
+   "because Triangle ==does not implement the abstract method calculate_area()==, so it is still abstract: the abstract class ==enforces the contract==;"
+  ],
+  "answer_note": "In the real program the first error stops execution; each line is considered on its own here. Checked by running the code.",
+  "sources": [
+   "OOP2 10",
+   "OOP2 12-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.3",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain the significance of abstraction in the development of modular code.",
+  "answer": [
+   "Abstraction ==separates the interface from the implementation==, so each component (module) can be ==developed and maintained independently==;",
+   "it ==enhances readability and usability== by providing ==clear, simplified interfaces== for complex systems;",
+   "it ==facilitates teamwork==: developers can work on different modules using the abstract interfaces ==without needing to know internal details==;",
+   "e.g. a Database class provides a ==connect()== method and ==hides the underlying SQL queries or network protocols==, making the code modular and easier to use;"
+  ],
+  "sources": [
+   "OOP2 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how abstract classes establish a common interface for subclasses.",
+  "answer": [
+   "The abstract class ==declares the methods== (e.g. calculate_area()) that ==every subclass must implement==;",
+   "a subclass that does not implement them ==cannot be instantiated==, so ==every object of a subclass is guaranteed to have these methods==;",
+   "so code can call the same methods on ==any subclass object== (e.g. display() on Circle or Rectangle), giving a ==consistent interface== while each subclass decides ==how== to implement it;"
+  ],
+  "sources": [
+   "OOP2 12-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how abstract classes support polymorphism.",
+  "answer": [
+   "Objects of different subclasses can be ==treated uniformly as the abstract type==, e.g. a list `shapes` holding a Circle and a Rectangle treated as Shape;",
+   "the abstract class ==guarantees== that each object has calculate_area();",
+   "at ==runtime==, ==dynamic binding== runs the ==actual subclass's version==, so one loop produces the correct area for each shape;"
+  ],
+  "sources": [
+   "OOP2 12-13",
+   "OOP2 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why display() is written once in the abstract Shape class rather than in each subclass.",
+  "answer": [
+   "display() is a ==concrete method== whose behaviour is the ==same for every shape==;",
+   "writing it once ==centralises shared behaviour==, so it is ==reused by all subclasses== (==less code, easier maintenance==);",
+   "it calls `self.calculate_area()`, which is ==bound at runtime to the subclass's own implementation==, so the shared method still gives each shape's correct area;"
+  ],
+  "sources": [
+   "OOP2 12-14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "A game system uses an abstract Character class with an abstract attack() method, which the subclasses Warrior and Mage implement. Explain the benefits of this design.",
+  "answer": [
+   "Character ==enforces a contract==: every subclass ==must implement attack()==, so no character can be created without it;",
+   "the game can ==treat all characters uniformly== as Character objects and call attack() on each, with each subclass's own version running (==polymorphism==);",
+   "shared behaviour lives in one place (==easier maintenance==), and new character types can be added by extending Character while keeping a ==consistent interface==;"
+  ],
+  "sources": [
+   "OOP2 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.3",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain how choosing only the attributes \"we care about\" for the Crop class is an example of abstraction.",
+  "answer": [
+   "Abstraction ==hides / removes non-essential details==;",
+   "the Crop class keeps only the details needed for the simulation (==how it grows==: growth, light and water needs, status), ==not irrelevant ones such as its colour==, giving a simpler model;"
+  ],
+  "sources": [
+   "FARM 6",
+   "OOP2 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.3",
+  "command": "Suggest",
+  "marks": 4,
+  "question": "Suggest how an abstract class could be used in the farm simulation.",
+  "answer": [
+   "Create an ==abstract class== (e.g. FarmItem / LivingThing) that ==inherits ABC==;",
+   "declare ==abstract methods== that every living thing on the farm must have, e.g. ==grow()== and ==report()==;",
+   "put ==shared concrete methods== (e.g. update_status() or needs()) in the abstract class so they are reused;",
+   "==Crop and Animal== (and so Potato, Wheat, Cow, Sheep) ==extend== it and implement grow() in their own way, so the simulation can call grow() on ==every object in one list==;"
+  ],
+  "answer_note": "Award [1] per point, up to [4]. Accept any sensible design.",
+  "sources": [
+   "OOP2 12-15",
+   "FARM 21",
+   "FARM 37"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.3",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate the use of abstract classes in an OOP program.",
+  "answer": [
+   "Strength: they ==enforce a contract==: subclasses must implement key methods, guaranteeing a ==consistent interface==;",
+   "Strength: they ==support polymorphism==: objects of different subclasses can be ==treated uniformly== through the abstract type;",
+   "Strength: they ==centralise shared behaviour== (concrete methods), simplifying ==maintenance== and supporting ==modular== development and teamwork;",
+   "Limitation: they ==cannot be instantiated==, so they add ==extra classes and design work== (overhead) that small programs may not need;",
+   "Limitation: in Python they need the ==abc module==, and a missing method is only detected ==when an object is created==, not when the class is written;",
+   "Conclusion: for ==families of related classes== that must share an interface (shapes, characters, crops), abstract classes are ==worth using==; for small programs with one or two classes, they add unnecessary complexity;"
+  ],
+  "answer_note": "Award up to [4] for strengths and limitations (at least one of each) and up to [2] for a reasoned conclusion. Partly not on the slides: the limitations are standard knowledge.",
+  "sources": [
+   "OOP2 10-15",
+   "OOP1 37"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B3.2.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term composition, as a relationship between classes.",
+  "answer": [
+   "A ==strong \"has-a\" relationship== where a class (the whole) ==contains one or more instances of other classes== (the parts);",
+   "and the ==parts depend on the whole for their lifecycle==: they are created and destroyed with it;"
+  ],
+  "sources": [
+   "OOP2 16-17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term aggregation, as a relationship between classes.",
+  "answer": [
+   "A ==weaker \"has\" relationship== where a class (the whole) ==contains references to other classes== (the parts);",
+   "but the ==parts can exist independently of the whole==;"
+  ],
+  "sources": [
+   "OOP2 16",
+   "OOP1 21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.4",
+  "command": "State",
+  "marks": 2,
+  "question": "State the UML symbols used for aggregation and for composition.",
+  "answer": [
+   "Aggregation: a line with a ==hollow (unfilled) diamond== at the ==whole / container== end;",
+   "Composition: a line with a ==filled (solid) diamond== at the ==whole== end;"
+  ],
+  "answer_note": "Not on the slides: the composition symbol (filled diamond); the slides only show the hollow aggregation diamond.",
+  "sources": [
+   "OOP1 18",
+   "OOP1 23"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B3.2.4",
+  "command": "Identify",
+  "marks": 5,
+  "question": "Identify the relationship (composition, aggregation or inheritance) between each pair of classes: (a) Car and Engine, where the Engine is created in the Car's constructor; (b) Library and Book; (c) Department and Employee; (d) ParkingArea and Vehicle; (e) Car and Vehicle in the car parking system.",
+  "answer": [
+   "(a) ==Composition==;",
+   "(b) ==Aggregation==;",
+   "(c) ==Aggregation==;",
+   "(d) ==Aggregation==;",
+   "(e) ==Inheritance== (Car \"is a\" Vehicle);"
+  ],
+  "sources": [
+   "OOP2 16-18",
+   "OOP1 23",
+   "CARP"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.4",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how composition is typically implemented in Python.",
+  "answer": [
+   "The ==containing class creates the component objects itself==, usually by ==instantiating them in its constructor== (e.g. `self.engine = Engine(200)` in Car);",
+   "so the parts ==are created and destroyed with the whole== and are not shared with other objects;"
+  ],
+  "sources": [
+   "OOP2 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.4",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how aggregation is typically implemented in Python.",
+  "answer": [
+   "==Pre-existing component objects are passed to or referenced by== the containing class (e.g. `add_employee(employee)` appends an existing Employee to a list);",
+   "the containing class ==stores references== to them ==without controlling their lifecycle==;"
+  ],
+  "sources": [
+   "OOP2 18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.4",
+  "command": "Outline",
+  "marks": 4,
+  "question": "Outline two differences between inheritance and aggregation.",
+  "answer": [
+   "Inheritance is when the ==behaviour of a class is transferred to another class==;",
+   "whereas aggregation is when a class is ==contained inside another and used==;",
+   "Aggregation models ==containment==, a \"==has a==\" relationship (e.g. the contents of a box);",
+   "whereas inheritance models one entity being a ==more specific type of another==, an \"==is a==\" relationship;",
+   "Inheritance allows ==code reuse== / ==lowers maintenance cost== (sub-classes reuse the parent's code);",
+   "whereas with aggregation ==each class must be written out in full==;",
+   "A class can have ==more than one aggregation==;",
+   "but (in many languages) ==only one superclass==;"
+  ],
+  "answer_note": "Mark scheme: award [4 max]: [1] for each difference and [1] for its matching contrast.",
+  "sources": [
+   "CARP"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.4",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the relationship between the classes Vehicle and ParkingArea.",
+  "answer": [
+   "It is ==aggregation==;",
+   "an instance of ParkingArea ==can contain Vehicles==;",
+   "a single ParkingArea can contain ==multiple instances of Vehicle== (one-to-many);"
+  ],
+  "answer_note": "Mark scheme: award [3 max]: [1] for aggregation; [1] for an instance of ParkingArea can contain Vehicles; [1] for a single ParkingArea can contain multiple instances of Vehicle.",
+  "sources": [
+   "CARP"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.4",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the composition relationship between the Car and Engine classes.",
+  "context": "```python\nclass Engine:\n    def __init__(self, horsepower):\n        self.horsepower = horsepower\n\n    def start(self):\n        return \"Engine started\"\n\nclass Car:\n    def __init__(self, model):\n        self.model = model\n        self.engine = Engine(200) # Composition: Engine created within Car\n\n    def drive(self):\n        return f\"{self.model}: {self.engine.start()}\"\n\ncar = Car(\"Toyota\")\nprint(car.drive())\ncar2 = Car(\"Honda\")\nprint(car.engine is car2.engine, car2.engine.horsepower)\n```",
+  "answer": [
+   "The Car ==creates its own Engine== object inside its ==constructor== (`self.engine = Engine(200)`);",
+   "the Engine is ==tightly coupled== to the Car: it is created when the Car is instantiated and ==destroyed when the Car is destroyed== (no independent lifecycle);",
+   "the Car ==uses the Engine's methods== (drive() calls `self.engine.start()`), and the Engine ==cannot belong to another Car==;"
+  ],
+  "sources": [
+   "OOP2 16-17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.4",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the aggregation relationship between the Department and Employee classes.",
+  "context": "```python\nclass Employee:\n    def __init__(self, name):\n        self.name = name\n\n    def work(self):\n        return f\"{self.name} is working\"\n\nclass Department:\n    def __init__(self, name):\n        self.name = name\n        self.employees = [] # Aggregation: List of independent Employee objects\n\n    def add_employee(self, employee):\n        self.employees.append(employee)\n\n    def list_employees(self):\n        return [emp.work() for emp in self.employees]\n\ne1 = Employee(\"Ana\")\ne2 = Employee(\"Ben\")\nit = Department(\"IT\")\nhr = Department(\"HR\")\nit.add_employee(e1)\nit.add_employee(e2)\nhr.add_employee(e2)\nprint(it.list_employees())\nprint(hr.list_employees())\ndel it\nprint(e1.work())\ne2.name = \"Bea\"\nprint(hr.list_employees())\n```",
+  "answer": [
+   "Employee objects are ==created independently==, outside the Department;",
+   "they are ==added by reference== using add_employee(), and stored in a list;",
+   "the Department ==uses them== (list_employees() calls each employee's work()) ==without controlling their lifecycle==: an Employee can belong to ==several departments== and still exists if the Department is deleted;"
+  ],
+  "sources": [
+   "OOP2 18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.4",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between composition and aggregation.",
+  "answer": [
+   "In ==composition== the parts ==depend on the whole for their lifecycle== (created and destroyed with it), whereas in ==aggregation== the parts ==have an independent lifecycle== and can exist outside the whole;",
+   "composition is ==strong ownership==: a part ==cannot belong to several wholes==, whereas aggregated parts ==can be shared== across several wholes or reused elsewhere;",
+   "composition models ==tight coupling== (parts integral to the whole), whereas aggregation models ==loose coupling== (flexible, reusable relationships);",
+   "in composition the ==containing class creates the parts== (in its constructor), whereas in aggregation ==pre-existing objects are passed in / referenced==;"
+  ],
+  "sources": [
+   "OOP2 16-18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.4",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace the Car and Engine code below and state its output.",
+  "context": "```python\nclass Engine:\n    def __init__(self, horsepower):\n        self.horsepower = horsepower\n\n    def start(self):\n        return \"Engine started\"\n\nclass Car:\n    def __init__(self, model):\n        self.model = model\n        self.engine = Engine(200) # Composition: Engine created within Car\n\n    def drive(self):\n        return f\"{self.model}: {self.engine.start()}\"\n\ncar = Car(\"Toyota\")\nprint(car.drive())\ncar2 = Car(\"Honda\")\nprint(car.engine is car2.engine, car2.engine.horsepower)\n```",
+  "answer": [
+   "Line 1: ==Toyota: Engine started== (drive() uses the car's own Engine object);",
+   "Line 2: ==False 200==;",
+   "each Car ==creates its own new Engine== in its constructor, so the two cars ==do not share an engine== (composition);"
+  ],
+  "answer_note": "Line 2 is added to the slide code. Output checked by running the code.",
+  "sources": [
+   "OOP2 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.4",
+  "command": "Trace",
+  "marks": 4,
+  "question": "Trace the Department and Employee code below and state its output.",
+  "context": "```python\nclass Employee:\n    def __init__(self, name):\n        self.name = name\n\n    def work(self):\n        return f\"{self.name} is working\"\n\nclass Department:\n    def __init__(self, name):\n        self.name = name\n        self.employees = [] # Aggregation: List of independent Employee objects\n\n    def add_employee(self, employee):\n        self.employees.append(employee)\n\n    def list_employees(self):\n        return [emp.work() for emp in self.employees]\n\ne1 = Employee(\"Ana\")\ne2 = Employee(\"Ben\")\nit = Department(\"IT\")\nhr = Department(\"HR\")\nit.add_employee(e1)\nit.add_employee(e2)\nhr.add_employee(e2)\nprint(it.list_employees())\nprint(hr.list_employees())\ndel it\nprint(e1.work())\ne2.name = \"Bea\"\nprint(hr.list_employees())\n```",
+  "answer": [
+   "Line 1: ==['Ana is working', 'Ben is working']==;",
+   "Line 2: ==['Ben is working']== (the ==same Employee object== e2 is shared by two departments);",
+   "Line 3: ==Ana is working==: deleting the IT department ==does not delete the employees== (independent lifecycle);",
+   "Line 4: ==['Bea is working']==: HR only ==holds a reference== to e2, so the change to e2's name is seen through the department;"
+  ],
+  "answer_note": "Extended from the slide code. Output checked by running the code.",
+  "sources": [
+   "OOP2 18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.4",
+  "command": "Compare",
+  "marks": 3,
+  "question": "Compare composition and aggregation.",
+  "answer": [
+   "Both are ==\"has-a\" (whole-part) relationships== in which one class (the whole) ==contains / refers to objects of other classes== (the parts);",
+   "in both, the parts are ==stored as attributes== of the containing class (e.g. `self.engine`, `self.employees`) and the whole ==uses the parts' methods== (drive() calls engine.start(); list_employees() calls work());",
+   "both let objects be ==designed from smaller component objects==, giving ==modular== code built from reusable classes; both are kinds of ==association==;"
+  ],
+  "sources": [
+   "OOP2 16-18",
+   "OOP1 21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.4",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Construct a UML class diagram for the Department and Employee classes, showing their relationship.",
+  "context": "```python\nclass Employee:\n    def __init__(self, name):\n        self.name = name\n\n    def work(self):\n        return f\"{self.name} is working\"\n\nclass Department:\n    def __init__(self, name):\n        self.name = name\n        self.employees = [] # Aggregation: List of independent Employee objects\n\n    def add_employee(self, employee):\n        self.employees.append(employee)\n\n    def list_employees(self):\n        return [emp.work() for emp in self.employees]\n\ne1 = Employee(\"Ana\")\ne2 = Employee(\"Ben\")\nit = Department(\"IT\")\nhr = Department(\"HR\")\nit.add_employee(e1)\nit.add_employee(e2)\nhr.add_employee(e2)\nprint(it.list_employees())\nprint(hr.list_employees())\ndel it\nprint(e1.work())\ne2.name = \"Bea\"\nprint(hr.list_employees())\n```",
+  "answer": [
+   "==Employee== class: attribute ==name: String==; methods ==+ Employee(name: String)==, ==+ work(): String==;",
+   "==Department== class: attributes ==name: String== and ==employees: Employee[ ]==;",
+   "Department methods: ==+ Department(name: String)==, ==+ add_employee(employee: Employee)==, ==+ list_employees(): String[ ]==;",
+   "==Aggregation==: a line with a ==hollow diamond at the Department end==, one Department to many Employees;"
+  ],
+  "answer_note": "The attributes are public in the code (+), but - private is also accepted.",
+  "sources": [
+   "OOP2 18",
+   "OOP1 17",
+   "OOP1 23"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.4",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "For each of the following, deduce whether the relationship should be composition or aggregation, giving a reason: (a) a House and its Rooms; (b) a School and its Students; (c) an Order and its OrderLines; (d) a Playlist and its Songs.",
+  "answer": [
+   "(a) ==Composition==: rooms ==cannot exist without the house== and are destroyed with it;",
+   "(b) ==Aggregation==: students ==exist independently== of the school (they can move school);",
+   "(c) ==Composition==: an order line ==only exists as part of its order== and is deleted with it;",
+   "(d) ==Aggregation==: songs ==exist independently== and can be ==shared by many playlists==;"
+  ],
+  "answer_note": "The scenarios are not on the slides; the rule (independent lifecycle = aggregation; parts dependent on the whole = composition) is.",
+  "sources": [
+   "OOP2 16-18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how designing objects from smaller component objects, through composition and aggregation, helps software design.",
+  "answer": [
+   "A complex object is ==built from simpler component classes== (e.g. Car has an Engine, Department has Employees), each with a ==single, clear responsibility==;",
+   "components can be ==developed, tested and reused independently== (an Engine class could be reused in other vehicles), making the code ==modular==;",
+   "composition gives ==cohesive design== where parts are integral to the whole, while aggregation gives ==flexible, reusable== relationships with loose coupling;"
+  ],
+  "sources": [
+   "OOP2 16-18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain what is meant by saying that, in aggregation, the subcomponents can function independently of the aggregating class.",
+  "answer": [
+   "The parts ==exist outside the whole== and have their ==own lifecycle==: they may be ==created or destroyed independently== of it;",
+   "the aggregating class only ==holds references== to them, so deleting it ==does not delete the parts== (e.g. a book can exist without a library; a store can exist without a mall);",
+   "the parts can also be ==shared across several wholes or reused elsewhere== (e.g. a book in another library);"
+  ],
+  "sources": [
+   "OOP2 16",
+   "OOP2 18",
+   "OOP1 23"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain what is meant by saying that, in composition, the subcomponents are tightly coupled and cannot exist outside the aggregating class.",
+  "answer": [
+   "The ==containing class creates and manages== the component objects;",
+   "they are ==destroyed when the containing object is destroyed==, so they have ==no independent lifecycle==;",
+   "there is ==strong ownership==: a part ==cannot belong to several wholes== at once (e.g. the Engine exists only as part of its Car);"
+  ],
+  "sources": [
+   "OOP2 16-17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.4",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why the relationship between ParkingArea and Vehicle is aggregation rather than composition.",
+  "answer": [
+   "Vehicles ==exist independently== of the car park: they are ==created outside it==, arrive and ==leave==;",
+   "when a vehicle is removed, its space is set to None but the ==Vehicle object is returned, not destroyed==, so the ParkingArea ==does not control the vehicles' lifecycle==;"
+  ],
+  "sources": [
+   "CARP",
+   "OOP2 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.4",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "In the farm simulation, a Field holds Crop objects and a Store holds harvested crops. Suggest whether Field-Crop should be composition or aggregation, and justify your answer.",
+  "answer": [
+   "==Aggregation==;",
+   "crops ==exist independently== of the field: they are created separately and can be ==moved / harvested into a store==;",
+   "if the field were deleted, the crop objects ==should not be destroyed== (and a crop could be referenced by both the field and the store), so the field should only ==hold references== to them;"
+  ],
+  "sources": [
+   "FARM 4",
+   "OOP2 16",
+   "OOP2 18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.4",
+  "command": "Discuss",
+  "marks": 6,
+  "question": "Discuss whether the relationship between a Car class and an Engine class should be modelled as composition or aggregation in (a) a car showroom simulation and (b) a scrapyard system where engines are removed and resold.",
+  "answer": [
+   "In composition the Engine ==depends on the Car for its lifecycle==: created in the Car's constructor and ==destroyed with the car==;",
+   "in aggregation the Engine ==has an independent lifecycle==: it can exist outside the car and be ==shared / reused==;",
+   "(a) Showroom: the engine is ==integral to the car== and never handled separately, so ==composition== models this well and keeps the design ==cohesive==;",
+   "(b) Scrapyard: engines are ==removed, stored and resold== separately, so they must ==outlive the car==; ==aggregation== (passing an existing Engine to the Car) fits better;",
+   "composition is ==simpler and safer== (the car manages its engine) but ==less flexible==; aggregation is ==more flexible== but objects must be managed separately;",
+   "Conclusion: the choice ==depends on the application requirements==: whether the part must ==exist independently of the whole==;"
+  ],
+  "answer_note": "Award up to [4] for arguments covering both scenarios and up to [2] for a reasoned conclusion.",
+  "sources": [
+   "OOP2 16-18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.5",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term design pattern.",
+  "answer": [
+   "A ==proven, reusable solution to a common / recurring problem== in software design;",
+   "which ==improves code structure, maintainability and scalability==, so developers ==avoid reinventing solutions== to well-understood problems;"
+  ],
+  "sources": [
+   "DP 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.5",
+  "command": "List",
+  "marks": 3,
+  "question": "List three characteristics of the singleton pattern.",
+  "answer": [
+   "A ==private constructor== to prevent instantiation (from outside);",
+   "a ==static method== to access the single instance;",
+   "a ==static variable== to hold the instance;"
+  ],
+  "sources": [
+   "DP 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.5",
+  "command": "State",
+  "marks": 3,
+  "question": "State three commonly used design patterns in OOP.",
+  "answer": [
+   "==Singleton==;",
+   "==Factory==;",
+   "==Observer==;"
+  ],
+  "sources": [
+   "DP 2-3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.5",
+  "command": "State",
+  "marks": 3,
+  "question": "State the recurring challenge addressed by each of the singleton, factory and observer patterns.",
+  "answer": [
+   "Singleton: ==resource management== (one shared instance);",
+   "Factory: ==object creation==;",
+   "Observer: ==event handling== (updating many objects when one changes);"
+  ],
+  "sources": [
+   "DP 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.5",
+  "command": "Identify",
+  "marks": 5,
+  "question": "Identify the most suitable design pattern for each scenario: (a) a configuration manager that loads settings once for the whole application; (b) a game spawning different enemy types such as Orc and Troll; (c) a stock market app whose displays update when prices change; (d) a logging system where one logger writes to a file; (e) a news feed where subscribers receive new articles.",
+  "answer": [
+   "(a) ==Singleton==;",
+   "(b) ==Factory==;",
+   "(c) ==Observer==;",
+   "(d) ==Singleton==;",
+   "(e) ==Observer==;"
+  ],
+  "sources": [
+   "DP 5-6",
+   "DP 9-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.5",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of the singleton pattern.",
+  "answer": [
+   "It ==ensures a class has only one instance== and provides a ==global point of access== to it;",
+   "useful for ==managing shared resources== (e.g. a database connection or configuration manager) where ==multiple instances could cause conflicts or inefficiencies==;"
+  ],
+  "sources": [
+   "DP 4",
+   "DP 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.5",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of the factory pattern.",
+  "answer": [
+   "It ==defines an interface / class for creating objects==, allowing the factory (or subclasses) to ==decide which class to instantiate==;",
+   "it promotes ==loose coupling== by ==delegating object creation to a factory==, so object types can be extended or changed ==without changing client code==;"
+  ],
+  "sources": [
+   "DP 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.5",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the characteristics of the factory pattern.",
+  "answer": [
+   "A ==factory class or method is responsible for object creation== (e.g. VehicleFactory.create_vehicle());",
+   "it ==hides the instantiation logic from the client==: the client asks for a type and receives an object;"
+  ],
+  "sources": [
+   "DP 7-8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.5",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the observer pattern.",
+  "answer": [
+   "==Observers subscribe (attach) to a subject==;",
+   "and ==receive notifications when the subject's state changes== (the subject calls each observer's update() method);"
+  ],
+  "sources": [
+   "DP 10-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.5",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the singleton pattern.",
+  "answer": [
+   "It ==restricts instantiation to one object== of a class;",
+   "the single instance is held in a ==static variable== and obtained through a ==static method== (with the constructor kept private), giving a ==global point of access==;",
+   "so the application has ==centralised access and consistency==, e.g. one Logger writing to one file, or one configuration manager that ==loads settings once==;"
+  ],
+  "sources": [
+   "DP 4-6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.5",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the factory pattern.",
+  "answer": [
+   "Object creation is ==centralised in a factory== class or method;",
+   "the client passes ==input / conditions== (e.g. \"car\" or \"bike\") and the factory ==decides which class to instantiate== and returns the object (==dynamic instantiation==);",
+   "the client is ==not tightly coupled to the specific classes==, and new types can be added in the factory, e.g. an ==EnemyFactory== creating Orc or Troll objects;"
+  ],
+  "sources": [
+   "DP 7-9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.5",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the observer pattern.",
+  "answer": [
+   "A ==subject== keeps a ==list of observers==; observers ==attach (subscribe)== or ==detach== themselves;",
+   "when the subject's ==state changes==, it ==notifies== every observer in the list by calling its ==update()== method;",
+   "so many objects are ==kept up to date without tight coupling==, e.g. multiple displays updating when stock prices change;"
+  ],
+  "sources": [
+   "DP 10-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.5",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between the `__new__` and `__init__` methods, as used in the singleton example.",
+  "answer": [
+   "==`__new__`== ==creates== the object (allocates the new instance), so the Logger can ==return the existing instance== instead of making a new one;",
+   "whereas ==`__init__`== ==initialises== an object that has already been created (sets its attribute values);"
+  ],
+  "sources": [
+   "DP 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.5",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between the roles of the subject and the observers in the observer pattern.",
+  "answer": [
+   "The ==subject== is the object whose ==state changes==: it ==stores the list of observers== and ==notifies== them (attach, detach, notify);",
+   "whereas an ==observer== ==subscribes== to the subject and ==reacts== when notified, through its ==update()== method;"
+  ],
+  "sources": [
+   "DP 10-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.5",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace the Logger code below and state its output.",
+  "context": "```python\nclass Logger():\n    _instance = None #attribute is set to protected\n\n    #new creates an object whereas init initialises an object. cls stands for class\n    def __new__(cls):\n        if cls._instance is None:\n            print('Creating the object') #only displayed when created for the first time\n            cls._instance = super(Logger, cls).__new__(cls) #initialise if the object was not initialised already\n        return cls._instance\n\n    def exampleMethod(self):\n        return \"Only one log exists\"\n\nlog1 = Logger()\nlog2 = Logger()\nprint(log2.exampleMethod())\nprint(log1 is log2)\n```",
+  "answer": [
+   "Line 1: ==Creating the object== (printed ==only once==, when log1 is created and `_instance` is None);",
+   "Line 2: ==Only one log exists==;",
+   "Line 3: ==True==: the second call returns the ==same stored instance==, so log1 and log2 ==refer to the same object==;"
+  ],
+  "answer_note": "Output checked by running the code.",
+  "sources": [
+   "DP 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.5",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace the VehicleFactory code below and state its output.",
+  "context": "```python\nclass Car:\n    def drive(self):\n        return \"Driving a car\"\n\nclass Bike:\n    def drive(self):\n        return \"Riding a bike\"\n\nclass VehicleFactory:\n    @staticmethod\n    def create_vehicle(vehicle_type):\n        if vehicle_type == \"car\":\n            return Car()\n        elif vehicle_type == \"bike\":\n            return Bike()\n        raise ValueError(\"Unknown vehicle type\")\n\nfor t in [\"bike\", \"car\", \"boat\"]:\n    vehicle = VehicleFactory.create_vehicle(t)\n    print(vehicle.drive())\n```",
+  "answer": [
+   "==Riding a bike== (the factory returns a Bike object for \"bike\");",
+   "==Driving a car== (a Car object for \"car\");",
+   "for \"boat\" the factory raises a ==ValueError (\"Unknown vehicle type\")==, so the program stops with an ==error==;"
+  ],
+  "answer_note": "Output checked by running the code.",
+  "sources": [
+   "DP 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.5",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace the observer code below and state its output.",
+  "context": "```python\nclass Subject:\n    def __init__(self):\n        self._observers = []\n\n    def attach(self, observer):\n        self._observers.append(observer)\n\n    def detach(self, observer):\n        self._observers.remove(observer)\n\n    def notify(self, message):\n        for observer in self._observers:\n            observer.update(message)\n\nclass Observer:\n    def __init__(self, name):\n        self.name = name\n\n    def update(self, message):\n        print(f\"{self.name} received: {message}\")\n\n# Usage\nsubject = Subject()\nobserver1 = Observer(\"Observer1\")\nobserver2 = Observer(\"Observer2\")\nsubject.attach(observer1)\nsubject.attach(observer2)\nsubject.attach(observer2)\nsubject.notify(\"News update!\")\n```",
+  "answer": [
+   "==Observer1 received: News update!==;",
+   "==Observer2 received: News update!==;",
+   "==Observer2 received: News update!== again, because observer2 was ==attached twice==, so it is ==in the list twice== and notify() calls its update() twice;"
+  ],
+  "answer_note": "The slide's comment gives only two lines of output, but the slide code attaches observer2 twice, so it prints three lines. Checked by running the code.",
+  "sources": [
+   "DP 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.5",
+  "command": "Trace",
+  "marks": 4,
+  "question": "Trace the stock-display observer code below and state its output.",
+  "context": "```python\nclass Subject:\n    def __init__(self):\n        self._observers = []\n\n    def attach(self, observer):\n        self._observers.append(observer)\n\n    def detach(self, observer):\n        self._observers.remove(observer)\n\n    def notify(self, message):\n        for observer in self._observers:\n            observer.update(message)\n\nclass Observer:\n    def __init__(self, name):\n        self.name = name\n\n    def update(self, message):\n        print(f\"{self.name} received: {message}\")\n\nsubject = Subject()\na = Observer(\"Display A\")\nb = Observer(\"Display B\")\nc = Observer(\"Display C\")\nsubject.attach(a)\nsubject.attach(b)\nsubject.notify(\"Price 100\")\nsubject.attach(c)\nsubject.detach(a)\nsubject.notify(\"Price 105\")\n```",
+  "answer": [
+   "After attaching A and B, notify(\"Price 100\") outputs ==Display A received: Price 100== then ==Display B received: Price 100==;",
+   "C is ==attached== and A is ==detached==, so the list is now ==[B, C]==;",
+   "notify(\"Price 105\") outputs ==Display B received: Price 105==;",
+   "then ==Display C received: Price 105== (A no longer receives updates);"
+  ],
+  "answer_note": "Output checked by running the code.",
+  "sources": [
+   "DP 10-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.5",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how design patterns help in solving recurring programming challenges.",
+  "answer": [
+   "They provide ==proven solutions to common problems==, so developers ==do not reinvent solutions== for well-understood problems;",
+   "they let developers ==leverage collective wisdom and best practices==;",
+   "they address specific recurring challenges: ==resource management (Singleton)==, ==object creation (Factory)== and ==event handling (Observer)==;",
+   "so the resulting code has a better ==structure== and is more ==maintainable, scalable, robust and flexible==;"
+  ],
+  "sources": [
+   "DP 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.5",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why the singleton pattern is useful for managing a database connection.",
+  "answer": [
+   "==Multiple connection objects== could cause ==conflicts== (e.g. inconsistent data) or ==inefficiency== (wasted resources);",
+   "the singleton ==restricts instantiation to one object==, so every part of the program ==shares the same connection==;",
+   "it gives ==centralised, global access== and ==consistency== across the application;"
+  ],
+  "sources": [
+   "DP 4",
+   "DP 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.5",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how the Logger class ensures that only one instance is ever created.",
+  "answer": [
+   "The class has a ==static / class variable `_instance`==, initially ==None==, to hold the single object;",
+   "`__new__` (which ==creates== objects) checks it: ==only if it is None== does it create a new object and store it in `_instance`;",
+   "every later call ==returns the stored instance==, so `Logger()` always gives the ==same object== (log1 is log2 is True);"
+  ],
+  "sources": [
+   "DP 4-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.5",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how the factory pattern promotes loose coupling.",
+  "answer": [
+   "The ==client code does not create objects directly== with specific class names (Car(), Bike()); it ==asks the factory== (create_vehicle(\"car\"));",
+   "the ==instantiation logic is hidden in the factory==, so the client only depends on the factory and the objects' ==common methods== (drive());",
+   "so ==new types can be added or changed in the factory== (e.g. a new enemy type in an EnemyFactory) ==without changing the client code==;"
+  ],
+  "sources": [
+   "DP 7-9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.5",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how the observer pattern coordinates updates across multiple objects without tight coupling.",
+  "answer": [
+   "The subject ==only keeps a list of observers== and calls their ==update()== method; it ==does not need to know their concrete classes== or what they do;",
+   "observers can ==attach or detach at runtime==, so new displays / subscribers can be added ==without changing the subject==;",
+   "when the subject's ==state changes==, ==one notify() call== updates every observer, e.g. all stock market displays update when the price changes;"
+  ],
+  "sources": [
+   "DP 10-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.5",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how the factory pattern could help in building a scalable and maintainable machine learning application that can use several types of model.",
+  "answer": [
+   "A ModelFactory ==creates the right model object== (e.g. decision tree or neural network) from a ==parameter / configuration==;",
+   "the rest of the program uses all models through the ==same methods== (e.g. train(), predict()), so it is ==not tightly coupled== to specific model classes;",
+   "new model types can be ==added in the factory without changing the client code==, making the application easier to ==extend (scale) and maintain==;"
+  ],
+  "answer_note": "Not on the slides: linking question (A4). The factory pattern's properties are from the slides; the machine-learning application is standard knowledge.",
+  "sources": [
+   "DP 7-9"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B3.2.5",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "Suggest a suitable design pattern for each of the three improvements (a), (b) and (c) to the car parking system, explaining how it would be used.",
+  "context": "The car parking company (classes ParkingArea, Vehicle, Car, Motorbike) wants three improvements: (a) display boards at the entrance should update whenever a space is filled or freed; (b) the system should create a Car or a Motorbike object depending on the vehicle type entered at the barrier; (c) there should be exactly one object holding the company's pricing settings.",
+  "answer": [
+   "(a) ==Observer==: the ParkingArea is the ==subject== and the display boards are ==observers== that are ==notified== when addVehicle / removeVehicle changes its state;",
+   "(b) ==Factory==: a VehicleFactory with a ==create_vehicle(type)== method that returns a ==Car or Motorbike== object, hiding the instantiation logic;",
+   "(c) ==Singleton==: one PricingSettings / configuration instance shared by the whole system, so ==prices are consistent== and loaded only once;"
+  ],
+  "sources": [
+   "DP 4-11",
+   "CARP"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B3.2.5",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate the use of the singleton pattern.",
+  "answer": [
+   "Strength: ==only one instance==, avoiding ==conflicts== and ==redundant resource usage== (e.g. one database connection, one logger);",
+   "Strength: a ==global point of access== gives ==centralised access and consistency== (e.g. settings loaded once and used everywhere);",
+   "Limitation: the single instance acts as ==global state==: any part of the program can change it, which makes bugs ==harder to trace== and code ==harder to test==;",
+   "Limitation: classes that use it have ==hidden dependencies== on it (tighter coupling), and it is harder to ==extend== or replace later (e.g. if a second database is needed);",
+   "Conclusion: the singleton is ==appropriate for genuinely shared resources== such as logging or configuration, but should be ==used sparingly== rather than as a general way to share data;"
+  ],
+  "answer_note": "Award up to [4] for strengths and limitations (at least one of each) and up to [2] for a reasoned conclusion. Not on the slides: the limitations of singletons (global state, testing, hidden dependencies).",
+  "sources": [
+   "DP 4-6"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B3.2.5",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate the use of design patterns in OOP.",
+  "answer": [
+   "Strength: they are ==proven solutions to common problems==, so developers ==avoid reinventing solutions== and leverage ==collective wisdom and best practices==;",
+   "Strength: they improve ==code structure, maintainability and scalability==, giving ==robust and flexible== designs (e.g. factory and observer reduce coupling);",
+   "Strength: they give the team a ==shared vocabulary== (\"use an observer\"), which helps communication;",
+   "Limitation: they add ==extra classes and complexity== (overhead), which can be ==unnecessary for small or simple programs==;",
+   "Limitation: using a pattern that ==does not fit the problem== (overuse) makes code harder to understand; developers need to ==learn== the patterns first;",
+   "Conclusion: design patterns are ==valuable for recurring problems in larger systems==, but should be chosen only when the problem ==matches== the pattern;"
+  ],
+  "answer_note": "Award up to [4] for strengths and limitations (at least one of each) and up to [2] for a reasoned conclusion. Partly not on the slides: shared vocabulary and overuse.",
+  "sources": [
+   "DP 3",
+   "OOP1 37"
+  ],
+  "beyond_slides": true
+ }
+]

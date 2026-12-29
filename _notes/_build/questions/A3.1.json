@@ -1,0 +1,838 @@
+[
+ {
+  "statement": "A3.1.1",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term database.",
+  "answer": [
+   "An ==organized collection== of ==structured information or data== that can be ==accessed in different ways==."
+  ],
+  "sources": [
+   "DBF 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term table in a relational database.",
+  "answer": [
+   "A structure of ==rows and columns== for storing a ==group of similar data==."
+  ],
+  "sources": [
+   "DBF 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term entity.",
+  "answer": [
+   "A ==living or non-living thing== that can have ==data stored about it== / that can be described (e.g. a person, a chair, an aeroplane)."
+  ],
+  "sources": [
+   "DBF 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term record.",
+  "answer": [
+   "==One instance of an entity==; a ==row== in a table."
+  ],
+  "sources": [
+   "DBF 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term attribute.",
+  "answer": [
+   "A ==data item== or ==characteristic of an entity==; a ==column== in a table."
+  ],
+  "sources": [
+   "DBF 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term primary key.",
+  "answer": [
+   "A ==field== / attribute (or set of attributes) in a table...",
+   "...that ==uniquely identifies== each ==record== in that table (so it cannot be duplicated)."
+  ],
+  "sources": [
+   "DBF 3",
+   "DBD 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term foreign key.",
+  "answer": [
+   "An ==attribute in one table==...",
+   "...that ==refers to the primary key== in ==another table== (creating a link/relationship between the tables)."
+  ],
+  "sources": [
+   "DBF 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term composite key.",
+  "answer": [
+   "A ==set of two or more attributes==...",
+   "...that ==together form the primary key== / together uniquely identify a record (used when a single column is insufficient)."
+  ],
+  "sources": [
+   "DBF 3",
+   "DBD 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term relationship in the context of a relational database.",
+  "answer": [
+   "A ==relation (link) established between different tables==...",
+   "...where the ==foreign key== in one table ==refers to the primary key== in another table."
+  ],
+  "sources": [
+   "DBF 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term object-relational impedance mismatch.",
+  "answer": [
+   "The ==difficulties encountered== when a ==relational database== is used by a program written in an ==object-oriented programming (OOP) language==...",
+   "...because OOP concepts (e.g. ==inheritance==, objects, data types) ==cannot be translated directly== into tables/relational concepts (and vice versa)."
+  ],
+  "sources": [
+   "DBF 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term unstructured data.",
+  "answer": [
+   "A collection of data where ==one record differs from another record== (there are ==no common fields/attributes==)."
+  ],
+  "sources": [
+   "DBF 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term rigid schema in the context of relational databases.",
+  "answer": [
+   "The structure of the data (the ==schema==: tables, fields, data types) is ==predefined== before data is stored...",
+   "...and is ==complicated to change later== once the database is in use."
+  ],
+  "sources": [
+   "DBF 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "State",
+  "marks": 3,
+  "question": "State the three types of relationship that can exist between two tables.",
+  "answer": [
+   "==One-to-one== (1:1)",
+   "==One-to-many== (1:M)",
+   "==Many-to-many== (M:N)"
+  ],
+  "sources": [
+   "DBF 4-7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "State",
+  "marks": 1,
+  "question": "State which type of relationship is the most frequently used in relational databases.",
+  "answer": [
+   "==One-to-many== (1:M)."
+  ],
+  "answer_note": "The slides also say one-to-one relationships are very rare.",
+  "sources": [
+   "DBF 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "List",
+  "marks": 4,
+  "question": "List four features of a relational database.",
+  "answer": [
+   "==Tables==",
+   "==Primary keys==",
+   "==Foreign keys==",
+   "==Composite keys==",
+   "==Relationships== (between tables)"
+  ],
+  "answer_note": "Award [1] per feature, up to [4].",
+  "sources": [
+   "DBF 1-3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "List",
+  "marks": 4,
+  "question": "List four benefits of using a relational database.",
+  "answer": [
+   "==Community support==",
+   "==Concurrency control==",
+   "==Data consistency==",
+   "==Data integrity==",
+   "==Data retrieval== (easy with SQL)",
+   "==Reduced data duplication== / ==reduced redundancy==",
+   "==Reliable transaction processing==",
+   "==Scalability==",
+   "==Security features=="
+  ],
+  "answer_note": "Award [1] per benefit, up to [4].",
+  "sources": [
+   "DBF 9",
+   "DBF 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "List",
+  "marks": 3,
+  "question": "List three limitations of relational databases.",
+  "answer": [
+   "==“Big data” scalability issues==",
+   "==Design complexity==",
+   "==Hierarchical data handling==",
+   "==Rigid schema==",
+   "==Object-relational impedance mismatch==",
+   "==Unstructured data handling=="
+  ],
+  "answer_note": "Award [1] per limitation, up to [3].",
+  "sources": [
+   "DBF 10",
+   "DBF 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Identify",
+  "marks": 3,
+  "question": "Identify the type of relationship (one-to-one, one-to-many or many-to-many) in each of the following: (a) a country and its capital city; (b) a person and their bank accounts; (c) actors and movies.",
+  "answer": [
+   "(a) ==One-to-one==: each country has exactly one capital city.",
+   "(b) ==One-to-many==: one person has many bank accounts.",
+   "(c) ==Many-to-many==: many actors act in many movies."
+  ],
+  "sources": [
+   "DBF 4-6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Identify",
+  "marks": 3,
+  "question": "Identify the type of relationship between each pair of entities at a school: (a) TEACHER and FAVOURITE MUG; (b) TEACHER and CLASS; (c) STUDENT and CLASS.",
+  "answer": [
+   "(a) ==One-to-one== (1:1): a teacher has one favourite mug and each favourite mug is only used by one teacher.",
+   "(b) ==One-to-many== (1:M): one teacher can teach many classes, but each class is taught by only one teacher.",
+   "(c) ==Many-to-many== (M:N): each class can be attended by many students and each student can attend many classes."
+  ],
+  "sources": [
+   "DBF 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Identify",
+  "marks": 4,
+  "question": "Identify the primary key of each table, the composite key and the foreign keys in this database.",
+  "context": "A college database contains these four tables (primary key fields are not marked):\n\n- STUDENT(Student#, Last name, First name, Address, City, State)\n- TAKE(Student#, Course#, Grade)\n- COURSE(Course#, Title, CrHour, InstName)\n- INSTRUCTOR(InstName, InstOffice, Rank)",
+  "answer": [
+   "Primary keys: STUDENT ==Student#==, COURSE ==Course#==, INSTRUCTOR ==InstName==.",
+   "TAKE has a ==composite key== made of ==Student# + Course#== (neither alone is unique: a student takes many courses).",
+   "==Foreign keys== in TAKE: ==Student#== (refers to STUDENT) and ==Course#== (refers to COURSE).",
+   "==Foreign key== in COURSE: ==InstName== (refers to INSTRUCTOR)."
+  ],
+  "sources": [
+   "DBF 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Identify",
+  "marks": 2,
+  "question": "Identify the two relationships that link STUDENT and COURSE through the TAKE table, stating their type.",
+  "context": "A college database contains these four tables (primary key fields are not marked):\n\n- STUDENT(Student#, Last name, First name, Address, City, State)\n- TAKE(Student#, Course#, Grade)\n- COURSE(Course#, Title, CrHour, InstName)\n- INSTRUCTOR(InstName, InstOffice, Rank)",
+  "answer": [
+   "STUDENT to TAKE is ==one-to-many== (one student appears in many TAKE records).",
+   "COURSE to TAKE is ==one-to-many== (one course appears in many TAKE records); together they implement the ==many-to-many== relationship between STUDENT and COURSE."
+  ],
+  "sources": [
+   "DBF 3",
+   "DBD 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by a one-to-one relationship, giving an example.",
+  "answer": [
+   "One record in a table is associated with ==exactly one record in another table== (the primary key corresponds to one or no data in the other table).",
+   "Example: ==each country has exactly one capital city== / each school staff member has one staff ID / a social media user has a single profile."
+  ],
+  "sources": [
+   "DBF 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by a one-to-many relationship, giving an example.",
+  "answer": [
+   "One record in a table is associated with ==one or more records in another table==; the ==foreign key== of one table references the ==primary key== of the other.",
+   "Example: ==one teacher teaches many subjects== / one person owns many properties / one person has many bank accounts."
+  ],
+  "sources": [
+   "DBF 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by a many-to-many relationship, giving an example.",
+  "answer": [
+   "==Multiple records in one table== are related to ==multiple records in another table==.",
+   "Example: ==many customers purchase many products== / many actors act in many movies."
+  ],
+  "sources": [
+   "DBF 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline why a many-to-many relationship cannot be implemented directly between two tables.",
+  "answer": [
+   "A ==foreign key attribute can only hold a single value==...",
+   "...so it ==cannot handle the many references== required (it is resolved by adding a ==link/junction table== that turns it into two one-to-many relationships)."
+  ],
+  "sources": [
+   "DBF 6",
+   "DBD 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of a foreign key.",
+  "answer": [
+   "It ==links two tables==: its value ==refers to the primary key== of another table...",
+   "...so that a ==relationship== is established and (with referential integrity) every reference points to a record that exists."
+  ],
+  "sources": [
+   "DBF 3",
+   "DBD 16-18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how a relationship is created between two tables in a relational database.",
+  "answer": [
+   "Each table has a ==primary key== that uniquely identifies its records.",
+   "The primary key of one table is added as a ==foreign key== in the other (related) table.",
+   "Records are linked when the ==foreign key value matches the primary key value== (e.g. InstName in COURSE matches InstName in INSTRUCTOR)."
+  ],
+  "sources": [
+   "DBF 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how a composite key is used in a table that links students to the courses they take.",
+  "answer": [
+   "The link table (e.g. TAKE) contains ==Student#== and ==Course#==.",
+   "Neither column on its own is unique (a student takes many courses; a course has many students), so ==the two together form the primary key== (composite key).",
+   "Each column is also a ==foreign key== to STUDENT and COURSE respectively, so the combination identifies ==one student on one course== (with its Grade)."
+  ],
+  "sources": [
+   "DBF 3",
+   "DBD 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between a primary key and a foreign key.",
+  "answer": [
+   "A ==primary key== ==uniquely identifies each record== in its own table...",
+   "...whereas a ==foreign key== is an attribute that ==refers to the primary key of another table==, so it can repeat and is used to ==link tables==."
+  ],
+  "sources": [
+   "DBF 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between a primary key made of a single field and a composite key.",
+  "answer": [
+   "A single-field primary key uses ==one attribute== that is unique on its own (e.g. StudentID)...",
+   "...whereas a ==composite key== uses a ==set of attributes== that are only unique ==in combination== (e.g. StudentID + CourseID)."
+  ],
+  "sources": [
+   "DBF 3",
+   "DBD 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between a record and an attribute.",
+  "answer": [
+   "A ==record== is ==one instance of an entity==, stored as a ==row==...",
+   "...whereas an ==attribute== is ==one characteristic== of the entity, stored as a ==column==."
+  ],
+  "sources": [
+   "DBF 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between data consistency and data integrity as benefits of a relational database.",
+  "answer": [
+   "==Data consistency==: the database ==maintains data accuracy through constraints== (e.g. the same value is the same everywhere it is used)...",
+   "...whereas ==data integrity==: ensures the data ==has not been tampered with or altered in any unauthorized way==, e.g. using ==data validation== techniques."
+  ],
+  "sources": [
+   "DBF 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why community support is considered a benefit of relational databases.",
+  "answer": [
+   "Widely used systems (e.g. ==MySQL==, ==PostgreSQL==) have ==large communities==...",
+   "...offering ==extensive documentation, forums and tools==, so developers can solve problems and learn quickly."
+  ],
+  "sources": [
+   "DBF 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why concurrency control is considered a benefit of relational databases.",
+  "answer": [
+   "Relational databases ==support multiple users accessing and modifying data simultaneously==...",
+   "...==without error==, because the DBMS controls concurrent access (e.g. one update waits for another) so the data is not corrupted."
+  ],
+  "sources": [
+   "DBF 11",
+   "VIEW 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain how a relational database maintains data consistency.",
+  "answer": [
+   "It ==maintains data accuracy through constraints== (e.g. primary key, foreign key, NOT NULL, data types)...",
+   "...and because each fact is ==stored once== and linked by keys, every query sees the ==same up-to-date value==."
+  ],
+  "sources": [
+   "DBF 11",
+   "DBD 18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain how a relational database supports data integrity.",
+  "answer": [
+   "It ensures data ==has not been tampered with or altered in any unauthorized way==...",
+   "...using ==data validation== techniques and constraints (e.g. ==referential integrity==: a foreign key value must exist as a primary key)."
+  ],
+  "sources": [
+   "DBF 11",
+   "DBD 18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why data retrieval is a benefit of a relational database.",
+  "answer": [
+   "Using ==SQL commands== (e.g. SELECT with WHERE, JOIN), data retrieval is ==easier==...",
+   "...because data in ==related tables== can be ==filtered, sorted and combined== in one query rather than searched manually."
+  ],
+  "sources": [
+   "DBF 11",
+   "SQL 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how a relational database reduces data duplication and redundancy.",
+  "answer": [
+   "==Normalization== splits data into ==related tables==, so each fact (e.g. a customer's name) is ==stored only once==.",
+   "Tables are linked using ==relationship links== (foreign key -> primary key), so data is referenced rather than copied.",
+   "So there is ==less redundant data==, less wasted storage and less risk of inconsistent copies."
+  ],
+  "sources": [
+   "DBF 11",
+   "DBD2 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why reliable transaction processing is a benefit of relational databases.",
+  "answer": [
+   "Relational databases ==carry out several checks== when transactions take place to ensure they are reliable...",
+   "...and ==group operations so that all succeed or all fail together== (e.g. a bank transfer is never half done)."
+  ],
+  "sources": [
+   "DBF 11",
+   "VIEW 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why scalability is a benefit of a relational database compared with a flat file database.",
+  "answer": [
+   "Relational databases are ==easier to scale than flat file databases==...",
+   "...as they ==support large datasets== (data is split into related tables rather than one ever-growing file)."
+  ],
+  "sources": [
+   "DBF 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how the security features of a relational database protect data.",
+  "answer": [
+   "==Access controls==: users are only given permission to the data/operations they need.",
+   "==User authentication==: users must log in before accessing the data.",
+   "==Encryption==: data cannot be read if intercepted/stolen; together these support a ==multi-user environment==."
+  ],
+  "sources": [
+   "DBF 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why “big data” scalability is a limitation of relational databases.",
+  "answer": [
+   "Relational databases are ==more difficult to scale== as the ==size and complexity== of the data increases.",
+   "Performance can ==drop when manipulating large data sets== across many servers (==horizontal scaling==) or with complex queries...",
+   "...because ==joins between tables can be slow== and ==indexing strategies are difficult to optimize==."
+  ],
+  "sources": [
+   "DBF 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why design complexity is a limitation of relational databases.",
+  "answer": [
+   "Relational databases require ==a lot of structure and planning==...",
+   "...to design the ==tables and the relationships between them== so that they fit the requirements correctly (mistakes are costly to fix later)."
+  ],
+  "sources": [
+   "DBF 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why relational databases are not well suited to storing hierarchical data.",
+  "answer": [
+   "There is a ==mismatch between the hierarchical (tree) structure== and the ==tabular nature== of relational databases.",
+   "It is ==challenging to retrieve and traverse hierarchies==, especially for large sets of data...",
+   "...or to ==reorder nodes== and perform queries on the ==subtrees== created."
+  ],
+  "sources": [
+   "DBF 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why a rigid schema is a limitation of relational databases.",
+  "answer": [
+   "Relational databases have a ==predefined schema== (structure of the data and how it will be stored), which is hard to define as it is ==not easy to predict the data structure== in advance...",
+   "...and ==changing it later is complicated== (e.g. requires altering tables/migrating data)."
+  ],
+  "sources": [
+   "DBF 12",
+   "DBD 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why object-relational impedance mismatch is a limitation when a relational database is used by an object-oriented program.",
+  "answer": [
+   "Programs written in ==OOP languages== store data as objects, but the database stores data in ==tables==.",
+   "There can be ==compatibility issues==, e.g. ==data type differences== between the language and the database.",
+   "There is ==no clear way to translate all OOP concepts== into relational concepts, e.g. ==inheritance== has no relational equivalent, so extra mapping code is needed."
+  ],
+  "sources": [
+   "DBF 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why relational databases are poor at handling unstructured data.",
+  "answer": [
+   "In unstructured data ==one record differs from another==, so ==no common fields/attributes== can be identified...",
+   "...which makes it ==impossible to design a schema== (fixed tables and columns) to represent the data relationally."
+  ],
+  "sources": [
+   "DBF 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a hospital should use PatientID rather than the patient's full name as the primary key of its Patient table.",
+  "context": "A hospital stores details of its patients in a table called Patient.",
+  "answer": [
+   "A primary key must ==uniquely identify each record==.",
+   "Two patients can have the ==same name==, so a name would allow ==duplicate keys== and the wrong medical record could be retrieved.",
+   "A ==PatientID== is ==unique== to each patient and does not change, so it can safely be used as a ==foreign key== in other tables (e.g. Appointments)."
+  ],
+  "sources": [
+   "DBF 3",
+   "DBD 16-18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain two benefits to the school of storing this data in a relational database rather than a single spreadsheet.",
+  "context": "A school keeps data about students, teachers, classes and grades. At present everything is stored in one large spreadsheet that several teachers edit.",
+  "answer": [
+   "==Reduced data duplication/redundancy==: each student's and teacher's details are stored ==once== in their own table...",
+   "...so a change (e.g. new address) is made in one place and the data stays ==consistent==.",
+   "==Data retrieval==: ==SQL queries== can ==join== the tables (e.g. all students in a teacher's classes)...",
+   "...quickly and accurately, instead of searching through a large spreadsheet by hand.",
+   "==Security features==: access controls/authentication...",
+   "...so e.g. students cannot see or change other students' grades.",
+   "==Concurrency control==: many teachers can enter grades at the same time...",
+   "...without errors/overwriting each other's changes."
+  ],
+  "answer_note": "Award [1] for each benefit identified and [1] for its explanation in context, up to [4].",
+  "sources": [
+   "DBF 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain two limitations of using a relational database for the platform's data.",
+  "context": "A social media platform stores user profiles, posts (text, images, videos, polls), nested comment threads and likes. It has hundreds of millions of users.",
+  "answer": [
+   "==Unstructured data handling==: posts differ (text, images, videos, polls), so there are ==no common fields== for a fixed schema...",
+   "...making it ==difficult/impossible to design tables== for all post types.",
+   "==“Big data” scalability==: billions of posts and comments make ==joins slow== and the database ==hard to scale horizontally== across servers...",
+   "...so performance drops as the platform grows.",
+   "==Rigid schema==: new features (e.g. adding reactions or stories) require ==changing the predefined schema==...",
+   "...which is ==complicated== for a live system with large tables.",
+   "==Hierarchical data==: comment threads (replies to replies) form a ==tree== that is ==hard to traverse== in tables."
+  ],
+  "answer_note": "Award [1] for each limitation and [1] for its explanation in context, up to [4].",
+  "sources": [
+   "DBF 12",
+   "ALT 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why the company would find it difficult to store its staff hierarchy in a relational database.",
+  "context": "A large company wants to store its organisational chart: the CEO manages directors, who manage managers, who manage team leaders, who manage staff.",
+  "answer": [
+   "An organisational chart is a ==hierarchy (tree)== of managers and the staff below them, of unknown depth.",
+   "Relational tables are ==flat (tabular)==, so there is a ==mismatch== between the hierarchical structure and the tables.",
+   "Finding e.g. ==everyone below a director== means repeatedly ==traversing the hierarchy==, which is ==slow and complex== for large data; ==reordering nodes== (restructuring departments) is also difficult."
+  ],
+  "sources": [
+   "DBF 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how an online shop's relational database ensures that a customer is never charged for an order that is not recorded.",
+  "answer": [
+   "==Reliable transaction processing==: the payment and the creation of the order are ==grouped into one transaction==.",
+   "The operations ==all succeed or all fail together== (==atomicity==).",
+   "If recording the order fails, the payment step is ==rolled back==, so the database never holds a ==partial== (charged but unrecorded) state."
+  ],
+  "sources": [
+   "DBF 11",
+   "VIEW 7",
+   "VIEW 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate the use of a relational database for the library's system.",
+  "context": "A school library wants a database to record its books, its members (students and staff) and the loans of books to members.",
+  "answer": [
+   "Strength: the data is ==structured== with ==common fields== (books, members, loans), so it fits ==tables== and a ==predefined schema== well.",
+   "Strength: ==relationships== (Member–Loan–Book) using ==primary and foreign keys== mean each book/member is stored ==once== (==reduced redundancy==).",
+   "Strength: ==data integrity/consistency== through constraints, e.g. a loan cannot refer to a member that does not exist.",
+   "Strength: ==SQL== makes ==data retrieval== easy (e.g. all overdue books); ==concurrency control== lets several librarians use it at once.",
+   "Limitation: ==design complexity== – the tables and relationships must be carefully planned/normalised.",
+   "Limitation: ==rigid schema== – adding new item types later (e-books, DVDs with different fields) requires ==schema changes==.",
+   "Conclusion: the library's data is ==highly structured==, ==relational== and of ==moderate size==, so the ==benefits clearly outweigh the limitations==; a relational database is a suitable choice."
+  ],
+  "answer_note": "Award up to [3] for strengths, up to [3] for limitations and [1] for a reasoned conclusion; maximum [6].",
+  "sources": [
+   "DBF 11",
+   "DBF 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.1.1",
+  "command": "To what extent",
+  "marks": 6,
+  "question": "To what extent is a relational database the best choice for a company that collects large volumes of sensor readings, images and free-text maintenance reports from thousands of machines?",
+  "answer": [
+   "For: relational databases offer ==data integrity==, ==consistency== and ==reliable transaction processing==, and ==SQL== makes ==data retrieval== easy.",
+   "For: ==security features== (access control, encryption) and a large ==community== with mature tools.",
+   "Against: images and free-text reports are ==unstructured data== with ==no common fields==, so a ==schema cannot easily be designed==.",
+   "Against: the ==volume== of readings (big data) causes ==scalability issues==: ==joins become slow== and ==horizontal scaling== is difficult.",
+   "Against: a ==rigid schema== makes it hard to add new sensor types later.",
+   "Conclusion: a relational database is suitable only for the ==structured part== of the data (e.g. machine details, staff); the large unstructured/streaming data is better in a ==NoSQL== or similar store, so it is ==not the best choice on its own==."
+  ],
+  "answer_note": "Award marks for arguments on both sides and [1] for a conclusion supported by the arguments; maximum [6].",
+  "sources": [
+   "DBF 11",
+   "DBF 12",
+   "ALT 4"
+  ],
+  "beyond_slides": false
+ }
+]

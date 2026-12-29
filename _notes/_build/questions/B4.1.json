@@ -1,0 +1,4230 @@
+[
+ {
+  "statement": "B4.1.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term abstract data type (ADT).",
+  "answer": [
+   "A ==high-level specification== of a data structure;",
+   "that defines its ==behaviour== and ==operations== ==without detailing the implementation==."
+  ],
+  "sources": [
+   "LL 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term encapsulation in the context of an ADT.",
+  "answer": [
+   "==Hides the implementation details== of the data structure;",
+   "exposing ==only the operations== (e.g. add, remove) to the user."
+  ],
+  "sources": [
+   "LL 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term data abstraction in the context of an ADT.",
+  "answer": [
+   "Focusing on ==what== the data structure does (e.g. ==stores elements==);",
+   "rather than ==how== it does it (e.g. whether it uses an ==array== or a ==linked list==)."
+  ],
+  "sources": [
+   "LL 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.1",
+  "command": "List",
+  "marks": 2,
+  "question": "List two properties of an abstract data type (ADT).",
+  "answer": [
+   "==Encapsulation==;",
+   "==Data abstraction==;",
+   "==Defined operations==;",
+   "==Independence== (of the implementation from the interface)."
+  ],
+  "answer_note": "Award [1] per property, up to [2].",
+  "sources": [
+   "LL 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.1",
+  "command": "State",
+  "marks": 1,
+  "question": "State one example of an ADT that can be implemented in two different ways, naming both implementations.",
+  "answer": [
+   "A ==stack== (or a ==list==) can be implemented using an ==array== or a ==linked list==."
+  ],
+  "sources": [
+   "LL 2-3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.1",
+  "command": "Identify",
+  "marks": 2,
+  "question": "Identify two operations specified by a List ADT.",
+  "answer": [
+   "==append== (add an item to the end);",
+   "==remove== (take an item out);",
+   "==get== (access an item);",
+   "==size== (return the number of items)."
+  ],
+  "answer_note": "Award [1] per operation, up to [2].",
+  "sources": [
+   "LL 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.1",
+  "command": "Identify",
+  "marks": 2,
+  "question": "A Stack ADT is used to store the actions a user performs in a drawing app. Identify the stack operation that should be used to: (i) record a new action; (ii) look at the most recent action without removing it.",
+  "answer": [
+   "(i) ==push== (add to the top);",
+   "(ii) ==peek== (view the top)."
+  ],
+  "sources": [
+   "LL 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of ADTs in programming.",
+  "answer": [
+   "An ADT provides a ==clear interface== for ==data manipulation==;",
+   "by ==abstracting away low-level details==, which ==simplifies programming== and ensures ==modularity==."
+  ],
+  "sources": [
+   "LL 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by \"defined operations\" as a property of an ADT.",
+  "answer": [
+   "The ADT specifies a ==set of operations== that can be performed on the data (e.g. ==insert==, ==delete==, ==search==);",
+   "each with ==well-defined behaviour== (the user knows exactly what each operation does / returns)."
+  ],
+  "sources": [
+   "LL 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the property of independence in an ADT.",
+  "answer": [
+   "The ==implementation can vary== (e.g. a stack can use an ==array== or a ==linked list==);",
+   "==without affecting the user interface== (the programs that use the ADT do not change)."
+  ],
+  "sources": [
+   "LL 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.1",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the operations defined by a Stack ADT.",
+  "answer": [
+   "==push==: ==adds== an item to the ==top== of the stack;",
+   "==pop==: ==removes== the item from the ==top== of the stack;",
+   "==peek==: ==views== the ==top== item (without removing it);",
+   "==isEmpty==: ==checks== whether the stack is ==empty==."
+  ],
+  "sources": [
+   "LL 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the List ADT.",
+  "answer": [
+   "The List ADT specifies the operations ==append==, ==remove==, ==get== and ==size==;",
+   "each with a ==defined behaviour== that the user can call;",
+   "it ==abstracts away== whether the implementation uses an ==array== or a ==linked list==."
+  ],
+  "sources": [
+   "LL 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.1",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the properties of an abstract data type.",
+  "answer": [
+   "==Encapsulation==: hides the ==implementation details==, exposing ==only the operations== (e.g. add, remove) to the user;",
+   "==Data abstraction==: focuses on ==what== the data structure does (e.g. store elements) rather than ==how== it does it (e.g. array or linked list);",
+   "==Defined operations==: specifies a ==set of operations== (e.g. insert, delete, search) with ==well-defined behaviours==;",
+   "==Independence==: the ==implementation can vary== (e.g. a stack can use an array or a linked list) ==without affecting the user interface==."
+  ],
+  "sources": [
+   "LL 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.1",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between the pop and peek operations of a Stack ADT.",
+  "answer": [
+   "==pop== ==removes== the item from the ==top== of the stack (and returns it);",
+   "whereas ==peek== only ==views== (returns) the top item ==without removing== it."
+  ],
+  "sources": [
+   "LL 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.1",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between an abstract data type and a data structure.",
+  "answer": [
+   "An ==ADT== is a ==high-level / logical specification==: it defines ==what== data is stored and ==which operations== can be performed;",
+   "whereas a ==data structure== is the ==concrete implementation==: ==how== the data is actually stored and the operations carried out (e.g. an ==array== or a ==linked list==)."
+  ],
+  "sources": [
+   "LL 2-3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.1",
+  "command": "Explain",
+  "marks": 6,
+  "question": "Explain the properties and purpose of abstract data types (ADTs) in programming.",
+  "answer": [
+   "An ADT is a ==high-level specification== of a data structure, defining its ==behaviour and operations== ==without detailing the implementation==;",
+   "Its purpose is to provide a ==clear interface== for data manipulation, ==abstracting away low-level details==, so programming is ==simpler==;",
+   "and programs are ==modular==, because code that uses the ADT is kept separate from the code that implements it;",
+   "==Encapsulation==: implementation details are ==hidden== and only the ==operations== are exposed, so the user ==cannot misuse the internal data==;",
+   "==Data abstraction==: the user thinks about ==what== the structure does, not ==how==, so they need less detail to use it;",
+   "==Defined operations== (e.g. push, pop, peek, isEmpty for a stack) have ==well-defined behaviours==, so every program uses the data in the same, predictable way;",
+   "==Independence==: the implementation ==can be changed== (e.g. array to linked list) ==without affecting the user interface== / the programs that use it."
+  ],
+  "answer_note": "Award up to [2] for purpose and up to [4] for properties, each property needing its effect or reason; [6] max.",
+  "sources": [
+   "LL 2-3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how encapsulation in an ADT benefits a programmer who uses it.",
+  "answer": [
+   "The ==implementation details== are ==hidden==, so the programmer only needs to know the ==operations== (e.g. add, remove) and their behaviour;",
+   "the data can only be changed ==through these operations==, so it ==cannot be accidentally corrupted== by other parts of the program;",
+   "and the programmer ==does not have to rewrite their code== if the hidden implementation is changed."
+  ],
+  "answer_note": "The second point uses the mark-scheme wording for data hiding (N18 14(a)): other classes cannot accidentally access or change the data.",
+  "sources": [
+   "LL 2",
+   "ODMS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "A Stack ADT used in a program is currently implemented with an array. Explain why it can be re-implemented with a linked list without changing the rest of the program.",
+  "answer": [
+   "Because of ==independence==: the ==user interface== (==push==, ==pop==, ==peek==, ==isEmpty==) stays the ==same==;",
+   "the rest of the program ==only calls these operations==, it never accesses the ==array== directly (==encapsulation==);",
+   "so as long as each operation keeps its ==defined behaviour==, the program works the same whichever ==implementation== is used."
+  ],
+  "sources": [
+   "LL 2-3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.1",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how the use of ADTs supports modularity in the development of a large program.",
+  "answer": [
+   "Each ADT is a ==self-contained module== with a ==clear interface== (its defined operations);",
+   "==faster development==, because ==different programming teams== can work on different modules (e.g. one team implements the ADT while another uses it);",
+   "==easier to debug== / ==update==, because a change to one ADT's implementation is ==contained in that module== and does not affect the code that uses it;",
+   "==re-usability==: an ADT can be stored in a ==library== and ==reused== in different programs."
+  ],
+  "answer_note": "Modularity advantages use the M18/N18 Option D mark-scheme wording (N18 13(a)(iii)).",
+  "sources": [
+   "LL 2",
+   "ODMS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.1",
+  "command": "Explain",
+  "marks": 4,
+  "question": "A software company is developing a music-streaming app. The playlist is managed through a Playlist ADT with the operations addSong, removeSong, nextSong and size. Explain two benefits to the developers of managing the playlist through an ADT.",
+  "answer": [
+   "==Encapsulation / data abstraction==: developers building the app's screens just call ==addSong== or ==nextSong==;",
+   "... without needing to know ==how== the playlist is stored (array or linked list), so the app code is ==simpler==;",
+   "==Independence==: the team can later ==change the implementation== (e.g. to a ==doubly linked list== to support \"previous song\");",
+   "... ==without changing== any of the app code that calls the operations, because the ==interface stays the same==."
+  ],
+  "answer_note": "Mark as [2] + [2]: one mark for each benefit, one for applying it to the playlist. Other properties (defined operations, modularity) are acceptable.",
+  "sources": [
+   "LL 2-3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.1",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "A hospital emergency department needs to manage patients waiting to be seen in order of arrival. Suggest three operations that a Queue ADT for this situation should define.",
+  "answer": [
+   "==enqueue==: ==add== a newly arrived patient to the ==rear== of the queue;",
+   "==dequeue==: ==remove== the patient at the ==front== (the longest waiting) when a doctor is free;",
+   "==isEmpty==: check whether ==any patients are waiting==;",
+   "==peek / front==: view the ==next patient== without removing them;",
+   "==size==: return the ==number of patients== waiting."
+  ],
+  "answer_note": "Not on the slides: the B4 slides only give the Stack and List ADT examples; the Queue ADT operations come from B2 (queues). Award [1] per operation applied to the patients, up to [3].",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term linked list.",
+  "answer": [
+   "A (==dynamic==) data structure made up of ==nodes==;",
+   "where each node contains ==data== and a ==pointer== to the ==next node== in the list."
+  ],
+  "sources": [
+   "LL 4-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term node in the context of a linked list.",
+  "answer": [
+   "One ==element== of the linked list;",
+   "made up of a piece of ==data== and a ==pointer== to the ==memory address== of the ==next node==."
+  ],
+  "sources": [
+   "LL 4-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term pointer in the context of a linked list.",
+  "answer": [
+   "A value that holds the ==memory address== (or array index) of ==another node== (e.g. the next node in the list)."
+  ],
+  "sources": [
+   "LL 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term null pointer and state its use in a singly linked list.",
+  "answer": [
+   "A pointer that ==does not point to any node== (stored as ==Null==, ==None== or ==-1==);",
+   "used in the ==last node== to mark the ==end of the list== (or in the ==head== when the ==list is empty==)."
+  ],
+  "sources": [
+   "LL 9, 11",
+   "LLX"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term doubly linked list.",
+  "answer": [
+   "A linked list in which each node contains ==data==, a ==pointer to its successor== (next node);",
+   "and a ==pointer to its predecessor== (previous node)."
+  ],
+  "sources": [
+   "LL 15",
+   "LLM 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term circular linked list.",
+  "answer": [
+   "A linked list in which the ==last node's next pointer== is ==not null==;",
+   "but ==points back to the first node== (the ==head==)."
+  ],
+  "sources": [
+   "LL 16",
+   "LLM 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term singly linked list.",
+  "answer": [
+   "A linked list in which each node holds ==data== and ==one pointer== to the ==next node==;",
+   "so it can only be traversed in ==one direction== (from the ==head==), with the last node's pointer ==null==."
+  ],
+  "sources": [
+   "LL 4-5",
+   "LLC 2-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "State",
+  "marks": 1,
+  "question": "State the purpose of the head pointer in a linked list.",
+  "answer": [
+   "It ==points to the first element / node== in the linked list."
+  ],
+  "sources": [
+   "LLX",
+   "LL 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "State",
+  "marks": 1,
+  "question": "State the value held in the next pointer of the last node of a singly linked list.",
+  "answer": [
+   "==Null== (==None== in Python, or ==-1== when the list is stored in an array)."
+  ],
+  "sources": [
+   "LL 9, 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "State",
+  "marks": 1,
+  "question": "State the purpose of the tail pointer in a doubly linked list.",
+  "answer": [
+   "It ==points to the last node== in the list (giving ==direct access to the end==)."
+  ],
+  "sources": [
+   "LL 15",
+   "LLC 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "State",
+  "marks": 1,
+  "question": "A linked list is an example of a data structure. State two other examples of data structures.",
+  "answer": [
+   "Any two of: ==queue==; ==stack==; ==(binary) tree==; ==record==; ==array==."
+  ],
+  "answer_note": "Any two for ONE mark. Do NOT accept \"linked list\".",
+  "sources": [
+   "LL 19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "State",
+  "marks": 2,
+  "question": "State one application of a doubly linked list and one application of a circular linked list.",
+  "answer": [
+   "Doubly: a ==web browser's back and forward== buttons / ==undo/redo== functions;",
+   "Circular: ==OS time-sharing (round-robin scheduling)== / ==multiplayer games== (taking turns)."
+  ],
+  "sources": [
+   "LL 15-16",
+   "LLC 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "State",
+  "marks": 2,
+  "question": "State the time complexity of accessing the nth element of a linked list and of an array.",
+  "answer": [
+   "Linked list: ==O(n)== (==sequential / linear== access);",
+   "Array: ==O(1)== (constant time, through ==indexing==)."
+  ],
+  "sources": [
+   "LLM 9",
+   "LL 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Identify",
+  "marks": 1,
+  "question": "A music app plays the songs of a playlist one after another and, after the last song, starts again from the first. Identify the most suitable type of linked list for the playlist.",
+  "answer": [
+   "A ==circular linked list== (the last node points back to the first, allowing ==cyclic traversal==)."
+  ],
+  "sources": [
+   "LL 16",
+   "LLC 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline why a linked list is described as a dynamic data structure.",
+  "answer": [
+   "Its ==memory is allocated during execution / runtime== (as nodes are needed);",
+   "so it can ==expand and contract its size== (grow or shrink) while the program runs."
+  ],
+  "sources": [
+   "LL 17",
+   "LLM 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "A hotel chain stores the details of each loyalty-scheme member as a Customer object. The objects are accessed through a linked list, allCustomers. Outline why a linked list structure has been chosen for allCustomers.",
+  "answer": [
+   "The linked list will enable ==space to be allocated dynamically== / will ==only take up the space required==;",
+   "because the ==number of customers is unknown== / customers may ==join or leave== the loyalty scheme during the year."
+  ],
+  "answer_note": "Alternative [2]: customers / objects / nodes can be ==easily added or deleted== [1]; so customers may join or leave the loyalty scheme during the year [1]. (M18 Option D 18(a).)",
+  "sources": [
+   "OD",
+   "ODMS",
+   "ODPY"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline one disadvantage of a doubly linked list compared with a singly linked list.",
+  "answer": [
+   "It ==requires additional space== / memory;",
+   "to store the ==additional (previous) pointer== in every node."
+  ],
+  "answer_note": "Also accept: more pointers must be updated on every insertion and deletion, so the operations are more complex [2].",
+  "sources": [
+   "LL 15",
+   "LLM 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline why linked lists are not suitable for applications that need frequent random access to elements.",
+  "answer": [
+   "Linked lists have ==sequential access==: there is ==no index==, so to reach an element you must ==traverse from the head==;",
+   "so access is ==O(n)==, slower than an array's ==O(1) indexing==."
+  ],
+  "sources": [
+   "LLM 9",
+   "LL 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by memory overhead in a linked list.",
+  "answer": [
+   "Each element must also store a ==pointer== to the next (and possibly previous) element;",
+   "this is ==additional memory== needed ==compared with an array==, which stores only the data."
+  ],
+  "sources": [
+   "LLM 9",
+   "LL 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline why operations on linked lists can be more complex to implement than operations on arrays.",
+  "answer": [
+   "The programmer must ==manage the pointers correctly== on every insertion and deletion;",
+   "to prevent problems such as ==memory leaks== (nodes that can no longer be reached) or ==dangling pointers== (pointers to nodes that have been removed)."
+  ],
+  "sources": [
+   "LLM 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the structure of a singly linked list.",
+  "answer": [
+   "It is made up of ==nodes==; each node holds a piece of ==data== and a ==pointer== to the ==memory address== of the ==next node==;",
+   "a ==head== pointer points to the ==first node== (head is ==null== if the list is ==empty==);",
+   "the ==last node's pointer is null==, marking the ==end== of the list."
+  ],
+  "sources": [
+   "LL 4-5, 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the structure of a doubly linked list.",
+  "answer": [
+   "Each node contains ==data==, a ==pointer to its successor== (next) and a ==pointer to its predecessor== (previous);",
+   "a ==head== pointer points to the first node and a ==tail== pointer to the last node;",
+   "the ==first node's previous pointer== and the ==last node's next pointer== are ==null==."
+  ],
+  "sources": [
+   "LL 15",
+   "LLM 2-3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the structure of a circular linked list.",
+  "answer": [
+   "It is a linked list of ==nodes== (data + pointer) accessed through a ==head== pointer;",
+   "the ==last node's next pointer== is ==not null== but ==points back to the first node (head)==;",
+   "it can be ==singly or doubly linked== (in a doubly circular list the head's previous pointer also points to the last node), so there is ==no null end== and traversal can continue ==endlessly==."
+  ],
+  "sources": [
+   "LL 16",
+   "LLC 17",
+   "LLM 4-6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how a sorted singly linked list is represented using an array of nodes.",
+  "answer": [
+   "Each array element (index) stores the ==item (data)== and a ==pointer== holding the ==index of the next item== in order;",
+   "a ==HeadPointer== variable holds the ==index of the first item== (==-1== when the list is empty) and the last item's pointer is ==Null / -1==;",
+   "a ==FreeList pointer== holds the index of the ==first unused element==; unused elements are ==linked together== so a free slot can be found for a new node."
+  ],
+  "sources": [
+   "LL 9, 11, 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between a singly linked list and a doubly linked list.",
+  "answer": [
+   "In a singly linked list each node has ==one pointer== (to the next node), ==whereas== in a doubly linked list each node has ==two pointers== (to the ==next== and the ==previous== node);",
+   "A singly linked list can only be ==traversed forwards== from the head, ==whereas== a doubly linked list can be traversed ==in both directions== (head to tail, or tail to head);",
+   "A singly linked list ==uses less memory== per node, ==whereas== a doubly linked list ==requires additional space== for the extra pointer;",
+   "A singly linked list usually keeps only a ==head== pointer, ==whereas== a doubly linked list typically keeps ==head and tail== pointers, so ==inserting / deleting at both ends== is easy."
+  ],
+  "sources": [
+   "LL 15",
+   "LLM 2-3",
+   "LLC 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between a singly linked list and a circular linked list.",
+  "answer": [
+   "In a singly linked list the ==last node's pointer is null==, ==whereas== in a circular linked list it ==points back to the first node (head)==;",
+   "so a singly linked list can only be traversed ==from the head to the end==, ==whereas== a circular list allows traversal of all nodes ==from any start point== (and could loop ==endlessly==)."
+  ],
+  "sources": [
+   "LL 16",
+   "LLM 4-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between a linked list and an array in terms of memory utilisation.",
+  "answer": [
+   "A linked list's memory is ==allocated during execution / runtime== as nodes are needed, ==whereas== an array ==must allocate memory upfront== (a fixed size);",
+   "A linked list can ==expand and contract== so only the space required is used, ==whereas== part of an array's allocated memory may be ==unused / wasted==;",
+   "Each linked-list node ==also stores a pointer== (==memory overhead==), ==whereas== an array element stores ==only the data==;",
+   "Linked-list nodes are ==stored randomly== (anywhere) in memory, ==whereas== array elements are stored in ==consecutive (contiguous)== locations."
+  ],
+  "answer_note": "The slides say \"elements are stored randomly\"; that arrays are contiguous is standard knowledge.",
+  "sources": [
+   "LL 17",
+   "LLM 8-10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between a linked list and an array in terms of performance.",
+  "answer": [
+   "Accessing an element in a linked list is ==O(n)== (==sequential==, traverse from the head), ==whereas== an array gives ==O(1)== access through ==indexing==;",
+   "Inserting / deleting in a linked list only needs the ==pointers updated== (==O(1)== once the position is known), ==whereas== in an array the other elements must be ==shifted== (O(n));",
+   "A linked list ==cannot overflow== while memory is available, ==whereas== a static array has a ==fixed== number of elements, so ==overflow== is a problem;",
+   "Searching both is ==linear== if unsorted, but a sorted array allows ==binary search== (direct access to the middle), ==whereas== a linked list does not."
+  ],
+  "answer_note": "Award [1] per paired contrast, up to [4]. The binary-search point is standard knowledge (B2).",
+  "sources": [
+   "LLM 8-9",
+   "ODMS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between a static data structure and a dynamic data structure, using an array and a linked list as examples.",
+  "answer": [
+   "A ==static== data structure (e.g. an ==array==) has a ==fixed size== set ==when it is created== / memory allocated upfront;",
+   "whereas a ==dynamic== data structure (e.g. a ==linked list==) has memory ==allocated during runtime== so it can ==grow and shrink==."
+  ],
+  "sources": [
+   "LL 17",
+   "LLM 8",
+   "ODMS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Compare",
+  "marks": 3,
+  "question": "Compare singly, doubly and circular linked lists.",
+  "answer": [
+   "All three are made up of ==nodes== that each hold ==data== and ==pointer(s)== to other nodes;",
+   "All three are ==dynamic==: they ==grow and shrink at runtime== by allocating nodes as needed;",
+   "All three have ==sequential access==: finding an element means ==traversing from the head== (==O(n)==);",
+   "In all three, ==insertion and deletion== are done by ==updating pointers== rather than shifting elements."
+  ],
+  "answer_note": "Compare = similarities only. Award [1] per similarity, up to [3].",
+  "sources": [
+   "LL 15-17",
+   "LLM 2-8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Sketch",
+  "marks": 2,
+  "question": "Sketch and label a diagram to show the structure of a linked list.",
+  "answer": [
+   "```\nStart/Head --> [Data | •] --> [Data | •] --> [Data | •] --> End/Null\n```",
+   "==Pointers== shown as arrows linking the nodes, ==including start and end== (accept other indications of start and end);",
+   "==Data== shown in each node."
+  ],
+  "answer_note": "Mark scheme: [1] for pointers (including start and end) and [1] for data. In the original question the third mark was for naming two other data structures (see the State question). Accept single boxes with arrows rather than twin boxes.",
+  "sources": [
+   "LL 19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Sketch",
+  "marks": 3,
+  "question": "A linked list contains a number of names in alphabetical order. Part of the list is: Start → Ali → Jo → Lee → ... → End. Sketch the list to show how the name Eric would be inserted.",
+  "answer": [
+   "```\n            [Eric | •]\n             ^      |\n             |      v\nStart -> [Ali | •] X  [Jo | •] -> [Lee | •] -> ... -> End\n```",
+   "==Crossing out== (or not copying) the ==link from Ali to Jo==;",
+   "==Insertion== of Eric in the ==correct place== (after Ali) ==with an arrow to it== (from Ali);",
+   "==Correct arrow== from Eric ==to Jo==."
+  ],
+  "answer_note": "Award [1] per marking point. The slide's mark scheme says \"Anu -> Jo\", but the diagram shows Ali, so it is the Ali -> Jo link that is crossed out.",
+  "sources": [
+   "LL 20",
+   "LLM 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Sketch",
+  "marks": 2,
+  "question": "Sketch the resulting linked list when an airplane with ID RO225, STA 12:05 and delay 0 is added to runway1.",
+  "context": "An airport keeps a linked list, runway1, of arriving flights sorted by estimated time of arrival (ETA = STA + delay). It currently holds:\n\n`KL1102 (STA 11:05, delay 0) → MH9077 (STA 11:45, delay 45) → LH8803 (STA 12:55, delay 0)`",
+  "answer": [
+   "```\nrunway1 -> [KL1102 | 11:05 | 0] -> [RO225 | 12:05 | 0] -> [MH9077 | 11:45 | 45] -> [LH8803 | 12:55 | 0] -> null\n```",
+   "RO225 inserted as the ==second node== (between KL1102 and MH9077), because its ==ETA 12:05== is before MH9077's ==ETA 12:30== (11:45 + 45 min);",
+   "with ==pointers== KL1102 → RO225 → MH9077 → LH8803."
+  ],
+  "answer_note": "Mark scheme (N18 16(c)): [1] for a good attempt (e.g. the new node added as the 3rd node, i.e. sorted by STA instead of ETA); [2] for a fully correct diagram.",
+  "sources": [
+   "OD",
+   "ODMS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Sketch",
+  "marks": 2,
+  "question": "Sketch an empty singly linked list.",
+  "answer": [
+   "```\nHead --> NULL\n```",
+   "A ==head== pointer that ==points to NULL== (no nodes) [in an array: ==HeadPointer = -1==]."
+  ],
+  "answer_note": "Award [1] for the head pointer and [1] for showing it is null.",
+  "sources": [
+   "LL 9, 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Sketch",
+  "marks": 3,
+  "question": "Sketch a doubly linked list holding the items Cake, Cheese, Choco, Fries and Pizza in that order.",
+  "answer": [
+   "```\nHead -> [null | Cake | •] <-> [• | Cheese | •] <-> [• | Choco | •] <-> [• | Fries | •] <-> [• | Pizza | null] <- Tail\n```",
+   "Each node shown with ==three parts==: ==previous pointer==, ==data==, ==next pointer==;",
+   "==Next pointers== linking forwards and ==previous pointers== linking backwards between every pair of nodes;",
+   "==Head== pointing to Cake and ==Tail== pointing to Pizza, with Cake's previous pointer and Pizza's next pointer ==null==."
+  ],
+  "sources": [
+   "LL 15",
+   "LLM 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Sketch",
+  "marks": 2,
+  "question": "A singly linked list holds Apple → Cake → Cheese → Chocolate → Fries → Pizza. Sketch the list as a circular linked list.",
+  "answer": [
+   "```\nHead -> [Apple | •] -> [Cake | •] -> [Cheese | •] -> [Chocolate | •] -> [Fries | •] -> [Pizza | •] --+\n          ^                                                                                          |\n          +------------------------------------------------------------------------------------------+\n```",
+   "The nodes linked in order from the ==head== (Apple);",
+   "the ==last node (Pizza) points back to the first node (Apple)== instead of null."
+  ],
+  "sources": [
+   "LL 16",
+   "LLM 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Sketch",
+  "marks": 2,
+  "question": "The linked list Head → Cake → Cheese → Chocolate → Fries → Pizza → null is to have Cheese removed. Sketch the list after the deletion.",
+  "answer": [
+   "```\nHead -> [Cake | •] -> [Chocolate | •] -> [Fries | •] -> [Pizza | null]\n          (Cheese is no longer linked)\n```",
+   "The ==pointer of Cake== (the node ==before== Cheese) is changed to ==point to Chocolate== (the node ==after== Cheese);",
+   "Cheese is ==bypassed / removed==, and the ==order of the other items is preserved==."
+  ],
+  "sources": [
+   "LL 8, 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Sketch",
+  "marks": 3,
+  "question": "A doubly linked list holds Cake ⇄ Cheese ⇄ Choco ⇄ Fries ⇄ Pizza. Sketch the list after Choco has been deleted, showing the pointers that change.",
+  "answer": [
+   "```\nHead -> [null | Cake | •] <-> [• | Cheese | •] <-> [• | Fries | •] <-> [• | Pizza | null] <- Tail\n```",
+   "Cheese's ==next pointer== now points to ==Fries==;",
+   "Fries's ==previous pointer== now points to ==Cheese==;",
+   "Choco is ==no longer linked== from either direction (removed), and the ==order is preserved==."
+  ],
+  "sources": [
+   "LL 15",
+   "LLM 3, 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain why inserting or deleting an element is usually more efficient in a linked list than in an array.",
+  "answer": [
+   "In a linked list you ==only need to update the pointers== of the neighbouring node(s);",
+   "which is a ==constant-time O(1)== operation, assuming you have a ==direct reference== to the node;",
+   "In an array, the elements after the position must be ==shifted== (up to make a gap, or down to close one);",
+   "which takes longer for ==large arrays== (O(n)), as ==many elements may have to move==."
+  ],
+  "sources": [
+   "LLM 8",
+   "LL 7-8",
+   "ODMS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why accessing the nth element of a linked list is slower than accessing the nth element of an array.",
+  "answer": [
+   "A linked list has ==no index==: to get the nth element it must be ==traversed from the head==, following the ==pointers== node by node ==until found==;",
+   "so access time is ==O(n)== and grows with the length of the list / position of the element;",
+   "whereas an array gives ==constant-time O(1)== access through ==indexing== (the address of element n is found directly)."
+  ],
+  "sources": [
+   "LL 17",
+   "LLM 9-10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a linked list can use memory more efficiently than an array.",
+  "answer": [
+   "A linked list ==allocates memory as needed== (when each node is created, at ==runtime==);",
+   "whereas an array ==must allocate memory upfront== for its maximum size;",
+   "so for ==large data sets== or data whose size is ==not known beforehand==, an array may have ==much allocated memory unused==, while the linked list only uses the ==space required==."
+  ],
+  "sources": [
+   "LLM 8",
+   "LL 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why each element of a linked list needs more memory than an element of an array holding the same data.",
+  "answer": [
+   "Each node must store a ==pointer== to the ==next== (and in a doubly linked list also the ==previous==) node as well as the data;",
+   "this is ==additional memory overhead== that an array (which only stores the data, located by ==index==) does not need."
+  ],
+  "sources": [
+   "LLM 9",
+   "LL 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a doubly linked list is suitable for implementing the back and forward buttons of a web browser.",
+  "answer": [
+   "Each visited page is a ==node== with a ==pointer to the previous== page and a ==pointer to the next== page;",
+   "the ==back button== follows the ==previous pointer== and the ==forward button== follows the ==next pointer==;",
+   "because the list can be ==traversed in both directions==, moving either way is ==immediate== (no need to traverse again from the head, as a singly linked list would)."
+  ],
+  "sources": [
+   "LL 15",
+   "LLM 2-3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a circular linked list is suitable for an operating system's time-sharing (round-robin) scheduler.",
+  "answer": [
+   "Each running process is a ==node==; the ==last node points back to the first==;",
+   "so after the last process has had its ==time slice==, the scheduler ==automatically continues with the first== (==cyclic traversal==) without checking for the end of the list;",
+   "processes can be ==added or removed== simply by ==updating pointers== as they start and finish."
+  ],
+  "sources": [
+   "LL 16",
+   "LLC 17",
+   "LLM 4-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why doubly linked lists make insertion and deletion at both ends of a list easy.",
+  "answer": [
+   "Direct references to ==both the head and the tail== nodes are typically maintained;",
+   "so a node can be ==inserted before the head or after the tail== without traversing the list;",
+   "and the ==tail node can be deleted== directly, because its ==previous pointer== gives the node that becomes the ==new tail== (a singly linked list would have to traverse from the head to find it)."
+  ],
+  "sources": [
+   "LLC 16",
+   "LLM 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Explain",
+  "marks": 4,
+  "question": "EcoRide stores the available bikes at each station in a singly linked list instead of a Python list. Explain two advantages of using a linked list for the bike station's system.",
+  "answer": [
+   "==Efficient insertion and deletion== at the beginning or middle ==without shifting elements==;",
+   "... so a bike that is rented can be removed (or a returned bike added) just by ==changing pointers==;",
+   "==Dynamic size== – it ==grows and shrinks as needed==, with ==no need to resize a block of memory==;",
+   "... which suits the ==unknown and frequently changing number of bikes== / constant add/remove operations as bikes are returned and rented."
+  ],
+  "answer_note": "Adapted from the EcoRide question 5 (\"Discuss two advantages...\"). Mark as [2] + [2]: advantage + application to the bike station.",
+  "sources": [
+   "BIKE"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "A music player lets the user skip to the next song or go back to the previous song, and has a \"repeat all\" mode in which the playlist restarts after the last song. Suggest, with reasons, the type of linked list that should be used for the playlist.",
+  "answer": [
+   "A ==doubly circular linked list==;",
+   "==doubly==: each song has a ==previous pointer== so \"previous song\" can go ==backwards== as easily as \"next\";",
+   "==circular==: the ==last song points back to the first==, so \"repeat all\" ==continues from the start== automatically."
+  ],
+  "sources": [
+   "LL 15-16",
+   "LLC 17",
+   "LLM 2-6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate the use of linked lists compared with arrays.",
+  "answer": [
+   "Strength – ==dynamic size==: linked lists can ==grow or shrink during runtime==, which helps when the ==data size is not known beforehand== or can change;",
+   "Strength – ==efficient insertions and deletions==: ==no shifting== of elements, only ==pointers are updated== (==O(1)== given a reference to the node);",
+   "Strength – ==memory efficiency==: memory is ==allocated as needed==, whereas arrays ==allocate upfront== and may leave memory unused;",
+   "Strength – ==flexibility==: easily modified to become ==doubly== or ==circular== linked lists;",
+   "Limitation – ==access time==: accessing an element is ==O(n)== (traverse from the head), whereas arrays give ==O(1)== access by ==index== / ==no random access==;",
+   "Limitation – ==memory overhead==: every node also stores a ==pointer== (two in a doubly linked list);",
+   "Limitation – ==complexity==: pointers must be managed correctly to avoid ==memory leaks== or ==dangling pointers==;",
+   "Conclusion: linked lists are better when the ==size changes often== and there are ==frequent insertions / deletions==; arrays are better when the size is ==known/fixed== and elements need ==frequent random access==."
+  ],
+  "answer_note": "Award up to [3] for strengths, up to [3] for limitations, and [1] for a reasoned conclusion; [6] max. Strengths/limitations must be compared with arrays.",
+  "sources": [
+   "LLM 8-10",
+   "LL 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Evaluate",
+  "marks": 4,
+  "question": "An airport manages the arriving airplanes for each runway in a list sorted by ETA. Evaluate the use of dynamic linked lists compared with static arrays when managing arriving airplanes.",
+  "answer": [
+   "==Memory use==: a dynamic linked list ==efficiently uses memory as needed==, whereas a static array uses a ==fixed amount of memory== which is ==inefficient==;",
+   "==Access==: a linked list has ==only sequential access==, whereas an array allows ==direct access using an array index==;",
+   "==Overflow==: in a linked list the number of elements is ==only limited by the amount of memory available==, whereas in an array ==overflow is a problem== as there is a ==fixed number of elements== allowed;",
+   "==Manipulation==: rearranging a linked list is ==easy by changing pointers== (e.g. inserting a delayed flight in ETA order), whereas rearranging an array ==often involves shifting elements==;",
+   "Conclusion: as flights are ==constantly added, removed and re-ordered== and the number of flights varies, the ==linked list== is more suitable."
+  ],
+  "answer_note": "N18 Option D 16(b) mark scheme: [1] for identifying an issue and [1] for a valid comparison related to it; mark as [2] and [2]. The conclusion is an acceptable extra point.",
+  "sources": [
+   "OD",
+   "ODMS",
+   "LLM 8-9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate EcoRide's decision to store each station's bikes in a singly linked list rather than a Python list.",
+  "context": "EcoRide is a bike-rental company. Each station stores its available bikes in a singly linked list rather than a Python list, so that bikes can be added or removed as they are returned or rented.",
+  "answer": [
+   "Strength: ==efficient insertion and deletion== at the beginning or middle ==without shifting elements== – a returned bike is ==added at the front== just by changing the ==head pointer==;",
+   "Strength: ==dynamic size== – the list ==grows and shrinks as needed== as bikes are returned and rented, with ==no need to resize a block of memory==;",
+   "Strength: ==memory efficiency== when storing an ==unknown or frequently changing number== of bikes;",
+   "Limitation: to find a particular bike (e.g. by ID, or the first needing service) the list must be ==traversed from the head== – ==O(n)== sequential search, no ==index==;",
+   "Limitation: each node needs ==extra memory for its pointer==, and the pointer code is ==more complex== to write and test than using a built-in list;",
+   "Conclusion: as a station holds a ==small number of bikes== that are ==constantly added and removed==, the linked list is a ==reasonable choice==; slower searching matters little for so few bikes."
+  ],
+  "answer_note": "Strength wording from the EcoRide mark scheme. Award up to [3] for strengths, [3] for limitations, [1] for the conclusion; [6] max.",
+  "sources": [
+   "BIKE",
+   "LLM 8-9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate the use of a doubly linked list rather than a singly linked list to store the history of actions for the undo and redo functions of a text editor.",
+  "answer": [
+   "Strength: each node has a ==pointer to its predecessor and successor==, so ==undo== moves ==back== one node and ==redo== moves ==forward== one node directly;",
+   "Strength: ==bidirectional traversal== – with a singly linked list, going back would need a ==traversal from the head== each time (==O(n)==), whereas each step is ==O(1)== here;",
+   "Strength: with ==head and tail== pointers, new actions can be ==added at the end== and old ones ==removed from the start== easily;",
+   "Limitation: every node needs ==additional space for the extra pointer==, so a long history uses ==more memory==;",
+   "Limitation: ==more pointers must be updated== on each insertion/deletion, making the code ==more complex== and error-prone (e.g. ==dangling pointers==);",
+   "Conclusion: as undo/redo needs ==frequent movement in both directions==, the ==doubly linked list is more suitable==; the extra memory per action is small."
+  ],
+  "answer_note": "Award up to [3] for strengths, up to [3] for limitations and [1] for a reasoned conclusion; [6] max.",
+  "sources": [
+   "LL 15",
+   "LLM 2-3, 9",
+   "LLC 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "Discuss",
+  "marks": 4,
+  "question": "A multiplayer game uses a circular linked list to keep track of whose turn it is. Discuss the use of a circular linked list for this purpose.",
+  "answer": [
+   "Each player is a ==node==; the ==last player points back to the first==, so after the last player's turn play ==continues with the first player== automatically (==cyclic traversal==);",
+   "The current turn can start from ==any node== and all players are visited, and a player who ==leaves== can be removed by ==updating pointers==;",
+   "However, because there is ==no null at the end==, any traversal (e.g. to display all players) must ==stop when it returns to the starting node==, otherwise it ==loops forever==;",
+   "Conclusion: the circular linked list is ==well suited== to repeated turn-taking, provided the traversal stopping condition is handled correctly."
+  ],
+  "answer_note": "Award [1] per point, including at least one limitation and a conclusion, up to [4].",
+  "sources": [
+   "LL 16",
+   "LLM 4-7",
+   "LLC 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.2",
+  "command": "To what extent",
+  "marks": 6,
+  "question": "To what extent is a linked list a better choice than an array for the library's loan records?",
+  "context": "A school library stores its loan records in a linked list. New loans are added and returned loans removed many times a day, and staff often need to display the record at a given position (e.g. the 500th loan).",
+  "answer": [
+   "Linked list: new loans can be ==added and returned loans removed== by ==updating pointers== only – ==no shifting== of the other records (==O(1)== once the position is reached);",
+   "Linked list: ==dynamic size== – it ==grows and shrinks at runtime==, so there is ==no fixed maximum== and ==no overflow== as the number of loans varies;",
+   "Linked list: ==memory is allocated as needed==, whereas an array must ==allocate memory upfront== and may waste space;",
+   "However: displaying the 500th record needs a ==traversal from the head== through 499 nodes – ==O(n) sequential access== – whereas an array gives ==O(1) direct access by index==;",
+   "However: each record needs ==extra memory for its pointer== and the pointer handling is ==more complex== to program;",
+   "Conclusion: the linked list is better ==only to an extent==: it suits the ==frequent insertions and deletions==, but an array suits the ==frequent positional access==; for a large number of loans the slow O(n) access may outweigh the benefits, so the choice depends on which operation is more common."
+  ],
+  "answer_note": "Award up to [5] for points on both sides applied to the library, and [1] for a reasoned, supported conclusion; [6] max.",
+  "sources": [
+   "LLM 8-10",
+   "LL 17",
+   "ODMS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "List",
+  "marks": 2,
+  "question": "List the four basic operations on a linked list.",
+  "answer": [
+   "==Insertion==;",
+   "==Deletion==;",
+   "==Traversal==;",
+   "==Search==."
+  ],
+  "answer_note": "Award [1] for any two, [2] for all four.",
+  "sources": [
+   "LL 1",
+   "LLC 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "State",
+  "marks": 1,
+  "question": "State the value given to the head attribute when a new, empty LinkedList object is created.",
+  "answer": [
+   "==None== (null) – the list has ==no first node==."
+  ],
+  "sources": [
+   "LLC 5-6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Identify",
+  "marks": 1,
+  "question": "Identify which statement (A–D) about the worst-case time complexity of SLL.del() and DLL.del() is true.",
+  "context": "SLL.del() deletes a node from a singly linked list, and DLL.del() deletes a node from a doubly linked list; each is given a pointer to the node to delete and a pointer to the head of the list. Each list has n nodes.\n\n- A. SLL.del() is O(1) and DLL.del() is O(n)\n- B. SLL.del() is O(n) and DLL.del() is O(1)\n- C. Both SLL.del() and DLL.del() are O(log n)\n- D. Both SLL.del() and DLL.del() are O(1)",
+  "answer": [
+   "==B==: SLL.del() is ==O(n)== and DLL.del() is ==O(1)==."
+  ],
+  "answer_note": "Reason: the singly linked list must be traversed from the head to find the node before the one being deleted; the doubly linked node already has a pointer to its predecessor.",
+  "sources": [
+   "LLX"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Outline",
+  "marks": 3,
+  "question": "Outline the attributes of the Node class and the LinkedList class used to implement a singly linked list.",
+  "answer": [
+   "Node: ==data== – the value stored, ==passed in as a parameter== when the node is created;",
+   "Node: ==pointer== (next) – the reference to the next node, ==set to None to begin==;",
+   "LinkedList: ==head== – a reference to the ==first node==, ==set to None to begin== (empty list)."
+  ],
+  "sources": [
+   "LLC 3-6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Outline",
+  "marks": 2,
+  "question": "When deleting a node from a singly linked list, the algorithm keeps track of the node before the current node. Outline why.",
+  "answer": [
+   "To remove a node, the ==node before it== must have its ==pointer changed== to the node ==after== it;",
+   "a singly linked node has ==no pointer to its predecessor==, so the previous node must be ==remembered during the traversal== (or checked via current.pointer)."
+  ],
+  "sources": [
+   "LL 8",
+   "LLC 11-12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how a value is searched for in a circular linked list.",
+  "answer": [
+   "==Traverse from the head==, ==comparing each node's value== with the target, stopping if it is ==found==;",
+   "if the traversal ==arrives back at the head== without a match, the whole list has been checked and the value is ==not present==."
+  ],
+  "sources": [
+   "LLM 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how searching a doubly linked list can differ from searching a singly linked list.",
+  "answer": [
+   "A doubly linked list can be searched ==from either end==: forwards from the ==head== (next pointers) or backwards from the ==tail== (previous pointers);",
+   "whereas a singly linked list can only be searched ==from the head==, forwards; both still need a ==sequential search== (O(n))."
+  ],
+  "sources": [
+   "LLC 16",
+   "LLM 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how a new node is inserted at the head (start) of a singly linked list.",
+  "answer": [
+   "==Create a new node== containing the data (pointer None);",
+   "set the ==new node's pointer== to the ==current head== (the old first node);",
+   "==update the head== to point to the ==new node==."
+  ],
+  "sources": [
+   "LLC 7",
+   "BIKE"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how a new node is inserted at the end of a singly linked list.",
+  "answer": [
+   "==Create a new node== with the data and its ==pointer set to None== (null);",
+   "if the list is ==empty== (head is None), ==set the head to the new node== and stop;",
+   "otherwise ==start at the head== and ==follow the pointers== until reaching the ==last node== (whose pointer is None);",
+   "update the ==last node's pointer== so it ==points to the new node==."
+  ],
+  "sources": [
+   "LL 6",
+   "LLC 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how a new item is inserted in the correct position in a sorted singly linked list.",
+  "answer": [
+   "==Create a new node== for the item;",
+   "if the list is ==empty==, or the item is ==smaller than the head's data==, point the new node at the old head and ==make it the new head==;",
+   "otherwise ==traverse from the head==, keeping track of the ==previous node==, until reaching a node whose data is ==greater than the new item== (or the ==end== of the list);",
+   "set the ==new node's pointer== to that ==next node==, and change the ==previous node's pointer== to point to the ==new node==."
+  ],
+  "answer_note": "The slide: \"work out where you want it, adjust the node that is currently there to point to the new node, then tell the new node to point to the next node in the list\".",
+  "sources": [
+   "LL 7, 10",
+   "LLC 10-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how a node holding a given value is deleted from a singly linked list.",
+  "answer": [
+   "If the list is empty, there is nothing to delete; if the ==head node holds the value==, ==set head to the head's next pointer== (the second node);",
+   "otherwise ==traverse from the head== until the ==next node's data equals the value== (or the end of the list is reached);",
+   "if found, ==adjust the pointer== of the node ==before== it to ==point to the node after it== (current.pointer = current.pointer.pointer);",
+   "the node is ==bypassed / removed== and the ==order of the other items is preserved==; if the value is not found the list is unchanged."
+  ],
+  "sources": [
+   "LL 8, 12",
+   "LLC 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how a singly linked list is traversed.",
+  "answer": [
+   "Set a ==current pointer to the head==;",
+   "while current is ==not None/null==: ==process== (e.g. output or store) ==current's data==, then move to the ==next node== (current = current.pointer);",
+   "the traversal ==stops when the null pointer== at the end of the list is reached, giving the items ==in the order of the pointers==."
+  ],
+  "sources": [
+   "LLC 8, 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how a linear search is carried out on a singly linked list to check whether a value is present.",
+  "answer": [
+   "Start with ==current at the head==;",
+   "while current is not None, ==compare current's data with the value==: if equal, ==return True== (found);",
+   "otherwise move to the ==next node== (follow the pointer); if the ==end (null) is reached==, ==return False== (not found)."
+  ],
+  "sources": [
+   "LLC 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Describe",
+  "marks": 6,
+  "question": "Describe how the function findNodePath() will search for the data item and return the required message.",
+  "context": "Barney stores a linked list of up to 10 data items in an array. Each node has a data value and a pointer to the next item; a null pointer is stored as -1, and headPointer holds the index of the first node. The function findNodePath() takes the data item to find as a parameter and follows the pointers to find the required node. It returns, as one string, the array indexes of all the nodes it visits joined to a suitable message stating whether the data was found or not found.",
+  "answer": [
+   "==Initialise== the ==message string==;",
+   "==Start with the headPointer==;",
+   "==Check if the headPointer is null== (-1) ... ==return that the list is empty==;",
+   "Check the ==pointer== of the node at headPointer; if it is ==not null / -1 / the last element==;",
+   "==Loop== through ==all the linked-list elements== ...",
+   "... ==concatenating the pointer== (index visited) ==to the message==;",
+   "... ==replacing the pointer with the current node's pointer== each time;",
+   "... if the ==data is found==, concatenate the pointer and ==\"found\"== to the message and ==return== it;",
+   "... if the loop ends and the data item is ==not found==, concatenate ==\"not found\"== to the message and ==return== it."
+  ],
+  "answer_note": "1 mark per bullet, to max [6].",
+  "sources": [
+   "LLX"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how a new node is inserted at the head of a singly circular linked list.",
+  "answer": [
+   "The ==new node's next pointer== is set to ==the old head node==;",
+   "the ==last node's next pointer== (which pointed to the old head) is ==updated to point to the new node==;",
+   "the ==head== is updated so the ==new node becomes the new head==."
+  ],
+  "sources": [
+   "LLM 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how the head node is deleted from a singly circular linked list.",
+  "answer": [
+   "The ==second node becomes the new head== (head = old head's next);",
+   "the ==tail's (last node's) next pointer is updated== to point to the ==new head==, to ==maintain the circular structure==;",
+   "the old head is now ==unreachable== (removed); if it was the ==only node==, the list becomes ==empty== (head = null)."
+  ],
+  "answer_note": "The slide phrases it as \"the head's next pointer must be adjusted to the second node, which becomes the new head\"; the effect is that head moves to the second node. The single-node case is standard knowledge.",
+  "sources": [
+   "LLM 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how all the nodes of a circular linked list are traversed exactly once.",
+  "answer": [
+   "==Start at the head== and process its data;",
+   "follow the ==next pointers==, processing each node;",
+   "==stop when the pointer leads back to the head== (the start node), because there is ==no null pointer== and traversal could otherwise ==continue indefinitely==."
+  ],
+  "sources": [
+   "LLM 7",
+   "LLC 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Describe",
+  "marks": 4,
+  "question": "A doubly linked list maintains head and tail pointers. Describe how a new node is inserted at the end (after the tail).",
+  "answer": [
+   "==Create the new node==, with its ==next pointer null==;",
+   "set the ==new node's previous pointer== to the ==current tail==;",
+   "set the ==current tail's next pointer== to the ==new node==;",
+   "==update the tail== to point to the ==new node== (if the list was empty, set ==head and tail== to the new node)."
+  ],
+  "answer_note": "The slides state that insertion after the tail uses the direct tail reference; the individual pointer steps are standard knowledge.",
+  "sources": [
+   "LLC 16",
+   "LLM 3, 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how a new node is inserted between two existing nodes, A and B (where B follows A), in a doubly linked list.",
+  "answer": [
+   "Create the new node N; set ==N's previous pointer to A== and ==N's next pointer to B==;",
+   "set ==A's next pointer to N==;",
+   "set ==B's previous pointer to N==;",
+   "so ==four pointers== are set and the list can still be traversed ==in both directions== (A ⇄ N ⇄ B)."
+  ],
+  "answer_note": "Not on the slides: they describe doubly linked insertion only at the ends (LLC 16, LLM 6). Standard algorithm.",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how a node X is deleted from the middle of a doubly linked list.",
+  "answer": [
+   "Locate X by ==traversing== from the head (or tail);",
+   "set the ==next pointer of X's predecessor== to ==X's successor==;",
+   "set the ==previous pointer of X's successor== to ==X's predecessor==;",
+   "X is now ==not linked in either direction== and is removed; (if X is the ==head== or ==tail==, the head/tail pointer is updated instead)."
+  ],
+  "answer_note": "LLM 7 states that in a doubly linked list both the next and previous pointers must be adjusted; the step-by-step detail is standard.",
+  "sources": [
+   "LLM 7",
+   "LLC 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe how a doubly linked list is traversed backwards.",
+  "answer": [
+   "==Start at the tail== (last node);",
+   "follow each node's ==previous pointer== (processing each node) until the ==null== previous pointer of the ==head== is reached."
+  ],
+  "sources": [
+   "LLC 16",
+   "LLM 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the classes, attributes and methods needed to implement a singly linked list ADT using object-oriented programming.",
+  "answer": [
+   "A ==Node class== with attributes ==data== (passed in as a parameter) and ==pointer== (set to None to begin);",
+   "A ==LinkedList class== with an attribute ==head== (set to None to begin);",
+   "LinkedList ==insert== methods – pass the data to insert as a parameter: ==insert at start==, ==insert at end==, ==insert in order==;",
+   "LinkedList ==remove== (pass the data to remove), ==traverse== (return the list in the order of the pointers) and ==search== (check if the data passed is in the list) methods."
+  ],
+  "sources": [
+   "LLC 2-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how a new node is inserted after the tail of a doubly circular linked list.",
+  "answer": [
+   "The ==new node's previous pointer== is set to the ==original tail==, and its ==next pointer== to the ==head==;",
+   "the ==original tail's next pointer== is changed to the ==new node== (the new node ==follows the original tail==);",
+   "the ==head's previous pointer== is changed to the ==new node== (the ==head follows it==), maintaining the ==circular structure==;",
+   "the ==tail== reference is updated to the ==new node==."
+  ],
+  "answer_note": "LLM 6: \"the new node must be linked such that it follows the original tail and the head follows it, maintaining the circular structure\".",
+  "sources": [
+   "LLM 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how the tail node is deleted from a singly circular linked list.",
+  "answer": [
+   "==Traverse from the head== to find the ==node before the tail== (the node whose next pointer is the tail);",
+   "set that node's ==next pointer to the head==, so the ==new tail correctly points back to the head==;",
+   "the old tail is no longer linked (removed) and the ==tail== reference (if kept) is updated to the new tail."
+  ],
+  "sources": [
+   "LLM 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace the traversal of the linked list shown, starting from HeadPointer, recording the index and item of each node visited.",
+  "context": "A sorted linked list is stored in an array of nodes. A null pointer is stored as -1.\n\n| Index | Item | Pointer |\n|---|---|---|\n| 0 | Chocolate | 2 |\n| 1 | Pizza | -1 |\n| 2 | Fries | 1 |\n| 3 | Apple | 5 |\n| 4 | Cheese | 0 |\n| 5 | Cake | 4 |\n| 6 |  | 7 |\n| 7 |  | -1 |\n\nHeadPointer = 3, FreeListPointer = 6",
+  "answer": [
+   "| Step | Index | Item | Pointer |\n|---|---|---|---|\n| 1 | 3 | Apple | 5 |\n| 2 | 5 | Cake | 4 |\n| 3 | 4 | Cheese | 0 |\n| 4 | 0 | Chocolate | 2 |\n| 5 | 2 | Fries | 1 |\n| 6 | 1 | Pizza | -1 |",
+   "Start at ==HeadPointer = 3== (==Apple==) and follow each ==pointer== to the next index;",
+   "Order: ==Apple, Cake, Cheese, Chocolate, Fries, Pizza==;",
+   "Stop at Pizza because its pointer is ==-1 (null)==."
+  ],
+  "answer_note": "Award [1] for starting at index 3, [1] for the correct order, [1] for stopping at -1.",
+  "sources": [
+   "LL 9, 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Trace",
+  "marks": 2,
+  "question": "Using the table shown, trace the free list, stating the indexes of the unused elements and how the end of the free list is identified.",
+  "context": "A sorted linked list is stored in an array of nodes. A null pointer is stored as -1.\n\n| Index | Item | Pointer |\n|---|---|---|\n| 0 | Chocolate | 2 |\n| 1 | Pizza | -1 |\n| 2 | Fries | 1 |\n| 3 | Apple | 5 |\n| 4 | Cheese | 0 |\n| 5 | Cake | 4 |\n| 6 |  | 7 |\n| 7 |  | -1 |\n\nHeadPointer = 3, FreeListPointer = 6",
+  "answer": [
+   "Start at ==FreeListPointer = 6==; element 6's pointer gives ==7==;",
+   "element 7's pointer is ==-1==, the ==end of the free list==: free elements are ==6 and 7==."
+  ],
+  "sources": [
+   "LL 11, 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace the statements at the end of the code shown and state the three lines of output.",
+  "context": "```python\nclass Node:\n    def __init__(self, data):\n        self.data = data\n        self.pointer = None\n\nclass LinkedList:\n    def __init__(self):\n        self.head = None\n\n    def insert_at_head(self, data):\n        new_node = Node(data)\n        new_node.pointer = self.head\n        self.head = new_node\n\n    def delete(self, value):\n        if self.head:\n            if self.head.data == value:\n                self.head = self.head.pointer\n            else:\n                current = self.head\n                while current.pointer != None and current.pointer.data != value:\n                    current = current.pointer\n                if current.pointer:\n                    current.pointer = current.pointer.pointer\n\n    def traverse2(self):\n        linked = \"\"\n        current = self.head\n        while current:\n            linked += str(current.data) + \" --> \"\n            current = current.pointer\n        linked += \"Null\"\n        return linked\n```\n\nThe following statements are then executed:\n```python\nL = LinkedList()\nL.insert_at_head(5)\nL.insert_at_head(8)\nL.insert_at_head(2)\nprint(L.traverse2())\nL.delete(8)\nprint(L.traverse2())\nL.delete(9)\nprint(L.traverse2())\n```",
+  "answer": [
+   "`2 --> 8 --> 5 --> Null` – each insert_at_head puts the new node ==in front of the old head==, so the ==last inserted is first==;",
+   "`2 --> 5 --> Null` – delete(8): 8 is not the head, so the loop stops at ==2== (whose next node holds 8) and ==2's pointer is set to 5== (8 bypassed);",
+   "`2 --> 5 --> Null` – delete(9): the loop reaches the ==end of the list==, current.pointer is None so ==nothing changes== (value not found)."
+  ],
+  "sources": [
+   "LLC 7, 12, 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace the method search2 for each of the calls L.search2(\"Peter\"), L.search2(\"Sam\") and L.search2(\"Dan\"), stating the value returned.",
+  "context": "A LinkedList object L holds Emily → Peter → Sam → None.\n```python\ndef search2(self, value):\n    current = self.head\n    position = 0\n    while current:\n        if current.data == value:\n            return position\n        current = current.pointer\n        position += 1\n    return -1  # Not found\n```",
+  "answer": [
+   "L.search2(\"Peter\") returns ==1== (Emily is position 0, Peter position 1);",
+   "L.search2(\"Sam\") returns ==2== (the ==last node==, after 3 comparisons);",
+   "L.search2(\"Dan\") returns ==-1== – every node is compared and the ==end of the list== (None) is reached, so ==not found==."
+  ],
+  "sources": [
+   "LLC 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Trace",
+  "marks": 4,
+  "question": "Trace the function mystery, using a trace table, when it is called with the head of the linked list 12 → 7 → 4 → 9 → 6 → None, and state the value returned.",
+  "context": "```python\ndef mystery(head):\n    total = 0\n    count = 0\n    current = head\n    while current is not None:\n        if current.data % 2 == 0:\n            total = total + current.data\n        count = count + 1\n        current = current.pointer\n    return total, count\n```",
+  "answer": [
+   "| current.data | even? | total | count |\n|---|---|---|---|\n| 12 | True | 12 | 1 |\n| 7 | False | 12 | 2 |\n| 4 | True | 16 | 3 |\n| 9 | False | 16 | 4 |\n| 6 | True | 22 | 5 |",
+   "total increases only for ==even== values (12, 4, 6); count increases for ==every node==;",
+   "the loop stops when current becomes ==None== (after the node holding 6);",
+   "returns ==(22, 5)== – the ==sum of the even values== and the ==number of nodes==."
+  ],
+  "sources": [
+   "LLC 8, 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Trace",
+  "marks": 5,
+  "question": "Trace the following calls on a BikeList that is initially empty, stating what each call returns and the order of the list after each removal. Bikes are added with addBike in this order: B1 (battery 80, \"Good\"), B2 (15, \"Needs Service\"), B3 (60, \"Damaged\"), B4 (30, \"Needs Service\"). Then: countBikes(); searchService(); removeBike(\"B2\"); removeBike(\"B9\"); removeBike(\"B4\").",
+  "context": "EcoRide keeps the bikes at a station in a singly linked list. Each node's `data` is a Bike object with attributes `bikeId`, `battery` and `condition`.\n\n```python\nclass BikeList:\n    def __init__(self):\n        self.head = None\n\n    def addBike(self, bike):\n        newNode = Node(bike)\n        newNode.next = self.head\n        self.head = newNode\n\n    def countBikes(self):\n        count = 0\n        current = self.head\n        while current is not None:\n            count += 1\n            current = current.next\n        return count\n\n    def searchService(self):\n        current = self.head\n        while current is not None:\n            if current.data.condition == \"Needs Service\":\n                return current.data\n            current = current.next\n        return None\n\n    def removeBike(self, bikeId):\n        current = self.head\n        previous = None\n        while current is not None:\n            if current.data.bikeId == bikeId:\n                if previous is None:\n                    self.head = current.next\n                else:\n                    previous.next = current.next\n                return True\n            previous = current\n            current = current.next\n        return False\n```",
+  "answer": [
+   "After the adds the list is ==B4 → B3 → B2 → B1== (addBike inserts at the ==head==); countBikes() returns ==4==;",
+   "searchService() returns the ==B4== Bike object (the ==first== node from the head whose condition is \"Needs Service\");",
+   "removeBike(\"B2\") returns ==True==; previous (B3)'s next is set to B1: list ==B4 → B3 → B1==;",
+   "removeBike(\"B9\") returns ==False== – the ==whole list is traversed== without a match, list unchanged;",
+   "removeBike(\"B4\") returns ==True==; B4 is the head (previous is None), so ==head = B3==: list ==B3 → B1==."
+  ],
+  "sources": [
+   "BIKE"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Trace",
+  "marks": 4,
+  "question": "Trace the call process(runway1, 0), recording i, the flight id and the output.",
+  "context": "An airport's linked list runway1 holds Arrival objects: KL1102 (STA 11:05, delay 0) → MH9077 (STA 11:45, delay 45) → LH8803 (STA 12:55, delay 0). get(i) returns the object at position i, size() returns the number of objects, and get_eta() returns the estimated time of arrival (STA + delay).\n```python\ndef process(my_list, i):\n    if i < my_list.size():\n        process(my_list, i + 1)\n        print(my_list.get(i).get_eta())\n```",
+  "answer": [
+   "| i | id | output |\n|---|---|---|\n| 0 | KL1102 | |\n| 1 | MH9077 | |\n| 2 | LH8803 | |\n| 3 | – | |\n| 2 | LH8803 | 12:55 |\n| 1 | MH9077 | 12:30 |\n| 0 | KL1102 | 11:05 |",
+   "Correct ==recursion levels i==, including ==i = 3== (base case: 3 is not < size, so nothing happens);",
+   "Correct ==flight ids== for each level;",
+   "==12:55== and ==11:05== output in the correct order (first and last);",
+   "==12:30== (MH9077's ==ETA==, 11:45 + 45 minutes delay) output in the correct order – the list is printed in ==reverse==."
+  ],
+  "answer_note": "N18 Option D 16(d)(ii), [4]: [1] each for the recursion levels, ids, 12:55/11:05 order and 12:30. There are many ways to trace a recursive algorithm. Python version of the Java method.",
+  "sources": [
+   "OD",
+   "ODMS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Trace",
+  "marks": 2,
+  "question": "A circular linked list is stored in an array: index 0 Chocolate (pointer 2), 1 Pizza (3), 2 Fries (1), 3 Apple (5), 4 Cheese (0), 5 Cake (4); the head is index 3. Trace a traversal that starts at Cheese and visits every node exactly once, stating the order of items.",
+  "answer": [
+   "Cheese (4) → ==Chocolate== (0) → ==Fries== (2) → ==Pizza== (1) → ==Apple== (3) → ==Cake== (5);",
+   "Cake's pointer leads back to ==4 (Cheese, the start node)==, so the traversal ==stops== there."
+  ],
+  "sources": [
+   "LL 16",
+   "LLM 4, 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Trace",
+  "marks": 4,
+  "question": "A doubly linked list holds A ⇄ B ⇄ C, with head pointing to A and tail pointing to C. A node D is inserted at the end, and then the head node is deleted. Trace the operations and state the final values of head, tail and each node's previous and next pointers.",
+  "answer": [
+   "Insert D at the end: ==C.next = D==, ==D.prev = C==, D.next = null, ==tail = D==;",
+   "Delete the head (A): ==head = B== (A's next), and ==B.prev = null==;",
+   "Final: head → B; B (prev ==null==, next C); C (prev B, next D); D (prev C, next ==null==); tail → D;",
+   "Resulting list ==B ⇄ C ⇄ D==."
+  ],
+  "sources": [
+   "LLC 16",
+   "LLM 3, 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Construct",
+  "marks": 3,
+  "question": "Bread is to be inserted into the linked list shown, keeping it in alphabetical order. Construct the rows of the table and the pointer values that change.",
+  "context": "A sorted linked list is stored in an array of nodes. A null pointer is stored as -1.\n\n| Index | Item | Pointer |\n|---|---|---|\n| 0 | Chocolate | 2 |\n| 1 | Pizza | -1 |\n| 2 | Fries | 1 |\n| 3 | Apple | 5 |\n| 4 | Cheese | 0 |\n| 5 | Cake | 4 |\n| 6 |  | 7 |\n| 7 |  | -1 |\n\nHeadPointer = 3, FreeListPointer = 6",
+  "answer": [
+   "Bread is stored in the ==first free element, index 6== (taken from the ==FreeListPointer==): Item ==Bread==, Pointer ==5== (Cake);",
+   "==Apple's pointer== (index 3) changes from 5 to ==6==, so Apple → Bread → Cake;",
+   "==FreeListPointer== becomes ==7==; ==HeadPointer stays 3==."
+  ],
+  "sources": [
+   "LL 10-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Construct",
+  "marks": 3,
+  "question": "Almond is to be inserted into the linked list shown, keeping it in alphabetical order. Construct the changes to the table, HeadPointer and FreeListPointer.",
+  "context": "A sorted linked list is stored in an array of nodes. A null pointer is stored as -1.\n\n| Index | Item | Pointer |\n|---|---|---|\n| 0 | Chocolate | 2 |\n| 1 | Pizza | -1 |\n| 2 | Fries | 1 |\n| 3 | Apple | 5 |\n| 4 | Cheese | 0 |\n| 5 | Cake | 4 |\n| 6 |  | 7 |\n| 7 |  | -1 |\n\nHeadPointer = 3, FreeListPointer = 6",
+  "answer": [
+   "Almond is stored in the ==free element at index 6==, with Pointer ==3== (it points to ==Apple==, the old first item);",
+   "Almond comes ==before Apple==, so it becomes the ==new first node==: ==HeadPointer = 6==;",
+   "==FreeListPointer = 7==; no other pointers change."
+  ],
+  "sources": [
+   "LL 9-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Construct",
+  "marks": 3,
+  "question": "Waffle is to be inserted into the linked list shown, keeping it in alphabetical order. Construct the changes to the table and the pointers.",
+  "context": "A sorted linked list is stored in an array of nodes. A null pointer is stored as -1.\n\n| Index | Item | Pointer |\n|---|---|---|\n| 0 | Chocolate | 2 |\n| 1 | Pizza | -1 |\n| 2 | Fries | 1 |\n| 3 | Apple | 5 |\n| 4 | Cheese | 0 |\n| 5 | Cake | 4 |\n| 6 |  | 7 |\n| 7 |  | -1 |\n\nHeadPointer = 3, FreeListPointer = 6",
+  "answer": [
+   "Waffle is stored in the ==free element at index 6== with Pointer ==-1== (it becomes the ==last node==);",
+   "==Pizza's pointer== (index 1) changes from -1 to ==6==;",
+   "==FreeListPointer = 7==; ==HeadPointer stays 3==."
+  ],
+  "sources": [
+   "LL 9-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Using the linked list shown, Apple is deleted and then Cheese is deleted. Deleted elements are returned to the front of the free list. Construct the final values of HeadPointer, FreeListPointer and every pointer that changes.",
+  "context": "A sorted linked list is stored in an array of nodes. A null pointer is stored as -1.\n\n| Index | Item | Pointer |\n|---|---|---|\n| 0 | Chocolate | 2 |\n| 1 | Pizza | -1 |\n| 2 | Fries | 1 |\n| 3 | Apple | 5 |\n| 4 | Cheese | 0 |\n| 5 | Cake | 4 |\n| 6 |  | 7 |\n| 7 |  | -1 |\n\nHeadPointer = 3, FreeListPointer = 6",
+  "answer": [
+   "Deleting Apple (the ==first node==): ==HeadPointer = 5== (Apple's pointer, i.e. Cake);",
+   "Deleting Cheese: the node before it, ==Cake (index 5)==, takes Cheese's pointer: Cake's pointer = ==0== (Chocolate);",
+   "Freed elements join the free list: index 3's pointer = ==6==, then index 4's pointer = ==3==, so ==FreeListPointer = 4== (free list 4 → 3 → 6 → 7);",
+   "Resulting list: ==Cake → Chocolate → Fries → Pizza==."
+  ],
+  "answer_note": "The slides show the head and Cake pointer changes (LL 12) but not how freed elements rejoin the free list; returning them to the front of the free list is the standard method (stated in the question).",
+  "sources": [
+   "LL 11-12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Construct",
+  "marks": 6,
+  "question": "Construct the final table, HeadPointer and FreeListPointer after the items Dog, Cat, Eel and Ant are inserted in that order, each into the first free element, keeping the list in alphabetical order.",
+  "context": "A linked list is stored in an array of 6 elements (indexes 0–5) and is initially empty: HeadPointer = -1, FreeListPointer = 0, and each element's pointer holds the next index (element 5's pointer is -1, null).",
+  "answer": [
+   "| Index | Item | Pointer |\n|---|---|---|\n| 0 | Dog | 2 |\n| 1 | Cat | 0 |\n| 2 | Eel | -1 |\n| 3 | Ant | 1 |\n| 4 |  | 5 |\n| 5 |  | -1 |",
+   "Dog stored at ==index 0==, Cat at ==1==, Eel at ==2==, Ant at ==3== (each taken from the ==free list==);",
+   "==HeadPointer = 3== (Ant is first alphabetically);",
+   "Pointers: Ant → ==1== (Cat), Cat → ==0== (Dog), Dog → ==2== (Eel), Eel → ==-1== (end);",
+   "==FreeListPointer = 4==, with element 4 → 5 → -1 still free."
+  ],
+  "sources": [
+   "LL 11, 13-14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce what happens when insert_at_end(\"A\") is called on an empty list, and how this could be fixed.",
+  "context": "The method below is from a LinkedList class (Node objects have attributes data and pointer).\n```python\ndef insert_at_end(self, data):\n    new_node = Node(data)\n    if not self.head:\n        self.head = new_node\n    current = self.head\n    while current.pointer:\n        current = current.pointer\n    current.pointer = new_node\n```",
+  "answer": [
+   "The list is empty, so ==head is set to the new node==; but the method ==does not stop== there;",
+   "current = head (the new node), the while loop does not run, and ==current.pointer = new_node== makes the new node ==point to itself==;",
+   "any traversal then ==loops forever== (a circular self-loop); fix: ==return== after setting the head (or put the traversal in an ==else== branch)."
+  ],
+  "answer_note": "This is the version of insert_at_end on LLC 9: it works for a non-empty list but has this error for an empty list.",
+  "sources": [
+   "LLC 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "A LinkedList L holds 3 → 7 → 3 → 9 → None. Using the delete method shown, deduce the contents of L after L.delete(3) is called once.",
+  "context": "```python\nclass Node:\n    def __init__(self, data):\n        self.data = data\n        self.pointer = None\n\nclass LinkedList:\n    def __init__(self):\n        self.head = None\n\n    def insert_at_head(self, data):\n        new_node = Node(data)\n        new_node.pointer = self.head\n        self.head = new_node\n\n    def delete(self, value):\n        if self.head:\n            if self.head.data == value:\n                self.head = self.head.pointer\n            else:\n                current = self.head\n                while current.pointer != None and current.pointer.data != value:\n                    current = current.pointer\n                if current.pointer:\n                    current.pointer = current.pointer.pointer\n\n    def traverse2(self):\n        linked = \"\"\n        current = self.head\n        while current:\n            linked += str(current.data) + \" --> \"\n            current = current.pointer\n        linked += \"Null\"\n        return linked\n```",
+  "answer": [
+   "The ==head holds 3==, so ==head = head.pointer==;",
+   "L becomes ==7 → 3 → 9 → None== – only the ==first occurrence== is deleted."
+  ],
+  "sources": [
+   "LLC 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why deleting a given node is O(n) in a singly linked list but O(1) in a doubly linked list, when a pointer to the node is given.",
+  "answer": [
+   "To delete a node, the ==node before it== must have its ==next pointer changed== to the node after it;",
+   "in a ==singly linked list== a node has ==no pointer to its predecessor==, so the list must be ==traversed from the head== to find it – up to n steps, ==O(n)==;",
+   "in a ==doubly linked list== the node's ==previous pointer== gives the predecessor directly, so only a ==fixed number of pointers== are updated – ==O(1)==."
+  ],
+  "sources": [
+   "LLX",
+   "LLM 8",
+   "LL 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "When inserting a new node N after node P in a singly linked list, N's pointer should be set to P's next node before P's pointer is changed to N. Explain why.",
+  "answer": [
+   "P's pointer holds the ==only reference== to the ==rest of the list== after P;",
+   "if P's pointer is ==overwritten first== (P → N), the reference to the next node is ==lost== and N cannot be linked to it;",
+   "so the rest of the list becomes ==unreachable== (lost data / a ==memory leak==); setting ==N.pointer = P.pointer first== keeps it linked."
+  ],
+  "answer_note": "Not on the slides as a rule: the slides warn that pointers must be managed correctly to prevent memory leaks (LLM 9); the slide code (LLC 11) avoids the problem by keeping a separate reference, current, to the next node.",
+  "sources": [
+   "LLM 9",
+   "LL 7"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why inserting a new head into a singly circular linked list takes longer than inserting a new head into an ordinary singly linked list, unless a tail pointer is kept.",
+  "answer": [
+   "In a circular list the ==last node's next pointer== must be ==updated to point to the new head==;",
+   "without a tail pointer, the last node can only be found by ==traversing the whole list from the head== – ==O(n)==;",
+   "in an ordinary singly linked list only the ==new node's pointer and the head== change – ==O(1)==; keeping a ==tail pointer== makes the circular insertion O(1) too."
+  ],
+  "sources": [
+   "LLM 6-7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why traversal of a circular linked list needs a different stopping condition from traversal of a singly linked list.",
+  "answer": [
+   "In a singly linked list the traversal stops at the ==null pointer== of the ==last node==;",
+   "in a circular list the last node ==points back to the head==, so there is ==no null pointer==;",
+   "the traversal must ==stop when it returns to the start / head node==, otherwise it would ==continue indefinitely==."
+  ],
+  "sources": [
+   "LLM 5, 7",
+   "LLC 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "When a linked list is stored in an array, a free list is maintained alongside the list of data. Explain the purpose of the free list.",
+  "answer": [
+   "The free list ==links together the unused elements== of the array, starting from the ==FreeList pointer==;",
+   "when a node is ==inserted==, the element at the front of the free list is ==taken== for the new data (and the FreeList pointer moves to the next free element), so free space is found ==without searching the array==;",
+   "when a node is ==deleted==, its element is ==returned to the free list== so it can be ==reused==; the free list being empty (FreeList pointer -1) shows the ==array is full==."
+  ],
+  "answer_note": "The slides show the FreeList pointer (LL 11) but not how deleted elements are returned or the full condition; these are standard.",
+  "sources": [
+   "LL 11, 13"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain the benefit of a doubly linked list keeping a tail pointer as well as a head pointer.",
+  "answer": [
+   "The tail gives ==direct access to the last node==;",
+   "so a node can be ==inserted after the tail== or the ==tail deleted== without ==traversing== the list from the head (==O(1)== instead of O(n));",
+   "and the list can be ==traversed backwards== from the tail (following the previous pointers)."
+  ],
+  "sources": [
+   "LLC 16",
+   "LLM 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.3",
+  "command": "Suggest",
+  "marks": 2,
+  "question": "EcoRide now wants returned bikes to be added at the end of each station's linked list, so that the bike waiting longest is rented first. Suggest a change to the BikeList class that would let bikes be added at the end without traversing the list.",
+  "context": "EcoRide keeps the bikes at a station in a singly linked list. Each node's `data` is a Bike object with attributes `bikeId`, `battery` and `condition`.\n\n```python\nclass BikeList:\n    def __init__(self):\n        self.head = None\n\n    def addBike(self, bike):\n        newNode = Node(bike)\n        newNode.next = self.head\n        self.head = newNode\n\n    def countBikes(self):\n        count = 0\n        current = self.head\n        while current is not None:\n            count += 1\n            current = current.next\n        return count\n\n    def searchService(self):\n        current = self.head\n        while current is not None:\n            if current.data.condition == \"Needs Service\":\n                return current.data\n            current = current.next\n        return None\n\n    def removeBike(self, bikeId):\n        current = self.head\n        previous = None\n        while current is not None:\n            if current.data.bikeId == bikeId:\n                if previous is None:\n                    self.head = current.next\n                else:\n                    previous.next = current.next\n                return True\n            previous = current\n            current = current.next\n        return False\n```",
+  "answer": [
+   "Add a ==tail pointer== attribute that always ==points to the last node==;",
+   "a new bike is linked after the tail (tail.next = new node) and the ==tail is updated==, so insertion at the end is ==O(1)==."
+  ],
+  "sources": [
+   "LLC 16",
+   "BIKE"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term binary tree.",
+  "answer": [
+   "A ==tree data structure== made up of ==nodes== and links between them called ==edges==;",
+   "in which each node has ==up to two== nodes coming off it (a ==left child== and a ==right child==)."
+  ],
+  "sources": [
+   "BST 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term binary search tree (BST).",
+  "answer": [
+   "A ==binary tree== with the additional constraint that the data in the ==left branch== of a node must be ==less than== the data in the node;",
+   "and the data in the ==right branch== must be ==greater than== the data in the node."
+  ],
+  "answer_note": "The class rule puts values equal to a node in the left branch (BST teacher's notes, BSTC 12).",
+  "sources": [
+   "BST 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the terms root node and leaf node.",
+  "answer": [
+   "==Root node==: the ==first / top node== of the tree, which has ==no parent== (the first item inserted);",
+   "==Leaf node==: a node with ==no children== (no branches coming off it)."
+  ],
+  "sources": [
+   "BST 4, 17",
+   "BSTC 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term edge in a tree data structure.",
+  "answer": [
+   "A ==link / connection== between ==two nodes== (from a parent to a child)."
+  ],
+  "sources": [
+   "BST 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term in-order successor of a node in a BST.",
+  "answer": [
+   "The ==smallest node in its right sub-tree== (the next node visited after it in an ==in-order traversal==)."
+  ],
+  "sources": [
+   "BST 16, 19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term height of a binary tree.",
+  "answer": [
+   "The number of ==edges== on the ==longest path from the root to a leaf== (accept: the number of ==levels==)."
+  ],
+  "answer_note": "The slide uses h for tree height in O(h) but does not define it; definitions vary between counting edges and counting levels.",
+  "sources": [
+   "BST 4"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "State",
+  "marks": 3,
+  "question": "State the order in which the root, left sub-tree and right sub-tree are visited in: (i) pre-order; (ii) in-order; (iii) post-order traversal.",
+  "answer": [
+   "(i) Pre-order: ==root, left, right==;",
+   "(ii) In-order: ==left, root, right==;",
+   "(iii) Post-order: ==left, right, root==."
+  ],
+  "sources": [
+   "BST 11-13",
+   "BSTC 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "State",
+  "marks": 1,
+  "question": "State which traversal of a BST outputs its data in ascending order.",
+  "answer": [
+   "==In-order== traversal."
+  ],
+  "sources": [
+   "BST 12",
+   "BSTC 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "State",
+  "marks": 1,
+  "question": "State which traversal of a binary expression tree produces the expression in reverse Polish notation.",
+  "answer": [
+   "==Post-order== traversal."
+  ],
+  "sources": [
+   "BST 14",
+   "BSTC 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "State",
+  "marks": 2,
+  "question": "State the time complexity of inserting into a BST of height h, and what this becomes for a balanced tree and for a skewed tree of n nodes.",
+  "answer": [
+   "==O(h)==, where h is the ==tree height==;",
+   "==O(log n)== for a ==balanced== tree and ==O(n)== for a ==skewed== tree."
+  ],
+  "answer_note": "Award [1] for O(h), [1] for both O(log n) and O(n). The same applies to searching and deleting.",
+  "sources": [
+   "BST 4, 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Identify",
+  "marks": 3,
+  "question": "For the BST shown, identify: (i) the root node; (ii) all the leaf nodes; (iii) the parent of the node 3.",
+  "context": "```\n          10\n        /    \\\n       5      19\n      / \\    /  \\\n     1   6  17   21\n      \\\n       3\n```",
+  "answer": [
+   "(i) ==10==;",
+   "(ii) ==3, 6, 17, 21==;",
+   "(iii) ==1==."
+  ],
+  "sources": [
+   "BST 2, 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Identify",
+  "marks": 1,
+  "question": "A traversal of the BST shown produced the output A C B E G F D. Identify the traversal used.",
+  "context": "```\n        D\n      /   \\\n     B     F\n    / \\   / \\\n   A   C E   G\n```",
+  "answer": [
+   "==Post-order== traversal (left, right, root – the ==root D is last==)."
+  ],
+  "sources": [
+   "BST 11-13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Identify",
+  "marks": 3,
+  "question": "For the BST shown, identify which deletion case (no children, one child or two children) applies when deleting each of: (i) 3; (ii) 1; (iii) 19.",
+  "context": "```\n          10\n        /    \\\n       5      19\n      / \\    /  \\\n     1   6  17   21\n      \\\n       3\n```",
+  "answer": [
+   "(i) 3 – ==no children== (a leaf);",
+   "(ii) 1 – ==one child== (3);",
+   "(iii) 19 – ==two children== (17 and 21)."
+  ],
+  "sources": [
+   "BST 16-19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how binary search trees are used for data organisation.",
+  "answer": [
+   "A BST ==organises data hierarchically== (smaller values left, larger values right) to support ==fast operations== such as ==search, insert and delete== compared with linear structures like arrays or linked lists;",
+   "e.g. storing ==sorted data== such as a ==dictionary or phonebook==, where ==quick lookups by key== are needed."
+  ],
+  "sources": [
+   "BST 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how the postO() method could be changed to produce an in-order traversal instead.",
+  "context": "```python\nclass Node:\n    def __init__(self, item):\n        self.__left = None\n        self.__right = None\n        self.__item = item\n\n    def insert(self, item):\n        if self.__item:\n            if item <= self.__item:\n                if self.__left is None:\n                    self.__left = Node(item)\n                else:\n                    self.__left.insert(item)\n            elif item > self.__item:\n                if self.__right is None:\n                    self.__right = Node(item)\n                else:\n                    self.__right.insert(item)\n        else:\n            self.__item = item\n\n    def postO(self):\n        if self.__left != None:\n            self.__left.postO()\n        if self.__right != None:\n            self.__right.postO()\n        print(self.__item)\n```",
+  "answer": [
+   "Move the ==print(self.__item)== (visit the node) ==between== the two recursive calls;",
+   "so the ==left sub-tree== is traversed first, then the ==node== is output, then the ==right sub-tree== (==left, root, right==)."
+  ],
+  "answer_note": "For pre-order, the print would be moved before both recursive calls (root, left, right).",
+  "sources": [
+   "BSTC 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how a new value is inserted into a binary search tree.",
+  "answer": [
+   "==Start at the root== node (if the tree is ==empty==, the new node ==becomes the root==);",
+   "==Compare== the data to add with the ==current node==;",
+   "if the new data is ==less than (or equal to)== the node, follow the ==left pointer==, otherwise follow the ==right pointer==; repeat until reaching the ==correct position / end of the tree== (a null pointer);",
+   "==update the pointer of the last node== to point to the ==new node== (as its left or right child), so the ==BST property is maintained==."
+  ],
+  "sources": [
+   "BST 4",
+   "BSTC 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how a value is searched for in a binary search tree.",
+  "answer": [
+   "==Start at the root== node;",
+   "==compare== the target with the ==current node==: if they are ==equal==, the value is ==found==;",
+   "if the target is ==less==, move to the ==left child==; if ==greater==, move to the ==right child==;",
+   "repeat until found, or a ==null pointer== is reached, which means the value is ==not in the tree==."
+  ],
+  "answer_note": "Search follows the same comparisons as insertion (BST 4); the search steps are not listed separately on the slides.",
+  "sources": [
+   "BST 3-4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe how a leaf node is deleted from a BST.",
+  "answer": [
+   "A leaf has ==no children==, so removal is simple: the node is ==deleted==;",
+   "and the ==pointer in its parent== that referenced it is ==set to null==."
+  ],
+  "sources": [
+   "BST 16-17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe how a node with one child is deleted from a BST.",
+  "answer": [
+   "The ==pointer of the parent== is updated to point to the ==address of the child== of the node being deleted (the node is ==replaced by its child==);",
+   "then the node is ==deleted== without ==losing any information== (the child's sub-tree stays in the tree)."
+  ],
+  "answer_note": "The slides title this case \"a leaf with a single branch\"; strictly a leaf has no children, so it is a node with one child.",
+  "sources": [
+   "BST 16, 18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how a node with two children is deleted from a BST.",
+  "answer": [
+   "Find the ==successor node==: the ==smallest (minimum) value in the right sub-tree== of the node, found using ==in-order traversal==;",
+   "the successor ==replaces the node to be deleted== (it takes its place / its left, right and parent pointers are updated to be the same as the deleted node's);",
+   "the successor is then ==deleted from its original position== (it has at most one child – a right child);",
+   "only then is the target node removed, so the ==BST structure== (smaller values left, larger values right) is ==preserved==."
+  ],
+  "answer_note": "BST 19 says the successor is \"the smallest node beneath the one to be deleted\"; more precisely it is the smallest node in its RIGHT sub-tree (BST 16). The slide also calls this case \"a leaf with two branches\", but a leaf has no children: it is a node with two children.",
+  "sources": [
+   "BST 16, 19-20"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe pre-order traversal of a binary tree.",
+  "answer": [
+   "==Start at / visit the root== node (output it) first;",
+   "then ==traverse the left sub-tree== (in pre-order, recursively);",
+   "then ==traverse the right sub-tree== (in pre-order)."
+  ],
+  "answer_note": "BST 11 labels pre-order \"depth first search\"; in fact pre-order, in-order and post-order are all depth-first traversals.",
+  "sources": [
+   "BST 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe in-order traversal of a binary tree.",
+  "answer": [
+   "==Traverse the left sub-tree== first (in-order, recursively);",
+   "then ==visit the root== node (output it);",
+   "finally ==traverse the right sub-tree== (in-order) – for a BST this gives the data in ==ascending order==."
+  ],
+  "sources": [
+   "BST 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe post-order traversal of a binary tree.",
+  "answer": [
+   "==Traverse the left sub-tree== first (in post-order, recursively);",
+   "then ==traverse the right sub-tree==;",
+   "finally ==visit the root== node (so the ==root is output last==)."
+  ],
+  "sources": [
+   "BST 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how a binary search tree can be represented using arrays and pointers.",
+  "answer": [
+   "Each node is stored as a ==record / row== with three parts: a ==left pointer==, the ==data==, and a ==right pointer==;",
+   "the pointers hold the ==index (address) of the left and right child== nodes in the array;",
+   "a ==null== pointer (e.g. -1) shows there is ==no child== in that direction, and the ==root== is the ==first item== in the array (or held in a root pointer)."
+  ],
+  "sources": [
+   "BST 6",
+   "BSTC 12-13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe what a node of a binary search tree contains, and how this differs from a node of a singly linked list.",
+  "answer": [
+   "A BST node contains the ==data (item)==;",
+   "a ==left pointer== (to the left child) and a ==right pointer== (to the right child), both ==None/null== when created;",
+   "whereas a singly linked list node has ==only one pointer== (to the next node)."
+  ],
+  "sources": [
+   "BSTC 13-14",
+   "LLC 3-4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between a binary tree and a binary search tree.",
+  "answer": [
+   "In a ==binary tree== each node simply has ==up to two children==, with ==no rule== about where data goes;",
+   "whereas in a ==BST== the data in the ==left branch== must be ==less than== the node and data in the ==right branch== ==greater than== the node (ordered)."
+  ],
+  "sources": [
+   "BST 2-3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between pre-order, in-order and post-order traversal.",
+  "answer": [
+   "==Pre-order== visits the ==root first==, before its left and right sub-trees;",
+   "==In-order== visits the root ==between== the left and right sub-trees (giving a BST's data ==in order==);",
+   "==Post-order== visits the root ==last==, after its left and right sub-trees."
+  ],
+  "sources": [
+   "BST 11-13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between a balanced and a skewed binary search tree.",
+  "answer": [
+   "In a ==balanced== tree the nodes are spread ==evenly== over the left and right sub-trees, so the height is about ==log n==, ==whereas== a ==skewed== tree has most nodes on ==one side== (like a linked list), so its height is about ==n==;",
+   "Operations on a balanced tree are ==O(log n)==, ==whereas== on a skewed tree they are ==O(n)==;",
+   "A skewed tree is produced when data is inserted ==already in (or near) sorted order==, ==whereas== a balanced tree results from a ==mixed / middle-first== insertion order."
+  ],
+  "answer_note": "The slides give O(log n) for balanced and O(n) for skewed trees; how insertion order causes skew is standard.",
+  "sources": [
+   "BST 4, 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between searching for a value in a BST and searching for a value in a linked list.",
+  "answer": [
+   "In a BST each comparison decides to go ==left or right==, so ==one sub-tree is ignored== each step, ==whereas== in a linked list each node is checked ==in turn== from the head (==linear / sequential==);",
+   "A search in a balanced BST takes ==O(log n)== comparisons, ==whereas== a linked list takes ==O(n)==;",
+   "A BST needs the data ==ordered by the BST rule== when inserted, ==whereas== a linked list can be searched whatever the order."
+  ],
+  "sources": [
+   "BST 3-4",
+   "LLC 13",
+   "LLM 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Calculate",
+  "marks": 3,
+  "question": "The reverse Polish expression 3 6 2 + * 4 - 3 7 + / was produced by post-order traversal of an expression tree. Calculate its value, showing the contents of the stack after each operator.",
+  "answer": [
+   "Push 3, 6, 2; `+` → 6 + 2 = 8, stack ==[3, 8]==; `*` → 3 × 8 = 24, stack ==[24]==;",
+   "Push 4; `-` → 24 − 4 = 20, stack ==[20]==; push 3, 7; `+` → 3 + 7 = 10, stack ==[20, 10]==;",
+   "`/` → 20 ÷ 10 = ==2==."
+  ],
+  "answer_note": "Evaluating RPN with a stack is standard (stacks are in B2); the slide gives the expression only.",
+  "sources": [
+   "BST 14",
+   "BSTC 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace the pre-order, in-order and post-order traversals of the BST shown (built from 10, 5, 6, 19, 21, 17, 1, 3).",
+  "context": "```\n          10\n        /    \\\n       5      19\n      / \\    /  \\\n     1   6  17   21\n      \\\n       3\n```",
+  "answer": [
+   "Pre-order: ==10, 5, 1, 3, 6, 19, 17, 21==;",
+   "In-order: ==1, 3, 5, 6, 10, 17, 19, 21==;",
+   "Post-order: ==3, 1, 6, 5, 17, 21, 19, 10==."
+  ],
+  "sources": [
+   "BST 5, 11-13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace the pre-order, in-order and post-order traversals of the BST shown (built from 70, 67, 79, 55, 12, 78, 89, 57, 79).",
+  "context": "```\n              70\n            /    \\\n          67      79\n         /       /  \\\n       55      78    89\n      /  \\       \\\n    12    57      79\n```",
+  "answer": [
+   "Pre-order: ==70, 67, 55, 12, 57, 79, 78, 79, 89==;",
+   "In-order: ==12, 55, 57, 67, 70, 78, 79, 79, 89==;",
+   "Post-order: ==12, 57, 55, 67, 79, 78, 89, 79, 70==."
+  ],
+  "sources": [
+   "BST 8, 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace the pre-order, in-order and post-order traversals of the BST of words shown in the table.",
+  "context": "| Node | Left child | Right child |\n|---|---|---|\n| Leek (root) | Anchovy | Thyme |\n| Anchovy | – | Coffee |\n| Coffee | – | Kale |\n| Kale | Flour | – |\n| Flour | – | – |\n| Thyme | Orange | – |\n| Orange | Mustard | Parsley |\n| Mustard | – | – |\n| Parsley | – | Soup |\n| Soup | – | – |",
+  "answer": [
+   "Pre-order: ==Leek, Anchovy, Coffee, Kale, Flour, Thyme, Orange, Mustard, Parsley, Soup==;",
+   "In-order: ==Anchovy, Coffee, Flour, Kale, Leek, Mustard, Orange, Parsley, Soup, Thyme==;",
+   "Post-order: ==Flour, Kale, Coffee, Anchovy, Mustard, Soup, Parsley, Orange, Thyme, Leek==."
+  ],
+  "sources": [
+   "BST 9, 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace the pre-order, in-order and post-order traversals of the BST shown (built from 45, 37, 65, 39, 41, 13, 57, 73, 40, 36, 38, 68).",
+  "context": "```\n                45\n             /      \\\n           37        65\n          /  \\      /  \\\n        13    39   57   73\n          \\   / \\       /\n          36 38  41    68\n                /\n              40\n```",
+  "answer": [
+   "Pre-order: ==45, 37, 13, 36, 39, 38, 41, 40, 65, 57, 73, 68==;",
+   "In-order: ==13, 36, 37, 38, 39, 40, 41, 45, 57, 65, 68, 73==;",
+   "Post-order: ==36, 13, 38, 40, 41, 39, 37, 57, 68, 73, 65, 45==."
+  ],
+  "sources": [
+   "BST 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace the pre-order, in-order and post-order traversals of the binary tree of letters shown.",
+  "context": "```\n            A\n          /   \\\n         B     C\n        / \\   / \\\n       D   E F   G\n      / \\  /     /\n     H   I J     K\n```\n(J is the left child of E; K is the left child of G.)",
+  "answer": [
+   "Pre-order (root, left, right): ==A B D H I E J C F G K==;",
+   "In-order (left, root, right): ==H D I B J E A F C K G==;",
+   "Post-order (left, right, root): ==H I D J E B F K G C A==."
+  ],
+  "sources": [
+   "BSTC 8-9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Trace",
+  "marks": 3,
+  "question": "The expression tree shown represents an arithmetic expression. Trace the in-order and post-order traversals, giving the infix expression (with brackets) and the reverse Polish notation.",
+  "context": "```\n            /\n          /   \\\n         -     +\n        / \\   / \\\n       *   4 3   7\n      / \\\n     3   +\n        / \\\n       6   2\n```",
+  "answer": [
+   "In-order gives the ==infix== expression: ==(3 * (6 + 2) - 4) / (3 + 7)==;",
+   "Post-order gives the ==reverse Polish notation==: ==3 6 2 + * 4 - 3 7 + /==;",
+   "Brackets are needed in infix to keep the ==structure of the tree== (operators lower in the tree are evaluated first)."
+  ],
+  "sources": [
+   "BST 14",
+   "BSTC 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Trace",
+  "marks": 2,
+  "question": "Trace the pre-order traversal of the expression tree shown.",
+  "context": "```\n            /\n          /   \\\n         -     +\n        / \\   / \\\n       *   4 3   7\n      / \\\n     3   +\n        / \\\n       6   2\n```",
+  "answer": [
+   "==/ - * 3 + 6 2 4 + 3 7==",
+   "(root first: / ; then its left sub-tree - * 3 + 6 2 4 ; then its right sub-tree + 3 7) – this is ==prefix (Polish) notation==."
+  ],
+  "answer_note": "The slides only give the in-order and post-order of this tree.",
+  "sources": [
+   "BST 11, 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Trace",
+  "marks": 2,
+  "question": "Trace the search for the value 41 in the BST shown, stating the nodes compared and the number of comparisons.",
+  "context": "```\n                45\n             /      \\\n           37        65\n          /  \\      /  \\\n        13    39   57   73\n          \\   / \\       /\n          36 38  41    68\n                /\n              40\n```",
+  "answer": [
+   "Nodes compared: ==45== (41 < 45, go left) → ==37== (41 > 37, go right) → ==39== (41 > 39, go right) → ==41== (found);",
+   "==4 comparisons==."
+  ],
+  "sources": [
+   "BST 3-4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Trace",
+  "marks": 2,
+  "question": "Trace the search for the value 50 in the BST shown, and state how the algorithm determines that 50 is not present.",
+  "context": "```\n                45\n             /      \\\n           37        65\n          /  \\      /  \\\n        13    39   57   73\n          \\   / \\       /\n          36 38  41    68\n                /\n              40\n```",
+  "answer": [
+   "Compare ==45== (50 > 45, go right) → ==65== (50 < 65, go left) → ==57== (50 < 57, go left);",
+   "57's left pointer is ==null==, so the search ends: 50 is ==not in the tree== (after 3 comparisons)."
+  ],
+  "sources": [
+   "BST 3-4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Trace",
+  "marks": 2,
+  "question": "The values 7 and then 18 are inserted into the BST shown. Trace each insertion, stating the nodes compared and where the new node is placed.",
+  "context": "```\n          10\n        /    \\\n       5      19\n      / \\    /  \\\n     1   6  17   21\n      \\\n       3\n```",
+  "answer": [
+   "7: 10 (7 < 10, left) → 5 (7 > 5, right) → 6 (7 > 6, right): ==7 becomes the right child of 6==;",
+   "18: 10 (18 > 10, right) → 19 (18 < 19, left) → 17 (18 > 17, right): ==18 becomes the right child of 17==."
+  ],
+  "sources": [
+   "BST 4-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Trace",
+  "marks": 3,
+  "question": "The Node class shown is used to build a BST. A root is created with Node(50) and then insert is called with 30, 70, 20, 40, 60 and 80 in turn. Trace the output when postO() is called on the root.",
+  "context": "```python\nclass Node:\n    def __init__(self, item):\n        self.__left = None\n        self.__right = None\n        self.__item = item\n\n    def insert(self, item):\n        if self.__item:\n            if item <= self.__item:\n                if self.__left is None:\n                    self.__left = Node(item)\n                else:\n                    self.__left.insert(item)\n            elif item > self.__item:\n                if self.__right is None:\n                    self.__right = Node(item)\n                else:\n                    self.__right.insert(item)\n        else:\n            self.__item = item\n\n    def postO(self):\n        if self.__left != None:\n            self.__left.postO()\n        if self.__right != None:\n            self.__right.postO()\n        print(self.__item)\n```",
+  "answer": [
+   "The tree built has ==50== as the root, 30 and 70 as its children, 20 and 40 under 30, and 60 and 80 under 70;",
+   "postO() visits ==left sub-tree, right sub-tree, then the node== (recursively);",
+   "Output (one per line): ==20, 40, 30, 60, 80, 70, 50==."
+  ],
+  "sources": [
+   "BSTC 14-17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Sketch",
+  "marks": 3,
+  "question": "The following values are inserted, in order, into an empty binary search tree: 10, 5, 6, 19, 21, 17, 1, 3. Sketch the resulting tree.",
+  "answer": [
+   "```\n          10\n        /    \\\n       5      19\n      / \\    /  \\\n     1   6  17   21\n      \\\n       3\n```",
+   "==10== is the ==root==; 5 (left) and 19 (right) are its children;",
+   "5 has children ==1 (left)== and ==6 (right)==; 19 has children ==17 (left)== and ==21 (right)==;",
+   "3 is the ==right child of 1==."
+  ],
+  "answer_note": "Award [1] per correct level of the tree.",
+  "sources": [
+   "BST 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Sketch",
+  "marks": 3,
+  "question": "In this course a BST stores data smaller than or equal to a node in its left sub-tree and data greater than the node in its right sub-tree. Sketch the BST produced when the following data is inserted in order: 70, 67, 79, 55, 12, 78, 89, 57, 79.",
+  "answer": [
+   "```\n              70\n            /    \\\n          67      79\n         /       /  \\\n       55      78    89\n      /  \\       \\\n    12    57      79\n```",
+   "==70== root; ==67== left child and ==79== right child of 70;",
+   "==55== left of 67, with ==12== (left) and ==57== (right); ==78== left and ==89== right of 79;",
+   "the second ==79== goes ==left== at 79 (equal) and then ==right of 78==."
+  ],
+  "sources": [
+   "BST 7-8, 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Sketch",
+  "marks": 4,
+  "question": "Sketch the binary search tree produced when the following words are inserted in order (alphabetical ordering): Leek, Thyme, Anchovy, Orange, Parsley, Coffee, Kale, Flour, Mustard, Soup.",
+  "answer": [
+   "| Node | Left child | Right child |\n|---|---|---|\n| Leek (root) | Anchovy | Thyme |\n| Anchovy | – | Coffee |\n| Coffee | – | Kale |\n| Kale | Flour | – |\n| Flour | – | – |\n| Thyme | Orange | – |\n| Orange | Mustard | Parsley |\n| Mustard | – | – |\n| Parsley | – | Soup |\n| Soup | – | – |",
+   "==Leek== is the root, with ==Anchovy== (left) and ==Thyme== (right);",
+   "Coffee is the right child of Anchovy; ==Kale== the right child of Coffee; ==Flour== the left child of Kale;",
+   "==Orange== is the left child of Thyme, with ==Mustard== (left) and ==Parsley== (right);",
+   "==Soup== is the right child of Parsley."
+  ],
+  "sources": [
+   "BST 7, 9, 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Sketch",
+  "marks": 4,
+  "question": "Sketch the binary search tree produced when the following data is inserted in order: 45, 37, 65, 39, 41, 13, 57, 73, 40, 36, 38, 68.",
+  "answer": [
+   "```\n                45\n             /      \\\n           37        65\n          /  \\      /  \\\n        13    39   57   73\n          \\   / \\       /\n          36 38  41    68\n                /\n              40\n```",
+   "==45== root, with ==37== (left) and ==65== (right);",
+   "37 has ==13== (left) and ==39== (right); 13 has right child ==36==; 39 has ==38== (left) and ==41== (right);",
+   "41 has left child ==40==;",
+   "65 has ==57== (left) and ==73== (right); 73 has left child ==68==."
+  ],
+  "sources": [
+   "BST 7, 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Sketch",
+  "marks": 2,
+  "question": "The values 1, 2, 3, 4, 5 are inserted in that order into an empty BST. Sketch the resulting tree and state its shape.",
+  "answer": [
+   "```\n1\n \\\n  2\n   \\\n    3\n     \\\n      4\n       \\\n        5\n```",
+   "Every value is ==greater== than the previous, so each goes to the ==right==: a ==skewed== tree (effectively a ==linked list==);",
+   "its height is n − 1 = 4 edges (5 levels), so operations are ==O(n)==."
+  ],
+  "sources": [
+   "BST 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Construct the table of left pointers, data and right pointers for the BST described.",
+  "context": "The words Chocolate, Pizza, Fries, Apple, Cheese, Cake are inserted in that order (alphabetical ordering) into a BST stored in an array. Each word is stored in the next free index (Chocolate at index 0 ... Cake at index 5), with a left pointer and a right pointer; -1 is a null pointer.",
+  "answer": [
+   "| Index | Left | Data | Right |\n|---|---|---|---|\n| 0 | 3 | Chocolate | 1 |\n| 1 | 2 | Pizza | -1 |\n| 2 | -1 | Fries | -1 |\n| 3 | -1 | Apple | 4 |\n| 4 | 5 | Cheese | -1 |\n| 5 | -1 | Cake | -1 |",
+   "Chocolate (root): left ==3 (Apple)==, right ==1 (Pizza)==;",
+   "Pizza: left ==2 (Fries)==, right -1; Fries: both -1 (leaf);",
+   "Apple: left -1, right ==4 (Cheese)==;",
+   "Cheese: left ==5 (Cake)==, right -1; Cake: both -1 (leaf)."
+  ],
+  "answer_note": "The tree drawn on BST 6:\n```\n             Chocolate\n            /         \\\n        Apple          Pizza\n            \\          /\n           Cheese   Fries\n           /\n        Cake\n```",
+  "sources": [
+   "BST 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Construct",
+  "marks": 3,
+  "question": "Construct the BST after the node 10 is deleted from the tree shown, using the in-order successor.",
+  "context": "```\n          10\n        /    \\\n       5      19\n      / \\    /  \\\n     1   6  17   21\n      \\\n       3\n```",
+  "answer": [
+   "```\n          17\n        /    \\\n       5      19\n      / \\       \\\n     1   6      21\n      \\\n       3\n```",
+   "10 has ==two children==, so it is replaced by its ==in-order successor==: the ==smallest value in its right sub-tree== = ==17==;",
+   "17 is ==removed from its old position== (it was a leaf, so 19's left pointer becomes ==null==);",
+   "the rest of the tree is unchanged (5 sub-tree on the left, 19 → 21 on the right)."
+  ],
+  "sources": [
+   "BST 16, 19-20"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Construct",
+  "marks": 2,
+  "question": "Construct the BST after the node 1 is deleted from the tree shown.",
+  "context": "```\n          10\n        /    \\\n       5      19\n      / \\    /  \\\n     1   6  17   21\n      \\\n       3\n```",
+  "answer": [
+   "```\n          10\n        /    \\\n       5      19\n      / \\    /  \\\n     3   6  17   21\n```",
+   "1 has ==one child== (3), so 5's ==left pointer is updated to point to 3== (1 is replaced by its child) and 1 is removed."
+  ],
+  "sources": [
+   "BST 16, 18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Construct",
+  "marks": 3,
+  "question": "Construct the BST after the node 50 is deleted from the tree shown.",
+  "context": "```\n        50\n      /    \\\n    30      70\n   /  \\    /  \\\n  20  40  60   80\n```",
+  "answer": [
+   "```\n        60\n      /    \\\n    30      70\n   /  \\       \\\n  20  40      80\n```",
+   "50 has ==two children==: its ==in-order successor== is ==60== (the ==minimum of the right sub-tree==);",
+   "==60 replaces 50== at the root;",
+   "then 60 is ==deleted from its old position== (a leaf), so ==70's left pointer becomes null==."
+  ],
+  "sources": [
+   "BST 20",
+   "BSTC 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Construct",
+  "marks": 3,
+  "question": "Construct the BST after the node 37 is deleted from the tree shown.",
+  "context": "```\n                45\n             /      \\\n           37        65\n          /  \\      /  \\\n        13    39   57   73\n          \\   / \\       /\n          36 38  41    68\n                /\n              40\n```",
+  "answer": [
+   "```\n                45\n             /      \\\n           38        65\n          /  \\      /  \\\n        13    39   57   73\n          \\     \\       /\n          36     41    68\n                /\n              40\n```",
+   "37 has ==two children==; its ==in-order successor== is ==38== (the ==smallest value in its right sub-tree==: go right to 39, then left as far as possible);",
+   "==38 replaces 37==;",
+   "38 is removed from its old position (a leaf), so ==39's left pointer becomes null==."
+  ],
+  "sources": [
+   "BST 16, 19-20"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Construct",
+  "marks": 3,
+  "question": "Construct the BST after the root node 45 is deleted from the tree shown.",
+  "context": "```\n                45\n             /      \\\n           37        65\n          /  \\      /  \\\n        13    39   57   73\n          \\   / \\       /\n          36 38  41    68\n                /\n              40\n```",
+  "answer": [
+   "```\n                57\n             /      \\\n           37        65\n          /  \\         \\\n        13    39        73\n          \\   / \\       /\n          36 38  41    68\n                /\n              40\n```",
+   "45 has ==two children==; its ==in-order successor== is ==57== (minimum of the right sub-tree);",
+   "==57 becomes the new root==;",
+   "57 is removed from its old position (a leaf), so ==65's left pointer becomes null==."
+  ],
+  "sources": [
+   "BST 16, 19-20"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "The pre-order traversal of a binary search tree is 8, 3, 1, 6, 4, 7, 10, 14, 13. Deduce the tree and sketch it.",
+  "answer": [
+   "```\n          8\n        /   \\\n       3     10\n      / \\      \\\n     1   6      14\n        / \\    /\n       4   7  13\n```",
+   "The ==first value (8) is the root== (pre-order visits the root first);",
+   "values ==less than 8== (3, 1, 6, 4, 7) form the ==left sub-tree== and values ==greater== (10, 14, 13) the ==right sub-tree==, each again in pre-order;",
+   "inserting the values in this order into an empty BST gives the same tree (3 → left of 8; 1 left of 3; 6 right of 3; 4, 7 under 6; 10 right of 8; 14 right of 10; 13 left of 14)."
+  ],
+  "sources": [
+   "BST 4, 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "The post-order traversal of a binary search tree is 20, 40, 30, 60, 80, 70, 50. Deduce the root of the tree and its in-order traversal.",
+  "answer": [
+   "The root is ==50== – post-order visits the ==root last==;",
+   "the in-order traversal of a BST is the data ==in ascending order==: ==20, 30, 40, 50, 60, 70, 80==."
+  ],
+  "sources": [
+   "BST 12-13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Using the Node class shown, the root is created with Node(25) and insert is called with 15, 30, 10, 20, 35 and then 15 again. Deduce where the second 15 is placed.",
+  "context": "```python\nclass Node:\n    def __init__(self, item):\n        self.__left = None\n        self.__right = None\n        self.__item = item\n\n    def insert(self, item):\n        if self.__item:\n            if item <= self.__item:\n                if self.__left is None:\n                    self.__left = Node(item)\n                else:\n                    self.__left.insert(item)\n            elif item > self.__item:\n                if self.__right is None:\n                    self.__right = Node(item)\n                else:\n                    self.__right.insert(item)\n        else:\n            self.__item = item\n\n    def postO(self):\n        if self.__left != None:\n            self.__left.postO()\n        if self.__right != None:\n            self.__right.postO()\n        print(self.__item)\n```",
+  "answer": [
+   "At 25: 15 <= 25, go ==left==; at 15: 15 <= 15 (==equal==), so go ==left==; at 10: 15 > 10, go ==right==;",
+   "the second 15 becomes the ==right child of 10== (equal values go to the left sub-tree)."
+  ],
+  "sources": [
+   "BSTC 12, 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Using the Node class shown, explain what the condition `if self.__item:` is intended to do, and deduce what happens if the root is created with Node(0) and then insert(5) is called.",
+  "context": "```python\nclass Node:\n    def __init__(self, item):\n        self.__left = None\n        self.__right = None\n        self.__item = item\n\n    def insert(self, item):\n        if self.__item:\n            if item <= self.__item:\n                if self.__left is None:\n                    self.__left = Node(item)\n                else:\n                    self.__left.insert(item)\n            elif item > self.__item:\n                if self.__right is None:\n                    self.__right = Node(item)\n                else:\n                    self.__right.insert(item)\n        else:\n            self.__item = item\n\n    def postO(self):\n        if self.__left != None:\n            self.__left.postO()\n        if self.__right != None:\n            self.__right.postO()\n        print(self.__item)\n```",
+  "answer": [
+   "It is intended to check whether the node ==already holds an item== (if not, the ==else== branch ==stores the item in this node==);",
+   "but ==0 is treated as False== in Python, so for Node(0) the condition fails;",
+   "insert(5) runs the ==else== branch and ==overwrites 0 with 5== – the 0 is ==lost== (it should test `self.__item is not None` / `!= None`)."
+  ],
+  "answer_note": "This is a flaw in the slide code (BSTC 16).",
+  "sources": [
+   "BSTC 16"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Explain",
+  "marks": 6,
+  "question": "Explain the structures and properties of binary search trees.",
+  "answer": [
+   "A BST is made of ==nodes== joined by ==edges==; each node holds ==data== and a ==left and right pointer== (up to ==two children==);",
+   "the first item is the ==root==; nodes with no children are ==leaves==;",
+   "BST property: data in the ==left sub-tree== is ==less than== the node and data in the ==right sub-tree== is ==greater than== the node (in class, equal values go left);",
+   "this ==hierarchical organisation== supports ==fast search, insert and delete==, because each comparison discards ==one sub-tree==;",
+   "these operations are ==O(h)==: ==O(log n)== for a ==balanced== tree but ==O(n)== for a ==skewed== tree;",
+   "an ==in-order traversal== outputs the data in ==sorted order==, so BSTs suit ==sorted data== such as a ==dictionary or phonebook==;",
+   "deletion must ==preserve the BST property==: a leaf is removed, a one-child node is replaced by its child, a two-child node is replaced by its ==in-order successor==."
+  ],
+  "answer_note": "Award [1] per point, up to [6].",
+  "sources": [
+   "BST 2-4, 12, 16-19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain why searching a balanced BST is faster than searching a linked list holding the same data.",
+  "answer": [
+   "In a BST each comparison tells the search to go ==left or right==;",
+   "so ==half of the remaining data / one sub-tree is ignored== with each comparison (for a balanced tree);",
+   "the number of comparisons is at most the ==height==, about ==log₂ n== – ==O(log n)==;",
+   "whereas a linked list must be searched ==sequentially from the head==, checking up to ==every node== – ==O(n)==."
+  ],
+  "sources": [
+   "BST 3-4",
+   "LLM 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why an in-order traversal of a BST outputs the data in ascending order.",
+  "answer": [
+   "For every node, all values in its ==left sub-tree are smaller== and all values in its ==right sub-tree are larger== (BST property);",
+   "in-order traversal visits the ==whole left sub-tree before the node== and the ==right sub-tree after it==;",
+   "applying this ==recursively== at every node means each value is output after all smaller values and before all larger ones – ==ascending order==."
+  ],
+  "sources": [
+   "BST 3, 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a node with two children is replaced by its in-order successor when it is deleted from a BST.",
+  "answer": [
+   "The successor is the ==smallest value in the right sub-tree==, so it is ==larger than every value in the left sub-tree== and ==smaller than every other value in the right sub-tree==;",
+   "placing it in the deleted node's position therefore ==preserves the BST property== (small values left, large values right);",
+   "and the successor has ==no left child==, so removing it from its old position is a simple ==leaf / one-child deletion==."
+  ],
+  "sources": [
+   "BST 16, 19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how the order in which data is inserted affects the shape of a BST and the efficiency of its operations.",
+  "answer": [
+   "Each value is placed by ==comparison from the root==, so the ==first value becomes the root== and the order decides the shape;",
+   "if the data is inserted in ==sorted (or reverse sorted) order==, every new node goes to the ==same side==, giving a ==skewed== tree like a linked list;",
+   "a skewed tree has height ~n, so search/insert/delete become ==O(n)==;",
+   "a ==mixed order== (e.g. middle value first) gives a ==balanced== tree of height ~log n, so operations are ==O(log n)==."
+  ],
+  "sources": [
+   "BST 4-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why recursion is well suited to traversing a binary tree.",
+  "answer": [
+   "Each ==left and right sub-tree is itself a binary tree==, so the same traversal can be ==applied to each sub-tree==;",
+   "the method ==calls itself== on the left and right child (e.g. postO), and the order of the calls and the \"visit\" gives pre-, in- or post-order;",
+   "the ==base case== is reached at a ==null / None child==, so the recursion ==terminates== at the leaves."
+  ],
+  "answer_note": "The slides use recursion (BSTC 16-17) but do not explain why; base case wording follows the recursion mark scheme (M18 19(a)).",
+  "sources": [
+   "BSTC 16-17"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "A mobile phone stores its contacts in a binary search tree ordered by name. Explain how the BST helps the phone (i) find a contact and (ii) display all contacts alphabetically.",
+  "answer": [
+   "(i) To find a name, the phone ==starts at the root== and ==compares==: ==alphabetically earlier== names are in the ==left sub-tree==, later names in the ==right==;",
+   "... so ==one sub-tree is ignored== each step, giving a ==quick lookup by key== (O(log n) if balanced);",
+   "(ii) An ==in-order traversal== visits the contacts ==in alphabetical order==, so they can be listed without sorting."
+  ],
+  "sources": [
+   "BST 3, 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Suggest",
+  "marks": 2,
+  "question": "The values 1, 2, 3, 4, 5, 6, 7 are to be stored in a BST. Suggest an insertion order that produces a balanced tree, and state its height.",
+  "answer": [
+   "e.g. ==4, 2, 6, 1, 3, 5, 7== – insert the ==middle value first== (root), then the middles of each half;",
+   "giving a ==perfectly balanced== tree of ==3 levels== (height 2 edges)."
+  ],
+  "answer_note": "Accept any order in which 4 is first and 2 and 6 come before their children.",
+  "sources": [
+   "BST 4-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "An online dictionary stores words and their meanings. New words are added regularly and users look up words very frequently. Evaluate the use of a binary search tree to store the words.",
+  "answer": [
+   "Strength: BSTs ==organise data hierarchically== for ==quick lookups by key==, which suits a ==dictionary==;",
+   "Strength: if balanced, search, insert and delete are ==O(log n)== – each comparison ==ignores one sub-tree== – much faster than a linear structure's O(n);",
+   "Strength: new words are ==inserted by updating a pointer== (no shifting as in a sorted array), and an ==in-order traversal== lists the words ==alphabetically==;",
+   "Limitation: performance depends on the ==shape==: if words are added in ==alphabetical order== the tree becomes ==skewed== and operations become ==O(n)==;",
+   "Limitation: each node needs ==two pointers== (extra memory), and ==deletion of nodes with two children== is more complex;",
+   "Conclusion: a BST is a ==good choice== for frequent lookups and insertions, ==provided the tree is kept reasonably balanced== (e.g. words not inserted in sorted order)."
+  ],
+  "answer_note": "Award up to [3] for strengths, up to [3] for limitations and [1] for a reasoned conclusion; [6] max.",
+  "sources": [
+   "BST 3-4, 16",
+   "LLM 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "Discuss",
+  "marks": 6,
+  "question": "A website must check, each time a user logs in, whether their username exists among 1 million registered usernames. Discuss whether the usernames should be stored in a binary search tree or a singly linked list.",
+  "answer": [
+   "BST: ==O(log n)== search if balanced – about ==20 comparisons== for 1 million names (log₂ 1 000 000 ≈ 20), because each comparison ==ignores a sub-tree==;",
+   "Linked list: ==sequential search from the head== – up to ==1 million comparisons== (==O(n)==), too slow for frequent logins;",
+   "BST: new usernames can be ==inserted== in O(log n) while keeping order, and ==in-order traversal== lists them alphabetically;",
+   "Linked list: ==simpler== to implement and uses ==one pointer per node== instead of two, and insertion at the head is ==O(1)==;",
+   "BST limitation: if usernames are inserted in ==sorted order== the tree becomes ==skewed==, losing its advantage (O(n));",
+   "Conclusion: the ==BST is more appropriate== because lookups are very frequent and the list is large, as long as it is kept ==balanced==."
+  ],
+  "answer_note": "Award up to [5] for balanced points about both structures and [1] for a supported conclusion; [6] max. (A hash table / set – B4.1.6 – would be faster still.)",
+  "sources": [
+   "BST 3-4",
+   "LLM 8-9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.4",
+  "command": "To what extent",
+  "marks": 4,
+  "question": "To what extent does a binary search tree guarantee fast searching?",
+  "answer": [
+   "A BST ==organises data hierarchically==: each comparison ==discards one sub-tree==, so search is ==O(h)== where h is the ==height==;",
+   "for a ==balanced== tree h ≈ log n, so search is ==O(log n)== – much faster than a linear search;",
+   "however, the ==shape depends on the insertion order==: inserting ==sorted data== produces a ==skewed== tree (like a linked list) with h ≈ n, so search is ==O(n)==;",
+   "Conclusion: a BST gives fast searching ==only to the extent that it stays balanced== – it is ==not guaranteed== unless the tree is balanced."
+  ],
+  "sources": [
+   "BST 3-4, 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term set, as an abstract data type.",
+  "answer": [
+   "An ==unordered== collection of data;",
+   "in which every element is ==unique== (==no duplicates== – each element appears exactly once)."
+  ],
+  "sources": [
+   "SETS 2-3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the union of two sets.",
+  "answer": [
+   "A set that ==combines all elements from both sets==, keeping ==only unique elements== (A ∪ B)."
+  ],
+  "sources": [
+   "SETS 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the intersection of two sets.",
+  "answer": [
+   "The set of elements that are ==common to both sets== (A ∩ B)."
+  ],
+  "sources": [
+   "SETS 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the difference of two sets, A − B.",
+  "answer": [
+   "The set of elements ==in A that are not in B==."
+  ],
+  "sources": [
+   "SETS 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the terms subset and superset.",
+  "answer": [
+   "Set A is a ==subset== of B if ==all of A's elements are present in B==;",
+   "B is then the ==superset== of A: it ==contains every element of the subset== (and possibly more)."
+  ],
+  "sources": [
+   "SETS 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "List",
+  "marks": 2,
+  "question": "List four characteristics of a set.",
+  "answer": [
+   "==Unordered== (no index or sequence);",
+   "==Unique elements== (no duplicates);",
+   "==Mutable== (elements can be added and removed);",
+   "==Unchangeable values== (an individual item cannot be updated)."
+  ],
+  "answer_note": "Award [1] for any two, [2] for all four.",
+  "sources": [
+   "SETS 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "State",
+  "marks": 1,
+  "question": "The set S = {1, 2, 3}. State the contents of S after the value 1 is added to it.",
+  "answer": [
+   "=={1, 2, 3}== – 1 is ==already present==, so it is ==not added again== (no duplicates)."
+  ],
+  "sources": [
+   "SETS 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "State",
+  "marks": 1,
+  "question": "State whether the sets {1, 3, 2} and {2, 1, 3} are equal, giving a reason.",
+  "answer": [
+   "==Equal== – sets are ==unordered==, so only the elements matter, not their order."
+  ],
+  "sources": [
+   "SETS 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "State",
+  "marks": 3,
+  "question": "State the Python operator that performs each of: (i) union; (ii) intersection; (iii) difference of two sets A and B.",
+  "answer": [
+   "(i) ==A | B== (or A.union(B));",
+   "(ii) ==A & B== (or A.intersection(B));",
+   "(iii) ==A - B== (or A.difference(B))."
+  ],
+  "sources": [
+   "SETS 4, 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "State",
+  "marks": 4,
+  "question": "A = {1, 2, 3} and B = {3, 4, 5}. State: (i) A ∪ B; (ii) A ∩ B; (iii) A − B; (iv) B − A.",
+  "answer": [
+   "(i) =={1, 2, 3, 4, 5}==;",
+   "(ii) =={3}==;",
+   "(iii) =={1, 2}==;",
+   "(iv) =={4, 5}==."
+  ],
+  "sources": [
+   "SETS 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "State",
+  "marks": 2,
+  "question": "State the Python method or operator used to: (i) check whether x is an element of set S; (ii) add x to S; (iii) remove x from S; (iv) check whether set A is a subset of set B.",
+  "answer": [
+   "(i) `x in S` (==membership== check, gives True/False);",
+   "(ii) `S.add(x)` (==add==);",
+   "(iii) `S.remove(x)` (==remove==; `S.discard(x)` also accepted);",
+   "(iv) `A.issubset(B)` (or `B.issuperset(A)` / `A <= B`) (==subset== check)."
+  ],
+  "answer_note": "Award [1] for any two, [2] for all four. `in`, `discard` and `<=` are not on the slides.",
+  "sources": [
+   "SETS 6-7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "Identify",
+  "marks": 2,
+  "question": "Identify which of the following are valid Python sets, and why the other is not: s1 = {(1, 2), (3, 4)}; s2 = {[1, 2], [3, 4]}.",
+  "answer": [
+   "==s1 is valid==: its elements are ==tuples==, which are ==unchangeable (immutable)==;",
+   "==s2 is not valid==: lists are ==changeable (mutable)==, so they ==cannot be set elements== (Python raises a TypeError: unhashable type)."
+  ],
+  "answer_note": "The slide states set items are unchangeable; the TypeError / hashability detail is beyond the slides (see B4.1.6).",
+  "sources": [
+   "SETS 3"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by the statement that sets are unordered.",
+  "answer": [
+   "The elements of a set have ==no specific order==: they are ==not indexed or sequenced==;",
+   "so an element ==cannot be accessed by position== (e.g. S[0]), and e.g. {1, 3, 2} is the ==same set== as {2, 1, 3}."
+  ],
+  "sources": [
+   "SETS 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Sets are described as mutable, but their values are described as unchangeable. Outline what this means.",
+  "answer": [
+   "==Mutable==: elements can be ==added to and removed from== the set;",
+   "==Unchangeable values==: an individual item ==cannot be updated / changed in place== – to \"change\" one, it must be removed and the new value added."
+  ],
+  "sources": [
+   "SETS 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline why a set is a suitable ADT for storing the usernames of a website's members.",
+  "answer": [
+   "A set ensures the collection consists of ==only unique elements==, and ==usernames must not be duplicated==;",
+   "and sets are ==extremely fast== at ==checking whether an item is already in the collection== (e.g. whether a new username is taken)."
+  ],
+  "sources": [
+   "SETS 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the fundamental characteristics of sets.",
+  "answer": [
+   "==Unordered==: elements have ==no specific order== and are ==not indexed== (e.g. {1, 3, 2} = {2, 1, 3});",
+   "==Unique elements==: ==no duplicates== – each element appears ==exactly once== (adding 1 to {1, 2, 3} gives {1, 2, 3});",
+   "==Mutable==: elements ==can be added and removed==;",
+   "==Unchangeable values==: individual items ==cannot be updated== or change value."
+  ],
+  "sources": [
+   "SETS 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "Describe",
+  "marks": 6,
+  "question": "Describe the set operations union, intersection and difference, using A = {1, 2, 3} and B = {3, 4, 5} as examples.",
+  "answer": [
+   "==Union== combines ==all elements from both sets==, keeping only ==unique== elements;",
+   "A ∪ B = =={1, 2, 3, 4, 5}== (3 appears once) – Python `A | B` / `A.union(B)`;",
+   "==Intersection== returns the elements ==common to both== sets;",
+   "A ∩ B = =={3}== – Python `A & B` / `A.intersection(B)`;",
+   "==Difference== returns the elements ==in one set that are not in the other==;",
+   "A − B = =={1, 2}== – Python `A - B` / `A.difference(B)`."
+  ],
+  "sources": [
+   "SETS 4, 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the operations that a Set ADT should provide.",
+  "answer": [
+   "==Add== an element (ignored if it is already present – ==uniqueness==) and ==remove== an element;",
+   "Check ==membership== – whether an element is ==in== the set;",
+   "==Union==, ==intersection== and ==difference== of two sets (each returning a new set);",
+   "==Subset / superset== checks – whether all elements of one set are in another."
+  ],
+  "sources": [
+   "SETS 1-7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how it can be determined whether set A is a subset of set B.",
+  "answer": [
+   "Take ==each element of A== in turn and ==check whether it is in B== (membership test);",
+   "if ==any element of A is not in B==, A is ==not a subset== (stop);",
+   "if ==every element== of A is found in B, A ==is a subset== of B (and B is a ==superset== of A) – in Python `A.issubset(B)` or `A <= B`."
+  ],
+  "answer_note": "The `<=` operator is not on the slides (they use issubset / issuperset).",
+  "sources": [
+   "SETS 5-7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Two sets of whole numbers are stored as Python lists, A and B, each without duplicates. Without using built-in set operations, describe an algorithm to find the intersection of A and B.",
+  "answer": [
+   "Create an ==empty result== collection;",
+   "==Loop through each element of A==;",
+   "for each element, ==search B== (linear search) to check ==whether it is also in B==;",
+   "if it is, ==add it to the result== (each A element is unique, so the result has ==no duplicates==); after the loop, the result is ==A ∩ B==."
+  ],
+  "answer_note": "Algorithm described in words; no code needed. The description itself is not on the slides, only the definition.",
+  "sources": [
+   "SETS 4, 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how a set's add operation ensures that the elements of the set remain unique.",
+  "answer": [
+   "Before inserting, add ==checks whether the element is already in the set== (membership check);",
+   "if it is ==already present==, the set is ==left unchanged== (e.g. adding 1 to {1, 2, 3} gives {1, 2, 3});",
+   "if it is ==not present==, the element is ==inserted== – so each element appears ==exactly once==."
+  ],
+  "sources": [
+   "SETS 3, 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between a set and a list in Python.",
+  "answer": [
+   "A set is ==unordered== (not indexed), ==whereas== a list is ==ordered== and elements are accessed by ==index==;",
+   "A set holds only ==unique elements==, ==whereas== a list ==allows duplicates==;",
+   "Checking ==membership== in a set is ==extremely fast==, ==whereas== a list must be ==searched element by element== (linear);",
+   "A set's individual values ==cannot be updated==, ==whereas== a list element can be ==changed by index== (e.g. L[0] = 5)."
+  ],
+  "answer_note": "The speed and list-updating points go slightly beyond the slides (mechanics in B4.1.6).",
+  "sources": [
+   "SETS 2-3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between a subset and a superset.",
+  "answer": [
+   "A ==subset== is a set ==all of whose elements are present in another set==;",
+   "whereas a ==superset== is the set that ==contains all the elements of the other set== (the subset)."
+  ],
+  "sources": [
+   "SETS 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between the Python set methods remove() and discard().",
+  "answer": [
+   "==remove(x)== removes x from the set, but ==raises an error (KeyError)== if x is ==not in the set==;",
+   "whereas ==discard(x)== removes x if present and ==does nothing== (no error) if x is ==not in the set==."
+  ],
+  "answer_note": "Not on the slides: they only mention removing an element. Python behaviour.",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "Trace",
+  "marks": 5,
+  "question": "Trace the Python code shown and state each line of output.",
+  "context": "```python\nA = {1, 2, 3}\nB = {3, 4, 5}\nprint(\"Union:\", A | B)\nprint(\"Intersection:\", A & B)\nprint(\"Difference:\", A - B)\nA.add(4)\nA.add(5)\nB.add(4)\nprint(A)\nprint(B)\nprint(A.issubset(B))\nprint(B.issubset(A))\nprint(A.issuperset(B))\n```",
+  "answer": [
+   "`Union: {1, 2, 3, 4, 5}`;",
+   "`Intersection: {3}` and `Difference: {1, 2}`;",
+   "After the adds: A = =={1, 2, 3, 4, 5}== and B = =={3, 4, 5}== (4 is ==already in B==, so B is unchanged);",
+   "`A.issubset(B)` → ==False== (1 and 2 are not in B);",
+   "`B.issubset(A)` → ==True== and `A.issuperset(B)` → ==True== (every element of B is in A)."
+  ],
+  "answer_note": "The printed order of elements in a set may vary (sets are unordered); the contents are what matter.",
+  "sources": [
+   "SETS 4, 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace the following code and state the final contents of seen and dups.\n```python\nwords = [\"red\", \"blue\", \"red\", \"green\", \"blue\", \"red\"]\nseen = set()\ndups = set()\nfor w in words:\n    if w in seen:\n        dups.add(w)\n    else:\n        seen.add(w)\n```",
+  "answer": [
+   "| w | w in seen? | seen | dups |\n|---|---|---|---|\n| red | False | {red} | (empty) |\n| blue | False | {red, blue} | (empty) |\n| red | True | {red, blue} | {red} |\n| green | False | {red, blue, green} | {red} |\n| blue | True | {red, blue, green} | {red, blue} |\n| red | True | {red, blue, green} | {red, blue} |",
+   "seen = =={\"red\", \"blue\", \"green\"}== – each word ==stored once==;",
+   "dups = =={\"red\", \"blue\"}== – \"red\" is added to dups twice but stored ==only once== (uniqueness)."
+  ],
+  "sources": [
+   "SETS 2-3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "Deduce the output of the following code.\n```python\ns = {5, 10, 15}\ns.add(10)\ns.add(20)\ns.remove(5)\nprint(len(s))\nprint(15 in s)\nprint(5 in s)\n```",
+  "answer": [
+   "s.add(10) – 10 is ==already present==, so ==no change==;",
+   "s.add(20) gives {5, 10, 15, 20}; s.remove(5) gives =={10, 15, 20}==;",
+   "Output line 1: ==3==;",
+   "Output lines 2 and 3: ==True== (15 is a member), then ==False== (5 was removed)."
+  ],
+  "answer_note": "`len` and `in` are standard Python; the slides list \"element check, add, remove\".",
+  "sources": [
+   "SETS 3, 6-7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "P = {10, 20, 30, 40}, Q = {30, 40, 50} and R = {40, 60}. Deduce: (i) (P ∪ Q) ∩ R; (ii) P − (Q ∪ R); (iii) (P ∩ Q) ∪ R; (iv) the number of elements in P ∪ Q ∪ R.",
+  "answer": [
+   "(i) P ∪ Q = {10, 20, 30, 40, 50}; ∩ R = =={40}==;",
+   "(ii) Q ∪ R = {30, 40, 50, 60}; P − that = =={10, 20}==;",
+   "(iii) P ∩ Q = {30, 40}; ∪ R = =={30, 40, 60}==;",
+   "(iv) P ∪ Q ∪ R = {10, 20, 30, 40, 50, 60}: ==6== elements (each counted ==once==)."
+  ],
+  "sources": [
+   "SETS 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "A school stores the students in its chess club and robotics club as sets: chess = {\"Ana\", \"Ben\", \"Chen\", \"Dev\"} and robotics = {\"Chen\", \"Eli\", \"Ana\", \"Fay\"}. Deduce the set operation needed and the result for each of: (i) students in both clubs; (ii) students in at least one club; (iii) students only in the chess club; (iv) the number of students in at least one club.",
+  "answer": [
+   "(i) ==Intersection== chess & robotics = =={\"Ana\", \"Chen\"}==;",
+   "(ii) ==Union== chess | robotics = =={\"Ana\", \"Ben\", \"Chen\", \"Dev\", \"Eli\", \"Fay\"}==;",
+   "(iii) ==Difference== chess − robotics = =={\"Ben\", \"Dev\"}==;",
+   "(iv) ==6== – the size of the union (Ana and Chen are ==counted once==)."
+  ],
+  "sources": [
+   "SETS 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "maths = {\"Ana\", \"Ben\", \"Chen\"}, physics = {\"Ben\", \"Chen\", \"Dev\", \"Eli\"} and cs = {\"Chen\", \"Eli\"}. Deduce the value of each expression: (i) maths & physics & cs; (ii) physics.issuperset(cs); (iii) cs.issubset(maths).",
+  "answer": [
+   "(i) =={\"Chen\"}== – the only student in ==all three== sets;",
+   "(ii) ==True== – both Chen and Eli are in physics;",
+   "(iii) ==False== – Eli is ==not in maths==."
+  ],
+  "sources": [
+   "SETS 4-6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "X = {2, 4, 6, 8} and Y = {8, 4}. Deduce the value of: (i) Y.issubset(X); (ii) X - Y; (iii) Y - X; (iv) X.issubset(Y).",
+  "answer": [
+   "(i) ==True==; (ii) =={2, 6}==;",
+   "(iii) the ==empty set== `set()`; (iv) ==False==."
+  ],
+  "answer_note": "Award [1] for any two correct, [2] for all four.",
+  "sources": [
+   "SETS 4-6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why the set difference A − B is not always equal to B − A.",
+  "answer": [
+   "A − B contains the elements ==in A that are not in B==, while B − A contains the elements ==in B that are not in A==;",
+   "these are ==different sets== unless A = B (e.g. for A = {1, 2, 3}, B = {3, 4, 5}: A − B = {1, 2} but B − A = {4, 5}) – difference is ==not commutative==, unlike union and intersection."
+  ],
+  "sources": [
+   "SETS 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "Explain",
+  "marks": 3,
+  "question": "A programmer converts a Python list to a set using set(my_list) to remove duplicate values. Explain why this works, and one drawback.",
+  "answer": [
+   "A set only stores ==unique elements==, so when the list's items are added, ==duplicates are ignored==;",
+   "e.g. set([3, 1, 3, 2, 1, 2, 3]) gives =={1, 2, 3}== (3 elements);",
+   "drawback: sets are ==unordered==, so the ==original order== of the list is ==lost== (and the result cannot be ==indexed==)."
+  ],
+  "sources": [
+   "SETS 2-3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why the elements of a Python set cannot be accessed by index, e.g. S[0].",
+  "answer": [
+   "Sets are ==unordered==: elements have ==no specific position==, they are ==not indexed or sequenced==;",
+   "so there is ==no \"first\" element== to refer to – S[0] causes an ==error== (TypeError); elements are accessed by ==membership tests== or by ==iterating== over the set."
+  ],
+  "sources": [
+   "SETS 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "Explain",
+  "marks": 4,
+  "question": "A social network stores each user's friends as a set of user IDs. Explain how set operations can be used to find (i) the mutual friends of two users and (ii) friend suggestions for user X based on user Y's friends.",
+  "answer": [
+   "(i) The ==intersection== of the two friend sets gives the users who are ==friends of both== (==common to both sets==);",
+   "... each mutual friend appears ==only once== because set elements are ==unique==;",
+   "(ii) The ==difference== Y's friends − X's friends gives Y's friends who are ==not already X's friends==;",
+   "... (also removing X itself), which are suitable ==suggestions== for X."
+  ],
+  "sources": [
+   "SETS 2, 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "Justify",
+  "marks": 3,
+  "question": "Justify the use of a set, rather than a list, to store the usernames registered on a website.",
+  "answer": [
+   "Usernames ==must be unique==, and a set ==does not allow duplicates==, so the ==uniqueness rule== is enforced automatically;",
+   "sets are ==extremely fast at checking whether an item is already in the collection== (e.g. whether a new username is taken), whereas a list would need a ==linear search==;",
+   "the usernames ==do not need an order or index==, so the set's ==unordered== nature is no disadvantage."
+  ],
+  "sources": [
+   "SETS 2-3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "A web crawler visits web pages and follows the links on them. It must never visit the same URL twice. Suggest an ADT to store the URLs already visited, justifying your choice.",
+  "answer": [
+   "A ==set== of visited URLs;",
+   "before visiting a page, a ==membership check== (`url in visited`) shows whether it was ==already visited==, and sets are ==extremely fast== at this check;",
+   "adding a URL that is already present has ==no effect== (==unique elements==), and the order of the URLs does not matter (==unordered==)."
+  ],
+  "sources": [
+   "SETS 2-3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.5",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "A music app stores each user's playlist as a set of song titles. Evaluate this choice of ADT.",
+  "answer": [
+   "Strength: a set prevents the ==same song being added twice== (==unique elements==);",
+   "Strength: checking whether a song is ==already in the playlist== is ==extremely fast== (membership check);",
+   "Strength: ==set operations== are useful, e.g. ==intersection== to find songs two users share, ==union== to merge playlists;",
+   "Limitation: sets are ==unordered== – the app cannot keep the ==order the songs should be played in== or move a song up/down;",
+   "Limitation: there is ==no index==, so \"play song 5\" is not possible, and a user ==cannot deliberately add a song twice==;",
+   "Conclusion: a set is ==unsuitable for an ordered playlist== (a ==list / linked list== is better), but it would suit an unordered collection such as a user's ==\"liked songs\"==."
+  ],
+  "answer_note": "Award up to [3] for strengths, up to [3] for limitations and [1] for a reasoned conclusion; [6] max.",
+  "sources": [
+   "SETS 2-4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term hash table.",
+  "answer": [
+   "A data structure that stores ==keys (or key–value pairs)== in an ==array of slots / buckets==;",
+   "where the position of each item is calculated from its key by a ==hash function==, giving ==direct (average O(1)) access==."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content).",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term hash function.",
+  "answer": [
+   "A function that takes a ==key== and calculates a ==hash value==;",
+   "which is used as the ==index (slot)== where the item is stored in the hash table (e.g. key MOD table size)."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content).",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term collision in the context of a hash table.",
+  "answer": [
+   "A collision occurs when ==two different keys== are given the ==same hash value / index== by the hash function;",
+   "so both items would need to be stored in the ==same slot==."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content).",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term load factor of a hash table.",
+  "answer": [
+   "The ==ratio of the number of items stored== to the ==number of slots== in the table;",
+   "load factor = ==n / m== (e.g. 6 items in 11 slots gives about 0.55) – a measure of ==how full== the table is."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content).",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "List",
+  "marks": 3,
+  "question": "List three characteristics of a good hash function.",
+  "answer": [
+   "==Deterministic==: the same key always gives the ==same index==;",
+   "==Uniform distribution==: spreads keys ==evenly== over the table, ==minimising collisions==;",
+   "==Fast / simple to compute==;",
+   "Always produces an index ==within the range== of the table (e.g. by MOD table size), and uses ==the whole key==."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content). Award [1] per characteristic, up to [3].",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "State",
+  "marks": 2,
+  "question": "State the equivalents in Python of Java's HashMap and HashSet.",
+  "answer": [
+   "HashMap → Python ==dict== (dictionary);",
+   "HashSet → Python ==set==."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content).",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "State",
+  "marks": 2,
+  "question": "State the average-case and worst-case time complexity of searching for a key in a hash table.",
+  "answer": [
+   "Average case: ==O(1)== (constant time – the index is ==calculated directly==);",
+   "Worst case: ==O(n)== – if ==many keys collide==, a whole chain / probe sequence must be searched."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content).",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Identify",
+  "marks": 2,
+  "question": "Identify two strategies for resolving collisions in a hash table.",
+  "answer": [
+   "==Linear probing== (open addressing – use the next free slot);",
+   "==Separate chaining== (each slot holds a ==linked list== of items);",
+   "==Quadratic probing== / ==double hashing== (open addressing with larger / variable steps)."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content). Award [1] per strategy, up to [2].",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how linear probing resolves a collision.",
+  "answer": [
+   "If the slot given by the hash function is ==already occupied==, the ==next slot== (index + 1) is checked;",
+   "this continues ==one slot at a time== (==wrapping round== to index 0 at the end) until an ==empty slot== is found, where the item is stored."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content).",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how separate chaining resolves a collision.",
+  "answer": [
+   "Each slot of the table holds a ==linked list (chain)== of all the items whose keys ==hash to that index==;",
+   "a colliding item is simply ==added to the chain== at that slot, and a search checks ==only that chain==."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content).",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what happens when a hash table is resized (rehashed).",
+  "answer": [
+   "A ==larger table== (e.g. ==double the size==) is created when the ==load factor exceeds a threshold==;",
+   "every existing item is ==re-inserted==, with its index ==recalculated by the hash function== using the ==new table size==."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content).",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the Set ADT in terms of its high-level description, its operations and its purpose.",
+  "answer": [
+   "High-level description: an ==unordered== collection of ==unique elements== (no duplicates), whose elements can be ==added and removed==;",
+   "Operations: ==add==, ==remove==, ==membership check== (is x in the set?), ==subset / superset== checks;",
+   "... and the mathematical operations ==union==, ==intersection== and ==difference==;",
+   "Purpose: ensuring a collection holds ==only unique elements== (e.g. ==usernames==), with ==very fast membership checks==, used in ==database queries, search algorithms and data analysis==."
+  ],
+  "sources": [
+   "SETS 2-5",
+   "LL 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how an item is stored in a hash table.",
+  "answer": [
+   "The item's ==key== is passed to the ==hash function==, which calculates an ==index== (hash value);",
+   "if the slot at that index is ==empty==, the item is ==stored there==;",
+   "if it is ==occupied== (a ==collision==), a ==collision resolution strategy== is used, e.g. the next free slot (==linear probing==) or adding it to the slot's ==chain==."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content).",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how a key is searched for in a hash table that uses linear probing.",
+  "answer": [
+   "The ==hash function== is applied to the key to get the ==home index==;",
+   "if the slot holds the ==key==, it is ==found==;",
+   "otherwise the ==next slots are checked in turn== (wrapping round), as the key may have been moved there by a collision;",
+   "the search stops when the key is ==found==, or an ==empty slot== is reached (or every slot has been checked), meaning the key is ==not present==."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content).",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how a set uses a hash table to store and manage its elements.",
+  "answer": [
+   "Each element is passed to a ==hash function==, which gives the ==index / bucket== where it is stored;",
+   "to ==add== an element, the set ==hashes it== and ==checks that bucket==: if an ==equal element is already there== it is not added again, which guarantees ==uniqueness==;",
+   "a ==membership check== (`x in s`) ==hashes x and looks only in that bucket==, rather than searching every element – ==average O(1)==;",
+   "the position of each element depends on its ==hash value==, not on when it was added, which is why sets are ==unordered== and ==not indexed==."
+  ],
+  "answer_note": "Not on the slides: the slides state that sets are unordered, unique and extremely fast for membership checks (SETS 2-3) but not the hashing mechanics behind it.",
+  "sources": [
+   "SETS 2-3"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe Java's HashMap and Python's dict.",
+  "answer": [
+   "Both store ==key–value pairs==, where each ==key is unique== and maps to a value (e.g. product code → stock level);",
+   "both are implemented as ==hash tables==: the ==key is hashed== to find where the pair is stored;",
+   "so ==inserting, looking up and deleting by key== are ==O(1) on average==; adding a pair with an ==existing key replaces its value==."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content). Note: Python dicts remember insertion order (Python 3.7+); Java HashMap does not guarantee any order.",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe Java's HashSet and Python's set.",
+  "answer": [
+   "Both store a collection of ==unique elements== (no duplicates), with ==no index== / no guaranteed order;",
+   "both are implemented using a ==hash table== (a Java HashSet is backed by a ==HashMap== whose keys are the elements);",
+   "so ==add, remove and membership checks== are ==O(1) on average==, and they support ==union, intersection and difference==."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content).",
+  "sources": [
+   "SETS 2-4"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between a HashMap and a HashSet (or, in Python, a dict and a set).",
+  "answer": [
+   "A ==HashMap / dict== stores ==key–value pairs== (each unique key maps to a value);",
+   "whereas a ==HashSet / set== stores ==single unique elements== only (no associated values) – used for ==membership==, not lookup of a value."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content).",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between linear probing and separate chaining as collision resolution strategies.",
+  "answer": [
+   "Linear probing stores a colliding item in the ==next free slot of the table itself== (==open addressing==), ==whereas== chaining stores it in a ==linked list attached to its home slot==;",
+   "With linear probing the ==load factor cannot exceed 1== (the table can become ==full==), ==whereas== with chaining it ==can exceed 1== (chains just get longer);",
+   "Linear probing causes ==clustering== (runs of occupied slots that lengthen searches), ==whereas== chaining only affects keys ==with the same hash value==;",
+   "Linear probing needs ==no extra pointers==, ==whereas== chaining uses ==extra memory for the linked-list nodes / pointers==."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content). Award [1] per paired contrast, up to [4].",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Calculate",
+  "marks": 6,
+  "question": "A hash table has 11 slots (indexes 0–10) and uses h(key) = key MOD 11 with linear probing. The keys 15, 26, 37, 9, 20 and 4 are inserted in that order. Calculate the index at which each key is stored, showing any collisions.",
+  "answer": [
+   "15 MOD 11 = 4 → stored at ==4==;",
+   "26 MOD 11 = 4 → ==collision== at 4 → stored at ==5==;",
+   "37 MOD 11 = 4 → collisions at 4 and 5 → stored at ==6==;",
+   "9 MOD 11 = 9 → stored at ==9==;",
+   "20 MOD 11 = 9 → collision at 9 → stored at ==10==;",
+   "4 MOD 11 = 4 → collisions at 4, 5 and 6 → stored at ==7==."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content).",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the load factor of the hash table shown, and state what it indicates.",
+  "context": "A hash table has 11 slots (indexes 0–10) and uses the hash function h(key) = key MOD 11 with linear probing. After inserting 15, 26, 37, 9, 20 and 4 in that order it holds:\n\n| Index | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| Key |  |  |  |  | 15 | 26 | 37 | 4 |  | 9 | 20 |",
+  "answer": [
+   "Load factor = items / slots = 6 / 11 = ==0.55== (to 2 d.p.);",
+   "the table is just over ==half full==; as it rises towards 1, ==collisions and probe lengths increase==."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content).",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "The key 21 is inserted into the hash table shown. Calculate the index at which it is stored.",
+  "context": "A hash table has 11 slots (indexes 0–10) and uses the hash function h(key) = key MOD 11 with linear probing. After inserting 15, 26, 37, 9, 20 and 4 in that order it holds:\n\n| Index | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| Key |  |  |  |  | 15 | 26 | 37 | 4 |  | 9 | 20 |",
+  "answer": [
+   "21 MOD 11 = ==10==, but slot 10 is ==occupied== (20) – a collision;",
+   "linear probing ==wraps round== to index ==0==, which is empty, so 21 is stored at ==index 0==."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content).",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Calculate",
+  "marks": 4,
+  "question": "A hash table has 7 slots (indexes 0–6) and uses h(key) = key MOD 7 with separate chaining. The keys 10, 22, 31, 4, 15, 28 and 17 are inserted in that order. Calculate the contents of each slot and the load factor.",
+  "answer": [
+   "10→3, 22→1, 31→3, 4→4, 15→1, 28→0, 17→3;",
+   "Slot 0: ==[28]==; slot 1: ==[22, 15]==; slots 2, 5, 6: ==empty==;",
+   "Slot 3: ==[10, 31, 17]== (a chain of 3 – three keys ==collide==); slot 4: ==[4]==;",
+   "Load factor = 7 / 7 = ==1.0==."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content).",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Calculate",
+  "marks": 3,
+  "question": "A hash function adds the ASCII codes of the characters of a word and takes the result MOD 11 (A = 65, C = 67, T = 84). Calculate the hash values of \"CAT\" and \"ACT\" and comment on the result.",
+  "answer": [
+   "CAT: 67 + 65 + 84 = 216; 216 MOD 11 = ==7==;",
+   "ACT: 65 + 67 + 84 = 216; 216 MOD 11 = ==7==;",
+   "the two words ==collide==: adding the codes ignores the ==order of the characters==, so ==all anagrams get the same index== – a ==poor hash function==."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content).",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "A Java HashMap has 16 slots and a maximum load factor of 0.75. Calculate the number of entries it can hold before it is resized, and state what then happens.",
+  "answer": [
+   "16 × 0.75 = ==12== entries;",
+   "adding more entries than this makes the table ==resize== (Java doubles it to ==32== slots) and ==rehash== every entry into the new table."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content). (16 and 0.75 are Java's default initial capacity and load factor.)",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace the search for the key 37, and then for the key 48, in the hash table shown, stating the slots examined.",
+  "context": "A hash table has 11 slots (indexes 0–10) and uses the hash function h(key) = key MOD 11 with linear probing. After inserting 15, 26, 37, 9, 20 and 4 in that order it holds:\n\n| Index | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| Key |  |  |  |  | 15 | 26 | 37 | 4 |  | 9 | 20 |",
+  "answer": [
+   "37 MOD 11 = 4: slots ==4 (15), 5 (26), 6 (37)== → ==found== after ==3 probes==;",
+   "48 MOD 11 = 4: slots ==4, 5, 6, 7== hold other keys and ==slot 8 is empty==;",
+   "so 48 is ==not in the table== (5 slots examined) – an empty slot ends the search."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content).",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace the insertion of the key 4 into the hash table described, which uses quadratic probing.",
+  "context": "A hash table of 11 slots (indexes 0–10) uses h(key) = key MOD 11 with quadratic probing: the slots tried are h, h + 1², h + 2², h + 3², ... (each MOD 11). Slots 4 (15), 5 (26), 8 (37), 9 (9) and 10 (20) are occupied; all other slots are empty.",
+  "answer": [
+   "4 MOD 11 = 4: slot ==4== is occupied;",
+   "4 + 1 = ==5== occupied; 4 + 4 = ==8== occupied;",
+   "4 + 9 = 13 MOD 11 = ==2==, which is empty – the key 4 is stored at ==index 2==."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content).",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Trace",
+  "marks": 4,
+  "question": "Trace the following Python code and state each line of output.\n```python\nd = {}\nd[\"apple\"] = 3\nd[\"pear\"] = 5\nd[\"apple\"] = 7\nd[\"fig\"] = 1\ndel d[\"pear\"]\nprint(d)\nprint(len(d))\nprint(d.get(\"pear\", 0))\nprint(\"apple\" in d)\n```",
+  "answer": [
+   "d[\"apple\"] = 7 ==replaces== the value for the ==existing key== \"apple\" (keys are ==unique==);",
+   "`print(d)` → =={'apple': 7, 'fig': 1}== (\"pear\" was deleted);",
+   "`print(len(d))` → ==2==; `print(d.get(\"pear\", 0))` → ==0== (the default, as the key is ==not present==);",
+   "`print(\"apple\" in d)` → ==True== (membership tests the ==keys==)."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content).",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace the following code and state the final contents of counts.\n```python\ncounts = {}\nfor w in [\"a\", \"b\", \"a\", \"c\", \"a\", \"b\"]:\n    counts[w] = counts.get(w, 0) + 1\n```",
+  "answer": [
+   "For each word, `counts.get(w, 0)` gives the ==current count== (0 if the ==key is new==) and 1 is added;",
+   "\"a\" is counted 3 times, \"b\" twice, \"c\" once;",
+   "counts = =={\"a\": 3, \"b\": 2, \"c\": 1}==."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content).",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Explain",
+  "marks": 6,
+  "question": "Explain the core principles of abstract data types, with reference to sets and hash tables.",
+  "answer": [
+   "An ADT gives a ==high-level description== of a data structure: ==what data== it holds and ==which operations== can be performed, ==without detailing the implementation==;",
+   "e.g. the ==Set ADT== is described as an ==unordered collection of unique elements== with operations ==add, remove, membership, union, intersection, difference, subset/superset==;",
+   "its ==purpose== is to give a ==clear interface== that simplifies programming and ensures ==modularity== (encapsulation / abstraction);",
+   "the ==same ADT can be implemented in different ways== (independence) – e.g. a set could be stored in a list, a BST or a ==hash table==;",
+   "Python's ==set== and Java's ==HashSet== implement it with a ==hash table==, in which a ==hash function== maps each element to an index, giving ==average O(1)== add and membership checks;",
+   "the user of a set or a ==dict / HashMap== never sees the hashing, ==collision resolution== or ==resizing== – only the defined operations."
+  ],
+  "answer_note": "The ADT principles and Set ADT come from the slides; the hash-table implementation details are not on the slides. Award [1] per point, up to [6].",
+  "sources": [
+   "LL 2-3",
+   "SETS 2-4"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why collisions are unavoidable in a hash table.",
+  "answer": [
+   "There are usually ==far more possible keys== than there are ==slots== in the table;",
+   "so the hash function must ==map some different keys to the same index== (two keys will eventually share a slot)."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content).",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how the load factor affects the performance of a hash table.",
+  "answer": [
+   "As the load factor ==increases== (the table fills up), new keys are ==more likely to collide==;",
+   "so ==probe sequences / chains get longer==, and insertion and search take longer, moving from ==O(1) towards O(n)==;",
+   "a ==very low== load factor gives few collisions but ==wastes memory== on empty slots;",
+   "so a ==maximum load factor== (e.g. ==0.75== in Java) is set, and when it is exceeded the table is ==resized and rehashed==."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content).",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why the keys of a Python dict and the elements of a Python set must be unchangeable (immutable).",
+  "answer": [
+   "The ==position== of a key or element is calculated from its ==value by the hash function== when it is inserted;",
+   "if the value could ==change after insertion==, its ==hash value would change== but it would still be stored at the ==old index==;",
+   "so later lookups would ==search the wrong slot== and ==fail to find it== (or allow a duplicate) – so mutable types such as lists are ==not allowed== (unhashable)."
+  ],
+  "answer_note": "The slide states that set values are unchangeable (SETS 3); the reason (hashing) is not on the slides.",
+  "sources": [
+   "SETS 3"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain why checking whether an item is in a Python set is much faster than checking whether it is in a Python list holding the same items.",
+  "answer": [
+   "A list must be ==searched element by element== (==linear search==), so checking membership is ==O(n)==;",
+   "a set is stored in a ==hash table==: the item is ==hashed== to calculate the ==index of its bucket== directly;",
+   "only the item(s) in ==that bucket== are compared, so membership is ==O(1) on average==, whatever the size of the set;",
+   "this is why sets are described as ==extremely fast when checking whether an item is already part of a collection==."
+  ],
+  "answer_note": "Not on the slides: the hash-table reason. SETS 2 only states that sets are extremely fast for this check.",
+  "sources": [
+   "SETS 2"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why linear probing can lead to clustering, and the effect of clustering.",
+  "answer": [
+   "Colliding keys are placed in the ==next free slot==, so occupied slots form ==runs (clusters)== of consecutive slots;",
+   "any new key hashing ==anywhere into a cluster== is placed at its ==end==, so clusters ==grow larger== and merge;",
+   "searches and insertions must then ==probe through long clusters==, so performance ==degrades== (quadratic probing or double hashing reduce this)."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content).",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Explain",
+  "marks": 3,
+  "question": "In a hash table using linear probing, a deleted item's slot is marked as \"deleted\" rather than simply emptied. Explain why.",
+  "answer": [
+   "A search ==stops when it reaches an empty slot==, assuming the key is not present;",
+   "a key stored ==later in the probe sequence== (moved past the deleted slot by an earlier collision) would then ==never be found==;",
+   "a ==\"deleted\" marker (tombstone)== tells searches to ==keep probing==, while insertions can ==reuse== the slot."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content).",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Justify",
+  "marks": 3,
+  "question": "A shop's stock-control program stores, for each product code, the quantity in stock. Justify the use of a Python dict (hash map) for this.",
+  "answer": [
+   "Each ==product code is a unique key== mapped to its ==quantity (value)==, which is exactly what a ==dictionary== stores;",
+   "the program can ==look up, update or add== a product by its code in ==O(1) average time==, because the key is ==hashed== to its position (no searching);",
+   "updating the quantity for an ==existing code replaces its value==, so there are ==no duplicate entries== for a product."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content).",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "A school wants to store about 1000 student records in a hash table, looked up by a numeric student ID. Suggest a suitable table size and hash function, giving reasons.",
+  "answer": [
+   "A table ==larger than the number of records==, e.g. about ==1300–2000 slots==, so the ==load factor stays below about 0.75==;",
+   "a hash function such as ==student ID MOD table size==, which is ==fast to compute== and always gives an index ==within the table==;",
+   "using a ==prime== table size (e.g. 1301 or 1999) helps ==spread the IDs evenly==, ==reducing collisions== (e.g. when IDs share patterns)."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content). Accept any reasoned size giving a load factor well below 1.",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Suggest",
+  "marks": 2,
+  "question": "A website records the IP address of every visitor and needs to count how many different visitors it has had. Suggest the most appropriate ADT and justify your choice.",
+  "answer": [
+   "A ==set== (HashSet / Python set) of IP addresses;",
+   "repeat visits are ==ignored automatically== (==unique elements==), and adding / checking an address is ==very fast==; the number of different visitors is the ==size of the set==."
+  ],
+  "sources": [
+   "SETS 2-3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Suggest",
+  "marks": 2,
+  "question": "A phone-book app must find a contact by name quickly and also display all contacts in alphabetical order. Suggest the most appropriate ADT and justify your choice.",
+  "answer": [
+   "A ==binary search tree== ordered by name;",
+   "==search is fast== (O(log n) if balanced, each comparison ignores a sub-tree), and an ==in-order traversal== lists the contacts ==alphabetically== – a hash table would be unordered."
+  ],
+  "sources": [
+   "BST 3, 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "A university stores student records that are looked up by student ID thousands of times a day. Evaluate the use of a hash table compared with a binary search tree for storing these records.",
+  "answer": [
+   "Hash table strength: the ID is ==hashed directly to an index==, so lookup, insertion and deletion are ==O(1) on average==, faster than a BST's ==O(log n)==;",
+   "Hash table strength: performance does not depend on the ==order in which records are inserted==, whereas a BST can become ==skewed (O(n))==;",
+   "Hash table limitation: data is ==unordered==, so listing students ==in ID order== or finding a ==range== of IDs needs a ==sort==, whereas a BST gives this by ==in-order traversal==;",
+   "Hash table limitation: ==collisions== slow it down as the ==load factor rises==; it needs ==spare (empty) slots== and occasional ==resizing / rehashing==; worst case ==O(n)==;",
+   "BST limitation: needs ==two pointers per node== and its speed depends on staying ==balanced==;",
+   "Conclusion: as the main need is ==fast lookup of single records by ID==, a ==hash table is more suitable==; a BST would be better if ordered listings were frequently needed."
+  ],
+  "answer_note": "Hash-table points are not on the slides. Award up to [3] for strengths, [3] for limitations and [1] for a reasoned conclusion; [6] max.",
+  "sources": [
+   "BST 3-4, 12"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "Discuss",
+  "marks": 6,
+  "question": "Discuss the use of linear probing and separate chaining to resolve collisions in a hash table.",
+  "answer": [
+   "Linear probing keeps all items ==in the table itself==, needing ==no extra pointers / memory== and being ==simple to implement==;",
+   "but it causes ==clustering==, so searches get slower as the table fills, the table can become ==full== (load factor ≤ 1), and deletion needs ==markers (tombstones)==;",
+   "Separate chaining stores colliding items in a ==linked list== at each slot, so the table ==never becomes full== (load factor can exceed 1) and ==deletion is simple== (remove a node from the chain);",
+   "but chaining needs ==extra memory for the list nodes and pointers==, and ==long chains== (poor hash function / high load factor) make searches ==O(n)==;",
+   "Both rely on a ==good hash function== and a ==low load factor== to keep operations close to ==O(1)==;",
+   "Conclusion: chaining suits tables whose ==number of items is unpredictable== or with frequent deletions; linear probing suits tables kept ==well below full== where memory is limited."
+  ],
+  "answer_note": "Not on the slides: hash tables are not covered by the class slides (standard IB CS content). Award up to [5] for balanced points and [1] for a supported conclusion; [6] max.",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B4.1.6",
+  "command": "To what extent",
+  "marks": 6,
+  "question": "To what extent is a hash table always the best choice for storing data that must be searched quickly?",
+  "answer": [
+   "A hash table calculates the position of a key ==directly with a hash function==, so search is ==O(1) on average== – faster than a BST (==O(log n)==) or a linked list (==O(n)==);",
+   "it is ideal for ==exact-match lookups== by a ==unique key== (e.g. dict / HashMap, set membership);",
+   "however, performance depends on a ==good hash function== and a ==low load factor==: with many ==collisions== it degrades to ==O(n)== in the worst case;",
+   "it is ==unordered==: it cannot efficiently give data ==in sorted order== or answer ==range queries== (e.g. all IDs between 100 and 200), which a ==BST== does by ==in-order traversal==;",
+   "it needs ==extra memory== (empty slots to keep the load factor low) and occasional ==resizing / rehashing==, and keys must be ==immutable==;",
+   "Conclusion: a hash table is the best choice for ==fast lookup of individual keys==, but ==not always== – a BST is better when ==ordering or ranges== are needed."
+  ],
+  "answer_note": "Hash-table points are not on the slides. Award up to [5] for points on both sides and [1] for a supported conclusion; [6] max.",
+  "sources": [
+   "BST 3-4, 12",
+   "LLM 9"
+  ],
+  "beyond_slides": true
+ }
+]

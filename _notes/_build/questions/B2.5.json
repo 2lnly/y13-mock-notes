@@ -1,0 +1,467 @@
+[
+ {
+  "statement": "B2.5.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term sequential file.",
+  "answer": [
+   "A ==sequential file== stores data (lines / records) ==one after another== in order",
+   "and is ==read or written in order from the beginning== – to reach a line, all the lines before it must be read"
+  ],
+  "answer_note": "Not on the slides: a definition of a sequential file.",
+  "sources": [
+   "FILE 1",
+   "FILE 7"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.5.1",
+  "command": "State",
+  "marks": 5,
+  "question": "State the purpose of each of the following Python file functions: `open()`, `read()`, `readline()`, `write()`, `close()`.",
+  "answer": [
+   "==open()==: opens (or creates) the ==physical file== in a given ==mode== and returns a ==logical file== object, e.g. `myFile = open(\"Voila.txt\", \"w\")`",
+   "==read()==: returns the ==whole file== as ==one big string==",
+   "==readline()==: returns ==one line== at a time (the next line)",
+   "==write()==: ==writes a string== to the file",
+   "==close()==: ==closes== the file once operations are completed"
+  ],
+  "sources": [
+   "FILE 2",
+   "FILE 4",
+   "FILE 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.5.1",
+  "command": "State",
+  "marks": 4,
+  "question": "State the meaning of each of the file modes \"r\", \"w\", \"a\" and \"r+\" in Python.",
+  "answer": [
+   "==\"r\"==: ==read== from the file",
+   "==\"w\"==: ==write== to the file (==overwrites== it / creates it if it does not exist)",
+   "==\"a\"==: ==append== – ==add to the end== of the file",
+   "==\"r+\"==: ==read and write=="
+  ],
+  "sources": [
+   "FILE 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.5.1",
+  "command": "State",
+  "marks": 3,
+  "question": "State what happens when a file that does not exist is opened in (a) \"w\" mode; (b) \"a\" mode; (c) \"r\" mode.",
+  "answer": [
+   "(a) a ==new file is created== (in the same location as the Python program)",
+   "(b) a ==new file is created==",
+   "(c) an ==error== occurs (==IOError== / FileNotFoundError) because there is nothing to read – it should be handled with ==try/except=="
+  ],
+  "sources": [
+   "FILE 3",
+   "FILE 12",
+   "FILE 13",
+   "PF 12",
+   "PF 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.5.1",
+  "command": "State",
+  "marks": 3,
+  "question": "State the purpose of each of the Java classes Scanner, FileWriter and BufferedReader in file processing.",
+  "answer": [
+   "==Scanner==: ==reads== input from a file (e.g. line by line or value by value)",
+   "==FileWriter==: ==writes== characters to a file (it can be set to ==append==)",
+   "==BufferedReader==: ==reads== text from a file ==efficiently== using a buffer, e.g. one line at a time with `readLine()`"
+  ],
+  "answer_note": "Not on the slides: Java classes (named in the syllabus for Java users; the class uses Python).",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.5.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline why calling `readline()` twice on the same open file returns two different lines.",
+  "answer": [
+   "The file is read ==sequentially==: Python keeps track of the ==current position== in the file",
+   "after each read the position ==moves on==, so the next `readline()` returns the ==following line=="
+  ],
+  "answer_note": "Not on the slides: the file position.",
+  "sources": [
+   "FILE 7"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.5.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "A teacher wants to add a new student's name and score to the end of the existing file scores.txt without losing the existing data. Describe the steps the program must take.",
+  "answer": [
+   "==Open== scores.txt in ==append mode== (\"a\"), so the new data is ==added to the end== rather than overwriting the file",
+   "==Write== the new line, e.g. `myFile.write(name + \",\" + str(score) + \"\\n\")`, including the ==newline== character",
+   "==Close== the file once the operation is completed (or use `with open(...)`, which closes it automatically)"
+  ],
+  "sources": [
+   "FILE 6",
+   "FILE 13",
+   "FILE 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.5.1",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how a program can read the file scores.txt, in which each line holds a name and a score separated by a comma (e.g. `Alice Tan,78`), and process every line.",
+  "answer": [
+   "==Open== the file in ==read mode== (\"r\")",
+   "Read it ==line by line== (e.g. `for line in myFile:`, `readline()` in a loop, or `readlines()` / `read().splitlines()` to get a list)",
+   "For each line, ==remove the newline== (`strip()`) and ==split== it at the comma to get the name and the score, ==converting== the score to an ==integer== with `int()`",
+   "Process the values (e.g. add to a total, compare with a pass mark) and finally ==close== the file"
+  ],
+  "answer_note": "Not on the slides: strip() and split(\",\") for each line (split() is on PF 10).",
+  "sources": [
+   "FILE 7",
+   "FILE 8",
+   "FILEX/ scores.txt"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.5.1",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between the logical file and the physical file in the statement `myFile = open(\"Voila.txt\", \"w\")`.",
+  "answer": [
+   "The ==logical file== (`myFile`) is the name used ==inside the program== – like a ==temporary file / variable== that stores whatever is being read or written...",
+   "...whereas the ==physical file== (\"Voila.txt\") is the ==actual file stored on disk== (in the same location as the Python program)"
+  ],
+  "sources": [
+   "FILE 2",
+   "FILE 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.5.1",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between opening a file in write (\"w\") mode and in append (\"a\") mode.",
+  "answer": [
+   "==\"w\"== ==overwrites== the file: everything already in it is ==deleted before writing==...",
+   "...whereas ==\"a\"== ==adds to the end== of the current file, ==keeping== the existing contents (both create the file if it does not exist)"
+  ],
+  "sources": [
+   "FILE 4",
+   "FILE 6",
+   "FILE 11",
+   "FILE 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.5.1",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between the `read()`, `readline()` and `readlines()` methods.",
+  "answer": [
+   "==read()== returns the ==whole file== as ==one big string==",
+   "==readline()== returns ==one line== at a time (a string)",
+   "==readlines()== returns a ==list of lines== (each a string ending in \"\\n\")"
+  ],
+  "sources": [
+   "FILE 7",
+   "FILE 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.5.1",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between `readlines()` and `read().splitlines()`.",
+  "answer": [
+   "`readlines()` returns a list of lines that ==still include the newline== (\"\\n\") at the end of each line...",
+   "...whereas `read().splitlines()` returns a list with the ==newline removed== from each line before it is put in the list"
+  ],
+  "sources": [
+   "FILE 7",
+   "FILE 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.5.1",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between opening a file in \"r\" mode and in \"r+\" mode.",
+  "answer": [
+   "==\"r\"== opens the file for ==reading only==...",
+   "...whereas ==\"r+\"== opens it for ==reading and writing== (in both cases the file must ==already exist==)"
+  ],
+  "answer_note": "Not on the slides: that both modes need an existing file.",
+  "sources": [
+   "FILE 5"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.5.1",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "The program below is run. The user enters \"Octopuses have three hearts.\", then \"Sam\", then \"Honey never spoils.\". Deduce the contents of Voila.txt after the program ends, and what happens to any data that was in Voila.txt before the program ran.",
+  "context": "```python\nmyFile = open(\"Voila.txt\", \"w\")\nmyFile.write(\"Strange Facts \\n\")\nmyFile.write(\"Everyone has a unique tongue print, just like fingerprints.\\n\")\nmyFile.write(input(\"Enter your own strange fact: \") + \"\\n\")\nmyFile.close()\n\nname = input(\"Enter your name: \")\nmyFile = open(\"Voila.txt\", \"a\")\nmyFile.write(\"Strange facts by \" + name + \"\\n\")\nmyFile.write(input(\"Enter your own strange fact: \") + \"\\n\")\nmyFile.close()\n```",
+  "answer": [
+   "Line 1: `Strange Facts` and line 2: `Everyone has a unique tongue print, just like fingerprints.`",
+   "Line 3: `Octopuses have three hearts.` (the input is ==written== followed by \"\\n\")",
+   "Lines 4–5: `Strange facts by Sam` and `Honey never spoils.` – opening in ==\"a\"== mode ==adds to the end== of the file",
+   "Any data previously in the file is ==lost==, because opening it in ==\"w\"== mode ==overwrites== (deletes) everything before writing"
+  ],
+  "sources": [
+   "FILE 4",
+   "FILE 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.5.1",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the output of the following code, which opens the same file several times in different modes.",
+  "context": "```python\nf = open(\"data.txt\", \"w\")\nf.write(\"first\\n\")\nf.close()\nf = open(\"data.txt\", \"w\")\nf.write(\"second\\n\")\nf.close()\nf = open(\"data.txt\", \"a\")\nf.write(\"third\\n\")\nf.close()\nf = open(\"data.txt\", \"r\")\nprint(f.read())\nf.close()\n```",
+  "answer": [
+   "Output: `second` then `third` (followed by a blank line)",
+   "The second open in ==\"w\"== mode ==overwrites== the file, so \"first\" is ==deleted==",
+   "Opening in ==\"a\"== mode ==adds== \"third\" after \"second\"; `read()` returns the whole file as ==one string=="
+  ],
+  "answer_note": "The blank line at the end appears because the file ends with \"\\n\" and print adds another newline.",
+  "sources": [
+   "FILE 4",
+   "FILE 5",
+   "FILE 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.5.1",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the output of the following code, which writes to, appends to and then reads hello3.txt.",
+  "context": "```python\nwith open(\"hello3.txt\", \"w\") as f:\n    f.write(\"Hello World\")\n\nwith open(\"hello3.txt\", \"a\") as f:\n    f.write(\"Hello again \")\n    f.write(\"What wonderful day! \")\n\nwith open(\"hello3.txt\", \"r\") as f:\n    data = f.readlines()\nprint(data)\nprint(len(data))\n```",
+  "answer": [
+   "`['Hello WorldHello again What wonderful day! ']`",
+   "`1`: readlines() returns a ==list of lines==, and the file contains only ==one line==",
+   "because ==no \"\\n\"== was written, the ==\"a\"== (append) writes continue on the ==same line== straight after \"Hello World\""
+  ],
+  "answer_note": "The output shown on FILE 14 has a space between \"World\" and \"Hello\"; with exactly this code there is no space, because \"Hello World\" is written without a trailing space.",
+  "sources": [
+   "FILE 11",
+   "FILE 13",
+   "FILE 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.5.1",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "The file scores.txt contains the five lines shown. Deduce the output of the code below.",
+  "context": "scores.txt:\n\n```text\nAlice Tan,78\nBenjamin Lee,45\nChloe Ng,90\nDaniel Wong,56\nEmma Lim,33\n```\n\n```python\nf = open(\"scores.txt\", \"r\")\nline = f.readline()\nprint(line.strip())\nrest = f.readlines()\nprint(len(rest))\nprint(rest[0])\nf.close()\n```",
+  "answer": [
+   "`Alice Tan,78`: `readline()` returns the ==first line== (strip() removes the newline)",
+   "`4`: `readlines()` continues from the ==current position==, so it returns a list of the ==remaining 4 lines==",
+   "`Benjamin Lee,45` followed by a ==blank line==: rest[0] still ==contains \"\\n\"==, and print adds another newline"
+  ],
+  "sources": [
+   "FILE 7",
+   "FILEX/ scores.txt"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.5.1",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Using the same scores.txt file, deduce the output of the following code, which compares two ways of reading the lines into a list.",
+  "context": "scores.txt:\n\n```text\nAlice Tan,78\nBenjamin Lee,45\nChloe Ng,90\nDaniel Wong,56\nEmma Lim,33\n```\n\n```python\nf = open(\"scores.txt\", \"r\")\nprint(f.readlines()[:2])\nf.close()\nf = open(\"scores.txt\", \"r\")\nprint(f.read().splitlines()[:2])\nf.close()\n```",
+  "answer": [
+   "`['Alice Tan,78\\n', 'Benjamin Lee,45\\n']`: `readlines()` keeps the ==newline character== at the end of each line",
+   "`['Alice Tan,78', 'Benjamin Lee,45']`: `read().splitlines()` ==removes the \"\\n\"== from each line"
+  ],
+  "sources": [
+   "FILE 7",
+   "FILE 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.5.1",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Using the same five-line scores.txt file, deduce the output of the following code.",
+  "context": "scores.txt:\n\n```text\nAlice Tan,78\nBenjamin Lee,45\nChloe Ng,90\nDaniel Wong,56\nEmma Lim,33\n```\n\n```python\ntotal = 0\npasses = 0\nf = open(\"scores.txt\", \"r\")\nfor line in f:\n    name, score = line.strip().split(\",\")\n    total = total + int(score)\n    if int(score) >= 50:\n        passes = passes + 1\nf.close()\nprint(\"Average:\", total / 5)\nprint(\"Passed:\", passes)\n```",
+  "answer": [
+   "Each line is ==split at the comma== into a name and a score, which is ==converted to an integer==",
+   "Total = 78 + 45 + 90 + 56 + 33 = 302, so the output is `Average: 60.4`",
+   "`Passed: 3`: three scores (78, 90, 56) are ==50 or more=="
+  ],
+  "sources": [
+   "FILE 7",
+   "FILEX/ scores.txt",
+   "PF 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.5.1",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "A web server writes its events to log.txt (shown below). Deduce the output of the code that analyses the log.",
+  "context": "log.txt:\n\n```text\n2025-08-18 09:14:22 ERROR 404\n2025-08-18 09:15:03 OK 200\n2025-08-18 09:17:45 ERROR 500\n2025-08-18 09:19:21 ERROR 404\n2025-08-18 10:02:07 OK 200\n2025-08-18 10:05:12 ERROR 403\n2025-08-18 10:15:37 ERROR 404\n2025-08-18 10:30:05 ERROR 500\n```\n\n```python\nerrors = 0\nnot_found = 0\nwith open(\"log.txt\", \"r\") as f:\n    for line in f:\n        if \"ERROR\" in line:\n            errors = errors + 1\n        if line.strip().endswith(\"404\"):\n            not_found = not_found + 1\nprint(errors, not_found)\n```",
+  "answer": [
+   "The file is read ==line by line== in a for loop",
+   "==6== lines contain \"ERROR\" (only the two \"OK 200\" lines do not)",
+   "==3== lines end with \"404\"; output: `6 3`"
+  ],
+  "sources": [
+   "FILEX/ log.txt",
+   "FILE 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.5.1",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Three files hold each student's mark for terms 1, 2 and 3 (shown below). Deduce the output of the code, which combines them.",
+  "context": "term1.txt:\n\n```text\nAlice Tan,70\nBenjamin Lee,50\nChloe Ng,88\n```\n\nterm2.txt:\n\n```text\nAlice Tan,75\nBenjamin Lee,45\nChloe Ng,92\n```\n\nterm3.txt:\n\n```text\nAlice Tan,80\nBenjamin Lee,55\nChloe Ng,95\n```\n\n```python\nnames = []\ntotals = []\nfor fname in [\"term1.txt\", \"term2.txt\", \"term3.txt\"]:\n    f = open(fname, \"r\")\n    lines = f.read().splitlines()\n    f.close()\n    for i in range(len(lines)):\n        name, mark = lines[i].split(\",\")\n        if fname == \"term1.txt\":\n            names.append(name)\n            totals.append(0)\n        totals[i] = totals[i] + int(mark)\nfor i in range(len(names)):\n    print(names[i], round(totals[i] / 3, 1))\n```",
+  "answer": [
+   "`Alice Tan 75.0` ((70 + 75 + 80) / 3)",
+   "`Benjamin Lee 50.0` ((50 + 45 + 55) / 3)",
+   "`Chloe Ng 91.7` ((88 + 92 + 95) / 3 = 91.67, ==rounded== to 1 decimal place); each file is ==opened, read into a list== and ==closed== in turn, and the marks are ==accumulated== by position"
+  ],
+  "sources": [
+   "FILEX/ term1.txt",
+   "FILE 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.5.1",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "The file students.csv contains the lines shown below (name, ID, score). Deduce the contents of report.txt after the code is run.",
+  "context": "students.csv:\n\n```text\nAlice Tan,101,78\nBenjamin Lee,102,45\nChloe Ng,103,90\nDaniel Wong,104,56\nEmma Lim,105,33\nFarah Khan,106,82\n```\n\n```python\nstudents = open(\"students.csv\", \"r\")\nreport = open(\"report.txt\", \"w\")\nfor line in students:\n    name, sid, score = line.strip().split(\",\")\n    if int(score) < 50:\n        report.write(sid + \" \" + name + \"\\n\")\nstudents.close()\nreport.close()\n```",
+  "answer": [
+   "report.txt contains two lines: `102 Benjamin Lee` and `105 Emma Lim`",
+   "Only students with a score ==below 50== (45 and 33) are ==written==, ID first, each followed by a ==newline==",
+   "Two files are open at once: students.csv in ==\"r\"== mode and report.txt in ==\"w\"== mode (created or ==overwritten==), and ==both are closed== at the end"
+  ],
+  "sources": [
+   "FILEX/ students.csv",
+   "FILE 4",
+   "FILE 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.5.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why it is vital to close a file at the end of the file operations.",
+  "answer": [
+   "Data written may be held in a ==buffer== in memory; closing ==saves (flushes) it to the physical file==, so ==no data is lost==",
+   "Closing ==releases the file== so that ==other programs== (or other parts of the program) can use it",
+   "An open file uses ==resources==; files left open can become ==corrupted== if the program crashes"
+  ],
+  "answer_note": "Not on the slides: the reasons (FILE 2 says \"It is vital that the file is closed at the end!\").",
+  "sources": [
+   "FILE 2"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.5.1",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain one advantage of opening a file with `with open(\"hello3.txt\", \"w\") as f:` instead of `f = open(\"hello3.txt\", \"w\")`.",
+  "answer": [
+   "The file is ==closed automatically== at the end of the `with` block",
+   "so it is closed ==even if an error occurs== and the programmer ==cannot forget== to call `close()`"
+  ],
+  "answer_note": "Not on the slides: automatic closing (the slides show `with` as an alternative way).",
+  "sources": [
+   "FILE 11",
+   "FILE 2"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.5.1",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why \"\\n\" is added to the end of each string written to a file, as in `myFile.write(\"Strange Facts \\n\")`.",
+  "answer": [
+   "`write()` does ==not add a new line== automatically",
+   "so without \"\\n\" (the ==newline character==) all the strings are written ==on one line== and cannot later be read back ==line by line=="
+  ],
+  "sources": [
+   "FILE 4",
+   "FILE 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.5.1",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why the statement `text = myFile.read()` on its own does not display anything.",
+  "answer": [
+   "`read()` only ==returns== the contents of the file, which are ==stored in the variable== `text` while the program is running",
+   "to see them, the program must ==output== them with `print(text)` (or process the variable / list)"
+  ],
+  "sources": [
+   "FILE 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.5.1",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why a program stores data such as students' scores in a file rather than only in variables.",
+  "answer": [
+   "Variables are held in ==RAM== (main memory), which is ==volatile==: the data is ==lost when the program ends==",
+   "A file is saved on ==secondary storage==, so the data is ==permanent (persistent)== and can be read again next time the program runs or by other programs"
+  ],
+  "answer_note": "Not on the slides: the persistence argument.",
+  "sources": [
+   "FILE 2"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.5.1",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "Suggest the most appropriate file mode for each task, with a reason: (a) adding today's entry to a diary file; (b) producing a fresh daily report that replaces yesterday's; (c) loading a game's saved settings.",
+  "answer": [
+   "(a) ==\"a\"== (append): the new entry is ==added to the end== and the earlier entries are ==kept==",
+   "(b) ==\"w\"== (write): the old report should be ==overwritten== (the file is cleared before writing)",
+   "(c) ==\"r\"== (read): the settings only need to be ==read==, and the file should ==not be changed=="
+  ],
+  "sources": [
+   "FILE 4",
+   "FILE 5",
+   "FILE 6"
+  ],
+  "beyond_slides": false
+ }
+]

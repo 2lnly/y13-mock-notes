@@ -1,0 +1,1840 @@
+[
+ {
+  "statement": "A2.3.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term IP address.",
+  "answer": [
+   "A ==logical identifier== for a device connected to the internet/a network, used for communication…",
+   "…which is used to ==route packets to the correct destination==."
+  ],
+  "sources": [
+   "NET3 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term public IP address.",
+  "answer": [
+   "An address that identifies a network device on a ==globally routable== network (the internet) and ==must be unique globally==…",
+   "…it is ==allocated by an ISP== and used by ==routers==."
+  ],
+  "sources": [
+   "NET3 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term private IP address.",
+  "answer": [
+   "An address ==used within an organisation, home or other private network== and ==not reachable from the internet==…",
+   "…the same address ==could be used on other unrelated private networks==; normally ==assigned by the router/DHCP== or configured manually."
+  ],
+  "sources": [
+   "NET3 7",
+   "NET3 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term static IP address.",
+  "answer": [
+   "An IP address that ==stays the same each time the device connects== to the network…",
+   "…because it is ==manually configured== or ==permanently reserved== for that device."
+  ],
+  "sources": [
+   "NET3 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term dynamic IP address.",
+  "answer": [
+   "An IP address that a device ==leases from an available pool== (using ==DHCP==)…",
+   "…and which is ==likely to change each time the device reconnects== to the network."
+  ],
+  "sources": [
+   "NET3 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term network address translation (NAT).",
+  "answer": [
+   "A technique used by ==routers and firewalls== to ==rewrite the IP address information in packet headers==…",
+   "…==converting private IP addresses into a public IP address== (and back) so ==multiple devices can share a single public connection== to the internet."
+  ],
+  "sources": [
+   "NET3 12-13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.1",
+  "command": "State",
+  "marks": 2,
+  "question": "State the number of bits in an IPv4 address and in an IPv6 address.",
+  "answer": [
+   "IPv4: ==32 bits==.",
+   "IPv6: ==128 bits==."
+  ],
+  "sources": [
+   "NET3 4-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.1",
+  "command": "State",
+  "marks": 1,
+  "question": "State the name of the process which allows devices on a private network to share a public IP address, keeping their private IP addresses hidden.",
+  "answer": [
+   "==Network address translation (NAT)==."
+  ],
+  "answer_note": "This is the teacher's example question (NET3 2).",
+  "sources": [
+   "NET3 2",
+   "NET3 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.1",
+  "command": "State",
+  "marks": 3,
+  "question": "State the three ranges of private IPv4 addresses.",
+  "answer": [
+   "==10.0.0.0 – 10.255.255.255== (10.0.0.0/8).",
+   "==172.16.0.0 – 172.31.255.255== (172.16.0.0/12).",
+   "==192.168.0.0 – 192.168.255.255== (192.168.0.0/16)."
+  ],
+  "answer_note": "Not on the slides: the slides only show 10.x.x.x and 192.168.x.x as private addresses (NET3 11 diagram). Checked with Python's ipaddress module.",
+  "sources": [
+   "NET3 7",
+   "NET3 11"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A2.3.1",
+  "command": "State",
+  "marks": 2,
+  "question": "State one advantage and one disadvantage of a static IP address.",
+  "answer": [
+   "Advantage: the device can ==always be found reliably== – good for ==servers== and ==remote access==.",
+   "Disadvantage: ==requires more planning== – incorrect entries can cause ==IP conflicts==; it also ==costs more== to buy and is a ==greater security risk== (more trackable)."
+  ],
+  "sources": [
+   "NET3 8",
+   "NET3 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.1",
+  "command": "State",
+  "marks": 2,
+  "question": "State one advantage and one disadvantage of a dynamic IP address.",
+  "answer": [
+   "Advantage: ==automatic assignment== by DHCP – ==less manual configuration==, ==prevents IP conflicts==, ==scales easily==, and is ==more secure / less trackable==.",
+   "Disadvantage: the address is ==likely to change each time the device reconnects==, so the device ==cannot always be found at the same address== – unsuitable for ==servers or remote access==."
+  ],
+  "sources": [
+   "NET3 9-10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.1",
+  "command": "Identify",
+  "marks": 3,
+  "question": "Identify which of the following are valid IPv4 addresses, giving a reason for each invalid one.",
+  "context": "192.168.1.256, 10.0.0.1, 172.16.300.1, 8.8.8.8, 192.168.1",
+  "answer": [
+   "==10.0.0.1== and ==8.8.8.8== are valid.",
+   "192.168.1.256 is ==invalid== – ==256 is outside the range 0–255== for an octet.",
+   "172.16.300.1 is ==invalid== – ==300 > 255==; 192.168.1 is ==invalid== – it has only ==three octets== (IPv4 needs ==four==)."
+  ],
+  "answer_note": "Checked with Python's ipaddress module.",
+  "sources": [
+   "NET3 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.1",
+  "command": "Identify",
+  "marks": 4,
+  "question": "Identify whether each of the following IPv4 addresses is public or private.",
+  "context": "192.168.1.10, 10.4.2.1, 8.8.8.8, 172.16.5.4",
+  "answer": [
+   "192.168.1.10 – ==private== (192.168.x.x).",
+   "10.4.2.1 – ==private== (10.x.x.x).",
+   "8.8.8.8 – ==public== (Google's DNS server, a permanently reserved static public address).",
+   "172.16.5.4 – ==private== (172.16–31.x.x)."
+  ],
+  "answer_note": "The 172.16.0.0/12 private range is not on the slides. Checked with Python's ipaddress module.",
+  "sources": [
+   "NET3 7-8",
+   "NET3 11"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A2.3.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the format of an IPv4 address.",
+  "answer": [
+   "==32 bits== long, giving ==2³² addresses==.",
+   "Written as ==four octets== (8 bits each) ==separated by full stops==, each in the range ==0–255== (==dotted decimal notation==), e.g. 192.168.10.21.",
+   "Made up of a ==network address== part and a ==host address== part."
+  ],
+  "sources": [
+   "NET3 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the format of an IPv6 address.",
+  "answer": [
+   "==128 bits== long, giving ==2¹²⁸ addresses==.",
+   "Written as ==8 groups (hextets) of 4 hexadecimal characters== ==separated by colons==.",
+   "Groups of ==zeros can be compressed== (e.g. with '::'); it has a ==network address== part and a ==host address== part."
+  ],
+  "sources": [
+   "NET3 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.1",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the role of network address translation (NAT).",
+  "answer": [
+   "==Minimises the use of (public IPv4) IP addresses==: ==one public address represents multiple private addresses==, so devices share a single connection.",
+   "==Facilitates communication between private internal networks and the public internet== – private addresses are not reachable from the internet.",
+   "The router/firewall ==rewrites the IP address (and port) in packet headers== as packets pass through – it intercepts and modifies packets; it is ==not a protocol==.",
+   "It keeps a ==NAT table== of the mappings between ==private IP:port and public IP:port== so replies are returned to the correct device; it operates at the ==IP (internet) layer== on the edge router/firewall."
+  ],
+  "answer_note": "NET3 12 says the NAT table stores 'port addresses, MAC and private IP'. A NAT table maps private IP address and port to public IP address and port; MAC addresses are not needed, because they only matter on the local link.",
+  "sources": [
+   "NET3 11-13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.1",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between IPv4 and IPv6 addressing.",
+  "answer": [
+   "IPv4 addresses are ==32 bits==, whereas IPv6 addresses are ==128 bits==.",
+   "IPv4 gives ==2³² (about 4.3 billion)== addresses, whereas IPv6 gives ==2¹²⁸== – far more.",
+   "IPv4 is written in ==dotted decimal== (four octets 0–255 separated by full stops), whereas IPv6 is written as ==eight groups of four hex digits separated by colons==.",
+   "IPv4 addresses have been ==exhausted== by billions of (IoT) devices, whereas IPv6 was introduced to ==solve the address shortage== (and zero groups can be ==compressed==)."
+  ],
+  "answer_note": "The teacher's example asks 'Distinguish between IPv4 and IPv6 addressing [2]'. Award [1] per paired difference.",
+  "sources": [
+   "NET3 2-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.1",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between public and private IP addresses.",
+  "answer": [
+   "A public address is ==globally routable== (reachable on the internet), whereas a private address is ==only used within a home/organisation network== and is not reachable from the internet.",
+   "A public address ==must be unique globally==, whereas the same private address ==can be reused on other unrelated private networks==.",
+   "A public address is ==allocated by an ISP==, whereas a private address is ==assigned by the router/DHCP or manually==.",
+   "A public address can be found by searching 'What is my IP address?', whereas a private address is found in the ==device's internal settings==."
+  ],
+  "sources": [
+   "NET3 6-7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.1",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between static and dynamic IP addresses.",
+  "answer": [
+   "A static address ==stays the same every time the device connects==, whereas a dynamic address is ==likely to change each time it reconnects==.",
+   "A static address is ==manually configured or permanently reserved==, whereas a dynamic address is ==leased automatically from a pool by DHCP==.",
+   "Static addresses ==need more planning== (risk of conflicts), whereas dynamic addresses ==need less manual configuration== and ==prevent conflicts==.",
+   "Static suits ==servers and remote access== (found reliably), whereas dynamic suits ==client devices== and large networks with ==guest devices==; dynamic is ==more secure / less trackable==."
+  ],
+  "sources": [
+   "NET3 8-10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.1",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the number of possible IPv4 addresses and the number of possible IPv6 addresses.",
+  "answer": [
+   "IPv4: 2³² = ==4,294,967,296== (about 4.3 billion).",
+   "IPv6: 2¹²⁸ ≈ ==3.4 × 10³⁸==."
+  ],
+  "answer_note": "Checked with Python: 2**32 = 4294967296; 2**128 ≈ 3.403 × 10^38.",
+  "sources": [
+   "NET3 4-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.1",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the binary equivalent of the IPv4 address 192.168.10.21. Show your working.",
+  "answer": [
+   "Convert each octet to 8 bits: 192 = 11000000, 168 = 10101000, 10 = 00001010, 21 = 00010101.",
+   "==11000000.10101000.00001010.00010101=="
+  ],
+  "answer_note": "Checked with Python.",
+  "sources": [
+   "NET3 4",
+   "NET3 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.1",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the dotted decimal form of the binary IPv4 address 10101100.00010000.00000101.00000001. Show your working.",
+  "answer": [
+   "10101100 = 128+32+8+4 = 172; 00010000 = 16; 00000101 = 4+1 = 5; 00000001 = 1.",
+   "==172.16.5.1=="
+  ],
+  "answer_note": "Checked with Python.",
+  "sources": [
+   "NET3 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.1",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the shortest compressed form of the IPv6 address 2001:0DB8:0000:0000:0000:0000:0000:0001. Show your working.",
+  "answer": [
+   "==Leading zeros== in each group can be dropped: 0DB8 → DB8, 0001 → 1.",
+   "The ==run of consecutive all-zero groups== is replaced by ==::== (allowed ==once only==): ==2001:DB8::1=="
+  ],
+  "answer_note": "The slide's example ('AF32:0000:0000:9092 = AF31:::9092') is wrong: it is not a full 8-group address, the 'AF31' should be 'AF32', and zero groups are replaced by '::' (two colons), used only once. E.g. AF32:0000:0000:0000:0000:0000:0000:9092 = AF32::9092. Dropping leading zeros is standard knowledge not on the slides. Checked with Python's ipaddress module.",
+  "sources": [
+   "NET3 5"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A2.3.1",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the full (uncompressed) form of the IPv6 address FE80::1:2.",
+  "answer": [
+   "The address has 3 written groups (FE80, 1, 2), so :: stands for ==8 − 3 = 5 groups of zeros==; each group is padded to 4 hex digits.",
+   "==FE80:0000:0000:0000:0000:0000:0001:0002=="
+  ],
+  "answer_note": "Not on the slides: the full compression rules. Checked with Python's ipaddress module.",
+  "sources": [
+   "NET3 5"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A2.3.1",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "The NAT table below is held by a router whose public address is 192.1.1.1. Deduce the answers to (a), (b) and (c).",
+  "context": "| Inside local IP | Inside local port | Inside global IP | Inside global port | Outside global IP | Outside global port |\n|---|---|---|---|---|---|\n| 10.0.0.1 | 1024 | 192.1.1.1 | 1024 | 200.1.1.1 | 23 |\n| 10.0.0.1 | 1025 | 192.1.1.1 | 1025 | 200.1.1.1 | 23 |\n| 10.0.0.2 | 1024 | 192.1.1.1 | 1026 | 200.1.1.1 | 23 |\n\n(a) A packet arrives from 200.1.1.1 port 23, addressed to 192.1.1.1 port 1026. Where does the router forward it?\n(b) Why is 10.0.0.2's port 1024 translated to 1026 rather than 1024?\n(c) What source IP address does the server 200.1.1.1 see for all three connections?",
+  "answer": [
+   "(a) The reply is forwarded to ==10.0.0.2 on port 1024== – the router looks up inside global port ==1026== in the table.",
+   "(b) Port 1024 on the public address is ==already used by 10.0.0.1's connection==; each mapping needs a ==unique public port== so ==replies can be matched== to the correct device.",
+   "(c) ==192.1.1.1== for all three – the server only ever sees the router's ==public address==."
+  ],
+  "sources": [
+   "NET3 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why IPv6 was introduced.",
+  "answer": [
+   "IPv4 uses only ==32 bits==, giving about ==4.3 billion (2³²) addresses==.",
+   "==Billions of devices==, including ==IoT devices==, have ==exhausted the pool== of available IPv4 addresses.",
+   "IPv6 uses ==128 bits==, giving ==2¹²⁸ addresses== – enough for every device to have its own address."
+  ],
+  "sources": [
+   "NET3 3-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a company's web server should have a static IP address.",
+  "answer": [
+   "A web server ==must be found reliably== by clients every time they connect.",
+   "A static address ==stays the same each time it connects==, so the ==DNS record== for the website always points to the right server.",
+   "If it had a dynamic address that ==changed on reconnection==, users (and remote access) could ==no longer reach== the site."
+  ],
+  "sources": [
+   "NET3 8",
+   "NET3 10",
+   "NET2 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why dynamic IP addressing is suitable for a college network.",
+  "answer": [
+   "The college has ==guest devices== and staff and students with ==multiple devices that are not always connected==.",
+   "DHCP ==leases addresses from a pool== and ==reuses== them when devices leave, so far fewer addresses are needed.",
+   "It ==requires less manual configuration== (plug and play), ==prevents IP conflicts== and is ==more secure / less trackable==."
+  ],
+  "sources": [
+   "NET3 9-10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how NAT minimises the number of public IPv4 addresses needed.",
+  "answer": [
+   "Without NAT, ==each public-facing device would need its own unique public IPv4 address==.",
+   "With NAT, devices use ==private addresses== inside the network, and ==one public address represents all of them==.",
+   "The router ==translates== between them, so a home or school with many devices ==needs only one public address== from the ISP."
+  ],
+  "sources": [
+   "NET3 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.1",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how NAT allows the laptop to request a web page from the web server and receive the reply.",
+  "context": "A school laptop has the private address 192.168.10.21. The school router's public address is 203.0.113.5. The laptop requests a page from a web server at 198.51.100.20 on port 80.",
+  "answer": [
+   "The laptop sends a packet from its ==private address and port== (192.168.10.21:51500) to the web server (198.51.100.20:80).",
+   "At the border, the ==router/firewall rewrites the source== to its ==public address and a new port== (203.0.113.5:40001) and ==records the mapping in its NAT table==.",
+   "The web server ==replies to the public address== 203.0.113.5:40001 – it never sees the private address.",
+   "The router ==looks up port 40001 in the NAT table== and ==rewrites the destination== back to 192.168.10.21:51500, forwarding the reply to the laptop."
+  ],
+  "sources": [
+   "NET3 11-13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.1",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why devices on two different homes' private networks can both use the address 192.168.1.10 without a conflict.",
+  "answer": [
+   "Private addresses are ==only used inside each private network== and are ==not globally routable==, so they ==do not need to be unique globally==.",
+   "On the internet each home is identified by its ==own unique public address==; ==NAT== translates the private address to it."
+  ],
+  "sources": [
+   "NET3 6-7",
+   "NET3 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term bandwidth.",
+  "answer": [
+   "The ==capacity of the transmission medium== – the amount of data it can carry per second, measured in ==Mbps / Gbps==."
+  ],
+  "sources": [
+   "NET3 18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term attenuation.",
+  "answer": [
+   "The ==reduction in signal strength as the signal travels== (over distance) through the medium."
+  ],
+  "sources": [
+   "NET3 23"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "List",
+  "marks": 3,
+  "question": "List the three types of transmission media in the IB syllabus.",
+  "answer": [
+   "==Fibre optic cable==",
+   "==Twisted pair cable==",
+   "==Wireless (radio) transmission=="
+  ],
+  "sources": [
+   "NET3 14",
+   "NET3 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "State",
+  "marks": 2,
+  "question": "State two factors to consider when choosing data transmission media.",
+  "answer": [
+   "==Bandwidth==",
+   "==Complexity of installation==",
+   "==Cost==",
+   "==Range==",
+   "==Susceptibility to interference==",
+   "==Attenuation==",
+   "==Reliability==",
+   "==Security=="
+  ],
+  "answer_note": "This is the teacher's example question (NET3 14). Award [1] per factor, up to [2].",
+  "sources": [
+   "NET3 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "State",
+  "marks": 3,
+  "question": "State the typical maximum bandwidth of fibre optic, twisted pair and wireless media.",
+  "answer": [
+   "Fibre optic: ==10–100 Gbps==.",
+   "Twisted pair: ==up to 10 Gbps== (depending on cable category).",
+   "Wireless: about ==1 Gbps== (shared, depends on the Wi-Fi standard)."
+  ],
+  "sources": [
+   "NET3 17-18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "State",
+  "marks": 3,
+  "question": "State the typical range of fibre optic, twisted pair and wireless media.",
+  "answer": [
+   "Fibre optic: the ==longest – about 100 km==.",
+   "Twisted pair: ==strictly about 100 m==.",
+   "Wireless: about ==10–50 m== (depends on interference/obstacles)."
+  ],
+  "sources": [
+   "NET3 21",
+   "NET3 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe how data is transmitted through a fibre optic cable.",
+  "answer": [
+   "Data is sent as ==pulses of light== through a thin ==glass core==.",
+   "The light ==reflects along the inside of the core== (==total internal reflection==), kept in by the ==cladding== and protected by a jacket."
+  ],
+  "sources": [
+   "NET3 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe how data is transmitted through a twisted pair cable.",
+  "answer": [
+   "Data is sent as ==electrical signals over copper wires==.",
+   "The cable has ==four twisted pairs== of copper conductors, sometimes with ==shielding (STP/FTP)== – the twisting and shielding ==reduce interference/crosstalk==."
+  ],
+  "sources": [
+   "NET3 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe how data is transmitted using wireless transmission.",
+  "answer": [
+   "Data is sent as ==radio waves through the air== between a device and an ==access point (AP)==.",
+   "It is a ==shared medium== – all devices share the same airspace; the waves can pass through walls but the ==signal weakens==."
+  ],
+  "sources": [
+   "NET3 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the advantages and disadvantages of fibre optic cable.",
+  "answer": [
+   "Advantage: ==highest bandwidth== (10–100 Gbps) with strong upgrade potential.",
+   "Advantage: ==longest range== (about 100 km) with ==low attenuation==, and ==immune to electromagnetic/radio-frequency interference==.",
+   "Advantage: ==hard to tap== – physical access is needed to intercept it.",
+   "Disadvantage: ==highest cost== – expensive cable, ==skilled installers== and extra tools/interfaces.",
+   "Disadvantage: ==most complex installation== – must be installed by an expert, handled carefully and tested."
+  ],
+  "answer_note": "Award [1] per point, up to [4]; at least one advantage and one disadvantage needed for full marks.",
+  "sources": [
+   "NET3 17-25"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the advantages and disadvantages of twisted pair cable.",
+  "answer": [
+   "Advantage: ==lowest-cost fixed connection== and ==easier installation==.",
+   "Advantage: ==good bandwidth== for LANs – up to ==10 Gbps==; ==stable and predictable== within its design limits.",
+   "Advantage: ==requires physical access== to the cable to intercept data.",
+   "Disadvantage: ==range limited to about 100 m== – ==attenuation increases with length==.",
+   "Disadvantage: the electrical signal ==suffers EMI/RFI and crosstalk== (reduced by twisting/shielding)."
+  ],
+  "answer_note": "Award [1] per point, up to [4]; at least one advantage and one disadvantage needed for full marks.",
+  "sources": [
+   "NET3 17-25"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the advantages and disadvantages of wireless transmission.",
+  "answer": [
+   "Advantage: ==mobility and flexible installation== – ==no cables== to each device and no physical changes to the building (except access points).",
+   "Advantage: devices can ==connect anywhere within range==, e.g. ==bring-your-own devices==.",
+   "Disadvantage: ==bandwidth is shared== among users and depends on the standard, congestion and ==distance from the access point==.",
+   "Disadvantage: ==susceptible to interference== (other Wi-Fi, microwaves, Bluetooth, walls) and ==short range== (10–50 m), so ==reliability is variable==.",
+   "Disadvantage: ==less secure== – the signal travels beyond the room, so ==strong encryption and authentication== are essential."
+  ],
+  "answer_note": "Award [1] per point, up to [4]; at least one advantage and one disadvantage needed for full marks.",
+  "sources": [
+   "NET3 17-26"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between fibre optic cables and twisted pair cables as transmission media.",
+  "answer": [
+   "Fibre optic transmits data as ==pulses of light through glass==, whereas twisted pair transmits ==electrical signals over copper wires==.",
+   "Fibre has ==higher bandwidth and range== (10–100 Gbps, ~100 km) and is ==immune to EMI==, whereas twisted pair is ==cheaper and easier to install== but limited to ==~100 m== and ==affected by EMI/crosstalk==."
+  ],
+  "answer_note": "This is the teacher's example question (NET3 14).",
+  "sources": [
+   "NET3 14",
+   "NET3 17-26"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between fibre optic and twisted pair cables in terms of installation complexity, cost, range and interference.",
+  "answer": [
+   "Complexity: fibre is the ==most complex== – installed by an ==expert==, handled carefully and tested – whereas twisted pair is a ==simpler install== needing some expertise and tools.",
+   "Cost: fibre has ==higher cost== (cable, skilled installers, extra interfaces), whereas twisted pair is the ==lowest-cost fixed connection==.",
+   "Range: fibre is the ==longest (about 100 km)==, whereas twisted pair is ==strictly about 100 m== (extended with switches/extenders).",
+   "Interference: fibre is ==immune to EMI/RFI==, whereas twisted pair's electrical signal ==suffers EMI/RFI and crosstalk==, reduced by twisting/shielding."
+  ],
+  "sources": [
+   "NET3 16",
+   "NET3 19-22"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between fibre optic and twisted pair cables in terms of interference, attenuation, reliability and security.",
+  "answer": [
+   "Interference: fibre is ==immune to EMI/RFI==, whereas twisted pair is ==susceptible to EMI and crosstalk== (reduced by twisting and shielding).",
+   "Attenuation: fibre has ==low signal loss over distance==, whereas in twisted pair the ==electrical signal weakens as the cable gets longer==.",
+   "Reliability: fibre is ==very consistent== when properly installed and protected, whereas twisted pair is ==stable and predictable within its design limits== (~100 m).",
+   "Security: fibre is ==hard to tap without being detected==, whereas twisted pair is ==easier to tap once physical access is gained== to the cable or connected equipment – both still have endpoints that need security."
+  ],
+  "sources": [
+   "NET3 16-17",
+   "NET3 22-25"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between fibre optic and wireless transmission in terms of bandwidth and complexity of installation.",
+  "answer": [
+   "Bandwidth: fibre has the ==greatest capacity (10–100 Gbps)== with strong upgrade potential, whereas wireless is about ==1 Gbps==…",
+   "…and wireless bandwidth is ==shared among users==, depending on the standard, congestion and signal quality, whereas fibre gives each link ==dedicated capacity==.",
+   "Installation: fibre is the ==most complex== – it must be installed by an ==expert==, handled carefully and tested…",
+   "…whereas wireless needs ==less cabling== and ==no physical changes== except the access points, though ==planning is needed for full coverage== with no dead zones."
+  ],
+  "answer_note": "The teacher's example (NET3 14) says 'Compare' here but asks for differences; differences are asked with Distinguish.",
+  "sources": [
+   "NET3 14",
+   "NET3 18-19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between fibre optic and wireless transmission in terms of interference, attenuation, reliability and security.",
+  "answer": [
+   "Interference: fibre is ==immune to EMI/RFI==, whereas wireless is ==susceptible to competing transmitters, obstacles and the environment==.",
+   "Attenuation: fibre has ==low signal loss over distance==, whereas a wireless ==signal falls with distance and obstructions==.",
+   "Reliability: fibre is ==very consistent==, whereas wireless is ==more variable== because the medium is ==shared== and conditions change.",
+   "Security: intercepting fibre needs ==physical access==, whereas a wireless signal ==extends through free space==, so ==strong authentication and encryption are essential==."
+  ],
+  "sources": [
+   "NET3 16",
+   "NET3 22-25"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between fibre optic and wireless transmission in terms of installation complexity, cost, range and interference.",
+  "answer": [
+   "Complexity: fibre ==must be installed by an expert== and tested, whereas wireless needs ==little cabling== – mainly ==planning the access points== for coverage.",
+   "Cost: fibre is ==expensive== (cable, skilled workers, interfaces), whereas wireless ==avoids a cable to each client== but still needs ==access points, controllers, power and planning==.",
+   "Range: fibre reaches about ==100 km==, whereas wireless reaches only about ==10–50 m== from the access point.",
+   "Interference: fibre is ==immune to EMI/RFI==, whereas wireless is affected by ==other Wi-Fi, microwaves, Bluetooth and walls==."
+  ],
+  "sources": [
+   "NET3 16",
+   "NET3 19-22"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between twisted pair cable and wireless transmission in terms of installation complexity, range, attenuation and security.",
+  "answer": [
+   "Complexity: twisted pair needs ==cabling to each device==, some expertise and ==physical changes to the building==, whereas wireless needs ==no cables to clients== – only access points and coverage planning.",
+   "Range: twisted pair is ==strictly about 100 m== per run, whereas wireless is about ==10–50 m== from an access point.",
+   "Attenuation: in twisted pair the signal ==weakens as cable length increases==, whereas a wireless signal ==weakens with distance and obstructions== (walls).",
+   "Security: twisted pair ==requires physical access== to the cable to intercept, whereas wireless ==extends through free space==, so anyone in range could try to intercept – ==encryption and authentication are essential==."
+  ],
+  "sources": [
+   "NET3 16",
+   "NET3 19",
+   "NET3 21",
+   "NET3 23",
+   "NET3 25"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "Calculate",
+  "marks": 3,
+  "question": "A 5 GB video file is transferred over three different links. Calculate the minimum transfer time over (a) a 1 Gbps wireless link, (b) a 10 Gbps twisted pair link and (c) a 100 Gbps fibre link. Show your working.",
+  "answer": [
+   "File size in bits: 5 GB × 8 = ==40 Gb==.",
+   "(a) 40 Gb ÷ 1 Gbps = ==40 s==.",
+   "(b) 40 Gb ÷ 10 Gbps = ==4 s==.",
+   "(c) 40 Gb ÷ 100 Gbps = ==0.4 s=="
+  ],
+  "answer_note": "Not on the slides: the time = size ÷ bandwidth method. Uses the bandwidths on NET3 18 and decimal units (1 GB = 8 Gb). These are minimum (ideal) times; real transfers are slower because of overheads, sharing and interference. Checked with Python.",
+  "sources": [
+   "NET3 18"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the minimum bandwidth needed to transfer a 1.5 GB file in 24 seconds. Give your answer in Mbps.",
+  "answer": [
+   "1.5 GB × 8 = 12 Gb = ==12,000 Mb==.",
+   "12,000 Mb ÷ 24 s = ==500 Mbps=="
+  ],
+  "answer_note": "Not on the slides: bandwidth calculations. Decimal units used (1 GB = 8,000 Mb). Checked with Python.",
+  "sources": [
+   "NET3 18"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "Compare",
+  "marks": 3,
+  "question": "Compare fibre optic cables and twisted pair cables.",
+  "answer": [
+   "Both are ==wired (cabled) media== that must be ==physically installed==, requiring some ==expertise and specialised tools==.",
+   "Both need ==physical access to the cable or equipment== to intercept the signal, so both are ==more secure than wireless== (though endpoints can still be attacked).",
+   "Both give each device a ==dedicated, stable connection== (not a shared airspace), so both are ==reliable/predictable== when properly installed.",
+   "Both suffer some ==attenuation== over distance (much less in fibre), so both have a ==maximum run length==."
+  ],
+  "answer_note": "Compare = similarities only. Award [1] per similarity, up to [3].",
+  "sources": [
+   "NET3 17-26"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "Compare",
+  "marks": 2,
+  "question": "Compare twisted pair cables and wireless transmission.",
+  "answer": [
+   "Both are ==affected by interference== – EMI/RFI and crosstalk for twisted pair; competing transmitters and obstacles for wireless.",
+   "In both, the ==signal weakens with distance (attenuation)==, so both have a ==short range== compared with fibre (about 100 m and 10–50 m).",
+   "Both are ==cheaper and simpler to install than fibre==."
+  ],
+  "answer_note": "Compare = similarities only. Award [1] per similarity, up to [2].",
+  "sources": [
+   "NET3 17-23",
+   "NET3 26"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "Compare",
+  "marks": 3,
+  "question": "Compare fibre optic cables, twisted pair cables and wireless transmission as transmission media.",
+  "answer": [
+   "All three ==transmit data between devices== on a network, as ==light==, ==electrical signals== or ==radio waves==.",
+   "All suffer ==attenuation==: the ==signal weakens with distance== (very little in fibre, more in twisted pair, and with distance from the access point in wireless).",
+   "All have ==endpoints that need security== – even hard-to-tap fibre; wireless needs ==encryption and authentication==.",
+   "All can provide ==high bandwidth== (Gbps), which ==depends on the cable category or Wi-Fi standard== used."
+  ],
+  "answer_note": "Compare = similarities only. Award [1] per similarity, up to [3].",
+  "sources": [
+   "NET3 17-26"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why fibre optic cable is immune to electromagnetic interference.",
+  "answer": [
+   "Fibre carries data as ==pulses of light through glass==, not as ==electrical signals==…",
+   "…so ==electromagnetic/radio-frequency fields== from nearby equipment ==cannot disturb the signal==, unlike in copper cable."
+  ],
+  "sources": [
+   "NET3 17",
+   "NET3 22"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why the copper wires in a twisted pair cable are twisted together.",
+  "answer": [
+   "Electrical signals in copper ==suffer electromagnetic interference (EMI) and crosstalk== from nearby cables/equipment.",
+   "==Twisting the pairs (and shielding)== ==reduces this interference==, so the data is received more reliably."
+  ],
+  "sources": [
+   "NET3 17",
+   "NET3 22"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why wireless transmission is less secure than wired transmission.",
+  "answer": [
+   "Radio signals ==travel through free space beyond the room/building==…",
+   "…so anyone ==within range can try to intercept== the data ==without physical access==, unlike cables.",
+   "Therefore ==strong encryption and authentication are essential== to stop eavesdropping and unauthorised access."
+  ],
+  "sources": [
+   "NET3 17",
+   "NET3 25"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why the reliability of wireless transmission is variable.",
+  "answer": [
+   "The medium is ==shared== by all devices in the airspace, so performance changes with ==how many users== there are…",
+   "…and ==environmental conditions change== – walls, obstacles and ==interference== from other Wi-Fi, microwaves or Bluetooth weaken the signal."
+  ],
+  "sources": [
+   "NET3 17",
+   "NET3 24"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain how attenuation limits the use of twisted pair cable and how this limit can be overcome.",
+  "answer": [
+   "The ==electrical signal weakens as the cable length increases==, so a twisted pair run is limited to about ==100 m== before data becomes unreliable.",
+   "==Switches, extenders or media converters== (e.g. to fibre) are used to ==regenerate/extend== the signal over longer distances."
+  ],
+  "sources": [
+   "NET3 17",
+   "NET3 21",
+   "NET3 23"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain two advantages of wireless transmission media.",
+  "answer": [
+   "==Mobility==: devices can move around and stay connected anywhere ==within range of an access point==…",
+   "…e.g. students can carry laptops between classrooms.",
+   "==Flexible / simpler installation==: ==no cables are needed to each device== and ==no physical changes== to the building except the access points…",
+   "…so new devices can be added quickly and cheaply."
+  ],
+  "answer_note": "This is the teacher's example question (NET3 14). [1] per advantage and [1] for its explanation.",
+  "sources": [
+   "NET3 14",
+   "NET3 17",
+   "NET3 19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "Suggest the most suitable transmission medium for each of the following, giving a reason.",
+  "context": "(a) The backbone link between two school buildings 400 m apart.\n(b) A fixed desktop computer and printer in a classroom.\n(c) Students' laptops and tablets that move between classrooms.",
+  "answer": [
+   "(a) ==Fibre optic== – ==high bandwidth, long distance, low loss== – ideal for backbone links.",
+   "(b) ==Twisted pair== – ==cost-effective, reliable and easy to install== for fixed wired connections.",
+   "(c) ==Wireless== – ==mobility and flexibility== for devices that move around."
+  ],
+  "sources": [
+   "NET3 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "Justify",
+  "marks": 4,
+  "question": "Justify the choice of wireless transmission in a school where staff bring their own devices.",
+  "answer": [
+   "Staff devices ==move around== the building; wireless gives ==mobility==, so they stay connected anywhere ==within range of an access point==.",
+   "==No cable is needed to each device==, so any number of personal devices can join ==without physical changes== to classrooms.",
+   "It is ==cheaper== than running a cable to every possible desk position – only ==access points== and planning are needed.",
+   "Its weaknesses can be managed: ==encryption and authentication== (e.g. WPA3, Enterprise logins) protect the signal, and access points are ==planned to avoid dead zones==."
+  ],
+  "answer_note": "This is the teacher's example question (NET3 2, 14).",
+  "sources": [
+   "NET3 14",
+   "NET3 17-25",
+   "NET4B 29-30"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "Justify",
+  "marks": 3,
+  "question": "Justify the use of fibre optic cable to connect two buildings on a university campus that are 2 km apart.",
+  "answer": [
+   "Fibre has the ==longest range (about 100 km)== with ==low attenuation==, whereas twisted pair is limited to about ==100 m== and wireless to about ==10–50 m==.",
+   "It has the ==greatest bandwidth== (10–100 Gbps), needed for a ==backbone== carrying all the traffic between buildings.",
+   "It is ==immune to EMI== and ==very consistent==, so the link is reliable; its ==higher cost and complex installation== are justified for this one critical link."
+  ],
+  "sources": [
+   "NET3 17-24"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "Discuss",
+  "marks": 4,
+  "question": "Discuss the bandwidth and range of wireless transmission media.",
+  "answer": [
+   "Bandwidth: up to about ==1 Gbps==, but it is ==shared among all users== on the access point, so each user's practical capacity is lower.",
+   "Bandwidth depends heavily on the ==Wi-Fi standard== (e.g. Wi-Fi 5/6/7), ==congestion== and ==signal quality== – ==distance from the WAP== and interference.",
+   "Range: only about ==10–50 m==; the signal ==weakens with distance and obstacles== such as walls, so ==dead zones== can occur.",
+   "Conclusion: wireless gives ==enough bandwidth for normal client use== and great mobility, but ==more access points== are needed to cover large areas, and ==fibre/twisted pair== are better for high-bandwidth or long-distance links."
+  ],
+  "answer_note": "This is the teacher's example question (NET3 14).",
+  "sources": [
+   "NET3 14",
+   "NET3 17-18",
+   "NET3 21",
+   "NET3 23"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.2",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate the use of wireless transmission, rather than twisted pair cable, to connect the computers in a new school library.",
+  "answer": [
+   "Strength: ==no cables to each desk== and ==flexible installation== – furniture and devices can be moved freely.",
+   "Strength: students' ==mobile devices== (laptops, tablets) can connect ==anywhere in range==.",
+   "Limitation: ==bandwidth (~1 Gbps) is shared== among all users, so it slows when the library is busy, whereas twisted pair gives up to ==10 Gbps== per link.",
+   "Limitation: ==interference and obstacles== (bookshelves, walls) make wireless ==less reliable== and range is only ==10–50 m==.",
+   "Limitation: wireless signals ==extend beyond the room==, so ==encryption and authentication== are essential; twisted pair needs ==physical access== to intercept.",
+   "Conclusion: a ==combination== is best – ==twisted pair for fixed desktop PCs and printers== (fast, reliable, cheap) and ==wireless for mobile student devices==."
+  ],
+  "answer_note": "Award up to [3] for strengths/limitations on each side and [1] for a reasoned conclusion.",
+  "sources": [
+   "NET3 17-26"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.3",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term packet.",
+  "answer": [
+   "A ==small unit of data== that a larger message is split into…",
+   "…with a ==header== containing control information such as the ==source and destination (IP) addresses== and ==ordering information==."
+  ],
+  "sources": [
+   "NET1 69",
+   "NET3 29"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.3",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term packet switching.",
+  "answer": [
+   "A method of sending data in which the data is ==split into packets==, each with a ==header==, and each packet is ==forwarded independently== across the network (possibly by ==different routes==)…",
+   "…and the packets are ==reassembled in the correct order at the destination==."
+  ],
+  "sources": [
+   "NET3 27-31"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.3",
+  "command": "State",
+  "marks": 3,
+  "question": "State three items of control information added to the header of each packet.",
+  "answer": [
+   "==Source and destination addresses==.",
+   "==Protocol information==.",
+   "==Packet/segment ordering information== (sequence number).",
+   "==Error-detection/control information== (checksum)."
+  ],
+  "answer_note": "Award [1] per item, up to [3].",
+  "sources": [
+   "NET3 29"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.3",
+  "command": "State",
+  "marks": 2,
+  "question": "State two control flags used in a TCP header and what each does.",
+  "answer": [
+   "==SYN== – used to ==set up (synchronise)== a connection.",
+   "==ACK== – ==acknowledges== received data.",
+   "==FIN== – ==finishes/terminates== a connection.",
+   "==RST== – ==resets== a connection."
+  ],
+  "answer_note": "Award [1] per flag with its purpose, up to [2]. Partly beyond the slides: NET3 28 lists SYN, ACK, FIN and RST as flags that 'control connection setup, maintenance, and termination', and NET1 52 shows the SYN/SYN-ACK handshake; what FIN and RST each do is standard knowledge.",
+  "sources": [
+   "NET3 28",
+   "NET1 51-52"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A2.3.3",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of the sequence number in a TCP segment header.",
+  "answer": [
+   "It gives the ==position of the first byte of data== in the segment…",
+   "…so the receiver can ==reassemble the data in the correct order== (and detect missing data)."
+  ],
+  "sources": [
+   "NET3 28"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.3",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of the acknowledgement number in a TCP segment header.",
+  "answer": [
+   "It ==confirms the successful receipt of data==…",
+   "…and indicates the ==next byte the sender should transmit==."
+  ],
+  "sources": [
+   "NET3 28"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.3",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of the checksum in a packet header.",
+  "answer": [
+   "It is used to ==detect errors in the header and data==…",
+   "…ensuring the ==integrity== of the data during transmission (a corrupted packet can be detected and re-sent)."
+  ],
+  "sources": [
+   "NET3 28",
+   "NET1 51"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.3",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of the window size field in a TCP segment header.",
+  "answer": [
+   "It states the ==amount of data the receiver can accept at a time==…",
+   "…providing ==flow control== so that the receiver is ==not overwhelmed==."
+  ],
+  "sources": [
+   "NET3 28"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.3",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of the source port and destination port fields in a TCP segment header.",
+  "answer": [
+   "The ==source port== identifies the ==application that is sending== the data.",
+   "The ==destination port== identifies the ==application that should receive== the data."
+  ],
+  "sources": [
+   "NET3 28"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.3",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by local encapsulation in packet switching.",
+  "answer": [
+   "The ==IP packet is placed inside an Ethernet or wireless frame== (with a frame header of MAC addresses and a trailer)…",
+   "…so it can cross the ==next local link== to the next device (switch/router)."
+  ],
+  "sources": [
+   "NET3 29-30"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.3",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the role of a switch in packet switching.",
+  "answer": [
+   "A switch deals with ==frames== and examines the ==destination MAC address==.",
+   "It forwards each frame ==directly to the intended device within the same LAN/VLAN==.",
+   "If the destination is ==not on the same network==, it forwards the frame to the ==router==."
+  ],
+  "sources": [
+   "NET3 33"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.3",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between a segment, a packet and a frame.",
+  "answer": [
+   "A ==segment== is created at the ==transport layer==; its header holds ==port numbers==, and it provides ==reliable end-to-end communication between applications==.",
+   "A ==packet== is created at the ==internet (network) layer==; its header holds ==IP addresses==, and it is used for ==delivery from one network to another== (end to end).",
+   "A ==frame== is created at the ==network interface (data link) layer==; its header holds ==MAC addresses== (plus a trailer), and it is used for delivery ==between two devices on the same local network== (hop to hop)."
+  ],
+  "sources": [
+   "NET3 31-32"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.3",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between how a switch and a router forward data across a network.",
+  "answer": [
+   "A switch forwards ==frames==, whereas a router forwards ==IP packets==.",
+   "A switch examines the ==destination MAC address==, whereas a router examines the ==destination IP address/network== and ==consults its routing table== to choose the best path.",
+   "A switch forwards traffic ==within the same LAN/VLAN== (passing it to the router if the destination is on another network), whereas a router ==moves traffic between subnets/networks== and ==selects the next hop==."
+  ],
+  "sources": [
+   "NET3 33"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.3",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "The segments below arrive at the receiver in the order shown. Deduce the original message and the acknowledgement number the receiver sends once all the data has arrived.",
+  "context": "Each sequence number gives the position of the first byte of data in that segment.\n\n| Arrival order | Sequence number | Data |\n|---|---|---|\n| 1st | 8 | ` ARE` |\n| 2nd | 0 | `NETW` |\n| 3rd | 12 | ` FUN` |\n| 4th | 4 | `ORKS` |",
+  "answer": [
+   "Sort the segments by ==sequence number==: 0 'NETW', 4 'ORKS', 8 ' ARE', 12 ' FUN'.",
+   "Original message: =='NETWORKS ARE FUN'==.",
+   "The last segment starts at byte 12 and holds 4 bytes, so the next byte expected is 12 + 4 = 16: acknowledgement number ==16=="
+  ],
+  "answer_note": "Checked with Python. The acknowledgement number indicates the next byte the sender should transmit (NET3 28).",
+  "sources": [
+   "NET3 28-29"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.3",
+  "command": "Explain",
+  "marks": 6,
+  "question": "Explain how packet switching is used to send the photo across the internet to the friend.",
+  "context": "A student in Singapore sends a 3 MB photo to a friend in Canada over the internet.",
+  "answer": [
+   "==Segmentation==: at the transport layer the photo is ==divided into smaller segments/packets==.",
+   "==Header added==: each packet gets ==source and destination addresses==, protocol information, ==ordering information (sequence number)== and ==error-detection information (checksum)==.",
+   "==Local encapsulation==: each IP packet is placed inside an ==Ethernet or wireless frame== for the next local link; switches forward frames by ==MAC address==.",
+   "==Independent forwarding==: ==routers== process each packet separately, reading its ==destination IP address== and choosing the ==next hop== from their routing table.",
+   "Packets from the same photo may take ==different paths== and meet different delays, so they can ==arrive out of order==.",
+   "==Destination processing==: frames and headers are removed and the transport layer ==reassembles the packets in order using the sequence numbers==; missing or corrupted packets are ==re-sent== (TCP)."
+  ],
+  "answer_note": "Award [1] per point, up to [6].",
+  "sources": [
+   "NET3 27-33"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.3",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why packets belonging to the same message may arrive at the destination out of order.",
+  "answer": [
+   "Each packet is ==forwarded independently==, so packets may ==take different paths== through the network…",
+   "…and meet ==different delays== (congestion, longer routes), so ==later packets can arrive before earlier ones==."
+  ],
+  "sources": [
+   "NET3 29"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how data sent by packet switching is reassembled at the destination.",
+  "answer": [
+   "At the destination the packets are ==removed from their frames== and their headers are read.",
+   "The transport layer uses the ==sequence numbers== to put the data ==back in the correct order==, even if packets arrived out of order.",
+   "The ==checksum== detects corrupted packets, and ==missing/corrupted packets are re-sent== (TCP), so the ==complete data== is passed to the application."
+  ],
+  "sources": [
+   "NET3 28-29",
+   "NET1 51"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.3",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why control information is transmitted in the header of every packet, rather than once for the whole message.",
+  "answer": [
+   "Each packet is ==forwarded independently== and may take a ==different route==, so every packet needs its own ==destination address== for routers to forward it.",
+   "Each needs its own ==ordering information== and ==checksum== so it can be ==checked and placed in the correct position== when the data is reassembled."
+  ],
+  "sources": [
+   "NET3 27-29"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.3",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain the role of a router in packet switching.",
+  "answer": [
+   "A router deals with ==IP packets==: it ==removes the incoming frame== and examines the ==destination IP address/network==.",
+   "It ==consults its routing table== to choose the ==best path== and the ==next hop== for the packet.",
+   "It ==moves traffic between subnets== – ==connecting multiple distinct networks== together.",
+   "It ==re-encapsulates the packet in a new frame== for the next link and forwards it; each packet is handled ==independently==."
+  ],
+  "answer_note": "This is the teacher's example question (NET3 2).",
+  "sources": [
+   "NET3 2",
+   "NET3 29",
+   "NET3 33",
+   "NET1 69"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how a switch and a router work together when a packet is sent from a computer in a school LAN to a web server on the internet.",
+  "answer": [
+   "The computer's packet is put in a ==frame addressed to the router's MAC address==; the ==switch== reads the ==destination MAC== and forwards the frame ==to the router== (the destination is not on the same network).",
+   "The ==router== removes the frame, reads the ==destination IP address== and ==consults its routing table== to choose the next hop.",
+   "It forwards the packet ==towards the web server's network== in a new frame, and further routers repeat this until it arrives."
+  ],
+  "sources": [
+   "NET3 33",
+   "NET1 69"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.3",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain two advantages of sending data across a network using packet switching.",
+  "answer": [
+   "==Resilience==: packets are forwarded independently, so if a link fails ==packets can take a different path== and still arrive…",
+   "…and only ==lost/corrupted packets need to be re-sent==, not the whole message.",
+   "==Efficient use of links==: ==many communications share the same links==, with packets from different users interleaved…",
+   "…so no link is reserved for one user when it is idle, and routers can send packets along ==less congested routes==."
+  ],
+  "answer_note": "Not on the slides: the advantages of packet switching are not listed; the slides describe the process (independent forwarding, different paths, re-sending in TCP).",
+  "sources": [
+   "NET3 29",
+   "NET1 51"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A2.3.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term static routing.",
+  "answer": [
+   "Routes are ==manually entered into the routing table== of a router by a network administrator…",
+   "…and the router ==keeps using that entry until an administrator changes it== (non-adaptive routing)."
+  ],
+  "sources": [
+   "NET3 36",
+   "NET3 43"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term dynamic routing.",
+  "answer": [
+   "Routers ==automatically discover network paths== by ==communicating with each other== to share information about the topology and connections…",
+   "…and ==routing tables are updated automatically in real time== using routing protocols (adaptive routing)."
+  ],
+  "sources": [
+   "NET3 39",
+   "NET3 43"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term routing table.",
+  "answer": [
+   "A table held by a router listing ==known destination networks/addresses==…",
+   "…with the ==next-hop router or exit interface== to use to reach each one."
+  ],
+  "sources": [
+   "NET1 34",
+   "NET3 36"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.4",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term convergence, in the context of routing.",
+  "answer": [
+   "==How long it takes the routers to agree on the correct paths== (e.g. after a change or failure in the network)."
+  ],
+  "sources": [
+   "NET3 47"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.4",
+  "command": "State",
+  "marks": 2,
+  "question": "State two factors to consider when choosing between static and dynamic routing.",
+  "answer": [
+   "==Configuration==",
+   "==Maintenance==",
+   "==Complexity==",
+   "==Resource usage==",
+   "==Convergence==",
+   "==Scalability==",
+   "==Network size=="
+  ],
+  "answer_note": "This is the teacher's example question (NET3 34). Award [1] per factor, up to [2].",
+  "sources": [
+   "NET3 34"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.4",
+  "command": "State",
+  "marks": 2,
+  "question": "State two advantages of static routing.",
+  "answer": [
+   "==Low resource use / cost-effective==.",
+   "==No extra bandwidth wasted== on update packets.",
+   "==Better security==.",
+   "==Predictable behaviour==.",
+   "==Simple to set up== for small networks."
+  ],
+  "answer_note": "Award [1] per advantage, up to [2].",
+  "sources": [
+   "NET3 37"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.4",
+  "command": "State",
+  "marks": 2,
+  "question": "State two disadvantages of static routing.",
+  "answer": [
+   "==Poor scalability==.",
+   "==Time-consuming set-up==.",
+   "==No automatic failover==.",
+   "==High risk of human error==.",
+   "==Needs deep knowledge== of the whole network."
+  ],
+  "answer_note": "Award [1] per disadvantage, up to [2].",
+  "sources": [
+   "NET3 38"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.4",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the process of static routing.",
+  "answer": [
+   "A network administrator ==manually enters routes into the routing table== of each router.",
+   "Each entry identifies a ==destination network== and either a ==next-hop router or exit interface==.",
+   "When a packet arrives, the router ==looks up its destination in the table== and forwards it; it ==continues using that route until an administrator changes it==."
+  ],
+  "answer_note": "This is the teacher's example question (NET3 34).",
+  "sources": [
+   "NET3 34",
+   "NET3 36"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.4",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the process of dynamic routing.",
+  "answer": [
+   "Routers ==automatically discover network paths==.",
+   "They ==communicate with each other==, sharing information about their ==topology, connections and network resources==.",
+   "==Routing tables are updated automatically== by routing protocols, and routes are ==adjusted in real time== to keep ==optimal paths== (e.g. after a link fails)."
+  ],
+  "sources": [
+   "NET3 39"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.4",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe how dynamic routing selects the best route.",
+  "answer": [
+   "Routing protocols ==calculate the best route using live metrics==…",
+   "…such as ==speed, delay or cost==, and update the route as conditions change."
+  ],
+  "sources": [
+   "NET3 40"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.4",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the resource usage of static and dynamic routing.",
+  "answer": [
+   "Static: ==minimal== – ==no additional calculation overhead==, memory use or background processes, so ==cheaper hardware== can be used.",
+   "Dynamic: ==high== – background updates use router ==CPU, memory and link bandwidth== for exchanging protocol packets with other routers.",
+   "Static routers ==do not send update packets==, so no bandwidth is wasted on routing updates."
+  ],
+  "sources": [
+   "NET3 37",
+   "NET3 41",
+   "NET3 47"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.4",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between static and dynamic routing in terms of configuration, maintenance and complexity.",
+  "answer": [
+   "Configuration: static routes are ==set up manually for each path== (suits small networks), whereas dynamic routes are ==discovered automatically== by the routers.",
+   "Maintenance: static is ==high== – ==manual changes== are needed whenever the network changes – whereas dynamic is ==low== – ==self-healing== with automatic path updates.",
+   "Complexity for the router: static is ==simple== (just look up the table), whereas dynamic is ==complex== – background software constantly calculating paths using CPU and memory.",
+   "Complexity for the engineer: static becomes ==complex and error-prone in large networks==, whereas dynamic is ==simpler for the engineer== once set up."
+  ],
+  "sources": [
+   "NET3 46"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.4",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between static and dynamic routing in terms of convergence, scalability and network size.",
+  "answer": [
+   "Convergence: static is ==instantaneous== – a route typed by the engineer takes effect immediately – whereas dynamic ==takes time to calculate and agree on new paths== (though automatically).",
+   "But static has ==no ability to adapt to a link failure==, whereas dynamic ==reroutes automatically== after convergence.",
+   "Scalability: static gets ==poorer as the network grows== (each new node needs routes configured manually), whereas dynamic is ==excellent== – designed for ==huge, evolving networks==.",
+   "Network size: static is best for ==small LANs, homes and small offices==, whereas dynamic suits ==medium to large / global networks=="
+  ],
+  "sources": [
+   "NET3 47"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.4",
+  "command": "Compare",
+  "marks": 2,
+  "question": "Compare static routing and dynamic routing.",
+  "answer": [
+   "Both store routes in a router's ==routing table==, which lists ==destination networks== and the ==next hop / exit interface==.",
+   "Both are used by routers to ==forward packets between networks== (subnets) towards their ==destination IP address==."
+  ],
+  "answer_note": "Compare = similarities only. Differences are asked with Distinguish.",
+  "sources": [
+   "NET3 36",
+   "NET3 39",
+   "NET3 42"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.4",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "A router has the static routing table below. Deduce where the router sends a packet addressed to each of the following destinations.",
+  "context": "| Destination network | Next hop / exit interface |\n|---|---|\n| 192.168.10.0/24 | Interface G0/0 (directly connected) |\n| 192.168.20.0/24 | Interface G0/1 (directly connected) |\n| 10.0.0.0/8 | Next hop 172.16.0.2 |\n| 0.0.0.0/0 (default route) | Next hop 203.0.113.1 |\n\n(a) 192.168.20.31   (b) 10.5.6.7   (c) 8.8.8.8   (d) 192.168.10.200",
+  "answer": [
+   "(a) 192.168.20.31 – matches 192.168.20.0/24 → sent out of ==interface G0/1== (directly connected).",
+   "(b) 10.5.6.7 – matches 10.0.0.0/8 → sent to ==next hop 172.16.0.2==.",
+   "(c) 8.8.8.8 – matches no specific network, so the ==default route== is used → ==next hop 203.0.113.1==.",
+   "(d) 192.168.10.200 – matches 192.168.10.0/24 → sent out of ==interface G0/0=="
+  ],
+  "answer_note": "Not on the slides: the default route (0.0.0.0/0), used when no other entry matches. NET3 36 says a static entry identifies a destination network and either a next-hop router or exit interface. Checked with Python's ipaddress module.",
+  "sources": [
+   "NET3 36"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A2.3.4",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "In the routing table above, the link to the next hop 172.16.0.2 fails, although another path to the 10.0.0.0/8 network exists through a different router. Deduce what happens to packets for 10.5.6.7 if the network uses (a) static routing and (b) dynamic routing.",
+  "answer": [
+   "(a) Static: the router ==keeps using the configured route==, so packets for 10.5.6.7 are ==lost – traffic stops== (==no automatic failover==)…",
+   "…until an ==administrator manually changes the route== to the backup path.",
+   "(b) Dynamic: the routers ==share the change== and ==automatically reroute== traffic through the other router after ==convergence== (a brief interruption while they agree on the new path)."
+  ],
+  "sources": [
+   "NET3 38",
+   "NET3 40-41",
+   "NET3 47"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain one advantage of static routing.",
+  "answer": [
+   "==Low resource use==: the router runs ==no background routing algorithms==, so ==very little CPU and memory== is used…",
+   "…and ==no routing update packets== are sent between routers, so ==no bandwidth is wasted==…",
+   "…so ==cheaper routers/hardware== can be used. (Or: ==better security== – routes are never shared, so routing updates ==cannot be intercepted or spoofed==; [1] advantage, [2] linked explanation.)"
+  ],
+  "answer_note": "This is the teacher's example question (NET3 34). Accept any one advantage with a linked explanation: [1] advantage, [2] explanation.",
+  "sources": [
+   "NET3 34",
+   "NET3 37"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.4",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain two disadvantages of static routing.",
+  "answer": [
+   "==No automatic failover==: if a primary link breaks, the router ==cannot use a backup path on its own==…",
+   "…so ==traffic stops== until an administrator changes the route.",
+   "==Poor scalability / time-consuming==: every route must be ==typed and updated manually on every router==…",
+   "…so the work (and the ==risk of a typo cutting off part of the network==) grows with every device added."
+  ],
+  "answer_note": "[1] per disadvantage and [1] for its explanation, up to [4].",
+  "sources": [
+   "NET3 38"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.4",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain two advantages of dynamic routing.",
+  "answer": [
+   "==Fault tolerance==: if a link or router fails, the routers ==share the change and reroute traffic automatically==…",
+   "…so the network keeps working without an administrator.",
+   "==High scalability / less manual labour==: new routers and networks are ==discovered automatically==…",
+   "…so it works well for ==large, complex networks== with dozens or hundreds of routers; protocols also choose the ==best path using live metrics== (speed, delay, cost)."
+  ],
+  "answer_note": "[1] per advantage and [1] for its explanation, up to [4].",
+  "sources": [
+   "NET3 40",
+   "NET3 44"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.4",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain two disadvantages of dynamic routing.",
+  "answer": [
+   "==Resource usage==: background updates ==consume router CPU, memory and link bandwidth==…",
+   "…which needs more powerful hardware and can strain ==slow links==.",
+   "==Lower security==: routing information is ==exchanged across the network==…",
+   "…so it could be ==intercepted or spoofed== if not secured. (Also: ==slower convergence== causing brief drops/loops, and ==routing loops== if misconfigured.)"
+  ],
+  "answer_note": "[1] per disadvantage and [1] for its explanation, up to [4].",
+  "sources": [
+   "NET3 41",
+   "NET3 44"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.4",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why static routing is described as more secure than dynamic routing.",
+  "answer": [
+   "With static routing, ==routes are never shared dynamically== – no routing updates cross the network…",
+   "…so ==attackers cannot intercept or spoof routing updates== to redirect traffic, whereas dynamic routers exchange routing data that could be ==spoofed or intercepted==."
+  ],
+  "sources": [
+   "NET3 37",
+   "NET3 41"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.4",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain what is meant by a routing loop and why it is a problem.",
+  "answer": [
+   "A routing loop happens when ==misconfigured routing (protocols) sends packets around in an endless circle between routers==…",
+   "…so the packets ==never reach their destination== and ==waste bandwidth and router resources==."
+  ],
+  "sources": [
+   "NET3 41"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how convergence affects a network using dynamic routing when a link fails.",
+  "answer": [
+   "After a failure, routers must ==share updates and agree on a new path== – this takes time (==convergence==).",
+   "During this time some packets may be ==dropped or caught in loops==, causing a ==brief interruption==.",
+   "Once converged, traffic ==automatically follows the new path==, whereas with static routing the route would never change until an engineer intervened."
+  ],
+  "sources": [
+   "NET3 41",
+   "NET3 47"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.4",
+  "command": "Justify",
+  "marks": 3,
+  "question": "Justify the use of static routing for a small office network.",
+  "answer": [
+   "The network has ==few routers and rarely changes==, so routes are ==simple to configure== and ==rarely need updating==.",
+   "Static routing uses ==minimal CPU, memory and bandwidth==, so ==cheaper routers== can be used.",
+   "It is ==predictable and easy to troubleshoot==, and ==more secure== because no routing updates are exchanged."
+  ],
+  "sources": [
+   "NET3 37",
+   "NET3 46-47"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.4",
+  "command": "Justify",
+  "marks": 4,
+  "question": "Justify the choice of dynamic routing for this network.",
+  "context": "A university campus network has 60 routers connecting many buildings. New buildings are added every year, and links are sometimes damaged by building work.",
+  "answer": [
+   "With ==60 routers==, typing every route by hand would be ==very time-consuming== and the ==risk of human error== would be high; dynamic routes are ==discovered automatically==.",
+   "New buildings are added often – dynamic routing is ==highly scalable== and ==adapts to topology changes without manual reconfiguration==.",
+   "It gives ==fault tolerance==: if a link fails, traffic is ==rerouted automatically== (self-healing) – important when students and staff rely on the network.",
+   "The extra ==CPU, memory and bandwidth== use and ==convergence delay== are acceptable for a network of this size."
+  ],
+  "answer_note": "This is the teacher's example question (NET3 34).",
+  "sources": [
+   "NET3 34",
+   "NET3 40-41",
+   "NET3 46-47"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.4",
+  "command": "Discuss",
+  "marks": 4,
+  "question": "Discuss the configuration and maintenance of static routing.",
+  "answer": [
+   "Configuration: routes are ==entered manually== for each path – ==simple for a small network== with few routers and is ==predictable==.",
+   "But the admin needs ==deep knowledge of the whole network== and must type routes on ==every router==; ==typos can cut off part of the network==.",
+   "Maintenance: ==high== – any change (new device, failed link) needs ==manual updates==, and there is ==no automatic failover==.",
+   "Conclusion: static routing's configuration and maintenance are ==manageable for small, stable networks==, but become ==impractical as networks grow or change==, where dynamic routing is better."
+  ],
+  "answer_note": "This is the teacher's example question (NET3 34).",
+  "sources": [
+   "NET3 34",
+   "NET3 36-38",
+   "NET3 46"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A2.3.4",
+  "command": "Discuss",
+  "marks": 6,
+  "question": "Discuss the use of static and dynamic routing to move data across a network.",
+  "answer": [
+   "Static routing: ==low resource use==, ==no update traffic==, ==predictable== and ==more secure== because routes are never shared.",
+   "But static routing has ==poor scalability==, ==time-consuming manual set-up==, ==high risk of human error== and ==no automatic failover==.",
+   "Dynamic routing: routers ==automatically discover paths==, ==reroute around failures== (fault tolerance), ==scale== to large networks and choose the ==best path using live metrics==.",
+   "But dynamic routing uses ==more CPU, memory and bandwidth==, is ==more complex==, has ==convergence delays== and ==lower security== (routing updates can be spoofed).",
+   "Network size matters: static suits ==small LANs/home offices==; dynamic suits ==medium to large, changing networks==.",
+   "Conclusion: neither is always better – ==choose static for small stable networks and dynamic for large or changing ones==; many networks combine both."
+  ],
+  "answer_note": "Adapted from the teacher's example (NET3 2). Award up to [5] for balanced points and [1] for a reasoned conclusion.",
+  "sources": [
+   "NET3 2",
+   "NET3 37-47"
+  ],
+  "beyond_slides": false
+ }
+]

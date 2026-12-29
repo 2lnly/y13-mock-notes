@@ -1,0 +1,1475 @@
+[
+ {
+  "statement": "B2.1.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term variable.",
+  "answer": [
+   "A ==variable== is a named ==identifier== for an ==area in memory== in which a value (data) is stored, used to retrieve the value from the ==memory address== where it is stored",
+   "Its value ==can change== during the ==execution== of the program"
+  ],
+  "sources": [
+   "PF 3",
+   "PF 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term constant.",
+  "answer": [
+   "A ==constant== is an ==identifier== with an associated value...",
+   "...which ==cannot be altered== by the program during ==normal execution== (unlike a variable, whose value can be changed)"
+  ],
+  "sources": [
+   "PF 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.1",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term data type.",
+  "answer": [
+   "A ==data type== is the ==kind of value== a variable can hold (e.g. integer, string, Boolean), which determines the ==operations== that can be performed on it and how it is stored"
+  ],
+  "answer_note": "Not on the slides: a definition of \"data type\" (the slides only list the types).",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term local variable.",
+  "answer": [
+   "A ==local variable== can only be used by the ==part of the program== (e.g. the function) in which it has been ==declared==",
+   "Its ==scope== is ==restricted== to that part of the program"
+  ],
+  "sources": [
+   "PC 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term global variable.",
+  "answer": [
+   "A ==global variable== can be used by ==any part of the program==",
+   "Its ==scope== covers the ==whole program=="
+  ],
+  "sources": [
+   "PC 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.1",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term scope, in relation to variables.",
+  "answer": [
+   "The ==scope== of a variable is the ==part of the program== in which the variable can be ==used / accessed== (the whole program for a global variable, only its function/block for a local variable)"
+  ],
+  "sources": [
+   "PC 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.1",
+  "command": "State",
+  "marks": 4,
+  "question": "State the Python name of the data type used for each of the following: a whole number, a decimal number, a string and a Boolean value.",
+  "answer": [
+   "Whole number: ==int== (integer), e.g. `904`",
+   "Decimal number: ==float==, e.g. `3.5` or `609.0`",
+   "String: ==str==, e.g. `\"tree\"`",
+   "Boolean: ==bool==, `True` or `False`"
+  ],
+  "answer_note": "The slide lists `chr` as the Python type for a character, but Python has no separate character type: a character is a ==str== of length 1, and `chr()` is a function that turns a character code into a character (e.g. `chr(97)` gives `\"a\"`).",
+  "sources": [
+   "PF 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.1",
+  "command": "State",
+  "marks": 6,
+  "question": "State the data type of each of the following values: `904`, `609.0`, `'a'`, `\"tree\"`, `False`, `\"904\"`.",
+  "answer": [
+   "`904`: ==integer== (int)",
+   "`609.0`: ==decimal== (float), because it has a decimal point",
+   "`'a'`: ==char== (a single character)",
+   "`\"tree\"`: ==string== (str)",
+   "`False`: ==Boolean== (bool)",
+   "`\"904\"`: ==string==, because it is in ==quotation marks=="
+  ],
+  "answer_note": "In Python, `'a'` is stored as a str of length 1 (Python has no separate char type); in Java and in IB terms it is a char.",
+  "sources": [
+   "PF 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.1",
+  "command": "List",
+  "marks": 5,
+  "question": "List the five data types named in the IB syllabus.",
+  "answer": [
+   "==Integer==",
+   "==Decimal== (real / float)",
+   "==String==",
+   "==Char== (character)",
+   "==Boolean=="
+  ],
+  "sources": [
+   "PF 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.1",
+  "command": "Identify",
+  "marks": 5,
+  "question": "A gym stores data about its members (see the table). Identify the most appropriate data type for each variable.",
+  "context": "| Variable | Use of variable | Data type |\n|---|---|---|\n| UserEmail | Stores the user's email address |  |\n| Cost | Stores the cost of an item |  |\n| YearsActive | Stores the number of years the user has been a member |  |\n| PremiumMember? | Stores whether the user is a premium member |  |\n| Status | Stores the status type as 'G' for Gold, 'S' for Silver or 'B' for Bronze |  |",
+  "answer": [
+   "UserEmail: ==string== (letters, digits and symbols such as @)",
+   "Cost: ==decimal== / float (a cost can include cents)",
+   "YearsActive: ==integer== (a whole number of years)",
+   "PremiumMember?: ==Boolean== (only two values: True/False)",
+   "Status: ==char== (a single character G, S or B)"
+  ],
+  "sources": [
+   "PYX",
+   "PF 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of the MOD (`%`) and DIV (`//`) operators.",
+  "answer": [
+   "==MOD== (`%`) finds the ==remainder== when two numbers are divided, e.g. `17 % 5` is 2",
+   "==DIV== (`//`, integer division) gives the answer as a ==whole number==, always ==rounded down==, e.g. `17 // 5` is 3"
+  ],
+  "sources": [
+   "PF 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline one use of the MOD operator in a program.",
+  "answer": [
+   "Testing whether a number is ==even==: `n % 2` gives a ==remainder== of 0 for even numbers and 1 for odd numbers",
+   "OR extracting the ==last digit== of a number: `n % 10` (used in the digital sum algorithm, with `n // 10` removing the last digit)"
+  ],
+  "answer_note": "Award [2] for one use, clearly outlined.",
+  "sources": [
+   "PF 6",
+   "REC 25"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how a variable is used to store and retrieve data.",
+  "answer": [
+   "A variable defines an ==area in memory== in which a value (data) is stored",
+   "The variable name is a ==unique identifier== that is used to ==retrieve== the value from the ==memory address== at which it is stored",
+   "The value stored can be ==changed== (reassigned) during the ==execution== of the program"
+  ],
+  "sources": [
+   "PF 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.1",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between a variable and a constant.",
+  "answer": [
+   "The value of a ==variable== ==can be changed== during normal execution of the program...",
+   "...whereas the value of a ==constant== ==cannot be altered== by the program during normal execution"
+  ],
+  "sources": [
+   "PF 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.1",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between a local variable and a global variable.",
+  "answer": [
+   "A ==local variable== can only be used in the ==part of the program== (function) where it is ==declared==, whereas a ==global variable== can be used by ==any part== of the program",
+   "A local variable's ==scope== is restricted to that part of the program, whereas a global variable's scope covers the ==whole program==",
+   "A local variable only ==exists while its function is running== (created when it is called, removed when it returns), whereas a global variable exists for the ==whole run== of the program",
+   "The same name can be reused for local variables in ==different functions== without conflict, whereas a global name is ==shared== by the whole program"
+  ],
+  "answer_note": "Not on the slides: the lifetime and name-reuse points (the slides give the first two). Award [1] per paired difference, up to [4].",
+  "sources": [
+   "PC 6"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.1",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between the integer and decimal data types.",
+  "answer": [
+   "An ==integer== is a ==whole number== with no fractional part, e.g. 904...",
+   "...whereas a ==decimal== (float) number has a ==fractional part== / decimal point, e.g. 3.5 or 609.0"
+  ],
+  "sources": [
+   "PF 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.1",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between the char and string data types.",
+  "answer": [
+   "A ==char== holds a ==single character==, e.g. 'a'...",
+   "...whereas a ==string== holds a ==sequence of characters== (any length), e.g. \"tree\""
+  ],
+  "answer_note": "In Python a single character is just a string of length 1; Java has a separate `char` type.",
+  "sources": [
+   "PF 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.1",
+  "command": "Trace",
+  "marks": 4,
+  "question": "Trace the following Python code, recording the values of `i`, `score` and `passed` and the output in a trace table.",
+  "context": "```python\nname = \"Ava\"\nscore = 0\npassed = False\nfor i in range(1, 4):\n    score = score + i * 2\n    if score > 5:\n        passed = True\nprint(name, score, passed)\n```",
+  "answer": [
+   "| i | score | passed | Output |\n|---|---|---|---|\n| – | 0 | False |  |\n| 1 | 2 | False |  |\n| 2 | 6 | True |  |\n| 3 | 12 | True | Ava 12 True |",
+   "Award marks for: ==score== column correct (2, 6, 12)",
+   "==passed== becomes ==True== when score first exceeds 5 (i = 2) and stays True",
+   "`i` takes the values 1, 2, 3 (==range== stops ==before== 4)",
+   "Correct ==output== `Ava 12 True` (string, integer and Boolean variables)"
+  ],
+  "sources": [
+   "PF 5",
+   "PC 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.1",
+  "command": "Deduce",
+  "marks": 5,
+  "question": "Deduce the output of the following Python code, which uses arithmetic, relational and Boolean operators.",
+  "context": "```python\na = 17\nb = 5\nprint(a / b)\nprint(a // b)\nprint(a % b)\nprint(b ** 2)\nprint(a > b and b != 5)\n```",
+  "answer": [
+   "`3.4`: ==/== is normal division and gives a ==float==",
+   "`3`: ==//== is ==integer division== (DIV), rounded down",
+   "`2`: ==%== (MOD) gives the ==remainder== of 17 ÷ 5",
+   "`25`: `**` raises to a ==power== (5 squared)",
+   "`False`: `a > b` is True but `b != 5` is False, and ==and== needs ==all conditions== to be true"
+  ],
+  "sources": [
+   "PF 6",
+   "PF 7",
+   "PF 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.1",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the output of the following Python code, explaining each line.",
+  "context": "```python\na = \"5\"\nb = 3\nprint(a * b)\nprint(int(a) + b)\nprint(a + str(b))\n```",
+  "answer": [
+   "`555`: `a` is a ==string==, so `*` ==repeats== the string 3 times instead of multiplying",
+   "`8`: `int(a)` ==converts== (casts) \"5\" to the ==integer== 5, so 5 + 3 = 8",
+   "`53`: `str(b)` converts 3 to a string, so `+` ==concatenates== \"5\" and \"3\""
+  ],
+  "answer_note": "Not on the slides: repeating a string with `*`. The point of the question is that the ==data type== decides what an operator does.",
+  "sources": [
+   "PF 5",
+   "PF 9",
+   "PF 10"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.1",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the output of the following Python code and explain why.",
+  "context": "```python\ntotal = 0\n\ndef add(x):\n    total = x * 2\n    return total\n\nresult = add(5)\nprint(result, total)\n```",
+  "answer": [
+   "Output: `10 0`",
+   "Assigning `total` inside `add` creates a new ==local variable== `total` (value 10), which is returned and stored in `result`",
+   "The ==global variable== `total` is a different variable, so it is ==unchanged== and still 0 (the local one only exists inside the function / its ==scope== is the function)"
+  ],
+  "sources": [
+   "PC 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.1",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce what happens when the following Python code is run, and explain why.",
+  "context": "```python\ndef calc_vat(price):\n    vat = price * 0.2\n    return vat\n\nprint(calc_vat(50))\nprint(vat)\n```",
+  "answer": [
+   "The first print outputs `10.0` (50 × 0.2)",
+   "The second print causes an ==error== (`NameError: name 'vat' is not defined`) and the program stops",
+   "because `vat` is a ==local variable== of `calc_vat`: its ==scope== is restricted to the function, so it cannot be used by the ==main program== (it no longer exists once the function returns)"
+  ],
+  "answer_note": "Not on the slides: the exact Python error name (NameError).",
+  "sources": [
+   "PC 6"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.1",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the output of the following Python code, and explain the effect of the keyword `global`.",
+  "context": "```python\ncount = 0\n\ndef increment():\n    global count\n    count = count + 1\n\nincrement()\nincrement()\nprint(count)\n```",
+  "answer": [
+   "Output: `2`",
+   "`global count` tells Python that `count` inside the function refers to the ==global variable==, so each call ==changes the global value== (0 → 1 → 2) instead of creating a local variable"
+  ],
+  "answer_note": "Not on the slides: the Python `global` keyword.",
+  "sources": [
+   "PC 6"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why the value returned by `input()` is often passed to `int()` or `float()` before it is used, as in `age = int(input(\"Enter your age\"))`.",
+  "answer": [
+   "`input()` always returns the user's entry as a ==string==",
+   "Strings cannot be used in ==calculations== / numeric ==comparisons== (e.g. `\"5\" + \"3\"` gives \"53\", not 8)",
+   "so `int()` / `float()` ==converts (casts)== the string into an ==integer== / ==decimal== so it can be processed as a number"
+  ],
+  "answer_note": "Not on the slides: that input() returns a string (the slide shows int(input()) and float(input()) being used).",
+  "sources": [
+   "PF 9"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "A program stores customers' phone numbers such as 0612 345 678. Explain why a phone number should be stored as a string rather than an integer.",
+  "answer": [
+   "An integer would lose the ==leading zero== (0612... would become 612...)",
+   "A phone number may contain ==non-numeric characters== such as +, spaces or brackets, which an integer cannot hold",
+   "No ==arithmetic== is ever done on a phone number, so there is no benefit in storing it as a number"
+  ],
+  "answer_note": "Not on the slides: choosing string for numeric-looking codes.",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.1",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain why it is good practice to use local variables rather than global variables where possible.",
+  "answer": [
+   "A local variable can only be used in its own function, so it cannot be ==accidentally changed== by another part of the program, reducing ==errors==",
+   "Functions that only use local variables and parameters are ==self-contained==, so they are easier to ==test, debug and reuse==",
+   "The ==memory== used by a local variable is ==freed== when the function finishes, so memory is used more efficiently",
+   "The same variable names can be used in ==different functions== without ==naming conflicts=="
+  ],
+  "answer_note": "Not on the slides: these reasons (the slides only define local and global scope). Award [1] per reason, up to [4].",
+  "sources": [
+   "PC 6",
+   "PC 7"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.1",
+  "command": "Suggest",
+  "marks": 4,
+  "question": "A game program has a variable `highScore` that is read and updated by several functions, and a variable `i` used only as a loop counter inside one function. Suggest whether each variable should be local or global, justifying your answers.",
+  "answer": [
+   "`highScore` could be ==global== because it is needed by ==several parts== of the program, so its ==scope== must cover the whole program...",
+   "...(or better, kept in one place and ==passed as a parameter== / returned, so functions do not change it unexpectedly)",
+   "`i` should be ==local== because it is only needed ==inside one function==",
+   "so its scope is restricted to that function and it ==cannot clash== with or be changed by other parts of the program"
+  ],
+  "answer_note": "Award [2] for each variable with a justification. Not on the slides: the alternative of passing as a parameter.",
+  "sources": [
+   "PC 6"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.2",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term substring.",
+  "answer": [
+   "A ==substring== is a ==contiguous sequence of characters== taken from (part of) another ==string==, e.g. \"Science\" is a substring of \"Computer Science\""
+  ],
+  "answer_note": "Not on the slides: a formal definition (the slide shows substrings being extracted).",
+  "sources": [
+   "PF 10"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.2",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term concatenation.",
+  "answer": [
+   "==Concatenation== is ==joining== two or more strings ==end to end== to make a new string, e.g. `\"Join\" + \"Test\"` gives \"JoinTest\""
+  ],
+  "sources": [
+   "PF 10",
+   "B2QP"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.2",
+  "command": "State",
+  "marks": 2,
+  "question": "Strings are described as being zero-indexed. State the index of the first character and the index of the last character of a string.",
+  "answer": [
+   "First character: index ==0==",
+   "Last character: index ==length of the string minus 1== (e.g. 15 for \"Computer Science\", which has 16 characters)"
+  ],
+  "sources": [
+   "B2QP",
+   "PF 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.2",
+  "command": "State",
+  "marks": 1,
+  "question": "State the value returned by `\"Computer Science\".find(\"z\")`.",
+  "answer": [
+   "==-1== (`find()` returns -1 when the substring is ==not found==)"
+  ],
+  "answer_note": "Not on the slides: the -1 return value for a missing substring.",
+  "sources": [
+   "PF 10"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.2",
+  "command": "Identify",
+  "marks": 2,
+  "question": "The following pseudocode is intended to validate that the length of the string entered is between 1 and 100 inclusive. It contains two errors. Identify the two errors and state the correction for each.",
+  "context": "```text\ninput X\nloop while (lenString(X) < 1) AND (lenString(X) > 100)\n    output \"The string's length is out of range, please try again\"\n    output X\nend loop\n```",
+  "answer": [
+   "The condition should use ==OR== instead of AND: `(lenString(X) < 1) OR (lenString(X) > 100)` (a length cannot be both < 1 and > 100, so with AND the loop never runs)",
+   "Inside the loop `output X` should be ==input X==, so the user can ==re-enter== the string"
+  ],
+  "sources": [
+   "B2MS",
+   "B2QP"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what the slice `X[Y:Z]` returns in Python.",
+  "answer": [
+   "A new string that is a ==substring== of X",
+   "starting at ==index Y== and stopping ==before index Z== (Z is not included), e.g. `\"Computer\"[0:4]` is \"Comp\""
+  ],
+  "sources": [
+   "B2QP",
+   "PF 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what the `split()` method does when applied to a string.",
+  "answer": [
+   "It ==splits== (breaks) the string into a ==list== of substrings",
+   "separated at ==whitespace== (spaces) by default, or at a given separator such as `split(\",\")`"
+  ],
+  "answer_note": "The separator argument is not on the slides.",
+  "sources": [
+   "PF 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what the `replace()` method does.",
+  "answer": [
+   "`replace(old, new)` returns a ==new string== in which ==every occurrence== of the substring `old` is ==replaced== by `new`",
+   "e.g. `\"Computer Science\".replace(\"Science\", \"Programming\")` gives \"Computer Programming\""
+  ],
+  "sources": [
+   "PF 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "An algorithm creates an employee ID code from a first name, a last name and a department code, e.g. \"Becky\", \"Wright\" and \"ENG\" give \"BW_ENG\". Describe the string operations needed.",
+  "answer": [
+   "==Extract== the first character of the first name using index ==0== (e.g. `first[0]`)",
+   "Extract the ==first character== of the last name in the same way",
+   "==Concatenate== the two initials, the character \"_\" and the ==department code== to form the ID"
+  ],
+  "sources": [
+   "PYX",
+   "PF 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.2",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the steps of an algorithm that checks whether a word or sentence entered by a user is a palindrome.",
+  "answer": [
+   "==Input== the word or sentence and convert it to ==lower case==",
+   "==Remove== all ==non-alphabetic== characters (punctuation and spaces)",
+   "==Reverse== the cleaned string",
+   "==Compare== the reversed string with the cleaned original and ==output== whether it is a palindrome (they are equal)"
+  ],
+  "sources": [
+   "PCX"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.2",
+  "command": "Describe",
+  "marks": 4,
+  "question": "A new password must be at least eight characters long and must not contain two consecutive repeated characters (e.g. \"fEedBack\" is accepted but \"FEEDBACK\" is rejected). Describe how the string sub-programs lenString and subString could be used to check these two rules.",
+  "context": "| Name | Description | Example |\n|---|---|---|\n| subString(X, Y, Z) | Returns a new string that is a substring of X. The length of the substring is Z and it begins with the character at index Y. | subString(\"Test\", 2, 1) returns \"s\" |\n| lenString(X) | Returns the length of the string X. | lenString(\"Test\") returns 4 |\n| revString(R) | Returns a copy of the string R in reverse order. | revString(\"Test\") returns \"tseT\" |\n| joinString(S, J) | Returns a new string by concatenating the strings S and J. | joinString(\"Join\", \"Test\") returns \"JoinTest\" |",
+  "answer": [
+   "Use ==lenString(PW)== and reject the password if the length is ==less than 8==",
+   "==Loop== through the positions POS from 0 to ==lenString(PW) − 2== (each adjacent pair)",
+   "Compare ==subString(PW, POS, 1)== with ==subString(PW, POS + 1, 1)== (a character and the ==next character==)",
+   "If they are ==equal==, set a ==flag== (FAIL) / reject the password; otherwise accept it once all pairs are checked (alternatively: take subString(PW, POS, 2) and compare it with its revString)"
+  ],
+  "sources": [
+   "B2MS",
+   "B2QP"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.2",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between the `find()` and `rfind()` string methods.",
+  "answer": [
+   "`find()` returns the index of the ==first== (lowest-index) occurrence of a substring, searching from the ==left==...",
+   "...whereas `rfind()` returns the index of the ==last== (highest-index) occurrence, searching from the ==right=="
+  ],
+  "sources": [
+   "PF 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.2",
+  "command": "Trace",
+  "marks": 5,
+  "question": "Strings are zero-indexed. Using the string sub-programs in the table, copy and complete a trace table (columns J, C, X, Y, Z, R, S) for the algorithm below, using the input data MARGORIE, 0, 6, SPOT, 1, 3, EZEKIEL, 2, 3, LISA, 0, 2.",
+  "context": "| Name | Description | Example |\n|---|---|---|\n| subString(X, Y, Z) | Returns a new string that is a substring of X. The length of the substring is Z and it begins with the character at index Y. | subString(\"Test\", 2, 1) returns \"s\" |\n| lenString(X) | Returns the length of the string X. | lenString(\"Test\") returns 4 |\n| revString(R) | Returns a copy of the string R in reverse order. | revString(\"Test\") returns \"tseT\" |\n| joinString(S, J) | Returns a new string by concatenating the strings S and J. | joinString(\"Join\", \"Test\") returns \"JoinTest\" |\n\n```text\nJ = \"\"\nloop C from 1 to 4\n    input X\n    input Y\n    input Z\n    R = subString(X, Y, Z)\n    S = revString(R)\n    J = joinString(S, J)\nend loop\noutput J\n```",
+  "answer": [
+   "| J | C | X | Y | Z | R | S |\n|---|---|---|---|---|---|---|\n|  | 1 | MARGORIE | 0 | 6 | MARGOR | ROGRAM |\n| ROGRAM | 2 | SPOT | 1 | 3 | POT | TOP |\n| TOPROGRAM | 3 | EZEKIEL | 2 | 3 | EKI | IKE |\n| IKETOPROGRAM | 4 | LISA | 0 | 2 | LI | IL |\n| ILIKETOPROGRAM |  |  |  |  |  |  |",
+   "Correct ==J== column (the reversed pieces are ==joined in front== of J each time)",
+   "Correct ==C== and ==X== columns",
+   "Correct ==Y== and ==Z== columns",
+   "Correct ==R== column (==subString== takes Z characters starting at index Y)",
+   "Correct ==S== column (==revString== of R); final output ==ILIKETOPROGRAM=="
+  ],
+  "answer_note": "Award [1] per bullet, up to [5] (alternative: [4] for the first 4 rows, [1] for the last row and stopping when C is 4). The class question sheet gives the Python equivalent of subString(X, Y, Z) as `X[Y:Z]`, but in the IB definition Z is the ==length==, so the Python equivalent is `X[Y:Y+Z]` (SPOT, 1, 3 gives \"POT\", not \"PO\").",
+  "sources": [
+   "B2MS",
+   "B2QP"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.2",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace the following Python code using a trace table with columns `i`, `word[i]` and `result`, and state the output.",
+  "context": "```python\nword = \"SCIENCE\"\nresult = \"\"\nfor i in range(0, len(word), 2):\n    result = result + word[i]\nprint(result)\n```",
+  "answer": [
+   "| i | word[i] | result |\n|---|---|---|\n| 0 | S | S |\n| 2 | I | SI |\n| 4 | N | SIN |\n| 6 | E | SINE |",
+   "`i` goes ==0, 2, 4, 6== (==step== of 2, stopping before len(word) = 7)",
+   "Each character is ==concatenated== onto result",
+   "Output: ==SINE=="
+  ],
+  "sources": [
+   "PF 10",
+   "PC 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.2",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "Deduce the output of the following Python code, which indexes and searches a string.",
+  "context": "```python\nphrase = \"Computer Science\"\nprint(phrase[7])\nprint(phrase.find(\"c\"))\nprint(phrase.rfind(\"e\"))\nprint(phrase[slice(9,15)])\n```",
+  "answer": [
+   "`r`: ==index 7== is the eighth character (indexing ==starts at 0==)",
+   "`10`: `find(\"c\")` gives the index of the ==first== lowercase \"c\" (the capital C at index 0 does not match because the search is ==case-sensitive==)",
+   "`15`: `rfind(\"e\")` gives the index of the ==last== \"e\"",
+   "`Scienc`: `slice(9, 15)` takes indexes 9 to 14, ==stopping before== index 15"
+  ],
+  "sources": [
+   "PF 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.2",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the output of the following Python code, which replaces, concatenates and splits strings.",
+  "context": "```python\nphrase = \"Computer Science\"\nprint(phrase.replace(\"Science\", \"Programming\"))\nphrase2 = \"is the best!\"\nfinalPhrase = phrase + \" \" + phrase2\nprint(finalPhrase)\nprint(finalPhrase.split())\n```",
+  "answer": [
+   "`Computer Programming`: ==replace()== swaps \"Science\" for \"Programming\"",
+   "`Computer Science is the best!`: the `+` operator ==concatenates== phrase, a space and phrase2",
+   "`['Computer', 'Science', 'is', 'the', 'best!']`: ==split()== breaks the string into a ==list== of words at the spaces"
+  ],
+  "sources": [
+   "PF 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.2",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "Deduce the output of the following Python code, which slices a string.",
+  "context": "```python\ns = \"Computer Science\"\nprint(s[0:8])\nprint(s[-7:])\nprint(s[::-1])\nprint(len(s))\n```",
+  "answer": [
+   "`Computer`: characters at indexes ==0 to 7== (stops before 8)",
+   "`Science`: a ==negative index== counts from the end, so `[-7:]` gives the ==last 7 characters==",
+   "`ecneicS retupmoC`: `[::-1]` returns the string ==reversed==",
+   "`16`: `len()` returns the ==length== (number of characters, including the space)"
+  ],
+  "answer_note": "Not on the slides: negative indexes.",
+  "sources": [
+   "PF 10",
+   "B2QP"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.2",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the output of the following Python code and explain why the two lines differ.",
+  "context": "```python\nword = \"banana\"\nword.replace(\"a\", \"o\")\nprint(word)\nword = word.replace(\"a\", \"o\")\nprint(word)\n```",
+  "answer": [
+   "Output: `banana` then `bonono`",
+   "Strings are ==immutable==: `replace()` does not change the original string but ==returns a new string==",
+   "The first result is ==not stored==, so `word` is unchanged; the second is ==assigned back== to `word`, so every \"a\" is replaced"
+  ],
+  "answer_note": "Not on the slides: the idea that strings are immutable.",
+  "sources": [
+   "PF 10"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.2",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "An employee ID code is made from the first letter of the first name and of the last name, followed by \"_\" and the department code. Deduce the output of the following code.",
+  "context": "```python\nfirst = \"Becky\"\nlast = \"Wright\"\ndept = \"ENG\"\nidCode = first[0] + last[0] + \"_\" + dept\nprint(idCode)\nprint(idCode.lower())\n```",
+  "answer": [
+   "`BW_ENG`: `first[0]` and `last[0]` ==extract== the ==first character== (index 0) of each name, and `+` ==concatenates== them with \"_\" and the department",
+   "`bw_eng`: `lower()` returns the string in ==lower case=="
+  ],
+  "answer_note": "lower() is not on the slides but is used in the class exercises (PCX 8-9).",
+  "sources": [
+   "PYX",
+   "PF 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.2",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "A language-learning app checks whether a sentence is a palindrome. Deduce the output of the following code and outline what it does.",
+  "context": "```python\ntext = \"A man, a plan, a canal, Panama\"\nclean = \"\"\nfor ch in text.lower():\n    if ch.isalpha():\n        clean = clean + ch\nprint(clean)\nprint(clean == clean[::-1])\n```",
+  "answer": [
+   "First line: `amanaplanacanalpanama`: the text is converted to ==lower case== and only ==alphabetic characters== are ==concatenated== onto `clean` (spaces and commas removed)",
+   "Second line: `True`",
+   "because the cleaned string is the ==same as its reverse== (`[::-1]`), so the sentence is a ==palindrome=="
+  ],
+  "answer_note": "isalpha() and lower() come from the class exercise (PCX 8), not the slides.",
+  "sources": [
+   "PCX",
+   "PF 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.2",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the output of the following Python code, which counts the vowels in a sentence.",
+  "context": "```python\nsentence = \"Programming is fun\"\ncount = 0\nfor ch in sentence.lower():\n    if ch in \"aeiou\":\n        count = count + 1\nprint(count)\n```",
+  "answer": [
+   "Output: `5`",
+   "The loop ==traverses== each character of the lower-case string and ==counts== those found ==in== \"aeiou\": o, a, i (Programming), i (is), u (fun)"
+  ],
+  "sources": [
+   "PCX"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.2",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "A school system extracts the user name and the domain from an email address. Deduce the output of the following code.",
+  "context": "```python\nemail = \"ava.tan@school.org\"\nat = email.find(\"@\")\nprint(at)\nprint(email[:at])\nprint(email[at + 1:])\n```",
+  "answer": [
+   "`7`: ==find()== returns the ==index== of \"@\"",
+   "`ava.tan`: the slice `[:at]` takes the characters ==before== index 7",
+   "`school.org`: the slice `[at + 1:]` takes the characters ==after== \"@\" to the end"
+  ],
+  "sources": [
+   "PF 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.2",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "Deduce the output of the following password-checking code.",
+  "context": "```python\ndef no_repeats(pw):\n    for pos in range(len(pw) - 1):\n        if pw[pos] == pw[pos + 1]:\n            return False\n    return True\n\nfor pw in [\"fEedBack\", \"FEEDBACK\", \"AAbcDefg\", \"Abc1\"]:\n    print(pw, len(pw) >= 8 and no_repeats(pw))\n```",
+  "answer": [
+   "`fEedBack True`: 8 characters and no adjacent pair is equal (\"E\" and \"e\" are ==different characters==)",
+   "`FEEDBACK False`: \"EE\" is a ==consecutive repeated character==",
+   "`AAbcDefg False`: \"AA\" is repeated",
+   "`Abc1 False`: ==too short== (fewer than 8 characters), so `len(pw) >= 8` is False"
+  ],
+  "sources": [
+   "B2MS",
+   "PF 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.2",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why a program that compares strings entered by a user often converts them to lower case first.",
+  "answer": [
+   "String comparisons are ==case-sensitive== (\"A\" is not equal to \"a\")",
+   "so converting both strings to ==lower case== means they ==match== whatever capitalisation the user typed (e.g. \"Madam\" and \"madam\")"
+  ],
+  "answer_note": "Not on the slides: case-sensitivity (lower() is used in the class exercises PCX 8-9).",
+  "sources": [
+   "PCX",
+   "PF 10"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.2",
+  "command": "Suggest",
+  "marks": 2,
+  "question": "Suggest two situations in which a program would need to extract or manipulate substrings.",
+  "answer": [
+   "==Validating input==, e.g. checking that an email address contains \"@\" or that a password has no repeated characters",
+   "==Creating codes / usernames== from parts of names (e.g. \"BW_ENG\"), or ==extracting fields== such as the domain of an email or a date from a log line"
+  ],
+  "answer_note": "Award [1] per valid situation.",
+  "sources": [
+   "PYX",
+   "B2MS",
+   "PF 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.3",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term exception handling.",
+  "answer": [
+   "==Exception handling== is a set of techniques that allow a program to ==deal with errors== (such as logic errors, unexpected input and unavailable resources) ==appropriately==",
+   "==without crashing== the program"
+  ],
+  "sources": [
+   "PF 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.3",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term exception.",
+  "answer": [
+   "An ==exception== is an ==error== / unexpected event that occurs ==while the program is running== (at ==run time==) and interrupts the normal flow of the program"
+  ],
+  "answer_note": "Not on the slides: a definition of \"exception\".",
+  "sources": [
+   "PF 12"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.3",
+  "command": "State",
+  "marks": 1,
+  "question": "State the Java keyword that corresponds to `except` in Python.",
+  "answer": [
+   "==catch== (Java uses try / catch / finally)"
+  ],
+  "answer_note": "Not on the slides: Java (the syllabus requires try/catch in Java and try/except in Python).",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.3",
+  "command": "List",
+  "marks": 3,
+  "question": "List three potential points of failure in a program.",
+  "answer": [
+   "==Unexpected inputs== (e.g. a letter entered when a number is expected)",
+   "==Resource unavailability== (e.g. a file that cannot be found/opened)",
+   "==Logic errors=="
+  ],
+  "sources": [
+   "PF 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.3",
+  "command": "Identify",
+  "marks": 5,
+  "question": "Identify the Python exception that is raised in each situation: (a) a file cannot be opened; (b) `int(\"abc\")` is called; (c) the user presses the interrupt keys (Ctrl+C) while the program is running; (d) end-of-file is reached without reading any data; (e) a module that is imported cannot be found.",
+  "answer": [
+   "(a) ==IOError== (in Python 3 shown as FileNotFoundError / OSError)",
+   "(b) ==ValueError== (a built-in function received a wrong argument)",
+   "(c) ==KeyboardInterrupt==",
+   "(d) ==EOFError==",
+   "(e) ==ImportError=="
+  ],
+  "answer_note": "The slide describes KeyboardInterrupt as \"when an unrequired key is pressed\"; it is actually raised when the user presses the ==interrupt== key combination (Ctrl+C), not any unexpected key.",
+  "sources": [
+   "PF 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.3",
+  "command": "Outline",
+  "marks": 3,
+  "question": "Outline the purpose of each of the `try`, `except` and `finally` blocks in Python.",
+  "answer": [
+   "==try==: contains the code that ==might cause an error== (e.g. opening a file, converting input)",
+   "==except==: runs ==only if an exception occurs== in the try block, and ==handles== it (e.g. outputs \"File not found\") instead of crashing",
+   "==finally==: ==always runs== at the end, whether or not an exception occurred, e.g. to output \"Program terminated\" or ==close a file=="
+  ],
+  "answer_note": "Not on the slides in words: that finally always runs (the slide shows it in an example).",
+  "sources": [
+   "PF 12",
+   "PF 13"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.3",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what happens when an exception is raised in a program but is not handled.",
+  "answer": [
+   "The program ==stops / crashes== at that point",
+   "and an ==error message== (traceback) is displayed; any unsaved data or remaining processing is ==lost=="
+  ],
+  "answer_note": "Not on the slides: the traceback/data-loss detail.",
+  "sources": [
+   "PF 12"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.3",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how the following Python code uses exception handling to deal with unexpected input.",
+  "context": "```python\nvalid = False\nwhile not valid:\n    try:\n        x = int(input(\"Please enter a value between 0 and 9: \"))\n        if x >= 0 and x <= 9:\n            valid = True\n    except ValueError:\n        print(\"Invalid entry\")\n```",
+  "answer": [
+   "A ==flag== `valid` starts False and the ==loop repeats== while it is not valid",
+   "Inside ==try==, the input is ==converted== with `int()`; if the user types something that is not an integer, a ==ValueError== is raised",
+   "The ==except ValueError== block ==catches== it and outputs \"Invalid entry\" ==instead of crashing==, and the loop asks again",
+   "If a valid integer between 0 and 9 is entered, `valid` is set to True and the ==loop ends=="
+  ],
+  "sources": [
+   "PF 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.3",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the role of exception handling in developing programs.",
+  "answer": [
+   "It allows errors such as ==unexpected input==, ==unavailable resources== and ==logic errors== to be dealt with ==appropriately==",
+   "so the program ==does not crash== but can ==recover== / continue (e.g. ask the user to re-enter a value)",
+   "It gives the user a ==meaningful error message== (e.g. \"File not found\") instead of a technical crash report",
+   "The ==finally== block ensures ==clean-up== actions (e.g. closing files, final messages) always happen, making the program more ==robust=="
+  ],
+  "answer_note": "Award [1] per point, up to [4]. Not on the slides: the meaningful-message, robustness and clean-up wording.",
+  "sources": [
+   "PF 12",
+   "PF 13"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.3",
+  "command": "Describe",
+  "marks": 6,
+  "question": "Describe, with an example of each, the three potential points of failure in a program that exception handling must deal with.",
+  "answer": [
+   "==Unexpected inputs==: the user enters data of the wrong type or format...",
+   "...e.g. typing \"ten\" when an integer is expected, so `int()` raises a ==ValueError==",
+   "==Resource unavailability==: something the program needs is not available...",
+   "...e.g. a file that does not exist / cannot be opened raises an ==IOError==, or a network/printer is unavailable",
+   "==Logic errors==: a mistake in the program's logic produces an invalid situation...",
+   "...e.g. a wrong calculation leads to a ==division by zero==, or an index ==out of range== of a list"
+  ],
+  "answer_note": "Award [1] for each point and [1] for each matching example. Not on the slides: the division-by-zero and index examples.",
+  "sources": [
+   "PF 12",
+   "PC 2"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.3",
+  "command": "Describe",
+  "marks": 4,
+  "question": "In the farm simulation program, the menu option is read with `option = int(input(\"Please enter your desired option: \"))` and must be 0, 1, 2 or 3. Describe how try and except can be used so that the program does not crash when the user enters an invalid option.",
+  "answer": [
+   "Put the `int(input())` inside a ==loop== controlled by a flag (e.g. `valid_option = False`) that repeats ==until a valid option== is entered",
+   "Place the input inside a ==try== block; if the input is ==not an integer==, a ==ValueError== is raised",
+   "An ==except ValueError== block outputs \"Invalid option\" instead of crashing, and the loop asks again",
+   "Inside try, use ==selection== to check that the choice is ==between 0 and 3==; if so set the flag to True and ==return== the choice, otherwise output \"Invalid option\""
+  ],
+  "sources": [
+   "FARM 32-33"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.3",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "The user enters `seven`, then `12`, then `3.5`, then `7` into the code below. Deduce the output (ignore the input prompts) and the final value of `x`.",
+  "context": "```python\nvalid = False\nwhile not valid:\n    try:\n        x = int(input(\"Please enter a value between 0 and 9: \"))\n        if x >= 0 and x <= 9:\n            valid = True\n    except ValueError:\n        print(\"Invalid entry\")\n```",
+  "answer": [
+   "`seven`: `int()` raises a ==ValueError== → output `Invalid entry`",
+   "`12`: converts to an integer, so ==no exception==; it is out of range, so `valid` stays False and the loop ==repeats== with ==no message==",
+   "`3.5`: `int(\"3.5\")` also raises a ValueError → output `Invalid entry`",
+   "`7`: valid, the loop ends with ==x = 7=="
+  ],
+  "sources": [
+   "PF 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.3",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the output of the following code (a) when the file example.txt does not exist and (b) when it exists and contains the single line `Hello`.",
+  "context": "```python\ntry:\n    f = open(\"example.txt\", \"r\")\n    all = f.read()\n    print(all)\nexcept:\n    print(\"File not found\")\nfinally:\n    print(\"Program terminated\")\n```",
+  "answer": [
+   "(a) `File not found` then `Program terminated`: `open()` raises an ==IOError==, so control jumps to the ==except== block",
+   "(b) `Hello` then `Program terminated`: no exception, so the except block is ==skipped==",
+   "In both cases the ==finally== block runs, so \"Program terminated\" is ==always output=="
+  ],
+  "answer_note": "In (b) a blank line also appears after Hello, because the line read from the file ends with a newline and print adds another.",
+  "sources": [
+   "PF 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.3",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "Deduce the output of the following Python code, which divides two numbers inside a try block.",
+  "context": "```python\ndef divide(a, b):\n    try:\n        result = a / b\n        print(\"Result:\", result)\n    except ZeroDivisionError:\n        print(\"Cannot divide by zero\")\n    finally:\n        print(\"Done\")\n\ndivide(10, 2)\ndivide(5, 0)\n```",
+  "answer": [
+   "`Result: 5.0`",
+   "`Done`: the ==finally== block runs after the ==try== block succeeds",
+   "`Cannot divide by zero`: 5 / 0 raises a ==ZeroDivisionError==, so the matching ==except== block runs and the print in try is ==skipped==",
+   "`Done`: finally runs ==again==, even though an exception occurred"
+  ],
+  "answer_note": "Not on the slides: ZeroDivisionError.",
+  "sources": [
+   "PF 12",
+   "PF 13"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.3",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the output of the following Python code, which has two except blocks.",
+  "context": "```python\nitems = [4, 8, 15]\nfor pos in [\"1\", \"x\", \"5\"]:\n    try:\n        print(items[int(pos)])\n    except ValueError:\n        print(\"Not a number\")\n    except IndexError:\n        print(\"Out of range\")\n```",
+  "answer": [
+   "`8`: \"1\" converts to index 1",
+   "`Not a number`: `int(\"x\")` raises a ==ValueError==, handled by the first except block",
+   "`Out of range`: index 5 does not exist in a 3-item list, so an ==IndexError== is raised and handled by the ==second except== block (each type of error can have its own handler)"
+  ],
+  "answer_note": "Not on the slides: IndexError and multiple except blocks.",
+  "sources": [
+   "PF 12"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a program that reads data from a file should use exception handling.",
+  "answer": [
+   "The file might ==not exist==, be in the wrong place or be ==unavailable== (resource unavailability)",
+   "Trying to ==open== it would then raise an ==IOError== and, if unhandled, ==crash== the program",
+   "With ==try/except== the program can output a message such as \"File not found\" and continue or end ==gracefully==, and ==finally== can make sure clean-up (e.g. closing the file) happens"
+  ],
+  "sources": [
+   "PF 12",
+   "PF 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why input validation and exception handling are often used together when reading a number from the user.",
+  "answer": [
+   "==Exception handling== (try/except) catches input of the ==wrong type== (e.g. letters), which would otherwise ==crash== the program when it is converted with `int()`",
+   "==Validation== (an if statement with relational operators) checks that a correctly typed value is ==within the allowed range== (e.g. 0 to 9), which does not raise an exception",
+   "Together, inside a ==loop==, they ensure the program ==never crashes== and ==only accepts valid data=="
+  ],
+  "sources": [
+   "PF 13",
+   "PC 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why it is better to write `except ValueError:` than a bare `except:` in a program that converts user input to an integer.",
+  "answer": [
+   "`except ValueError` only catches the ==specific error== that is ==expected== (invalid conversion)",
+   "A bare `except` catches ==every== error, which can ==hide other bugs== (e.g. a misspelt variable name) and make them hard to find",
+   "Naming the exception allows a ==specific, accurate message== and ==different handling== for different errors (several except blocks)"
+  ],
+  "answer_note": "Not on the slides: the reasons for naming exceptions (the slides show both forms).",
+  "sources": [
+   "PF 13"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain the purpose of a `finally` block, using closing a file as an example.",
+  "answer": [
+   "The ==finally== block ==always runs==, whether the try block completed ==successfully== or an ==exception== was raised and handled",
+   "A file that has been opened should always be ==closed== to save the data and ==release the resource==",
+   "Putting `f.close()` in finally guarantees the file is closed ==even if an error occurs== while reading/writing it"
+  ],
+  "answer_note": "Not on the slides in words: finally always runs (the slide shows it printing \"Program terminated\").",
+  "sources": [
+   "PF 13",
+   "FILE 2"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.3",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "An online shop asks customers to type the quantity of an item they want to buy. Suggest how exception handling could make this part of the program robust.",
+  "answer": [
+   "Put the conversion `int(input(...))` in a ==try== block inside a ==loop==",
+   "Use ==except ValueError== to display a helpful message (e.g. \"Please enter a whole number\") if the customer types letters or a decimal, instead of the program ==crashing==",
+   "Also ==validate== the value (e.g. quantity ≥ 1 and not more than the stock) and ==repeat== the request until a valid quantity is entered"
+  ],
+  "sources": [
+   "PF 13",
+   "PC 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.4",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term debugging.",
+  "answer": [
+   "==Debugging== is the process of ==finding (locating) and fixing== errors (==bugs==) in a program"
+  ],
+  "answer_note": "Not on the slides: a definition (the slide lists the techniques).",
+  "sources": [
+   "PF 14"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term trace table.",
+  "answer": [
+   "A ==trace table== is a table used to ==record the values of variables== (and any ==output==) at each step",
+   "as an algorithm is followed ==by hand== (a ==dry run==), to check that it works / find errors"
+  ],
+  "answer_note": "Not on the slides: a definition (trace tables are listed and used on REC 20-26).",
+  "sources": [
+   "PF 14",
+   "REC 20"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.4",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term breakpoint.",
+  "answer": [
+   "A ==breakpoint== is a marker set on a line of code at which ==execution pauses==, so the programmer can ==inspect the values of variables== at that point"
+  ],
+  "answer_note": "Not on the slides: a definition.",
+  "sources": [
+   "PF 14"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.4",
+  "command": "List",
+  "marks": 4,
+  "question": "List four common debugging techniques.",
+  "answer": [
+   "==Trace tables==",
+   "==Breakpoint debugging==",
+   "==Print statements==",
+   "==Step-by-step code execution=="
+  ],
+  "sources": [
+   "PF 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.4",
+  "command": "Identify",
+  "marks": 3,
+  "question": "Identify the type of error (syntax, runtime or logic) in each of the programs below.",
+  "context": "```python\n# Program A\nif score > 50\n    print(\"Pass\")\n\n# Program B\naverage = total / count      # count is 0\n\n# Program C  (should add up 1 to 10)\ntotal = 0\nfor i in range(1, 10):\n    total = total + i\n```",
+  "answer": [
+   "A: ==syntax error==: the `if` line is missing its ==colon==",
+   "B: ==runtime error==: division by zero raises an ==exception== when the line is executed",
+   "C: ==logic error==: `range(1, 10)` stops at 9, so the total is wrong (45, not 55) but the program ==runs without crashing=="
+  ],
+  "answer_note": "Not on the slides: the names of the three error types.",
+  "sources": [
+   "PC 2",
+   "PF 12"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.4",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how print statements can be used to debug a program.",
+  "answer": [
+   "Temporary ==print statements== are added at key points to ==display the values of variables== (or a message showing which part of the code has been ==reached==)",
+   "The printed values are ==compared with the expected values== to find where the program first goes wrong; the prints are removed afterwards"
+  ],
+  "answer_note": "Not on the slides: how the technique is used (the slide names it).",
+  "sources": [
+   "PF 14"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.4",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline step-by-step code execution as a debugging technique.",
+  "answer": [
+   "The program is executed ==one line (statement) at a time== (==stepping==), e.g. in a debugger or a visualiser such as Python Tutor",
+   "so the programmer can watch the ==flow of control== and how each line ==changes the variables==, spotting the exact line where the behaviour goes wrong"
+  ],
+  "answer_note": "Not on the slides: how the technique is used (the slide names it and links Python Tutor).",
+  "sources": [
+   "PF 14"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.4",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how breakpoint debugging is used to find an error in a program.",
+  "answer": [
+   "The programmer sets a ==breakpoint== on a line in the IDE and runs the program in ==debug mode==",
+   "Execution ==pauses== when that line is reached, and the current ==values of the variables== can be ==inspected==",
+   "The programmer can then ==step through== the following lines or ==continue== to the next breakpoint, checking where the values differ from what is expected"
+  ],
+  "answer_note": "Not on the slides: how the technique is used.",
+  "sources": [
+   "PF 14"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.4",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how a trace table is used to find a logic error in an algorithm.",
+  "answer": [
+   "Draw a table with a ==column for each variable== (and for conditions and ==output==)",
+   "==Follow the algorithm line by line== with test data, writing down each ==new value== of a variable in a new row",
+   "Compare the recorded values/output with the ==expected results==: the row where they first differ shows where the ==logic error== is"
+  ],
+  "answer_note": "Not on the slides in words: the method (trace tables are used on REC 20-26).",
+  "sources": [
+   "PF 14",
+   "REC 20-21"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.4",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between using print statements and using breakpoints to debug a program.",
+  "answer": [
+   "==Print statements== must be ==added to the code== (and removed afterwards), whereas ==breakpoints== are set in the ==debugger / IDE== without changing the code",
+   "Print statements only show the values the programmer ==chose to print==, whereas at a breakpoint ==all variables== can be inspected",
+   "With print statements the program ==runs to the end== (output can be long and cluttered), whereas a breakpoint ==pauses execution== so the program can be ==stepped through== from that point",
+   "Print statements need ==no special tools==, whereas breakpoints need a ==debugger== (IDE)"
+  ],
+  "answer_note": "Not on the slides. Award [1] per paired difference, up to [4].",
+  "sources": [
+   "PF 14"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.4",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between a syntax error, a runtime error and a logic error.",
+  "answer": [
+   "A ==syntax error== breaks the ==rules (grammar) of the language== (e.g. a missing colon), so the program ==will not run / translate==",
+   "A ==runtime error== (exception) occurs ==while the program is running== (e.g. dividing by zero, file not found) and ==crashes== it unless handled",
+   "A ==logic error== lets the program run without crashing but produces the ==wrong output== / behaviour (e.g. using `<` instead of `<=`)"
+  ],
+  "answer_note": "Not on the slides: the three categories of error.",
+  "sources": [
+   "PF 12",
+   "PC 2"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.4",
+  "command": "Trace",
+  "marks": 4,
+  "question": "Construct a trace table for the following code, with columns `x`, `y` and `x < y`, and state the output.",
+  "context": "```python\nx = 1\ny = 10\nwhile x < y:\n    x = x * 2\n    y = y - 1\nprint(x, y)\n```",
+  "answer": [
+   "| x | y | x < y |\n|---|---|---|\n| 1 | 10 | True |\n| 2 | 9 | True |\n| 4 | 8 | True |\n| 8 | 7 | False |",
+   "==x== doubles each time: 1, 2, 4, 8",
+   "==y== decreases by 1: 10, 9, 8, 7",
+   "The ==condition== is checked ==before== each iteration and is False when x = 8, y = 7",
+   "Output: ==8 7=="
+  ],
+  "sources": [
+   "PF 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.4",
+  "command": "Trace",
+  "marks": 3,
+  "question": "The following code is meant to output the smallest number in the list. Trace the code using a trace table and state the output.",
+  "context": "```python\nnums = [5, 3, 9, 4]\nsmallest = 0\nfor n in nums:\n    if n < smallest:\n        smallest = n\nprint(smallest)\n```",
+  "answer": [
+   "| n | n < smallest | smallest |\n|---|---|---|\n| 5 | False | 0 |\n| 3 | False | 0 |\n| 9 | False | 0 |\n| 4 | False | 0 |",
+   "The condition is ==never True== because every number is greater than 0, so ==smallest stays 0==",
+   "Output: ==0== (the expected output was 3)"
+  ],
+  "sources": [
+   "PF 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.4",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "The function `sum_to(n)` should return 1 + 2 + ... + n. A programmer has added a print statement to debug it. Deduce the output of the code.",
+  "context": "```python\ndef sum_to(n):\n    total = 0\n    for i in range(1, n):\n        total = total + i\n        print(\"i =\", i, \"total =\", total)\n    return total\n\nprint(sum_to(4))\n```",
+  "answer": [
+   "`i = 1 total = 1`",
+   "`i = 2 total = 3`",
+   "`i = 3 total = 6`",
+   "`6`: the ==returned== value (the correct answer is 10)"
+  ],
+  "sources": [
+   "PF 14",
+   "BIGO 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Using the debugging output of `sum_to(4)` shown below, explain how the print statement helps the programmer find and fix the error.",
+  "context": "```python\ndef sum_to(n):\n    total = 0\n    for i in range(1, n):\n        total = total + i\n        print(\"i =\", i, \"total =\", total)\n    return total\n\nprint(sum_to(4))\n```\n\nOutput:\n\n```text\ni = 1 total = 1\ni = 2 total = 3\ni = 3 total = 6\n6\n```",
+  "answer": [
+   "The ==print statement== shows the value of ==i== and ==total== on every iteration",
+   "It shows that `i` only reaches ==3==, so the value 4 is ==never added== (an ==off-by-one== error)",
+   "because `range(1, n)` ==stops before n==; the fix is `range(1, n + 1)`, after which the function returns 10"
+  ],
+  "sources": [
+   "PF 14",
+   "BIGO 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why trace tables are a useful debugging technique even though the program could simply be run on a computer.",
+  "answer": [
+   "A trace table shows the ==value of every variable at every step==, so the exact point where a value goes wrong is visible",
+   "==Logic errors== produce ==no error message== when the program is run, so running it only shows the wrong answer, not where it comes from",
+   "Tracing can be done ==without a computer== (a ==dry run==, e.g. in an exam or at the design stage) and helps the programmer ==understand== how the algorithm works, including ==edge cases=="
+  ],
+  "answer_note": "Not on the slides: the reasons.",
+  "sources": [
+   "PF 14"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.4",
+  "command": "Suggest",
+  "marks": 2,
+  "question": "Suggest how the logic error in the following code can be corrected, explaining why the correction works.",
+  "context": "```python\nnums = [5, 3, 9, 4]\nsmallest = 0\nfor n in nums:\n    if n < smallest:\n        smallest = n\nprint(smallest)\n```",
+  "answer": [
+   "Initialise `smallest` to the ==first item== of the list (`smallest = nums[0]`) instead of 0",
+   "so the starting value is an ==actual value from the list==; 0 is smaller than all the (positive) values, so it was never replaced"
+  ],
+  "sources": [
+   "PF 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.1.4",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "Suggest the most appropriate debugging technique for each situation: (a) checking an algorithm on paper during an exam; (b) a loop that gives a wrong result only on its 500th iteration; (c) a beginner who wants to watch how each line of a short program changes its variables.",
+  "answer": [
+   "(a) a ==trace table== (dry run by hand, no computer needed)",
+   "(b) a ==breakpoint== (possibly conditional) or a ==print statement== inside the loop, so execution pauses / values are shown near the 500th iteration without stepping through 499 iterations",
+   "(c) ==step-by-step code execution== (e.g. Python Tutor), executing ==one line at a time== and showing the variables"
+  ],
+  "answer_note": "Not on the slides: the matching of techniques to situations. Accept other reasonable answers with justification.",
+  "sources": [
+   "PF 14"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.1.4",
+  "command": "Evaluate",
+  "marks": 4,
+  "question": "Evaluate the use of print statements as a debugging technique.",
+  "answer": [
+   "Strength: ==simple== to use and needs ==no special tools== / debugger, in any language",
+   "Strength: shows ==how values change== over many iterations and which parts of the code are ==reached==",
+   "Limitation: the code must be ==edited==, and the prints must be ==removed== afterwards (forgotten prints clutter the output)",
+   "Limitation: only shows the values the programmer ==chose to print== and cannot ==pause== execution, so several runs may be needed",
+   "Conclusion: useful for ==quick checks== on small programs, but ==breakpoints / step-by-step execution== are more efficient for complex bugs"
+  ],
+  "answer_note": "Not on the slides. Award marks for strengths, limitations and a reasoned conclusion, up to [4].",
+  "sources": [
+   "PF 14"
+  ],
+  "beyond_slides": true
+ }
+]

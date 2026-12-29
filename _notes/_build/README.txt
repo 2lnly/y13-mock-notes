@@ -24,3 +24,13 @@ CS syllabus page (p/cs/syllabus.html, linked from the Computer Science box on th
   with links to the slides that explain it. Which slides go with which statement is set by
   hand in _build/syllabus.py (SLIDES and EXTRA near the top): edit that if you add decks,
   then run rebuild.py again. New statements that appear on slides show up automatically.
+
+CS exam question bank (p/cs/questions.html, linked from the Computer Science box on the home page
+and from every statement on the syllabus page)
+  Practice questions on every syllabus statement of the 2027 IB CS guide, worded with the IB
+  command terms (the official glossary is explained at the top of the page), each with a
+  mark-scheme-style answer taken from the class slides; keywords are highlighted. No questions ask
+  you to write code or SQL (the theory, traces and "what is the output" questions are there).
+  The questions live in _build/questions/<subtopic>.json (A1.1.json ...), and the statement list in
+  _build/questions/statements.json. Edit or add questions there, then run rebuild.py again.
+  Text in those files: ==keyword== = highlighted, `code`, ``` code blocks, | markdown | tables |.

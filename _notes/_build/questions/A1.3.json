@@ -1,0 +1,3307 @@
+[
+ {
+  "statement": "A1.3.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term operating system (OS).",
+  "answer": [
+   "Software that acts as an ==intermediary== between the ==hardware== and ==user applications==;",
+   "which ==allocates and manages hardware resources== (CPU time, memory, storage, I/O devices) among ==processes==;"
+  ],
+  "sources": [
+   "OS 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term abstraction in the context of an operating system.",
+  "answer": [
+   "==Hiding the low-level hardware details== (hardware complexities) from users and applications;",
+   "so they can use the hardware through a ==simpler interface== (e.g. GUI, files, icons) ==without managing it directly==;"
+  ],
+  "sources": [
+   "OS 5",
+   "A1REV"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.1",
+  "command": "State",
+  "marks": 1,
+  "question": "State what the acronym BIOS stands for.",
+  "answer": [
+   "==Basic Input/Output System==;"
+  ],
+  "sources": [
+   "OS 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.1",
+  "command": "State",
+  "marks": 1,
+  "question": "State where the BIOS is stored in a computer.",
+  "answer": [
+   "In ==ROM== (read-only memory);"
+  ],
+  "answer_note": "Modern computers keep the firmware in flash memory (a re-writable type of ROM); \"ROM\" is the answer expected.",
+  "sources": [
+   "OS 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.1",
+  "command": "State",
+  "marks": 2,
+  "question": "State two hardware resources that an operating system allocates among processes.",
+  "answer": [
+   "==CPU time==;",
+   "==Memory== (RAM);",
+   "==Storage==;",
+   "==I/O devices== (e.g. printers, keyboards);"
+  ],
+  "answer_note": "Award [1] per resource, up to [2].",
+  "sources": [
+   "OS 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.1",
+  "command": "Identify",
+  "marks": 2,
+  "question": "Identify two types of user interface that an operating system can provide.",
+  "answer": [
+   "==Graphical user interface (GUI)== (e.g. Windows desktop, macOS Finder);",
+   "==Command-line interface (CLI)==;"
+  ],
+  "sources": [
+   "OS 5",
+   "OS 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.1",
+  "command": "Outline",
+  "marks": 3,
+  "question": "Outline what happens when a computer is switched on, up to the point where the operating system starts.",
+  "answer": [
+   "The ==BIOS== (stored in ==ROM==) runs and starts off the ==bootstrap program==;",
+   "the bootstrap program ==loads (part of) the operating system== from the ==hard disk/SSD==;",
+   "into ==main memory (RAM)==;",
+   "and initiates the ==start-up procedures==;"
+  ],
+  "answer_note": "Award [1] per point, up to [3].",
+  "sources": [
+   "OS 2-3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.1",
+  "command": "Outline",
+  "marks": 3,
+  "question": "Outline how the operating system is stored and run on a smartphone or tablet.",
+  "answer": [
+   "The main internal memory is ==flash memory==, split into ==two parts==;",
+   "the part for the ==OS== is ==read only==: the OS can only be ==updated by the manufacturer==;",
+   "the part for the ==apps and their data== cannot be accessed directly by the user either;",
+   "as in a computer, apps are ==executed in RAM==, which also holds the ==data currently in use==;"
+  ],
+  "answer_note": "Award [1] per point, up to [3].",
+  "sources": [
+   "OS 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline one way the operating system hides the complexity of the hardware from the computer user.",
+  "answer": [
+   "The ==virtualization of real devices==;",
+   "such as the use of ==drive letters for partitions== to represent a ==virtual hard drive==;",
+   "OR: use of ==icons==;",
+   "to represent ==peripherals== / to access different ==drives==;"
+  ],
+  "answer_note": "Award [1] for the way and [1] for the expansion. Mark scheme: the OS presents a \"virtual machine\" to the user, hiding all the complexities of the hardware behind layers of OS software.",
+  "sources": [
+   "A13QP",
+   "A13MS",
+   "OS 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "A smart control system that manages the temperature in a house runs on a dedicated operating system. Outline one reason why a dedicated operating system would be used.",
+  "answer": [
+   "Because a dedicated OS is ==custom made== / designed ==specifically for the computer system== / for the available hardware;",
+   "to do a ==specific function== at ==maximum efficiency== / it makes the ==most efficient use of the available resources==;",
+   "OR: because the OS is made specifically to manage the ==control system== (it does not need to do any ==general-purpose tasks==);",
+   "meaning that it is ==faster== than a universal OS;"
+  ],
+  "answer_note": "Award [2 max]. The mark scheme also accepts reasons such as security, customisability, size and speed.",
+  "sources": [
+   "A13QP",
+   "A13MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.1",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the role of an operating system.",
+  "answer": [
+   "It acts as an ==intermediary== between the ==hardware== and ==user applications==;",
+   "it ==abstracts hardware complexities== by ==hiding low-level hardware details==;",
+   "it provides a ==user-friendly interface== (e.g. ==GUI==, ==CLI==) to interact with hardware such as the CPU, memory and storage;",
+   "it ==allocates and optimizes hardware resources== (CPU time, memory, storage, I/O devices) among ==processes==;",
+   "it ensures efficient ==multitasking== by ==scheduling processes== and managing ==resource conflicts==;"
+  ],
+  "answer_note": "Award [1] per point, up to [4].",
+  "sources": [
+   "OS 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how an operating system abstracts hardware complexities in order to manage system resources.",
+  "answer": [
+   "The OS ==hides the low-level details== of the hardware (e.g. exactly where/how a file is stored on the disk, device-specific commands);",
+   "applications ==interact with the hardware through the OS== instead of ==managing it directly== (e.g. they ask the OS to save a file or print);",
+   "the OS carries out the request on the real hardware using its ==file system== and ==device drivers==;",
+   "because all requests go through the OS, it can ==allocate and share resources== (CPU time, memory, devices) between programs and resolve ==conflicts==;"
+  ],
+  "answer_note": "Award [1] per point, up to [3].",
+  "sources": [
+   "OS 5",
+   "OS 10",
+   "A1REV"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.1",
+  "command": "Describe",
+  "marks": 4,
+  "question": "A student opens a saved essay in a word processor and prints it. Describe the role of the operating system in this task.",
+  "answer": [
+   "==Memory management==: the OS loads the word processor from storage into ==RAM== and ==allocates memory== to it;",
+   "==File system==: the OS locates the essay on the drive, checks the student's ==permissions== and retrieves it;",
+   "==Scheduling==: the OS allocates ==CPU time== to the word processor alongside the other running processes;",
+   "==Device management==: the OS sends the document to the printer through the printer's ==device driver== (e.g. ==spooling== it if the printer is busy);",
+   "==GUI==: the OS displays the program window and passes the student's mouse/keyboard input to the application;"
+  ],
+  "answer_note": "Award [1] per point applied to the scenario, up to [4].",
+  "sources": [
+   "OS 5",
+   "OS 9-12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why the BIOS is stored in ROM rather than in RAM.",
+  "answer": [
+   "ROM is ==non-volatile==, so the BIOS/bootstrap program is ==kept when the power is off==;",
+   "RAM is ==volatile== and is empty when the computer is switched on, so it ==cannot hold the start-up instructions==;",
+   "the BIOS must run ==before the OS has been loaded== into RAM, so it must already be in memory at power-on;",
+   "ROM is ==read only==, so the start-up instructions ==cannot be accidentally overwritten== or corrupted by users or programs;"
+  ],
+  "answer_note": "Not on the slides: OS 3 only says the BIOS is stored in ROM; the reasons use the properties of ROM and RAM (A1.1.4). Award [1] per point, up to [3].",
+  "sources": [
+   "OS 3",
+   "A1REV"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.1",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how users and application programmers benefit from the operating system abstracting the hardware.",
+  "answer": [
+   "Users do not need to know how the hardware works: they use a ==GUI==/==icons== and the OS handles the details, so the computer is ==easier to use==;",
+   "applications ==interact with the hardware without managing it directly==, because the OS and its ==device drivers== deal with each specific device;",
+   "so programmers do not have to write code for every piece of hardware, and the same program can ==run on different hardware== with the same OS;",
+   "all hardware access goes through the OS, so one program ==cannot interfere== with another program's memory or devices, improving ==stability and security==;"
+  ],
+  "answer_note": "Award [1] per point, up to [4]. Not on the slides: the portability point (same program on different hardware).",
+  "sources": [
+   "OS 5",
+   "A1REV"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.1",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate the concept of abstraction in operating systems, particularly how it simplifies interaction with computer hardware for users and applications.",
+  "answer": [
+   "Abstraction means the OS ==hides hardware complexities== and presents simpler interfaces (files, folders, icons, GUI) instead of the real hardware;",
+   "Strength: users can use devices without technical knowledge, e.g. a new ==peripheral== (game controller, printer) works once its ==driver== is installed;",
+   "Strength: applications ==interact with the hardware without managing it directly==, so programs are simpler to write and ==run on different hardware==;",
+   "Strength: because the OS controls all hardware access it can allocate resources ==efficiently== and enforce ==security== (programs cannot directly access other programs' memory or devices);",
+   "Limitation: every layer of abstraction adds ==overhead==, so software can run ==more slowly== than code that controls the hardware directly (a problem for performance-critical programs such as games);",
+   "Limitation: users and programmers get ==less direct control== of the hardware, and hardware-level faults can be ==harder to diagnose==;",
+   "Conclusion: abstraction is ==highly beneficial== overall, because the gains in ease of use, portability and security far outweigh the small ==performance cost== for almost all users and applications;"
+  ],
+  "answer_note": "A1REV mark scheme: [1] concept of abstraction; [1] hides hardware complexities from the user; [1] applications interact with the hardware without managing it directly; [1] examples (e.g. gaming, using peripherals); [1] contributes to efficiency and security; [1] drawbacks/limitations. Not on the slides: the limitations (overhead, less control).",
+  "sources": [
+   "OS 5",
+   "A1REV"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.2",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term device driver.",
+  "answer": [
+   "Software that ==translates the OS's instructions== into a form/signals that a ==particular hardware device can understand==, so the OS can communicate with it;"
+  ],
+  "sources": [
+   "OS 10",
+   "A13MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term paging.",
+  "answer": [
+   "A ==memory management== mechanism used to ==swap processes/data between secondary storage and primary storage (RAM)== as they are needed;",
+   "in the form of ==equal-sized pages==;"
+  ],
+  "sources": [
+   "A13MS",
+   "OS 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.2",
+  "command": "List",
+  "marks": 3,
+  "question": "List three functions of an operating system.",
+  "answer": [
+   "==Memory management==;",
+   "==File system management==;",
+   "==Device management==;",
+   "==Process scheduling==;",
+   "==Security==;",
+   "==Accounting==;",
+   "==Graphical user interface (GUI)==;",
+   "==Virtualization==;",
+   "==Networking==;"
+  ],
+  "answer_note": "Award [1] per function, up to [3].",
+  "sources": [
+   "OS 8-9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.2",
+  "command": "Identify",
+  "marks": 2,
+  "question": "A company is turning its office into a smart building. An operating system has a significant role in the smart building system. Identify two functions of this operating system.",
+  "answer": [
+   "==Managing peripherals== (device management);",
+   "==Managing memory==;",
+   "==Resource allocation==;",
+   "Other correct functions, e.g. ==scheduling==, ==security==, ==networking==;"
+  ],
+  "answer_note": "Award [1] per function, up to [2]. The mark scheme rewards other correct responses.",
+  "sources": [
+   "A13QP",
+   "A13MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.2",
+  "command": "Identify",
+  "marks": 1,
+  "question": "An oil and gas company has a networked computer system in its Head Office. Identify one hardware security measure that will ensure that confidential data from the Head Office cannot be accessed.",
+  "answer": [
+   "==Retina scans==;",
+   "==Locked doors==;",
+   "==Alarms==;",
+   "==Protection of equipment== within the building;"
+  ],
+  "answer_note": "Award [1] for one measure.",
+  "sources": [
+   "A13QP",
+   "A13MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.2",
+  "command": "Identify",
+  "marks": 1,
+  "question": "An oil and gas company has a networked computer system in its Head Office. Identify one software security measure that will ensure that confidential data from the Head Office cannot be accessed.",
+  "answer": [
+   "Use of ==passwords==;",
+   "Different ==access rights==;",
+   "==Encryption==;"
+  ],
+  "answer_note": "Award [1] for one measure.",
+  "sources": [
+   "A13QP",
+   "A13MS",
+   "OS 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.2",
+  "command": "Identify",
+  "marks": 1,
+  "question": "An oil and gas company uses the internet to communicate with employees working in remote areas. Identify one network security measure.",
+  "answer": [
+   "==Encryption==;",
+   "==User ID==;",
+   "Trusted ==MAC addresses==;",
+   "A ==firewall==;"
+  ],
+  "answer_note": "Award [1] for one measure. \"Firewall\" is not in the mark scheme but is on the OS 11 slide.",
+  "sources": [
+   "A13QP",
+   "A13MS",
+   "OS 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by virtual memory.",
+  "answer": [
+   "Virtual memory is a ==memory management== capability of an OS;",
+   "that allows a computer to compensate for ==physical memory shortages== by ==temporarily transferring data from RAM to disk storage==;"
+  ],
+  "sources": [
+   "A13QP",
+   "A13MS",
+   "OS 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline one advantage of using virtual memory.",
+  "answer": [
+   "Allows ==more applications to run== than there is available ==physical memory== / larger applications can run with less real RAM;",
+   "by the use of ==page/swap files== / part of the ==hard disk== acting as primary memory;"
+  ],
+  "answer_note": "Award [1] for an advantage and [1] for an outline.",
+  "sources": [
+   "A13QP",
+   "A13MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline one disadvantage of using virtual memory.",
+  "answer": [
+   "Applications ==run more slowly==;",
+   "because ==hard drive memory is used as primary memory== / it takes more time to ==switch between applications==;",
+   "OR: when virtual memory is ==overused== / there is less hard drive space available for your use;",
+   "programs ==lock up==/do not run (==disk thrashing==);"
+  ],
+  "answer_note": "Award [1] for a disadvantage and [1] for an outline.",
+  "sources": [
+   "A13QP",
+   "A13MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the accounting function of an operating system.",
+  "answer": [
+   "The OS ==tracks resource usage== (e.g. ==CPU time==, ==memory usage==, ==disk space==);",
+   "for ==performance monitoring== or ==billing== in ==multi-user systems== (e.g. a cloud OS tracks usage for billing in services like AWS);"
+  ],
+  "sources": [
+   "OS 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the networking function of an operating system.",
+  "answer": [
+   "The OS manages ==network connections==, ==protocols== and ==data transfer==;",
+   "for ==internet or local network (LAN) access==, e.g. the OS handles ==TCP/IP== for web browsing or file sharing over a LAN;"
+  ],
+  "sources": [
+   "OS 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the role of virtualization in operating systems.",
+  "answer": [
+   "==Virtualization== enables running ==multiple OS instances/virtual machines== on a ==single physical system== (e.g. VMware or Hyper-V running Linux and Windows simultaneously);",
+   "a ==hypervisor== sits between the ==physical server== and the ==guest operating systems==, creating and managing the virtual machines and sharing the hardware between them;"
+  ],
+  "answer_note": "A1REV mark scheme: [1] for defining virtualization; [1] for the role of the hypervisor in managing virtual machines.",
+  "sources": [
+   "OS 13",
+   "A1REV"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Several users in an office send documents to one shared printer. Outline how spooling is used by the operating system in this situation.",
+  "answer": [
+   "Each print job is ==stored temporarily on disk== in a ==spool queue== instead of being sent straight to the (slow) printer;",
+   "the printer then ==prints the jobs one at a time in order==, so the users' computers/the CPU can ==carry on with other work== without waiting for the printer;"
+  ],
+  "answer_note": "Not on the slides: OS 10 names spooling (with buffering and caching) as a device-management technique but does not explain it.",
+  "sources": [
+   "OS 10"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.2",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Smart control systems can manage the temperature within a house. The smart control system is managed by an operating system. Describe one function of an operating system.",
+  "answer": [
+   "==Processor management/scheduling==;",
+   "the OS decides the ==order== in which processes have access to the processor / ==how much processing time== each process has / keeps track of the ==status of processes== / ==allocates== the CPU to a process / ==de-allocates== the processor when a process no longer needs it;",
+   "OR: ==Memory management==;",
+   "the OS ==allocates and deallocates RAM== to processes, ensuring efficient use of memory;"
+  ],
+  "answer_note": "Award [1] for identifying a function of an OS and [1] for a description. Any OS function is accepted, e.g. memory management, processor management, device management, security, control over system performance, file management.",
+  "sources": [
+   "A13QP",
+   "A13MS",
+   "OS 9",
+   "OS 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.2",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the role of an operating system in managing memory, including allocation, protection and paging.",
+  "answer": [
+   "The OS ==allocates== memory to processes when they need it and ==deallocates== it when they finish, ensuring ==efficient use of RAM==;",
+   "it ==protects== each process's ==memory space== so that processes ==cannot interfere with each other==;",
+   "it uses ==paging/swapping==: moving data between ==RAM and disk== (in fixed-size pages) when RAM is full;",
+   "it manages ==virtual memory==, which ==extends the available memory== using storage;"
+  ],
+  "answer_note": "A1REV mark scheme: [1] each for allocation/deallocation, protecting memory spaces, swapping between RAM and disk (paging), managing virtual memory.",
+  "sources": [
+   "OS 9",
+   "A1REV"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the file system management function of an operating system.",
+  "answer": [
+   "The OS ==organizes, stores and retrieves data== on storage devices;",
+   "using a ==file system== (e.g. ==NTFS==, ==ext4==, ==APFS==);",
+   "it manages ==file access==, ==permissions== and ==directory structures== (folders);"
+  ],
+  "sources": [
+   "OS 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the device management function of an operating system.",
+  "answer": [
+   "The OS controls hardware devices (e.g. printers, keyboards) via ==device drivers==;",
+   "facilitating ==communication== between the devices and ==applications==;",
+   "it handles ==input/output operations== and ==resource allocation for devices==;",
+   "techniques such as ==buffering==, ==caching== and ==spooling== are used to optimize ==performance and reliability==;"
+  ],
+  "answer_note": "Award [1] per point, up to [3].",
+  "sources": [
+   "OS 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the role of security management in operating systems, including user authentication and access controls.",
+  "answer": [
+   "The OS manages ==user authentication== (e.g. usernames and passwords) to ==verify the identity== of users;",
+   "it enforces ==authorization== (==access controls==/permissions) and ==encryption== to protect data;",
+   "it controls ==access to files, applications and system settings== according to each user's rights;",
+   "it keeps ==audit logs== of activity;",
+   "and detects and prevents ==malware== and ==intruders== using ==antivirus software==, ==firewalls== and ==intrusion detection systems==;"
+  ],
+  "answer_note": "Award [1] per point, up to [3]. A1REV mark scheme points: user authentication; authorization and encryption; access to files/applications/settings controlled; audit logs; impact on system integrity and user privacy.",
+  "sources": [
+   "OS 11",
+   "A1REV"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how an operating system maintains system integrity.",
+  "answer": [
+   "It ensures ==reliable operation== by ==monitoring hardware and software== for ==errors or crashes==;",
+   "it implements ==error handling== (e.g. ==recovering from application crashes==);",
+   "and ==security measures== to ==protect system stability==;",
+   "e.g. Windows uses ==system logs== to track and resolve errors; Linux uses ==kernel panic== handling;"
+  ],
+  "answer_note": "Award [1] per point, up to [3].",
+  "sources": [
+   "OS 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the background operations that an operating system carries out.",
+  "answer": [
+   "The OS manages essential processes that are ==invisible to users==;",
+   "such as ==system updates==, ==disk maintenance== or ==network monitoring==;",
+   "it runs services like ==task scheduling==, ==logging== and ==power management== to keep the system operational;",
+   "e.g. macOS runs background ==daemons== for automatic backups (Time Machine) or software updates;"
+  ],
+  "answer_note": "Award [1] per point, up to [3].",
+  "sources": [
+   "OS 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.2",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe the benefits of virtualization for resource management.",
+  "answer": [
+   "==Multiple operating systems== can run on a ==single physical system==, so the hardware is ==shared== and ==better used== (fewer physical machines are needed);",
+   "each virtual machine is ==isolated== from the others, so a crash or security problem in one VM ==does not affect the others==;"
+  ],
+  "answer_note": "A1REV mark scheme: [1] multiple OSs on a single physical system; [1] benefits of resource sharing and isolation.",
+  "sources": [
+   "OS 13",
+   "A1REV"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.2",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between a graphical user interface (GUI) and a command-line interface (CLI).",
+  "answer": [
+   "A ==GUI== provides a ==visual interface== (windows, icons, menus, e.g. Windows desktop, macOS Finder) operated with a mouse or touch, whereas a ==CLI== requires the user to ==type text commands==;",
+   "a GUI ==simplifies navigation== and suits non-technical users, whereas a CLI requires the user to ==know the commands== (but is quicker and more powerful for experts and uses fewer resources);"
+  ],
+  "answer_note": "Not on the slides: the details of a CLI (OS 12 only says a GUI simplifies navigation compared to a CLI).",
+  "sources": [
+   "OS 5",
+   "OS 12"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.2",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "A business uses laptops, desktops and file servers. Distinguish between the memory requirements of a laptop computer and a file server.",
+  "answer": [
+   "The primary/secondary memory in a laptop will be ==less/smaller== than that found on a ==file server==;",
+   "because a laptop is used by ==an individual==, so it does not need to store/run so many programs simultaneously, whereas a file server stores files for and serves ==many users==;"
+  ],
+  "answer_note": "The past paper says \"Contrast\", which is not an IB command term for 2027; Distinguish means the same here.",
+  "sources": [
+   "A13QP",
+   "A13MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.2",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "A business uses laptops, desktops and file servers. Distinguish between the processor speed requirements of a laptop computer and a file server.",
+  "answer": [
+   "The processor of a file server would be ==faster/have more cores== than that of a laptop;",
+   "as it has many more ==resources to manage== / needs to keep track of ==many workstations/printers/peripherals==;"
+  ],
+  "answer_note": "The past paper says \"Contrast\", which is not an IB command term for 2027; Distinguish means the same here.",
+  "sources": [
+   "A13QP",
+   "A13MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how an operating system manages peripherals.",
+  "answer": [
+   "The OS ==keeps track of all peripheral devices== / decides ==which process gets the device==, when and for how long / ==allocates and de-allocates== devices;",
+   "the OS works with ==device drivers== (and the BIOS); when a new peripheral is added its driver is installed, because ==without a device driver the OS could not communicate== with the device;",
+   "a device driver ==translates the OS's instructions== into a language/signals the ==device can understand==;",
+   "e.g. a ==sound card driver== lets the OS translate the 1s and 0s of an MP3 file into ==audio signals== that the sound card outputs to speakers;"
+  ],
+  "answer_note": "Award [3 max]. Mark scheme also accepts: device drivers run in the OS kernel space; applications call driver functions, which provide an interface between user space and kernel space.",
+  "sources": [
+   "A13QP",
+   "A13MS",
+   "OS 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a computer that relies heavily on virtual memory may run slowly.",
+  "answer": [
+   "Virtual memory uses part of ==secondary storage== (a page/swap file on the hard disk) ==as if it were RAM==;",
+   "secondary storage is ==much slower to access than RAM==, so pages must be ==swapped back into RAM== before the CPU can use them;",
+   "when virtual memory is ==overused== the computer spends more time swapping pages than running programs (==disk thrashing==), so programs ==lock up/do not run==;"
+  ],
+  "sources": [
+   "OS 9",
+   "A13MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "A school network manager wants to know which of the 800 student accounts use the most resources. Explain how the accounting function of the operating system helps.",
+  "answer": [
+   "The OS ==tracks resource usage== for each user, e.g. ==CPU time==, ==memory usage== and ==disk space==;",
+   "so the manager can ==monitor performance== and identify the accounts/programs using the most resources;",
+   "and the usage records could be used for ==billing== (e.g. charging departments for printing/storage) in this ==multi-user system==;"
+  ],
+  "sources": [
+   "OS 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "A student opens a file stored on the school's file server from a classroom computer. Explain how the networking and security functions of the operating system make this possible.",
+  "answer": [
+   "The OS ==manages the network connection== (e.g. the Ethernet/Wi-Fi adapter through its driver);",
+   "it handles the ==protocols== (==TCP/IP==) used to send the request and ==transfer the data== between the computer and the server over the ==LAN==;",
+   "the OS ==authenticates== the student and checks ==access controls/permissions== before the file is opened;"
+  ],
+  "sources": [
+   "OS 11",
+   "OS 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term scheduling in the context of an operating system.",
+  "answer": [
+   "Scheduling determines ==how the CPU allocates time== to ==multiple processes or threads== (which process runs on the CPU and for how long);",
+   "to ==maximize system performance== (optimize throughput, minimize response time, ensure fair resource distribution);"
+  ],
+  "sources": [
+   "OS 11",
+   "OS 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term time slice.",
+  "answer": [
+   "The ==amount of CPU time allocated to a process== before it is ==interrupted or replaced== by another process;"
+  ],
+  "sources": [
+   "OS 19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term quantum in the context of process scheduling.",
+  "answer": [
+   "The ==fixed amount of time== that a process is allowed to run in a ==pre-emptive multitasking== environment, such as in the ==round robin== scheduling algorithm;"
+  ],
+  "sources": [
+   "OS 19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term pre-emption.",
+  "answer": [
+   "The ability of the scheduling system to ==interrupt the currently running process== to assign CPU time to another process of ==higher priority==;"
+  ],
+  "sources": [
+   "OS 19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term fairness in the context of scheduling algorithms.",
+  "answer": [
+   "The ==equitable allocation of CPU time== to processes, ensuring that ==all processes have a fair chance of executing==;"
+  ],
+  "sources": [
+   "OS 19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term starvation in the context of scheduling.",
+  "answer": [
+   "When a process is ==perpetually denied== the resources it needs (e.g. ==CPU time==) to make progress;",
+   "due to the ==continuous interference of other processes== (e.g. higher-priority processes keep being run first);"
+  ],
+  "sources": [
+   "OS 19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term efficiency in the context of scheduling.",
+  "answer": [
+   "The ==optimal utilization of system resources==, particularly the ==CPU==;",
+   "to ==maximize throughput== and ==minimize turnaround time, waiting time and response time==;"
+  ],
+  "sources": [
+   "OS 19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the terms turnaround time and waiting time for a process.",
+  "answer": [
+   "==Turnaround time==: the total time from a process ==arriving== in the ready queue to it ==completing== (completion time − arrival time);",
+   "==Waiting time==: the total time a process spends ==in the ready queue waiting== for the CPU (turnaround time − burst time);"
+  ],
+  "answer_note": "Not on the slides: OS 19 names turnaround time and waiting time but does not define them.",
+  "sources": [
+   "OS 19"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term throughput in the context of scheduling.",
+  "answer": [
+   "The ==number of processes completed per unit of time==;"
+  ],
+  "answer_note": "Not on the slides: OS 14 and OS 19 use the term but do not define it.",
+  "sources": [
+   "OS 14",
+   "OS 19"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "State",
+  "marks": 3,
+  "question": "State three aims of process scheduling.",
+  "answer": [
+   "==Optimize/maximize throughput==;",
+   "==Minimize response time==;",
+   "Ensure ==fair resource distribution== (fairness);",
+   "Ensure ==optimal CPU utilization== / smooth multitasking;"
+  ],
+  "answer_note": "Award [1] per aim, up to [3].",
+  "sources": [
+   "OS 11",
+   "OS 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Identify",
+  "marks": 3,
+  "question": "Identify whether each of the following scheduling approaches is pre-emptive or non-pre-emptive: first-come first-served, round robin, priority scheduling.",
+  "answer": [
+   "First-come first-served: ==non-pre-emptive== (each process runs to completion);",
+   "Round robin: ==pre-emptive== (a process is stopped when its quantum expires);",
+   "Priority scheduling: ==can be either== pre-emptive (interrupts lower-priority tasks) or non-pre-emptive;"
+  ],
+  "sources": [
+   "OS 15",
+   "OS 16",
+   "OS 18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Identify",
+  "marks": 2,
+  "question": "Identify the scheduling approach typically used in each of the following: (i) a batch processing system where jobs are queued and processed sequentially; (ii) an operating system such as Windows prioritizing foreground tasks over background tasks.",
+  "answer": [
+   "(i) ==First-come first-served (FCFS)==;",
+   "(ii) ==Multilevel queue scheduling==;"
+  ],
+  "sources": [
+   "OS 15",
+   "OS 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the first-come, first-served (FCFS) scheduling algorithm.",
+  "answer": [
+   "Processes are executed ==in the order they arrive== in the ==ready queue==;",
+   "each process ==runs to completion== without being interrupted (no ==pre-emption==);",
+   "so FCFS is ==non-pre-emptive==;",
+   "it is ==simple to implement==, e.g. ==batch processing== systems where jobs are queued and processed sequentially;"
+  ],
+  "answer_note": "A1REV mark scheme: [1] defining FCFS; [1] processes served in the order they arrive without pre-emption; [1] FCFS is non-pre-emptive.",
+  "sources": [
+   "OS 15",
+   "A1REV"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe round robin (RR) scheduling.",
+  "answer": [
+   "Each process is assigned a ==fixed time slice (quantum)== and the processes ==cycle through the ready queue==;",
+   "the scheduler selects the process at the front of the ready queue: if its remaining ==burst time is less than the quantum== it ==executes till completion== and terminates;",
+   "otherwise it executes for one quantum; when the ==quantum expires== it is ==pre-empted== and, if not finished, ==returns to the ready queue==;",
+   "RR is ==pre-emptive==, ensuring ==fair CPU time distribution== for multitasking (e.g. ==time-sharing systems== like Linux for interactive applications);"
+  ],
+  "sources": [
+   "OS 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe multilevel queue scheduling.",
+  "answer": [
+   "Processes are divided into ==multiple queues== based on ==type or priority== (e.g. ==system processes==, ==user processes==);",
+   "each queue may use a ==different scheduling algorithm== (e.g. ==RR== for system processes, ==FCFS== for batch/student processes);",
+   "the queues are ordered from ==highest to lowest priority== (e.g. system processes highest, then interactive, batch, student processes lowest), and the CPU serves ==higher-priority queues first==;",
+   "e.g. operating systems like ==Windows== use this for prioritizing ==foreground vs background tasks==;"
+  ],
+  "sources": [
+   "OS 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe priority scheduling.",
+  "answer": [
+   "CPU time is assigned based on ==process priority==;",
+   "==higher-priority processes run first==;",
+   "it can be ==pre-emptive== (==interrupts lower-priority tasks== when a higher-priority one arrives) or ==non-pre-emptive== (the running process finishes first);",
+   "e.g. ==real-time systems== prioritize critical tasks like ==sensor processing== in embedded devices;"
+  ],
+  "answer_note": "Award [1] per point, up to [3].",
+  "sources": [
+   "OS 18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between pre-emptive and non-pre-emptive scheduling.",
+  "answer": [
+   "In ==pre-emptive== scheduling the scheduler can ==interrupt the running process== (e.g. when its ==quantum expires== or a ==higher-priority== process arrives) and give the CPU to another process, whereas in ==non-pre-emptive== scheduling a process ==keeps the CPU until it finishes==;",
+   "e.g. ==round robin== is pre-emptive, whereas ==FCFS== is non-pre-emptive;"
+  ],
+  "sources": [
+   "OS 15",
+   "OS 16",
+   "OS 18",
+   "OS 19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between first-come first-served and round robin scheduling.",
+  "answer": [
+   "FCFS runs each process ==to completion in order of arrival==, whereas RR gives each process only a ==fixed time quantum== before moving on to the next process;",
+   "FCFS is ==non-pre-emptive==, whereas RR is ==pre-emptive==;",
+   "in FCFS short processes can ==wait a long time behind a long process==, whereas RR gives every process ==regular, fair CPU time==, so interactive programs stay ==responsive==;",
+   "FCFS is ==simple with little overhead==, whereas RR has the ==overhead of context switching== every time a quantum expires;",
+   "FCFS suits ==batch processing==, whereas RR suits ==time-sharing/interactive== systems;"
+  ],
+  "answer_note": "Award [1] per paired difference, up to [4].",
+  "sources": [
+   "OS 15",
+   "OS 16",
+   "OS 22"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between the use of time slicing and priorities in the scheduling of processes by an operating system.",
+  "answer": [
+   "Prioritizing enables execution of the ==(highest priority) process until a higher priority task enters==;",
+   "the OS/scheduler puts processes (jobs) in the right place in a ==queue in order of priority== (e.g. an I/O operation has higher priority than calculations because it uses less CPU time);",
+   "whereas ==time slicing== allows each process to execute for a ==fixed period of time (time slice)==;",
+   "the ==scheduler is run once every time slice== to choose the next process to run;"
+  ],
+  "answer_note": "Award [3 max]. Award [1 max] if it is evident that the scheduler software is responsible for organizing all the processes that need servicing / deciding what order to put them in.",
+  "sources": [
+   "A13QP",
+   "A13MS",
+   "OS 16",
+   "OS 18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between first-come first-served and priority scheduling.",
+  "answer": [
+   "FCFS orders processes by ==arrival time==, whereas priority scheduling orders them by ==priority level== (higher priority first, regardless of arrival);",
+   "FCFS is always ==non-pre-emptive==, whereas priority scheduling ==can be pre-emptive== (a higher-priority arrival interrupts the running process);",
+   "in FCFS every process ==eventually runs==, whereas in priority scheduling low-priority processes can suffer ==starvation==;",
+   "FCFS suits ==batch processing==, whereas priority scheduling suits ==real-time systems== with critical tasks;"
+  ],
+  "answer_note": "Award [1] per paired difference, up to [3].",
+  "sources": [
+   "OS 15",
+   "OS 18",
+   "OS 19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between priority scheduling and multilevel queue scheduling.",
+  "answer": [
+   "Priority scheduling uses ==one ready queue== ordered by each process's priority, whereas multilevel queue scheduling ==divides processes into several separate queues== by ==type or priority== (e.g. system, interactive, batch);",
+   "in a multilevel queue ==each queue can use its own scheduling algorithm== (e.g. RR, FCFS), whereas priority scheduling applies ==one rule== (highest priority first) to every process;",
+   "priority scheduling sets a priority for ==each individual process==, whereas a multilevel queue gives priority to a ==whole queue/class== of processes;"
+  ],
+  "sources": [
+   "OS 17",
+   "OS 18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between round robin and multilevel queue scheduling.",
+  "answer": [
+   "RR keeps all processes in ==one queue== and treats them ==equally== (same quantum each), whereas multilevel queue scheduling ==separates processes into queues of different priority==, so some types (e.g. system processes) are ==always served first==;",
+   "RR is a ==single algorithm==, whereas a multilevel queue ==combines algorithms==: a queue inside it may itself use RR (and another FCFS);"
+  ],
+  "sources": [
+   "OS 16",
+   "OS 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between first-come first-served and multilevel queue scheduling.",
+  "answer": [
+   "FCFS uses a ==single queue== served ==in order of arrival==, whereas a multilevel queue uses ==several queues== based on ==process type or priority==, served highest-priority queue first;",
+   "FCFS is ==one non-pre-emptive algorithm== for all processes, whereas in a multilevel queue ==each queue can use a different algorithm== (FCFS may be used for just one queue, e.g. student/batch processes);"
+  ],
+  "sources": [
+   "OS 15",
+   "OS 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Calculate",
+  "marks": 5,
+  "question": "Three processes arrive in the ready queue as shown in the table. Using first-come first-served scheduling, calculate the average waiting time and the average turnaround time. Show your working.",
+  "context": "| Process | Arrival time | Burst time |\n| --- | --- | --- |\n| P1 | 0 | 8 |\n| P2 | 1 | 4 |\n| P3 | 2 | 2 |",
+  "answer": [
+   "Gantt chart (order of execution):\n\n| Time | 0–8 | 8–12 | 12–14 |\n| --- | --- | --- | --- |\n| Process | P1 | P2 | P3 |",
+   "Processes run in ==order of arrival==, each ==to completion== (non-pre-emptive): P1 0–8, P2 8–12, P3 12–14;",
+   "| Process | Arrival | Burst | Completion | Turnaround = completion − arrival | Waiting = turnaround − burst |\n| --- | --- | --- | --- | --- | --- |\n| P1 | 0 | 8 | 8 | 8 − 0 = 8 | 8 − 8 = 0 |\n| P2 | 1 | 4 | 12 | 12 − 1 = 11 | 11 − 4 = 7 |\n| P3 | 2 | 2 | 14 | 14 − 2 = 12 | 12 − 2 = 10 |",
+   "Average ==waiting time== = (0 + 7 + 10) ÷ 3 = 17 ÷ 3 = ==5.67== time units;",
+   "Average ==turnaround time== = (8 + 11 + 12) ÷ 3 = 31 ÷ 3 = ==10.33== time units;"
+  ],
+  "answer_note": "Turnaround = completion − arrival; waiting = turnaround − burst. Not on the slides: the slides do not show worked FCFS calculations or these formulas.",
+  "sources": [
+   "OS 15",
+   "OS 19"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Calculate",
+  "marks": 4,
+  "question": "Three processes, P1 (burst time 8), P2 (burst time 4) and P3 (burst time 2), all arrive at time 0 and are scheduled using first-come first-served. Calculate the average waiting time if they join the queue in the order P1, P2, P3, and if they join in the order P3, P2, P1.",
+  "answer": [
+   "Order P1, P2, P3: P1 runs 0–8, P2 8–12, P3 12–14, so waiting times are ==0, 8 and 12==;",
+   "average waiting time = (0 + 8 + 12) ÷ 3 = 20 ÷ 3 = ==6.67== time units;",
+   "Order P3, P2, P1: P3 runs 0–2, P2 2–6, P1 6–14, so waiting times are ==0, 2 and 6==;",
+   "average waiting time = (0 + 2 + 6) ÷ 3 = 8 ÷ 3 = ==2.67== time units (a long process at the front makes everyone wait: the ==convoy effect==);"
+  ],
+  "answer_note": "All arrive at time 0, so waiting time = start time. Not on the slides: worked FCFS calculations.",
+  "sources": [
+   "OS 15",
+   "A1REV"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Calculate",
+  "marks": 5,
+  "question": "Three processes all arrive at time 0 in the order P1, P2, P3. They are scheduled using round robin with a time quantum of 2. Construct the order of execution and calculate the average waiting time.",
+  "context": "| Process | Arrival time | Burst time |\n| --- | --- | --- |\n| P1 | 0 | 5 |\n| P2 | 0 | 3 |\n| P3 | 0 | 1 |",
+  "answer": [
+   "Gantt chart (order of execution):\n\n| Time | 0–2 | 2–4 | 4–5 | 5–7 | 7–8 | 8–9 |\n| --- | --- | --- | --- | --- | --- | --- |\n| Process | P1 | P2 | P3 | P1 | P2 | P1 |",
+   "P1 runs 2 (3 left) → P2 runs 2 (1 left) → P3 runs 1 and ==finishes at 5== → P1 runs 2 (1 left) → P2 runs 1 and ==finishes at 8== → P1 runs 1 and ==finishes at 9==;",
+   "| Process | Arrival | Burst | Completion | Turnaround = completion − arrival | Waiting = turnaround − burst |\n| --- | --- | --- | --- | --- | --- |\n| P1 | 0 | 5 | 9 | 9 − 0 = 9 | 9 − 5 = 4 |\n| P2 | 0 | 3 | 8 | 8 − 0 = 8 | 8 − 3 = 5 |\n| P3 | 0 | 1 | 5 | 5 − 0 = 5 | 5 − 1 = 4 |",
+   "Average ==waiting time== = (4 + 5 + 4) ÷ 3 = 13 ÷ 3 = ==4.33== time units;"
+  ],
+  "answer_note": "A process that has not finished when its quantum expires goes to the back of the ready queue. Award marks for the correct order [2], correct individual waiting times [2], correct average [1]. Not on the slides: worked RR calculations.",
+  "sources": [
+   "OS 16",
+   "OS 19"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Calculate",
+  "marks": 6,
+  "question": "Calculate the average waiting time and the average turnaround time for these four processes using round robin scheduling with a time quantum of 2. Show the order in which they run.",
+  "context": "| Process | Arrival time | Burst time |\n| --- | --- | --- |\n| P1 | 0 | 5 |\n| P2 | 1 | 3 |\n| P3 | 2 | 1 |\n| P4 | 3 | 2 |\n\nIf a new process arrives at the same moment that another is pre-empted, the new process joins the ready queue first.",
+  "answer": [
+   "Gantt chart (order of execution):\n\n| Time | 0–2 | 2–4 | 4–5 | 5–7 | 7–9 | 9–10 | 10–11 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Process | P1 | P2 | P3 | P1 | P4 | P2 | P1 |",
+   "At 2: P2 and P3 have arrived and join the queue before P1 returns → queue P2, P3, P1; at 4: P4 (arrived at 3) is already queued before P2 returns → queue P3, P1, P4, P2;",
+   "| Process | Arrival | Burst | Completion | Turnaround = completion − arrival | Waiting = turnaround − burst |\n| --- | --- | --- | --- | --- | --- |\n| P1 | 0 | 5 | 11 | 11 − 0 = 11 | 11 − 5 = 6 |\n| P2 | 1 | 3 | 10 | 10 − 1 = 9 | 9 − 3 = 6 |\n| P3 | 2 | 1 | 5 | 5 − 2 = 3 | 3 − 1 = 2 |\n| P4 | 3 | 2 | 9 | 9 − 3 = 6 | 6 − 2 = 4 |",
+   "Average ==waiting time== = (6 + 6 + 2 + 4) ÷ 4 = 18 ÷ 4 = ==4.5== time units;",
+   "Average ==turnaround time== = (11 + 9 + 3 + 6) ÷ 4 = 29 ÷ 4 = ==7.25== time units;"
+  ],
+  "answer_note": "Turnaround = completion − arrival; waiting = turnaround − burst. Not on the slides: worked RR calculations.",
+  "sources": [
+   "OS 16",
+   "OS 19"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Calculate",
+  "marks": 5,
+  "question": "Four processes arrive as shown in the table. Using non-pre-emptive priority scheduling (1 = highest priority), calculate the average waiting time. Show the order in which the processes run.",
+  "context": "| Process | Arrival time | Burst time | Priority (1 = highest) |\n| --- | --- | --- | --- |\n| P1 | 0 | 4 | 3 |\n| P2 | 1 | 3 | 1 |\n| P3 | 2 | 2 | 2 |\n| P4 | 3 | 1 | 4 |",
+  "answer": [
+   "Gantt chart (order of execution):\n\n| Time | 0–4 | 4–7 | 7–9 | 9–10 |\n| --- | --- | --- | --- | --- |\n| Process | P1 | P2 | P3 | P4 |",
+   "At 0 only P1 has arrived, so it ==runs to completion== (0–4) even though higher-priority processes arrive (==non-pre-emptive==); at 4 the ==highest priority== waiting process runs: P2 (1), then P3 (2), then P4 (4);",
+   "| Process | Arrival | Burst | Completion | Turnaround = completion − arrival | Waiting = turnaround − burst |\n| --- | --- | --- | --- | --- | --- |\n| P1 | 0 | 4 | 4 | 4 − 0 = 4 | 4 − 4 = 0 |\n| P2 | 1 | 3 | 7 | 7 − 1 = 6 | 6 − 3 = 3 |\n| P3 | 2 | 2 | 9 | 9 − 2 = 7 | 7 − 2 = 5 |\n| P4 | 3 | 1 | 10 | 10 − 3 = 7 | 7 − 1 = 6 |",
+   "Average ==waiting time== = (0 + 3 + 5 + 6) ÷ 4 = 14 ÷ 4 = ==3.5== time units;"
+  ],
+  "answer_note": "Not on the slides: worked priority calculations.",
+  "sources": [
+   "OS 18",
+   "OS 19"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Construct",
+  "marks": 5,
+  "question": "Construct the order of execution (Gantt chart) for these four processes using pre-emptive priority scheduling (1 = highest priority), and calculate the average waiting time.",
+  "context": "| Process | Arrival time | Burst time | Priority (1 = highest) |\n| --- | --- | --- | --- |\n| P1 | 0 | 4 | 3 |\n| P2 | 1 | 3 | 1 |\n| P3 | 2 | 2 | 2 |\n| P4 | 3 | 1 | 4 |",
+  "answer": [
+   "Gantt chart (order of execution):\n\n| Time | 0–1 | 1–4 | 4–6 | 6–9 | 9–10 |\n| --- | --- | --- | --- | --- | --- |\n| Process | P1 | P2 | P3 | P1 | P4 |",
+   "P1 starts at 0; at 1 P2 (priority 1) arrives and ==pre-empts== P1; P3 (2) and P4 (4) arrive while P2 runs but have lower priority, so P2 runs to 4; then P3 (2) runs 4–6, P1 (3) resumes 6–9, P4 (4) runs last 9–10;",
+   "| Process | Arrival | Burst | Completion | Turnaround = completion − arrival | Waiting = turnaround − burst |\n| --- | --- | --- | --- | --- | --- |\n| P1 | 0 | 4 | 9 | 9 − 0 = 9 | 9 − 4 = 5 |\n| P2 | 1 | 3 | 4 | 4 − 1 = 3 | 3 − 3 = 0 |\n| P3 | 2 | 2 | 6 | 6 − 2 = 4 | 4 − 2 = 2 |\n| P4 | 3 | 1 | 10 | 10 − 3 = 7 | 7 − 1 = 6 |",
+   "Average ==waiting time== = (5 + 0 + 2 + 6) ÷ 4 = 13 ÷ 4 = ==3.25== time units;"
+  ],
+  "answer_note": "Not on the slides: worked priority calculations.",
+  "sources": [
+   "OS 18",
+   "OS 19"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "Four processes, each needing 2 time units of CPU time, arrive as shown in the table. Deduce the order of execution using (a) non-pre-emptive priority scheduling and (b) pre-emptive priority scheduling.",
+  "context": "| Process | Arrival time | Burst time | Priority level |\n| --- | --- | --- | --- |\n| P1 | 0 | 2 | High |\n| P2 | 1 | 2 | Medium |\n| P3 | 2 | 2 | Low |\n| P4 | 3 | 2 | High |",
+  "answer": [
+   "(a) Gantt chart (order of execution):\n\n| Time | 0–2 | 2–4 | 4–6 | 6–8 |\n| --- | --- | --- | --- | --- |\n| Process | P1 | P2 | P4 | P3 |",
+   "(a) At 2, P1 finishes and only P2 (Medium) and P3 (Low) have arrived, so ==P2== runs 2–4; at 4, ==P4 (High)== beats P3 (Low) and runs 4–6; P3 runs last 6–8;",
+   "(b) Gantt chart (order of execution):\n\n| Time | 0–2 | 2–3 | 3–5 | 5–6 | 6–8 |\n| --- | --- | --- | --- | --- | --- |\n| Process | P1 | P2 | P4 | P2 | P3 |",
+   "(b) P2 starts at 2, but P4 (High) arrives at 3 and ==pre-empts== P2; P4 runs 3–5, P2 ==resumes== 5–6, P3 runs 6–8;"
+  ],
+  "answer_note": "The slide's chart shows P4 running at times 2–3, but P4 only arrives at time 3, so it cannot run at time 2; the chart would only be right if P4 had arrived by time 2.",
+  "sources": [
+   "OS 18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "Deduce the order of execution and the time at which each process completes under this multilevel queue scheduler.",
+  "context": "A multilevel queue scheduler has two queues. The system queue has absolute priority over the user queue and uses round robin with a quantum of 2; the user queue uses first-come first-served. All processes arrive at time 0.\n\n| Queue | Process (in queue order) | Burst time |\n| --- | --- | --- |\n| System (RR, quantum 2) | S1 | 3 |\n| System (RR, quantum 2) | S2 | 2 |\n| User (FCFS) | U1 | 4 |\n| User (FCFS) | U2 | 2 |",
+  "answer": [
+   "The ==system queue is served first== because it has higher priority; within it ==round robin== (quantum 2): S1 0–2, S2 2–4 (==S2 completes at 4==), S1 4–5 (==S1 completes at 5==);",
+   "only when the system queue is ==empty== does the user queue run, using ==FCFS==: U1 5–9 (==U1 completes at 9==), U2 9–11 (==U2 completes at 11==);",
+   "Order: S1, S2, S1, U1, U2;"
+  ],
+  "answer_note": "Not on the slides: a worked multilevel queue example (OS 17 shows the structure with different algorithms per queue).",
+  "sources": [
+   "OS 17"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Compare",
+  "marks": 2,
+  "question": "Compare first-come first-served and round robin scheduling.",
+  "answer": [
+   "Both take processes from ==one ready queue in the order they joined it== (RR is like FCFS with a time limit per turn);",
+   "both ==ignore process priority==, treating ==all processes equally==;",
+   "so with both, every process ==eventually gets CPU time== (neither causes ==starvation==);"
+  ],
+  "answer_note": "Compare = similarities only. Award [1] per similarity, up to [2].",
+  "sources": [
+   "OS 15",
+   "OS 16",
+   "OS 19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Compare",
+  "marks": 3,
+  "question": "Compare priority scheduling and multilevel queue scheduling.",
+  "answer": [
+   "Both ==favour more important processes==: higher-priority processes/queues are ==run first==;",
+   "both are used to give ==critical or foreground tasks faster response== (e.g. sensor processing in real-time systems; Windows foreground vs background tasks);",
+   "both ==divide/rank processes by priority== rather than by arrival order alone;",
+   "both risk ==starvation== of low-priority processes/queues if higher-priority work keeps arriving;"
+  ],
+  "answer_note": "Compare = similarities only. Award [1] per similarity, up to [3]. Not on the slides: starvation in multilevel queues.",
+  "sources": [
+   "OS 17",
+   "OS 18",
+   "OS 19"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Compare",
+  "marks": 3,
+  "question": "Compare first-come first-served, round robin, multilevel queue and priority scheduling.",
+  "answer": [
+   "All are used by the OS ==scheduler== to decide ==which process in the ready queue gets the CPU next== and for how long;",
+   "all ==manage the execution of processes by allocating CPU time== to ==optimize system performance== (throughput, response time, fairness);",
+   "all allow ==multitasking==: many processes share the CPU over time, though ==only one runs on a core at any moment==;"
+  ],
+  "answer_note": "Compare = similarities only.",
+  "sources": [
+   "OS 11",
+   "OS 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain the convoy effect in first-come first-served scheduling.",
+  "answer": [
+   "FCFS is ==non-pre-emptive==, so a ==long process== at the front of the ready queue ==keeps the CPU until it finishes==;",
+   "so all the ==shorter processes queued behind it must wait==, like cars stuck behind a slow lorry;",
+   "which ==increases the average waiting time== and makes the system ==less responsive==, reducing efficiency;"
+  ],
+  "answer_note": "Not on the slides: the convoy effect is named in the A1REV mark scheme but not explained on the slides.",
+  "sources": [
+   "OS 15",
+   "A1REV"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain why priority scheduling can lead to starvation, and how this can be prevented.",
+  "answer": [
+   "Priority scheduling always runs the ==highest-priority process first==;",
+   "so if ==higher-priority processes keep arriving==, a ==low-priority process is perpetually denied CPU time== and never makes progress (==starvation==);",
+   "this can be prevented by ==ageing==: gradually ==increasing the priority== of a process the longer it waits;",
+   "so eventually even a low-priority process becomes high enough priority to ==get CPU time==;"
+  ],
+  "answer_note": "Not on the slides: ageing (named in the A1REV mark scheme).",
+  "sources": [
+   "OS 18",
+   "OS 19",
+   "A1REV"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why round robin scheduling is suitable for time-sharing systems with interactive applications.",
+  "answer": [
+   "Each process gets a ==fixed time quantum== in turn, so ==no process can hold the CPU for long==;",
+   "so every user/application gets CPU time ==frequently==, giving ==fast response times== for interactive programs;",
+   "it is ==pre-emptive== and ensures ==fair CPU time distribution==, so all processes progress and ==none starve==;"
+  ],
+  "sources": [
+   "OS 16",
+   "OS 19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how the size of the time quantum affects the performance of round robin scheduling.",
+  "answer": [
+   "If the quantum is ==very small==, the CPU performs ==many context switches==;",
+   "each switch is ==overhead== (saving and loading process state) in which no useful work is done, so ==efficiency/throughput falls==;",
+   "if the quantum is ==very large==, most processes finish within one quantum, so RR ==behaves like FCFS==;",
+   "so short/interactive processes wait behind long ones and ==response time increases==; the quantum is chosen to balance ==responsiveness against overhead==;"
+  ],
+  "answer_note": "Not on the slides: OS 22 mentions the overhead of context switching, but the effect of quantum size is not covered.",
+  "sources": [
+   "OS 16",
+   "OS 22"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Suggest",
+  "marks": 2,
+  "question": "A company runs its payroll overnight as a series of batch jobs, with no users waiting for a response. Suggest, with a reason, a suitable scheduling algorithm.",
+  "answer": [
+   "==First-come first-served==;",
+   "jobs can simply be ==queued and processed sequentially==; there is no interaction so ==response time does not matter==, and FCFS is ==simple with little overhead==;"
+  ],
+  "sources": [
+   "OS 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "A desktop operating system runs foreground applications that the user interacts with, background tasks such as updates, and system processes. Suggest a suitable scheduling approach and explain your choice.",
+  "answer": [
+   "==Multilevel queue scheduling==;",
+   "processes can be put in ==separate queues by type== (system, foreground/interactive, background), with ==higher-priority queues served first== so the user's foreground apps stay ==responsive==;",
+   "each queue can use the ==most suitable algorithm==, e.g. ==round robin== for interactive foreground apps and ==FCFS== for background/batch tasks (as Windows does for foreground vs background tasks);"
+  ],
+  "sources": [
+   "OS 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Justify",
+  "marks": 3,
+  "question": "A school server is shared by many students running interactive programs at the same time. Justify the use of round robin scheduling on this server.",
+  "answer": [
+   "Each student's process gets a ==fixed time quantum== in turn, so CPU time is ==shared fairly== between all students;",
+   "no single student's long-running program can ==hog the CPU==, because it is ==pre-empted== when its quantum expires;",
+   "every process is run ==frequently==, so all students see ==fast response times== and ==no process starves==;"
+  ],
+  "sources": [
+   "OS 16",
+   "OS 19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Justify",
+  "marks": 3,
+  "question": "A hospital patient-monitoring device must react immediately when a sensor reading shows a dangerous heart rate, while also updating its display and logging data. Justify the use of pre-emptive priority scheduling.",
+  "answer": [
+   "The ==critical task== (processing the sensor reading/raising the alarm) can be given the ==highest priority==;",
+   "with ==pre-emption==, it ==interrupts lower-priority tasks== (display, logging) as soon as it is ready instead of waiting for them to finish;",
+   "so the alarm is raised ==without delay==, as needed in a ==real-time system==; less urgent tasks run when no critical task is waiting;"
+  ],
+  "sources": [
+   "OS 18",
+   "OS 19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate the use of round robin scheduling in a multi-user time-sharing system.",
+  "answer": [
+   "Strength: every process gets a ==fixed quantum== in turn, so CPU time is ==fairly distributed== and ==no process starves==;",
+   "Strength: it is ==pre-emptive==, so no process can hog the CPU and interactive users get ==fast response times==;",
+   "Limitation: every quantum ends with a ==context switch==, which is ==overhead== that reduces efficiency (especially with a small quantum);",
+   "Limitation: it ==ignores priority==, so ==urgent/critical tasks== must wait their turn like any other process;",
+   "Limitation: ==average turnaround/waiting time== can be ==higher than FCFS==, because long processes are repeatedly interrupted (e.g. a quantum that is too large makes it behave like FCFS anyway);",
+   "Conclusion: RR is a ==good choice for time-sharing systems== where fairness and responsiveness matter most, provided the ==quantum is chosen carefully==; systems with critical tasks need priorities as well (e.g. a multilevel queue using RR within a queue);"
+  ],
+  "answer_note": "Award up to [3] for strengths/limitations on each side and [1] for a reasoned conclusion, up to [6]. Not on the slides: the quantum-size and turnaround arguments.",
+  "sources": [
+   "OS 16",
+   "OS 19",
+   "OS 22"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Discuss",
+  "marks": 3,
+  "question": "Discuss the effectiveness of the first-come, first-served (FCFS) scheduling algorithm in terms of fairness and efficiency.",
+  "answer": [
+   "Fairness: FCFS serves processes strictly by ==arrival time==, so every process ==eventually runs== and none starves;",
+   "Efficiency: a long process at the front makes short processes wait (==convoy effect==), increasing ==average waiting time==;",
+   "it is ==simple with low overhead== (no context switching), but it is ==non-pre-emptive== so it gives ==poor response times== for interactive use;",
+   "Conclusion: FCFS is ==effective for batch processing== where jobs are simply queued, but ==not for interactive/multitasking systems==;"
+  ],
+  "answer_note": "A1REV mark scheme: [1] fairness (serves processes based on arrival time); [1] convoy effect and its impact on efficiency; [1] overall evaluation of FCFS in system performance.",
+  "sources": [
+   "OS 15",
+   "A1REV"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.3",
+  "command": "Discuss",
+  "marks": 6,
+  "question": "Discuss the priority scheduling algorithm, including how it manages process priorities and the risks associated with it.",
+  "answer": [
+   "Priority scheduling assigns CPU time based on ==process priority==: ==higher-priority processes run first==;",
+   "==Pre-emptive==: a newly arrived higher-priority process ==interrupts== the running lower-priority one, whereas ==non-pre-emptive==: the running process finishes first;",
+   "in pre-emptive mode higher-priority processes ==pre-empt== lower-priority ones, so ==critical tasks get the CPU immediately==;",
+   "Risk: low-priority processes may suffer ==starvation== if higher-priority work keeps arriving;",
+   "this can be mitigated by ==ageing== (gradually raising the priority of waiting processes);",
+   "Conclusion: it is well suited to ==real-time systems== where timely execution of critical tasks (e.g. sensor processing) matters, provided starvation is managed;"
+  ],
+  "answer_note": "A1REV mark scheme: [1] priority levels; [1] pre-emptive vs non-pre-emptive; [1] higher priority pre-empts lower in pre-emptive mode; [1] risk of starvation; [1] mitigation such as ageing; [1] suitability for real-time systems. Not on the slides: ageing.",
+  "sources": [
+   "OS 18",
+   "OS 19",
+   "A1REV"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.4",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term interrupt.",
+  "answer": [
+   "A ==signal== from a ==device or process== to the CPU/OS that an ==event needs attention==, ==pausing the current task== to handle it;",
+   "(Hardware) interrupt: a signal created by some action of a ==hardware device== and sent to the CPU to ==stop its current activity==;",
+   "(Software) interrupt: a signal emitted by ==software== (e.g. when a program terminates or requests services from the OS) when a process/event ==needs immediate attention==;"
+  ],
+  "answer_note": "Award [1] for any one of these.",
+  "sources": [
+   "INT 7",
+   "A13QP",
+   "A13MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.4",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term polling.",
+  "answer": [
+   "The CPU ==periodically checks the status of a device or process== (at ==regular intervals==) to determine if it ==needs attention==;"
+  ],
+  "sources": [
+   "INT 8",
+   "A13MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.4",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term interrupt service routine (ISR), also called an interrupt handler.",
+  "answer": [
+   "The ==system subroutine== that the processor calls to ==service/process a particular interrupt== (deal with the event that caused it);"
+  ],
+  "sources": [
+   "A13MS",
+   "A1REV",
+   "INT 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.4",
+  "command": "State",
+  "marks": 3,
+  "question": "State three factors that should be considered when deciding whether to use polling or interrupt handling.",
+  "answer": [
+   "==Event frequency==;",
+   "==CPU processing overheads==;",
+   "==Power source== (battery or mains);",
+   "==Event predictability==;",
+   "==Controlled latency== (response time);",
+   "==Security concerns==;"
+  ],
+  "answer_note": "Award [1] per factor, up to [3].",
+  "sources": [
+   "INT 6",
+   "INT 9-10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.4",
+  "command": "Identify",
+  "marks": 4,
+  "question": "Identify whether polling or interrupts would be more suitable for each of the following, giving a brief reason: (i) key presses on a keyboard; (ii) a disk drive completing a read or write operation; (iii) a data logger that writes to a disk at fixed intervals; (iv) a video conference.",
+  "answer": [
+   "(i) ==Interrupts==: key presses are ==irregular/unpredictable==, so the CPU only needs to respond ==when signalled==;",
+   "(ii) ==Interrupts==: the CPU can do other work while the slow disk operation runs, and the disk ==signals when it has finished==;",
+   "(iii) ==Polling==: the events happen at ==regular, predictable intervals==, so checking at fixed intervals wastes little CPU time;",
+   "(iv) ==Polling==: a continuous, ==high-frequency stream of data== arrives, so ==constant checking is justified==;"
+  ],
+  "answer_note": "Not on the slides: the slide (INT 12) asks this but gives no answers; these follow the INT 9-10 table. Accept the other choice for (iv) with a valid reason (e.g. interrupts from the network card). Award [1] per correct choice with reason.",
+  "sources": [
+   "INT 9-12"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.4",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe what happens when an interrupt occurs.",
+  "answer": [
+   "A device or process ==sends an interrupt signal== to the CPU (==interrupt received==);",
+   "the CPU ==pauses the current task== and the ==process state is saved== (e.g. register contents such as the program counter);",
+   "the ==interrupt is processed==: the CPU calls the appropriate ==interrupt service routine/handler==;",
+   "the saved ==process state is reloaded== and ==execution continues== from where it stopped;"
+  ],
+  "answer_note": "INT 7 lists the steps: 1. interrupt received; 2. process state saved; 3. interrupt processed; 4. process reloaded, execution continues. A1REV mark scheme (Describe the basic principles of interrupt handling): [1] defining an interrupt; [1] the role of the ISR.",
+  "sources": [
+   "INT 7",
+   "A13MS",
+   "A1REV"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.4",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how operating systems handle device management and interrupts.",
+  "answer": [
+   "The OS manages devices through ==device drivers==, which translate its instructions into signals the device understands;",
+   "when a hardware device needs attention it sends a ==hardware interrupt==; the OS ==saves the current process state== and runs the matching ==interrupt handler==;",
+   "the ==device driver and the OS work together== to process the signal from the device (e.g. reading the key pressed) and then the interrupted process resumes;"
+  ],
+  "answer_note": "A1REV mark scheme: [1] device management through device drivers; [1] how the OS handles hardware interrupts; [1] interaction between device drivers and the OS in processing signals from hardware devices.",
+  "sources": [
+   "OS 10",
+   "INT 7",
+   "A1REV"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.4",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how polling could be used in this situation.",
+  "context": "Sensors that take readings of the levels of different pollutants have been installed at a number of sites along a river. Each reading is sent to a central computer, where it is processed and analysed.",
+  "answer": [
+   "The computer could ==continually interrogate all connected sensors== along the river;",
+   "to identify if their ==status has changed== / they ==require to transmit data==; the readings from each sensor could be taken at ==regular intervals==;",
+   "in an ==order/at a frequency determined by the program== running on the computer;",
+   "with the ==frequency of polling increased== in the parts of the river where measurements are higher / at times when water quality is known to be worse / when the central computer is less busy;"
+  ],
+  "answer_note": "Award [3 max]: [1] CPU checking the status of each sensor to see if it needs attention; [1] sampling their status by a program running on the computer; [1] at the same periods of time; [1] relation to the given situation.",
+  "sources": [
+   "INT 13-14",
+   "A13QP",
+   "A13MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.4",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "A company's headquarters uses swipe-card readers on each door, connected to a central computer. Distinguish between polling and interrupts as mechanisms for the swipe-card readers to interact with the central computer.",
+  "answer": [
+   "==Polling== requires the computer to ==actively interact with each swipe device==;",
+   "the computer ==periodically checks each swipe device== whether it has requested service; if not, it examines the next one; if one needs servicing, the computer switches to running the serving program;",
+   "polling will ==waste processing time whilst the device is idle==;",
+   "whereas an ==interrupt== requires the ==device to flag the computer==;",
+   "the processor receives the interrupt signal and services it by calling the appropriate system subroutine/==interrupt handler==;",
+   "and hence the ==computer's time is not wasted whilst the swipe device is idle==;"
+  ],
+  "answer_note": "Award [4 max]. The past paper uses the old command term \"Compare\", but its mark scheme rewards differences, which is \"Distinguish\" in the 2027 guide.",
+  "sources": [
+   "INT 15-16",
+   "A13QP",
+   "A13MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.4",
+  "command": "Distinguish",
+  "marks": 6,
+  "question": "Distinguish between polling and interrupt handling in terms of event frequency, CPU overhead, power, predictability, latency and security.",
+  "answer": [
+   "Event frequency: polling is efficient for ==high-frequency events== where constant checking is justified, whereas interrupts are efficient for ==low-frequency or irregular events==;",
+   "CPU overhead: polling has ==high overhead== (it uses cycles even when no events occur), whereas interrupts have ==lower overhead== (the CPU is free until signalled);",
+   "Power: polling has ==higher power consumption== (constant CPU activity), whereas interrupts are ==more power-efficient== as the CPU can enter ==low-power modes== until interrupted;",
+   "Predictability: polling is ==highly predictable== (checks at fixed intervals give consistent response times), whereas interrupts are ==less predictable== (timing depends on external events);",
+   "Latency: polling has ==higher latency== (events only detected at the next poll), whereas interrupts have ==lower latency== (handled immediately);",
+   "Security: polling has a ==lower risk of unauthorized interrupts== but is vulnerable to ==denial-of-service== if polling loops are exploited, whereas interrupts need careful management to prevent ==malicious interrupts (interrupt storms)==;"
+  ],
+  "sources": [
+   "INT 9-10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.4",
+  "command": "Compare",
+  "marks": 2,
+  "question": "Compare polling and interrupt handling.",
+  "answer": [
+   "Both are ways for the CPU/OS to ==find out that a device or process needs attention== (e.g. for I/O devices);",
+   "in both cases the CPU then ==runs the appropriate routine to service the device==;",
+   "both are ==resource management techniques used by the OS== and can be used in the same system for different devices;"
+  ],
+  "answer_note": "Compare = similarities only. Award [1] per similarity, up to [2].",
+  "sources": [
+   "INT 7-8",
+   "A13MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.4",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how interrupt handling enhances system responsiveness.",
+  "answer": [
+   "Interrupts allow the CPU to ==respond immediately== to important events, instead of waiting until it next checks the device;",
+   "the CPU ==saves its current state==, handles the interrupt, then ==restores the state and resumes==, so no work is lost;",
+   "between events the CPU is ==free to do other tasks== instead of repeatedly checking idle devices, improving ==efficiency==;",
+   "e.g. ==keyboard input==: each key press triggers an interrupt, so characters appear on screen with ==low latency==;"
+  ],
+  "answer_note": "A1REV mark scheme: [1] respond immediately; [1] saving the CPU state then resuming; [1] how this improves efficiency; [1] a real-world example (e.g. keyboard inputs).",
+  "sources": [
+   "INT 7",
+   "INT 9-10",
+   "A1REV"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why interrupts are usually preferred to polling in battery-powered devices.",
+  "answer": [
+   "Polling needs ==constant CPU activity== to check devices, even when nothing has happened;",
+   "which causes ==higher power consumption==, draining the ==battery== faster;",
+   "with interrupts the CPU can ==enter low-power modes== when idle and only wake ==when an interrupt occurs==, so they are more ==power-efficient==;"
+  ],
+  "sources": [
+   "INT 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why polling can be more efficient than interrupts for some devices.",
+  "answer": [
+   "When events are ==very frequent== (e.g. high-speed data transfers, things that are constantly changing), the device would need attention ==almost every time it is checked==;",
+   "so constant checking is ==justified== and little CPU time is wasted on idle checks;",
+   "whereas generating an interrupt for every event would mean ==saving and restoring the process state each time==, a large overhead (and a risk of ==interrupt storms==);"
+  ],
+  "answer_note": "Not on the slides: the state-saving overhead argument (INT 8 only says polling \"can be more efficient ... when things are constantly changing\").",
+  "sources": [
+   "INT 8-10"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.4",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain the security concerns associated with polling and with interrupt handling.",
+  "answer": [
+   "Polling has a ==lower risk of unauthorized interrupts==, because the CPU decides when to check devices;",
+   "but it is vulnerable to ==denial-of-service== if ==polling loops are exploited== (e.g. keeping the CPU busy so it cannot do other work);",
+   "interrupt handling ==requires careful management== to prevent ==malicious interrupts==, e.g. ==interrupt storms== that flood the CPU with signals;",
+   "but it is ==generally secure with proper controls== (e.g. limiting which devices/processes can raise interrupts);"
+  ],
+  "sources": [
+   "INT 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.4",
+  "command": "Suggest",
+  "marks": 2,
+  "question": "An operating system controls a smart building. Suggest one technique this operating system might use to determine when a hardware device needs attention.",
+  "answer": [
+   "==Interrupt==;",
+   "an input device ==sends a signal== which causes the processor and the OS to ==stop the current operation== and determine what to do next;",
+   "OR: ==Polling==;",
+   "all input devices are ==continuously checked by the processor== to see whether they want to communicate;"
+  ],
+  "answer_note": "Award [1] for the technique and [1] for the description.",
+  "sources": [
+   "A13QP",
+   "A13MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.4",
+  "command": "Justify",
+  "marks": 2,
+  "question": "Justify whether polling or interrupts should be used to detect mouse movement.",
+  "answer": [
+   "==Polling==;",
+   "mouse movement produces ==frequent, constantly changing== data, so checking the mouse at ==regular short intervals== is justified and gives ==predictable== updates;"
+  ],
+  "answer_note": "Not on the slides: the slide (INT 12) asks this but gives no answer. Accept interrupts with a valid reason (the CPU only responds when the mouse actually moves).",
+  "sources": [
+   "INT 8-9",
+   "INT 12"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.4",
+  "command": "Justify",
+  "marks": 2,
+  "question": "A remote monitoring system takes a reading from each of its sensors every 10 seconds. Justify whether polling or interrupts should be used.",
+  "answer": [
+   "==Polling==;",
+   "readings are needed at ==fixed, predictable intervals==, so checking each sensor at those intervals gives ==consistent timing== and does not waste many CPU cycles;"
+  ],
+  "answer_note": "Not on the slides: the slide (INT 12) asks this but gives no answer.",
+  "sources": [
+   "INT 9-10",
+   "INT 12"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.4",
+  "command": "Evaluate",
+  "marks": 8,
+  "question": "Evaluate the use of polling and interrupt handling.",
+  "answer": [
+   "Polling strength: ==highly predictable==, because checks occur at fixed intervals, giving ==consistent response times==;",
+   "Polling strength: efficient for ==high-frequency events== where constant checking is justified, and has a ==lower risk of unauthorized interrupts==;",
+   "Polling limitation: ==high CPU overhead==, consuming cycles even when no events occur, and ==higher power consumption== (poor for battery-powered devices);",
+   "Polling limitation: ==higher latency==, as events are only detected during polling cycles; vulnerable to ==denial-of-service== if polling loops are exploited;",
+   "Interrupt strength: ==lower CPU overhead==, as the CPU is free for other tasks until an interrupt occurs; efficient for ==low-frequency or irregular events==;",
+   "Interrupt strength: ==lower latency== (handled immediately) and ==more power-efficient== (CPU can enter low-power modes until interrupted);",
+   "Interrupt limitation: ==less predictable== response times, as timing depends on external events; needs careful management to prevent ==malicious interrupts/interrupt storms==;",
+   "Conclusion: ==neither is always better==: interrupts suit ==irregular events and battery-powered devices== (e.g. keyboards, disk completion), while polling suits ==frequent, regular or predictable events== (e.g. data loggers, high-speed transfers);"
+  ],
+  "answer_note": "Award up to [3] for polling points, up to [3] for interrupt points, [2] for a reasoned conclusion linked to event frequency/power/predictability.",
+  "sources": [
+   "INT 7-10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.4",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate the use of polling and interrupts for handling keyboard and mouse inputs on a laptop.",
+  "answer": [
+   "Key presses are ==irregular and unpredictable==; with interrupts the CPU only responds ==when a key is pressed==, so there is ==low CPU overhead==;",
+   "interrupts give ==low latency==, so typed characters appear immediately, and the CPU can sleep between key presses, ==saving battery==;",
+   "polling the keyboard would ==waste CPU cycles== checking it when no key is pressed, and keys pressed between polls are only seen at the next poll (==higher latency==);",
+   "mouse movement is ==frequent and constantly changing== while the mouse is in use, so ==polling at regular intervals== is justified and gives ==predictable== pointer updates;",
+   "but polling a mouse that is not being used wastes CPU time and ==power==, which matters on a ==battery-powered== laptop;",
+   "Conclusion: ==interrupts are better for key presses==; for the mouse, ==polling at a fixed rate== is acceptable while it is moving, though interrupts are more efficient when it is idle;"
+  ],
+  "answer_note": "Not on the slides: the slides list this scenario (INT 11-12) but give no answer; the reasoning applies the INT 9-10 table.",
+  "sources": [
+   "INT 9-12"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.4",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate the use of polling and interrupts for handling data packets arriving at a computer's network interface card (NIC).",
+  "answer": [
+   "Packets arrive at ==unpredictable times==; with interrupts the NIC ==signals the CPU when a packet arrives==, so the CPU is free for other tasks in between (==low overhead== when traffic is light);",
+   "interrupts give ==low latency==, so packets are processed quickly, keeping network communications ==responsive==;",
+   "but under ==very heavy traffic== the NIC would raise an interrupt for almost every packet; saving/restoring state each time is a large overhead and can cause an ==interrupt storm== (also a ==security== risk if an attacker floods the network);",
+   "polling is efficient for ==high-frequency events== such as high-speed data transfers, because there is almost always data waiting when the CPU checks;",
+   "but polling an ==idle== network card ==wastes CPU cycles and power== and adds ==latency== between polls;",
+   "Conclusion: ==interrupts suit normal/light traffic==, while ==polling suits sustained high-speed traffic==; a system can switch between them depending on the ==event frequency==;"
+  ],
+  "answer_note": "Not on the slides: the slides list this scenario (INT 11-12) but give no answer; the reasoning applies the INT 9-10 table.",
+  "sources": [
+   "INT 9-12"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.4",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate the use of polling and interrupts for disk input/output operations.",
+  "answer": [
+   "A disk read or write is ==slow== compared with the CPU; with interrupts the CPU can ==do other work== and the disk ==signals when the operation is complete==;",
+   "so ==no CPU cycles are wasted== waiting, and the result is handled ==immediately== (low latency);",
+   "with polling the CPU would repeatedly check whether the disk has finished, ==wasting cycles== and ==power== while it is busy;",
+   "however, polling is ==predictable==, so it suits a ==data logger that writes to disk at fixed intervals==, where the timing is known in advance;",
+   "interrupt timing is ==less predictable== and needs careful management (e.g. many simultaneous I/O completions);",
+   "Conclusion: ==interrupts are better for disk I/O completion==, as the events are irregular and the CPU can work in the meantime; polling only suits ==regular, scheduled== disk operations;"
+  ],
+  "answer_note": "Not on the slides: the slides list this scenario (INT 11-12) but give no answer; the reasoning applies the INT 9-10 table.",
+  "sources": [
+   "INT 9-12"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.4",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "A battery-powered fitness tracker (an embedded system) records a heart-rate reading every second and has a button the user occasionally presses. Evaluate the use of polling and interrupts in this device.",
+  "answer": [
+   "The heart-rate sensor is read at a ==fixed, regular interval==; ==polling== it once per second is ==predictable== and simple to program;",
+   "but polling keeps the CPU ==active==, increasing ==power consumption==, which is a serious problem on a ==battery== power source;",
+   "button presses are ==rare and unpredictable==; polling the button would ==waste CPU cycles and battery== almost every time;",
+   "using an ==interrupt== for the button lets the CPU ==sleep in a low-power mode== and wake only when the button is pressed, with ==low latency==;",
+   "interrupts are ==less predictable== in timing, but for a fitness tracker small timing variations do not matter;",
+   "Conclusion: use ==interrupts for the button== (and ideally a timer interrupt to wake the CPU for each reading) to ==maximize battery life==; pure polling is unsuitable for a battery-powered embedded system;"
+  ],
+  "answer_note": "Not on the slides: the slides list embedded systems as a scenario (INT 11) but give no answer; the reasoning applies the INT 9-10 table. Timer interrupts are not on the slides.",
+  "sources": [
+   "INT 9-11"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.4",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "A real-time system in a factory must stop a machine within a guaranteed time when a safety sensor is triggered. Evaluate the use of polling and interrupts in this system.",
+  "answer": [
+   "Polling is ==highly predictable==: checks occur at ==fixed intervals==, so the ==worst-case response time== is known (at most one polling interval), which helps guarantee deadlines;",
+   "but polling has ==higher latency==: an event is only noticed at the next poll, so the interval must be very short, giving ==high CPU overhead==;",
+   "interrupts give ==lower latency==: the safety signal is handled ==immediately==, interrupting whatever the CPU is doing;",
+   "but interrupt timing is ==less predictable== because it depends on external events; many interrupts at once (an ==interrupt storm==) could delay the critical one;",
+   "the factory runs on ==mains power==, so the extra power used by polling is ==not a concern==;",
+   "Conclusion: a ==high-priority interrupt== for the safety sensor gives the fastest response, but the system must ==control latency== (e.g. prioritise that interrupt); polling with a short interval is acceptable if a ==predictable== response time is more important than minimal latency;"
+  ],
+  "answer_note": "Not on the slides: the slides list real-time systems as a scenario (INT 11) but give no answer; the reasoning applies the INT 9-10 table.",
+  "sources": [
+   "INT 9-11"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.5",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term multitasking.",
+  "answer": [
+   "The ability of an OS to ==handle many tasks/processes at once== (concurrently), by ==switching between them periodically== so it can run more processes than there are cores;"
+  ],
+  "sources": [
+   "INT 2",
+   "A1REV"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.5",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term deadlock.",
+  "answer": [
+   "A situation where ==processes block each other== by ==holding resources while waiting for resources held by the others==;",
+   "forming a ==circular wait==, so ==none of them can continue==;"
+  ],
+  "sources": [
+   "OS 24",
+   "INT 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.5",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term resource contention.",
+  "answer": [
+   "When ==multiple processes request the same shared resource== (e.g. CPU, memory, disk access, I/O device) at the same time;",
+   "which can cause ==delays or bottlenecks==;"
+  ],
+  "sources": [
+   "OS 23",
+   "INT 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.5",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term semaphore.",
+  "answer": [
+   "A ==synchronization tool== (a variable or abstract data type) used to ==control access to shared resources== in multitasking environments;",
+   "it can ==signal or block processes==, ensuring ==only a certain number of processes access a resource at a time== (preventing critical section problems);"
+  ],
+  "sources": [
+   "INT 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.5",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term context switch.",
+  "answer": [
+   "==Saving the state== (register contents, program counter) of the currently running process;",
+   "and ==loading the saved state of the next process== so that it can run on the CPU;"
+  ],
+  "answer_note": "Not on the slides: OS 22 mentions the overhead of context switching but does not define it.",
+  "sources": [
+   "OS 22",
+   "INT 7"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.5",
+  "command": "State",
+  "marks": 3,
+  "question": "State three approaches an operating system can use to deal with deadlock.",
+  "answer": [
+   "==Prevention== (e.g. ==resource ordering==);",
+   "==Detection== (==monitoring resource allocation==);",
+   "==Recovery== (==terminating or rolling back processes==);",
+   "==Avoidance== (e.g. the ==Banker's Algorithm==);"
+  ],
+  "answer_note": "Award [1] per approach, up to [3].",
+  "sources": [
+   "OS 24",
+   "INT 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.5",
+  "command": "Identify",
+  "marks": 3,
+  "question": "Identify three challenges an operating system faces in managing multitasking and resource allocation.",
+  "answer": [
+   "==Task scheduling== (balancing fairness, priority and context-switching overhead);",
+   "==Resource contention==;",
+   "==Deadlock==;"
+  ],
+  "sources": [
+   "OS 21-24",
+   "INT 1-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.5",
+  "command": "Outline",
+  "marks": 4,
+  "question": "Outline two operating system resource management techniques.",
+  "answer": [
+   "==Scheduling==: selecting a process (from a ready queue) and ==allocating the CPU== to it for execution;",
+   "==Time slicing==: allocating ==slices/fractions of time== to each process so programs can run simultaneously;",
+   "==Multitasking==: allowing more than one application/task to ==run at the same time==;",
+   "==Virtual memory==: a section of ==secondary storage== set up to act as ==primary storage==;",
+   "==Paging==: swapping processes between secondary and primary storage as needed, in ==equal-sized pages==;",
+   "==Interrupt==: a signal from hardware or software requiring the processor to ==stop its current process== (if lower priority) and action the task related to the interrupt;",
+   "==Polling==: constantly ==checking the status of devices== to see if they need the attention of the CPU;"
+  ],
+  "answer_note": "Award [1] for the technique and [1] for its description, x2. No mark for a description if the technique is not correctly identified. The same answer fits the past-paper version set in a desktop computer (Q12(a)), which also accepts \"policies\" (ways of deciding which operations to authorize/which resources to allocate).",
+  "sources": [
+   "A13QP",
+   "A13MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.5",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how an operating system can run more processes than the computer has processor cores.",
+  "answer": [
+   "The OS ==switches between processes periodically== (scheduling), giving each a short amount of CPU time;",
+   "this happens so quickly (==rapid context switching==) that the processes ==appear to run simultaneously== (an illusion of simultaneous execution);"
+  ],
+  "sources": [
+   "INT 2",
+   "A1REV"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.5",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the role of the operating system in task scheduling.",
+  "answer": [
+   "The OS manages ==multiple processes or threads== by ==scheduling CPU time==, ensuring ==efficient multitasking==;",
+   "it uses algorithms (e.g. ==round robin==, ==priority scheduling==) to allocate CPU time, ==balancing responsiveness and throughput==;",
+   "e.g. Linux schedules processes using the ==Completely Fair Scheduler (CFS)== to distribute CPU time ==equitably==;"
+  ],
+  "sources": [
+   "OS 22",
+   "INT 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.5",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how an operating system manages resource contention.",
+  "answer": [
+   "The OS ==allocates shared resources== (CPU, memory, I/O devices) to multiple processes, ==preventing conflicts==;",
+   "when several processes request the same resource, it uses ==resource queues==, ==locks== or ==semaphores== to manage access;",
+   "ensuring ==orderly execution==; e.g. Windows allocates ==RAM== to applications, ==preventing overuse by any single process==;"
+  ],
+  "sources": [
+   "OS 23",
+   "INT 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.5",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how a semaphore can be used to control access to a shared resource.",
+  "answer": [
+   "A semaphore is a ==variable/abstract data type== shared by the processes that use the resource;",
+   "it ==signals or blocks processes==: a process wanting the resource is ==blocked (waits)== if the limit has been reached, and is ==signalled== when the resource is released;",
+   "so ==only a certain number of processes access the resource at a time==, preventing ==critical section problems== (e.g. two processes changing the same data at once);"
+  ],
+  "sources": [
+   "INT 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.5",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how deadlock can occur, using an example.",
+  "answer": [
+   "Processes ==hold resources while waiting for resources held by other processes==;",
+   "e.g. ==Process A holds Resource 1 and waits for Resource 2==, while ==Process B holds Resource 2 and waits for Resource 1==;",
+   "this forms a ==circular wait==: neither can release its resource until it gets the other, so ==both are blocked forever== unless the OS intervenes;"
+  ],
+  "sources": [
+   "OS 24",
+   "INT 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.5",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between deadlock and starvation.",
+  "answer": [
+   "In ==deadlock== processes ==block each other== in a ==circular wait== (each holds a resource the other needs), whereas in ==starvation== a process is ==perpetually denied resources== because ==other processes keep being served first==;",
+   "in deadlock ==none of the processes involved can make progress==, whereas in starvation ==other processes continue running== normally;",
+   "deadlock is solved by ==prevention, detection or recovery== (e.g. terminating a process), whereas starvation is solved by ==fairer scheduling== (e.g. ageing);"
+  ],
+  "answer_note": "Not on the slides: ageing (A1REV mark scheme).",
+  "sources": [
+   "OS 19",
+   "OS 24"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.5",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between deadlock prevention, deadlock detection and deadlock recovery.",
+  "answer": [
+   "==Prevention== stops deadlock from happening in the first place, e.g. by ==resource ordering== (all processes request resources in the same order, so no circular wait can form);",
+   "==Detection== allows deadlock to happen but ==monitors resource allocation== to find processes that are deadlocked;",
+   "==Recovery== resolves a detected deadlock by ==terminating or rolling back== one or more of the processes to free their resources;"
+  ],
+  "sources": [
+   "OS 24",
+   "INT 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.5",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between a process and a thread.",
+  "answer": [
+   "A ==process== is a ==program in execution== with its ==own memory space== and resources, whereas a ==thread== is a ==smaller unit of execution within a process==;",
+   "threads of the same process ==share its memory and resources==, so switching between them has ==less overhead==, whereas separate processes are ==isolated== from each other;"
+  ],
+  "answer_note": "Not on the slides: the slides mention \"processes or threads\" (OS 22) but do not define them.",
+  "sources": [
+   "OS 22",
+   "A1REV"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.5",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Process A holds the printer and requests the scanner. Process B holds the scanner and requests the printer. Neither process releases a resource until it has finished. Deduce what will happen, and how the operating system could deal with it.",
+  "answer": [
+   "==Deadlock== will occur: each process ==holds one resource and waits for the one held by the other==;",
+   "this is a ==circular wait==, so ==neither process can ever continue==;",
+   "the OS could ==recover== by ==terminating or rolling back== one process to free its resource, or ==prevent== it by ==resource ordering== (e.g. every process must request the printer before the scanner);"
+  ],
+  "sources": [
+   "OS 24",
+   "INT 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.5",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Process X holds Resource 1 and waits for Resource 2. Process Y holds Resource 2 and waits for Resource 3. Process Z holds Resource 3 and is not waiting for anything. Deduce whether the processes are deadlocked.",
+  "answer": [
+   "==No deadlock==: there is ==no circular wait==, because Z is not waiting for a resource;",
+   "Z can ==finish and release Resource 3==, so Y obtains Resource 3, finishes and ==releases Resource 2==;",
+   "then X obtains Resource 2 and finishes, so ==all processes complete== (though X and Y are delayed by ==resource contention==);"
+  ],
+  "sources": [
+   "OS 23-24"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.5",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain the role of the operating system in managing multitasking.",
+  "answer": [
+   "The OS ==schedules CPU time== between processes using algorithms such as ==round robin== or ==priority scheduling==;",
+   "by ==switching between processes periodically==, it can handle ==more processes than cores==, so they appear to run at the same time;",
+   "it ==allocates shared resources== (memory, I/O devices) to processes and uses ==queues, locks or semaphores== to prevent conflicts;",
+   "it must ==prevent or resolve deadlocks==, so that processes do not block each other indefinitely;"
+  ],
+  "sources": [
+   "INT 2-5",
+   "OS 22-24"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.5",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain the challenges an operating system faces when scheduling tasks in a multitasking system.",
+  "answer": [
+   "It must balance ==fairness== (all tasks get CPU time) with ==priority== (critical tasks execute first);",
+   "favouring priority can cause low-priority tasks to ==starve==, while pure fairness can ==delay urgent tasks==;",
+   "it must balance ==responsiveness and throughput==;",
+   "while ==minimizing the overhead from context switching==, because frequent switching wastes CPU time that could be used for real work;"
+  ],
+  "sources": [
+   "OS 22",
+   "INT 3",
+   "OS 19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.5",
+  "command": "Explain",
+  "marks": 4,
+  "question": "In a computer lab, several students send documents to the same printer and save files to the same network drive at the same time. Explain how the operating system manages the resource contention.",
+  "answer": [
+   "Many processes are ==requesting the same shared resources== (printer, disk) at once, which could cause ==conflicts, delays or bottlenecks==;",
+   "the OS places the requests in ==resource queues==, so the print jobs/disk writes are handled ==one at a time in an orderly way==;",
+   "it uses ==locks== or ==semaphores== so that only one process can ==write to the same file/resource at a time==, preventing data being corrupted;",
+   "so every student's job is ==completed in order==, even though they had to wait for the shared resource;"
+  ],
+  "sources": [
+   "OS 23",
+   "INT 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.5",
+  "command": "Explain",
+  "marks": 6,
+  "question": "Explain how deadlock occurs and how an operating system can deal with it.",
+  "answer": [
+   "Deadlock occurs when processes ==hold resources while waiting for resources held by others==;",
+   "e.g. Process A holds Resource 1 and waits for Resource 2, while Process B holds Resource 2 and waits for Resource 1: a ==circular wait==, so neither can proceed;",
+   "==Prevention==: the OS stops a circular wait forming, e.g. ==resource ordering== (all processes request resources in the same order);",
+   "==Avoidance==: the OS checks each request and only grants it if the system stays safe, e.g. the ==Banker's Algorithm==;",
+   "==Detection==: the OS ==monitors resource allocation== to find deadlocked processes;",
+   "==Recovery==: the OS ==terminates or rolls back== processes to free their resources;"
+  ],
+  "answer_note": "Award [1] per point, up to [6]. The slide says \"Unix systems use algorithms like the Banker's Algorithm\"; in practice general-purpose OSs such as Unix/Linux do not use it (it needs every process's maximum resource needs in advance); it is a textbook deadlock-avoidance algorithm.",
+  "sources": [
+   "OS 24",
+   "INT 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.5",
+  "command": "Explain",
+  "marks": 6,
+  "question": "Explain the concept of multitasking in operating systems and how it relates to process and thread management.",
+  "answer": [
+   "==Multitasking== is the ability of an OS to manage and execute ==multiple processes concurrently==;",
+   "on a single core this creates the ==illusion of simultaneous execution== through ==rapid context switching==;",
+   "multitasking can be ==process-level== (separate programs, each with its own memory) or ==thread-level== (several threads within one program sharing its memory);",
+   "the OS ==schedules== processes and threads, deciding which runs on the CPU and for how long;",
+   "it tracks every process (its state, priority, resources) in a ==process table==;",
+   "multitasking affects ==resource allocation and system performance==: more tasks means more ==contention== for CPU/memory and more ==context-switching overhead==;"
+  ],
+  "answer_note": "A1REV mark scheme: [1] definition; [1] illusion through rapid context switching; [1] process-level vs thread-level multitasking; [1] OS role in managing processes and threads; [1] process tables; [1] impact on resource allocation and performance. Not on the slides: threads, process tables.",
+  "sources": [
+   "INT 2-3",
+   "A1REV"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.5",
+  "command": "Explain",
+  "marks": 6,
+  "question": "Explain how operating systems manage processes, including scheduling and state management.",
+  "answer": [
+   "A ==process== is a ==program in execution== (code plus its data and resources);",
+   "the OS ==schedules== processes using ==scheduling algorithms== (e.g. round robin, priority) to decide which runs on the CPU;",
+   "each process is in a ==state==: ==new==, ==ready==, ==running==, ==blocked (waiting)== or ==terminated==;",
+   "processes ==move between states==, e.g. ready → running when scheduled, running → blocked when waiting for I/O, running → ready when pre-empted, running → terminated when finished;",
+   "the OS ==allocates resources== (memory, I/O devices) to processes;",
+   "and manages ==process priorities==, which affect how much CPU time and which resources each process gets;"
+  ],
+  "answer_note": "A1REV mark scheme: [1] what a process is; [1] scheduling algorithms; [1] process states; [1] transitions between states; [1] resource allocation; [1] priorities. Not on the slides: process states and transitions.",
+  "sources": [
+   "OS 11",
+   "OS 22",
+   "A1REV"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.5",
+  "command": "Explain",
+  "marks": 6,
+  "question": "Explain how operating systems manage CPU resources, including process scheduling and interrupt handling.",
+  "answer": [
+   "The OS ==schedules CPU time== among the various processes;",
+   "using ==scheduling algorithms== to manage process execution (e.g. ==round robin==, ==priority scheduling==);",
+   "it ==prioritizes tasks==, so critical processes get the CPU first;",
+   "it handles ==interrupt requests==: devices or processes signal the CPU when an event needs attention;",
+   "when an interrupt arrives the ==process state is saved==, the ==interrupt is processed== by its handler, then the ==process is reloaded== and continues;",
+   "so the CPU is used ==efficiently== and responds quickly to events;"
+  ],
+  "answer_note": "A1REV mark scheme: [1] schedules CPU time; [1] scheduling algorithms; [1] prioritizes tasks; [1] handles interrupt requests; [1] types of scheduling algorithm; [1] how interrupts are managed and processed.",
+  "sources": [
+   "OS 11",
+   "OS 14-18",
+   "INT 7",
+   "A1REV"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.5",
+  "command": "Explain",
+  "marks": 4,
+  "question": "A smartphone is playing music, running a navigation app and receiving messages at the same time. Explain the challenges this creates for the operating system and how it manages them.",
+  "answer": [
+   "The OS must ==schedule CPU time== so that all three apps get time (==multitasking== by switching rapidly between them);",
+   "it must give ==priority== to time-critical tasks (e.g. ==audio playback== must not stutter, navigation updates must be on time) while still being ==fair== to the messaging app;",
+   "the apps ==contend for shared resources== (CPU, RAM, network, speaker), so the OS allocates them using ==queues, locks or semaphores== and prevents any one app using too much ==memory==;",
+   "it must ==avoid deadlock== (e.g. two apps each holding one resource the other needs) and keep ==context-switching overhead== low to save CPU time and battery;"
+  ],
+  "sources": [
+   "OS 22-24",
+   "INT 2-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.5",
+  "command": "Explain",
+  "marks": 4,
+  "question": "A web server receives thousands of requests per second. Explain how task scheduling and resource allocation by its operating system affect the server's network performance and stability.",
+  "answer": [
+   "Each request is handled by a process/thread, so the OS ==schedules CPU time== between them; ==fair scheduling== means requests are answered with ==consistent response times==;",
+   "requests ==contend== for the CPU, memory, disk and network card; if the OS cannot allocate them efficiently, requests ==queue up==, causing ==delays/bottlenecks==;",
+   "the OS ==limits the memory/resources== any one process can use, so one faulty request ==cannot crash the whole server== (stability);",
+   "poor resource management could lead to ==deadlock== or excessive ==context switching==, making the server ==unresponsive==;"
+  ],
+  "answer_note": "Linking question (A1.3 to A2). Not on the slides: the web-server application.",
+  "sources": [
+   "OS 22-24"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.6",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term sensor in a control system.",
+  "answer": [
+   "A device that ==measures environmental variables== (e.g. temperature, pressure, light) and ==provides input data== to the controller;"
+  ],
+  "sources": [
+   "CTRL 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.6",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term actuator.",
+  "answer": [
+   "A device that ==performs a physical action== (e.g. a ==motor==, ==valve== or ==heater==) based on the ==controller's output==;"
+  ],
+  "sources": [
+   "CTRL 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.6",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term transducer.",
+  "answer": [
+   "A device that ==converts one form of energy to another== (e.g. ==physical to electrical signals==) for sensors or actuators;"
+  ],
+  "sources": [
+   "CTRL 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.6",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term controller in a control system.",
+  "answer": [
+   "The ==central component== (e.g. a ==microcontroller==) that ==processes inputs and generates outputs== based on a ==control algorithm==;"
+  ],
+  "sources": [
+   "CTRL 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.6",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term control algorithm.",
+  "answer": [
+   "The ==set of rules or mathematical procedures== that the ==controller== uses to ==determine the appropriate output==;",
+   "based on the ==input and feedback== it receives (the logic that drives the decision-making within the controller), e.g. a ==PID algorithm== in a thermostat;"
+  ],
+  "sources": [
+   "CTRL 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.6",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term open-loop control system.",
+  "answer": [
+   "A control system with ==no feedback==: it ==operates without monitoring the effects of its output== (e.g. a toaster running for a set time);"
+  ],
+  "sources": [
+   "CTRL 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.6",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term closed-loop control system.",
+  "answer": [
+   "A control system that uses ==feedback==: the ==output is continuously measured by sensors and compared with the desired value (set point)==;",
+   "and the ==difference (error)== is used to ==adjust the next action/output== to achieve the desired outcome;"
+  ],
+  "answer_note": "The CTRL deck has a slide on open-loop systems only; this definition follows the A1.3 mark scheme (Q1(b)) and the closed-loop examples in CTRLRW.",
+  "sources": [
+   "A13MS",
+   "CTRLRW 5-6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.6",
+  "command": "State",
+  "marks": 2,
+  "question": "State two examples of actuators.",
+  "answer": [
+   "==Motors== (e.g. a ==servo motor== adjusting a robotic arm's position);",
+   "==Valves==;",
+   "==Heaters==;"
+  ],
+  "answer_note": "Award [1] per example, up to [2].",
+  "sources": [
+   "CTRL 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.6",
+  "command": "State",
+  "marks": 2,
+  "question": "State one example of a transducer and the energy conversion it performs.",
+  "answer": [
+   "A ==thermocouple==;",
+   "converts ==heat== into an ==electrical signal== (for temperature sensing);"
+  ],
+  "sources": [
+   "CTRL 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.6",
+  "command": "Identify",
+  "marks": 3,
+  "question": "A toaster browns bread for the time set on its timer. Identify the input, the process and the output of this control system.",
+  "answer": [
+   "Input: ==setting the timer==;",
+   "Process (system): the ==toaster== heating the bread for the set time;",
+   "Output: ==toasted bread== (its colour);"
+  ],
+  "answer_note": "This is an open-loop system: the toaster does not check how brown the bread is.",
+  "sources": [
+   "CTRL 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.6",
+  "command": "Outline",
+  "marks": 3,
+  "question": "Outline the input, process and output stages of a control system.",
+  "answer": [
+   "==Input==: data or signals ==received from sensors or user interfaces== that initiate system actions (e.g. a temperature reading from a thermostat sensor);",
+   "==Process==: the ==control logic or algorithm== that processes the input data to ==determine the appropriate output==, typically executed by a ==controller== (e.g. microcontroller or CPU) using predefined rules or computations;",
+   "==Output==: ==actions or signals== generated by the system to achieve the desired effect, ==sent to actuators== or devices (e.g. activating a heater to adjust room temperature);"
+  ],
+  "sources": [
+   "CTRL 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.6",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe the role of the controller in a control system.",
+  "answer": [
+   "The controller is the ==central component== (e.g. a ==microcontroller==) that ==processes inputs== from sensors;",
+   "and ==generates outputs== (signals to actuators) based on a ==control algorithm==, e.g. a microcontroller in an autonomous vehicle processing sensor data to ==control steering==;"
+  ],
+  "sources": [
+   "CTRL 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.6",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe the role of a transducer in a control system.",
+  "answer": [
+   "A transducer ==converts one form of energy into another==;",
+   "e.g. turning a ==physical quantity into an electrical signal== so a sensor can send it to the controller (a ==thermocouple== converts heat to an electrical signal), or an electrical signal into physical movement for an actuator;"
+  ],
+  "sources": [
+   "CTRL 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.6",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe an open-loop control system, using an example.",
+  "answer": [
+   "An open-loop system has ==no feedback==;",
+   "it ==operates without monitoring the effects of its output==: it carries out a ==fixed action== whatever the result;",
+   "e.g. a ==washing machine running a fixed cycle without checking water temperature==, or a ==toaster== that heats for the time set on its timer however brown the bread is;"
+  ],
+  "sources": [
+   "CTRL 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.6",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Smart control systems can manage the temperature within a house. Describe the role of feedback in this control system.",
+  "answer": [
+   "The ==output value== (temperature) is ==continuously compared to the desired value== to produce an ==error value/difference/adjusting factor==;",
+   "the error value is ==fed back to the input==;",
+   "to ==determine the next action== / to achieve the ==pre-set temperature== in the room;",
+   "OR: a feedback system ==samples the output signal== (temperature) and feeds a sample back to the input, to ==modify the input signal== so as to increase or decrease the temperature in the house;"
+  ],
+  "answer_note": "Award [2 max].",
+  "sources": [
+   "A13QP",
+   "A13MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.6",
+  "command": "Describe",
+  "marks": 4,
+  "question": "A company sells floor-cleaning robots that clean different surfaces and avoid obstacles and stairs. Describe two types of sensors used in the floor-cleaning robots.",
+  "answer": [
+   "==Proximity/range sensors==;",
+   "which are used to determine ==how close an object is== to the sensor (so the robot can avoid obstacles);",
+   "==Tactile/contact sensors/bumpers==;",
+   "which are used to determine whether ==contact is made== between the sensor and another object;",
+   "==Optical sensors/photocells==;",
+   "which are used to ==detect the presence or absence of objects== (e.g. the edge of stairs);",
+   "==Force sensors==;",
+   "which indicate the ==magnitude of the force== with the object;"
+  ],
+  "answer_note": "Mark as [2] and [2]: [1] for naming a sensor and [1] for describing it. The mark scheme also accepts touch sensors, machine vision, and sensors for temperature, fluid pressure/flow, voltage.",
+  "sources": [
+   "A13QP",
+   "A13MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.6",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between open-loop and closed-loop control systems.",
+  "answer": [
+   "An ==open-loop== system has ==no feedback==, whereas a ==closed-loop== system ==feeds the output back== to the controller;",
+   "an open-loop system ==does not monitor the effects of its output== (runs a fixed action, e.g. a timed cycle), whereas a closed-loop system ==continuously measures the output with sensors and compares it with the desired value==;",
+   "so an open-loop system ==cannot correct errors== caused by changing conditions, whereas a closed-loop system ==adjusts its output== to reach/maintain the set point;"
+  ],
+  "sources": [
+   "CTRL 3",
+   "A13MS",
+   "CTRLRW 5-6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.6",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between a sensor and an actuator.",
+  "answer": [
+   "A ==sensor== is an ==input== device that ==measures environmental variables== (e.g. temperature, light) and ==sends data to the controller==, whereas an ==actuator== is an ==output== device that ==performs a physical action== (e.g. motor, valve, heater);",
+   "a sensor ==gathers information== about the environment, whereas an actuator ==carries out the controller's decisions== based on that information;"
+  ],
+  "sources": [
+   "CTRL 4-5",
+   "AV 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.6",
+  "command": "Construct",
+  "marks": 5,
+  "question": "A greenhouse must be kept at 25 °C. Construct a labelled block diagram, described in words, of a closed-loop control system for the greenhouse, showing the input, controller, actuator, output and feedback path.",
+  "answer": [
+   "==Input==: the ==set point== (25 °C) entered by the user, and the reading from a ==temperature sensor==;",
+   "the analogue sensor signal passes through an ==ADC== to the ==controller (microcontroller)==;",
+   "the controller runs the ==control algorithm==: it ==compares== the measured temperature with 25 °C to find the ==error==;",
+   "the controller sends a signal to the ==actuators==: switch the ==heater== on if too cold, or open the ==window motor/fan== if too hot;",
+   "==Output==: the greenhouse temperature changes;",
+   "==Feedback path==: the temperature sensor ==measures the new temperature== and sends it back to the controller, and the ==loop repeats continuously==;"
+  ],
+  "answer_note": "Award [1] per correctly placed and linked component, up to [5]. Diagram: set point → controller → actuator (heater/fan) → greenhouse temperature (output) → sensor → (ADC) → back to controller.",
+  "sources": [
+   "CTRL 2-6",
+   "A13MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.6",
+  "command": "Explain",
+  "marks": 3,
+  "question": "A floor-cleaning robot is controlled by a processor that uses sensors so it can move safely. Explain the function of an output transducer in this situation.",
+  "answer": [
+   "An output transducer is a device that ==accepts a (digital) signal from the processor==;",
+   "and ==turns it into a physical movement==;",
+   "to make the floor-cleaning robot ==move in different directions== (e.g. turn away from an obstacle or the top of the stairs);"
+  ],
+  "sources": [
+   "A13QP",
+   "A13MS",
+   "CTRL 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.6",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why analogue-to-digital and digital-to-analogue conversion are often needed in a control system.",
+  "answer": [
+   "Sensors such as pressure/temperature sensors produce ==analogue signals== (a continuously varying value);",
+   "the controller/processor can only process ==digital data==, so an ==analogue-to-digital converter (ADC)== converts the sensor readings before processing;",
+   "the processor's output is ==digital==, so a ==digital-to-analogue converter (DAC)== may be needed to convert it to an analogue signal for an ==actuator== (e.g. to vary a motor's speed);"
+  ],
+  "answer_note": "Not on the slides: the DAC point (CTRLRW 6-7 and the mark scheme only describe the ADC for sensor input).",
+  "sources": [
+   "CTRLRW 6-7",
+   "A13MS"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.6",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a closed-loop system can maintain a desired room temperature more reliably than an open-loop system.",
+  "answer": [
+   "A closed-loop system ==measures the actual temperature with a sensor== and ==compares it with the desired value==;",
+   "so it can ==detect any difference (error)== caused by changing conditions (e.g. a window opened, the sun coming out) and ==adjust the heater/air conditioner== to correct it;",
+   "an open-loop system ==does not monitor its output==, so it runs its fixed action regardless and ==cannot correct== the temperature if conditions change;"
+  ],
+  "sources": [
+   "CTRL 3",
+   "A13MS",
+   "CTRLRW 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.6",
+  "command": "Explain",
+  "marks": 4,
+  "question": "One slide describes a washing machine as an open-loop system, while another describes it as a closed-loop system. Explain how a washing machine could be either.",
+  "answer": [
+   "==Open-loop==: a washing machine that runs a ==fixed cycle== (fixed times for filling, heating, washing) ==without checking water temperature==;",
+   "it has ==no feedback==, so it does not know whether the water actually reached the right temperature or level;",
+   "==Closed-loop==: a washing machine that uses ==sensors== to ==monitor water intake and temperature==, keeping the temperature ==between preset values==;",
+   "its controller ==compares the readings with the preset values== and adjusts the ==valve/heater== (feedback), so the result is controlled whatever the starting conditions;"
+  ],
+  "sources": [
+   "CTRL 3",
+   "CTRLRW 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.6",
+  "command": "Explain",
+  "marks": 6,
+  "question": "Explain how a controller functions within a control system, using a real-world application.",
+  "answer": [
+   "A controller is a ==device or software== (e.g. a ==microcontroller==) that ==processes inputs from sensors==;",
+   "it ==sends signals to actuators== based on a ==control algorithm==;",
+   "it ensures that processes ==follow predetermined instructions/algorithms==;",
+   "Example (home thermostat): the controller receives the ==room temperature== from a temperature sensor and the ==desired temperature== from the user's buttons/touchscreen;",
+   "its algorithm ==compares the two values==: if the room is colder than desired it signals the ==actuator== to make the vent air warmer, if warmer it makes the air colder;",
+   "the sensor keeps measuring the result and the controller ==repeats the comparison continuously== (feedback), so the room stays at the desired temperature;"
+  ],
+  "answer_note": "A1REV mark scheme: [1] controller processes inputs from sensors; [1] sends signals to actuators based on a control algorithm; [1] processes follow predetermined instructions; up to [3] for an example (the mark scheme's example is a programmable logic controller (PLC) coordinating machinery on a manufacturing assembly line from sensor inputs).",
+  "sources": [
+   "CTRL 4",
+   "CTRLRW 3",
+   "A1REV"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.6",
+  "command": "Discuss",
+  "marks": 6,
+  "question": "Discuss the importance of control algorithms in managing the operations of control systems, with an example of how they are used in practice.",
+  "answer": [
+   "A control algorithm is the ==set of rules or mathematical procedures== (logic) that determines the system's ==outputs==;",
+   "it ==processes the inputs== (and feedback) to make the system's response ==match the desired outcome==;",
+   "it is important for keeping the system ==stable and efficient==: a poor algorithm could overshoot, oscillate or waste energy;",
+   "Example: a ==PID (Proportional-Integral-Derivative)== algorithm in a home heating thermostat;",
+   "it ==adjusts the heating output== according to how far the temperature is from the set point and how it is changing, to ==minimize temperature fluctuations==;",
+   "and so ==optimizes energy use==, rather than simply switching the heater fully on/off;"
+  ],
+  "answer_note": "A1REV mark scheme: [1] definition; [1] processes inputs to match the desired outcome; [1] maintaining stability and efficiency; [3] for a detailed example (PID control in home heating). Not on the slides: how PID works (CTRL 6 only names it).",
+  "sources": [
+   "CTRL 6",
+   "A1REV"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.7",
+  "command": "State",
+  "marks": 3,
+  "question": "State three types of sensor used in autonomous vehicles.",
+  "answer": [
+   "==Cameras==;",
+   "==LiDAR== (measures distances to objects);",
+   "==Radar== (millimetre-wave / short- and medium-range radar);",
+   "==Ultrasonic sensors==;",
+   "==Location (GPS)== / ==speed== sensors;"
+  ],
+  "answer_note": "Award [1] per sensor, up to [3].",
+  "sources": [
+   "AV 1-2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.7",
+  "command": "State",
+  "marks": 2,
+  "question": "A business wants lights that switch on only if the level of light is below a specific reading and there are people in the room. State two types of sensor that are required to control the lighting to ensure it switches on when it is required.",
+  "answer": [
+   "==Light sensor==;",
+   "==Infra-red/motion sensor==;"
+  ],
+  "sources": [
+   "A13QP",
+   "A13MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.7",
+  "command": "Identify",
+  "marks": 4,
+  "question": "Identify two inputs and two outputs of the control system in an autonomous vehicle.",
+  "answer": [
+   "Inputs: ==images of the environment from cameras==; ==speed of the vehicle==; ==LiDAR distances==; ==location of the car==; ==destination==;",
+   "Outputs: ==acceleration/deceleration==; ==direction to steer the wheels==; ==braking==; ==lights on/off==; ==representation of the surroundings shown to the driver==;"
+  ],
+  "answer_note": "Award [1] per input and [1] per output, up to [2] each.",
+  "sources": [
+   "AV 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.7",
+  "command": "Identify",
+  "marks": 3,
+  "question": "A home thermostat controls an air-conditioning unit. Identify the sensor, the user input device and the actuator in this system.",
+  "answer": [
+   "Sensor: a ==temperature sensor== that detects the ==ambient temperature==;",
+   "User input: ==buttons/touchscreen== to enter the ==desired temperature==;",
+   "Actuator: the ==motor driving the compressor== in the air-conditioning unit, which adjusts the temperature of the air leaving it;"
+  ],
+  "sources": [
+   "CTRLRW 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.7",
+  "command": "Identify",
+  "marks": 1,
+  "question": "A company's headquarters uses swipe-card readers to stop unauthorized access. Identify one alternative computerized method that could be used in place of the swipe-card readers.",
+  "answer": [
+   "Any ==biometric device== (==fingerprint== scanner, ==eye/iris scanner==);",
+   "==PIN pads/keypads== on doors;",
+   "==Smartphone access== (cloud-based) / mobile access control;"
+  ],
+  "answer_note": "Award [1] for one method.",
+  "sources": [
+   "A13QP",
+   "A13MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.7",
+  "command": "Outline",
+  "marks": 5,
+  "question": "Smart control systems can manage the temperature within a house. Outline the steps involving the sensor, processor and output transducer to manage the temperature in the house.",
+  "answer": [
+   "A ==pre-set value of temperature is stored== / the user inputs a ==desired temperature==;",
+   "the ==sensor measures/detects the temperature==;",
+   "and it (regularly) ==sends the temperature readings to the microprocessor==;",
+   "the microprocessor ==compares the actual readings with the pre-set temperature==;",
+   "if the temperature is ==above or below the pre-set temperature== (too hot or too cold);",
+   "then the microprocessor ==sends a signal to the output transducer== to ==adjust the temperature== accordingly;",
+   "these steps are ==(continuously) repeated== in a cycle;"
+  ],
+  "answer_note": "Award [5 max]. Award [1 max] for AD and/or DA conversion, if explained in the response.",
+  "sources": [
+   "A13QP",
+   "A13MS",
+   "CTRLRW 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.7",
+  "command": "Outline",
+  "marks": 4,
+  "question": "A company is turning its office building into a smart building that can control the opening and closing of its doors. Outline two other operations that can be controlled by a smart building.",
+  "answer": [
+   "==Heating/air conditioning== controlled;",
+   "helps ==lower energy bills== / increases the ==comfort== of the occupants;",
+   "==Security system==;",
+   "==locking/unlocking doors== for authorised or unauthorised employees / opening and closing windows;",
+   "==Sprinkler system==;",
+   "monitored for ==fire safety==;",
+   "==Lighting/monitoring the environment==;",
+   "e.g. lights can be ==turned off if outdoor light is bright enough== for indoor working;",
+   "==Electrical system==;",
+   "the ==consumed electrical power== and the state of main switches can be monitored/controlled;",
+   "==Monitoring/controlling pressure/humidity==;",
+   "if values ==exceed defined limits==, an ==alarm== is generated;"
+  ],
+  "answer_note": "Mark as [2] and [2]: [1] for the operation and [1] for the outline. The mark scheme also accepts monitoring the hot water system (temperature and pump control) and rewards other suitable answers.",
+  "sources": [
+   "A13QP",
+   "A13MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.7",
+  "command": "Outline",
+  "marks": 2,
+  "question": "The lights in a room are switched off when the room has been unoccupied for at least five minutes. Outline how the system will prevent the lights from being switched off too quickly when it thinks the room is unoccupied.",
+  "answer": [
+   "A ==timer== (set to 5 minutes) is used;",
+   "when ==no presence/motion is detected==, the ==timer is started== but the lights ==remain on==;",
+   "when the timer ==reaches 5 minutes== the lights switch off, ==if no further presence is detected== (any movement resets the timer);"
+  ],
+  "answer_note": "Award [2 max]. The mark scheme says the timer starts \"if the light level is found to be below the pre-set value\"; this looks like an error: it is the absence of motion/presence that starts the timer.",
+  "sources": [
+   "A13QP",
+   "A13MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.7",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the three main types of actuators in an autonomous vehicle.",
+  "answer": [
+   "==Steering actuators==: adjust the ==steering angle==;",
+   "==Braking actuators==: apply the ==brakes automatically==;",
+   "==Acceleration actuators==: control the ==throttle==;"
+  ],
+  "answer_note": "Actuators physically control the vehicle after the sensors detect road conditions, obstacles or traffic.",
+  "sources": [
+   "AV 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.7",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the four types of algorithm used in an autonomous vehicle's control system.",
+  "answer": [
+   "==Perception==: process raw sensor data (cameras, LiDAR, radar) to ==detect, classify and track objects== and road features;",
+   "==Localisation==: estimate the vehicle's ==precise position and orientation== within a map by ==fusing sensor data with prior map information==;",
+   "==Planning==: compute a ==safe, efficient trajectory== from the current state to the goal, ==avoiding obstacles and obeying rules==;",
+   "==Control==: convert the planned trajectory into ==low-level steering, throttle and braking commands== that physically drive the vehicle;"
+  ],
+  "sources": [
+   "AV 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.7",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the types of sensor used in an automatic irrigation control system.",
+  "answer": [
+   "==Soil moisture sensors== measure the ==volumetric water content== of the soil;",
+   "==Rain/humidity/temperature sensors== check the weather for ==precipitation or freezing temperatures== (or the controller retrieves ==weather data== through an internet connection);",
+   "==Flow sensors== detect possible ==leaks or bursts== in the pipes by measuring the ==speed of the flow of water==;"
+  ],
+  "sources": [
+   "CTRLRW 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.7",
+  "command": "Describe",
+  "marks": 3,
+  "question": "A computerized security system uses fingerprint scanners instead of swipe cards on each door. Describe how this method functions.",
+  "answer": [
+   "The employee's ==fingerprint is scanned== (or a camera scans the iris);",
+   "a ==database stores== the scanned fingerprint/iris image of each employee and the ==rooms they are allowed to access==;",
+   "the computer ==compares the scanned image to the images stored in the database==;",
+   "if a match is ==found== (and the room is allowed), the employee is ==allowed to enter== (the door is unlocked);"
+  ],
+  "answer_note": "Award [3 max]. The answer should match the method identified (e.g. iris scan, PIN pad, smartphone access).",
+  "sources": [
+   "A13QP",
+   "A13MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.7",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the stages of the feedback cycle in an automatic door system.",
+  "answer": [
+   "==Sensors detect motion, door position and obstacles== near the door, and the data is sent to the ==control unit==;",
+   "the system ==compares the sensor data with preset values== and the control system ==determines the next action==;",
+   "the ==motor (actuator)== opens, stops or closes the door;",
+   "the ==door position sensor sends the updated status back== to the system (feedback), so it knows when the door is fully open/closed or if an obstacle is in the way;"
+  ],
+  "sources": [
+   "CTRLRW 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.7",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between open-loop and closed-loop traffic signal control systems.",
+  "answer": [
+   "An ==open-loop== system has ==no buttons or sensors==: the lights change ==after set intervals==, ==not depending on any inputs==, whereas a ==closed-loop== system uses ==sensors/buttons== whose readings affect when the lights change;",
+   "in the open-loop system the ==microprocessor just sends timed signals== to the lights, whereas in a closed-loop system ==pressure sensors under the road== send a continuous stream of analogue data (converted to ==digital==) which the microprocessor ==compares with a set value==;",
+   "so an open-loop system ==cannot respond to traffic==, whereas a closed-loop system changes the lights ==when traffic builds up== (the value surpasses the set value) or when a ==pedestrian presses the button==, letting the other lane/pedestrians go;"
+  ],
+  "sources": [
+   "CTRLRW 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.7",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between a centralized control system and a distributed control system for managing the temperature of a house.",
+  "answer": [
+   "A ==centralized== system is ==controlled by a single processor== at a central point, whereas a ==distributed== system is ==controlled by a collection of independent processors== (e.g. one per room/unit);",
+   "a centralized system is ==easier to use== (one control point) and ==more cost-efficient for small systems== such as a house, whereas a distributed system has a ==low cost/benefit ratio== for small systems;",
+   "in a centralized system a ==local failure usually stops the whole system== (no other node can respond), whereas in a distributed system ==all other processes continue to work==;",
+   "a centralized system usually needs ==downtime to expand or modify==, whereas a distributed system is ==easier to modify/upgrade without disturbing other processes== and allows ==individual control of settings in each room==;"
+  ],
+  "answer_note": "Award [2 max] for points about the centralized system and [2 max] for the distributed system. The past paper asks \"Compare and contrast\", which the 2027 guide does not use here; its mark scheme rewards differences (Distinguish). A similarity both share: both use sensors, a processor/controller and actuators to keep the temperature at the set value.",
+  "sources": [
+   "A13QP",
+   "A13MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.7",
+  "command": "Construct",
+  "marks": 5,
+  "question": "For the pipeline leak-detection system, construct a system flowchart (described in words) to represent the process.",
+  "context": "The process of detecting leaks is carried out by sensors which continuously monitor changes in the flow and pressure of the liquids in the pipes. This data is processed on a computer in the office. If any of the sensor values are outside the acceptable parameters stored on a disk in the office, the following error routines are performed: an alarm is sounded on the computer at the office; an email message is sent to managers in the Head Office.",
+  "answer": [
+   "==Sensor input==: flow and pressure readings from the sensors along the pipeline (input symbol);",
+   "==Manual input and validation/configuration==: the acceptable parameters are entered and checked (manual input symbol);",
+   "a ==disk== (storage symbol) ==holding the acceptable parameters==;",
+   "a ==monitoring process== that ==checks whether the input values exceed the allowed range== (process box and decision), looping back to keep monitoring if they are within range;",
+   "==Error routines performed== if out of range: ==sound the alarm== on the office computer and ==send an email== to managers in the Head Office (output symbols);"
+  ],
+  "answer_note": "Award [1] each for: sensor input; manual input and validation/configuration; a disk holding data; a monitoring process/check against the allowed range; error routines performed.",
+  "sources": [
+   "A13QP",
+   "A13MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.7",
+  "command": "Explain",
+  "marks": 6,
+  "question": "Explain how an autonomous vehicle uses its control system to avoid an obstacle in the road.",
+  "answer": [
+   "==Sensors== (cameras, LiDAR, radar, ultrasonic) continuously gather data about the surroundings, plus the car's ==speed== and ==location==;",
+   "==perception algorithms== process the raw sensor data to ==detect, classify and track== the obstacle;",
+   "==localisation algorithms== work out the car's ==precise position and orientation== on the map;",
+   "==planning algorithms== compute a ==safe trajectory== around the obstacle (or a decision to stop), obeying the rules of the road;",
+   "==control algorithms== convert the plan into ==steering, throttle and braking commands== sent to the ==steering, braking and acceleration actuators==;",
+   "the sensors keep measuring the result (==feedback==), so the controller ==continuously updates== its actions until the obstacle has been passed;"
+  ],
+  "answer_note": "Award [1] per point, up to [6].",
+  "sources": [
+   "AV 1-4",
+   "CTRL 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.7",
+  "command": "Explain",
+  "marks": 5,
+  "question": "Explain how an automatic elevator controller uses a control system to move passengers between floors.",
+  "answer": [
+   "Inputs: ==button presses== (inside the lift and on each floor), a ==position sensor== (which floor the lift is at), a ==door sensor== and a ==load (weight) sensor==;",
+   "the controller ==schedules a route== from all the button inputs and decides the ==direction== to move (up or down);",
+   "before moving it ==checks the doors== (open, closed or obstructed) and the ==weight limit==, for safety;",
+   "outputs: ==elevator motor control== moves the lift up/down, and the ==door motor control== opens/closes the doors;",
+   "the ==position sensor feeds back== the lift's current floor, so the controller knows when to ==stop at the right floor== and open the doors (closed loop);"
+  ],
+  "answer_note": "Award [1] per point, up to [5].",
+  "sources": [
+   "CTRLRW 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.7",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how an automatic washing machine uses a closed-loop control system during a wash cycle.",
+  "answer": [
+   "Inputs: the user selects the ==time/preset washing cycle== and loads the clothes;",
+   "the controller manages ==water intake==: a ==water-level sensor== reading is compared with the required level, and the ==inlet valve== is closed when it is reached;",
+   "it keeps the ==temperature between preset values==: a ==temperature sensor== is compared with the setting and the ==heater== is switched on/off accordingly;",
+   "it manages how ==detergent is mixed== with the clothes so the ==right amount== is used; at the end it outputs a ==sound/message== to say it has finished;"
+  ],
+  "answer_note": "Not on the slides: the specific sensors and actuators (water-level sensor, temperature sensor, inlet valve, heater); CTRLRW 5 only says what the closed-loop system manages.",
+  "sources": [
+   "CTRLRW 5"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.3.7",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how a pedestrian crossing button works as part of a traffic signal control system.",
+  "answer": [
+   "The pedestrian ==presses the button== (input);",
+   "the ==microprocessor detects the signal== (e.g. as an ==interrupt==) and ==sends a signal to the traffic light controller==;",
+   "the ==traffic lights change colour== to stop the traffic and allow the pedestrian to cross, then return to the normal sequence;"
+  ],
+  "sources": [
+   "CTRLRW 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.7",
+  "command": "Explain",
+  "marks": 5,
+  "question": "Explain how an automatic irrigation control system keeps plants correctly watered.",
+  "answer": [
+   "==Soil moisture sensors== measure the water content of the soil, and ==rain/humidity/temperature sensors== (or online ==weather data==) check the weather;",
+   "the ==analogue== sensor signals are converted to ==digital== by an ==ADC== and sent to the ==controller==;",
+   "the controller (e.g. a ==smart controller== using real-time local weather data) ==compares the readings with set values== to decide how much to water;",
+   "it sends signals to the ==actuators (valves)==: if the soil water content ==exceeds the set value== or ==rain/high humidity== is detected, the ==valve is closed== to prevent drowning the plants; if the soil is too dry, the valve is opened;",
+   "==flow sensors== detect ==leaks or bursts==, and the sensors keep feeding back new readings so the watering is ==continuously adjusted==;"
+  ],
+  "answer_note": "Award [1] per point, up to [5].",
+  "sources": [
+   "CTRLRW 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.7",
+  "command": "Explain",
+  "marks": 5,
+  "question": "Explain how a home security system uses control system components to protect a house.",
+  "answer": [
+   "==Sensors== monitor conditions such as ==motion, smoke and carbon monoxide==;",
+   "the ==user settings== (what to do when something happens) are also inputs;",
+   "the ==controller's control algorithm checks each sensor output constantly== and compares it with the user's settings, e.g. motion detected inside the house while the alarm is set;",
+   "it sends signals to ==actuators== that ==lock doors==, ==trigger an alarm== (siren/lights) or ==move cameras==, alerting the homeowners to an intruder;",
+   "==feedback cycle==: when ==motion is no longer detected== for some time, the controller ==turns the alarm off==;"
+  ],
+  "answer_note": "Award [1] per point, up to [5].",
+  "sources": [
+   "CTRLRW 8-9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.7",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how a smart building can control the opening and closing of all its doors. You should refer to sensors, processors and output transducers.",
+  "answer": [
+   "==Electromagnetic sensors== detect if a door is opened/closed (or ==proximity/movement sensors== detect people approaching the door);",
+   "the ==sensor data is transmitted to the processor==;",
+   "the processor ==determines whether any action should be taken== (if a change in the state is detected, action is needed);",
+   "then the processor ==sends a signal== (which door to open/close, how long to keep it open) ==to the output transducer/actuator==;",
+   "which ==opens/closes the door==;",
+   "the whole process is ==continually repeated==;"
+  ],
+  "answer_note": "Award [4 max].",
+  "sources": [
+   "A13QP",
+   "A13MS",
+   "CTRLRW 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.7",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why transforming an office into a smart building will be beneficial for the company.",
+  "answer": [
+   "==Energy savings==;",
+   "through the use of ==optimal start/stop==;",
+   "which allows the building automation system to ==learn==, for example, when it should bring the air conditioning online for a particular zone;",
+   "OR: ==improved asset performance==;",
+   "which ==reduces energy use== / optimizes how space is used;",
+   "and ==minimizes the environmental impact== of buildings;"
+  ],
+  "answer_note": "Award [3 max]. The mark scheme also accepts productivity gains, reduced heating costs, improved building operations, support for sustainability and better decision-making.",
+  "sources": [
+   "A13QP",
+   "A13MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.7",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how the lighting system makes use of the data it receives from the sensors to determine when to switch the lights on.",
+  "context": "The lights will only be switched on if the level of light is below a specific reading and there are people in the room.",
+  "answer": [
+   "The sensors ==send data to the processor continuously==;",
+   "the data received from the sensors is ==converted to digital== (using an ==analogue-to-digital converter==);",
+   "the readings are ==compared to pre-set values== in the controller/system;",
+   "if the ==light level is below the pre-set value== and a ==presence is detected== in the room;",
+   "a ==signal is sent to the actuator== to ==turn on the lights==;"
+  ],
+  "answer_note": "Award [4 max].",
+  "sources": [
+   "A13QP",
+   "A13MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.7",
+  "command": "Explain",
+  "marks": 3,
+  "question": "An oil and gas company monitors thousands of kilometres of sub-sea pipeline with a computer control system that can detect leaks. Explain the environmental benefit of using a computer control system to monitor the pipeline.",
+  "answer": [
+   "==Leaks== (depending on severity) could cause ==pollution== / environmental damage;",
+   "a computer control system can ==react quickly== / turn appropriate devices on and off ==immediately==, many times in a short interval;",
+   "computer control systems are ==very reliable==: they do not get tired or lose concentration and can operate ==24 hours a day, 7 days a week== (increased safety);",
+   "and they are ==reasonably cheap to run== compared with the cost of situations that harm the environment and human health;"
+  ],
+  "answer_note": "Award [3 max].",
+  "sources": [
+   "A13QP",
+   "A13MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.7",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain the relationship between the sensors, output transducers and processor in this pipeline leak-detection system.",
+  "context": "An oil and gas company monitors its sub-sea pipeline with a computer control system. Sensors continuously monitor changes in the flow and pressure of the liquids in the pipes. The data is processed on a computer in the office. If any sensor value is outside the acceptable parameters stored on a disk in the office, an alarm is sounded on the office computer and an email message is sent to managers in the Head Office.",
+  "answer": [
+   "==Input from the flow/pressure sensors is analogue==;",
+   "==AD (analogue-to-digital) converters== are used to convert this analogue data into ==digital== form;",
+   "the ==processor performs logical and arithmetical operations== (compares the readings with the acceptable parameters);",
+   "the result of processing is ==digital==, so it is converted by a ==DA (digital-to-analogue) converter== into analogue form;",
+   "this signal is sent to the ==output transducers== (devices that ==convert energy from one form to another==), e.g. the ==alarm sounds== in the office;"
+  ],
+  "answer_note": "Award [4 max]. The mark scheme says the digital result is converted \"by AD convertors\" into analogue form; this should be DA (digital-to-analogue) converters.",
+  "sources": [
+   "A13QP",
+   "A13MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.3.7",
+  "command": "Discuss",
+  "marks": 6,
+  "question": "Discuss the use of control systems in autonomous vehicles.",
+  "answer": [
+   "Benefit: sensors (cameras, LiDAR, radar) ==monitor the surroundings continuously== in all directions and never get tired or distracted;",
+   "Benefit: the control system can ==react faster than a human==, applying brakes/steering through ==actuators== within milliseconds, which could ==reduce accidents==;",
+   "Benefit: planning algorithms can choose ==efficient routes and smooth driving==, saving fuel and reducing congestion;",
+   "Limitation: sensors can be affected by ==bad weather, dirt or poor road markings==, so perception may ==misclassify== objects;",
+   "Limitation: algorithms may not handle ==unexpected situations== a human would understand, and errors are ==safety-critical== (who is ==responsible== after a crash?);",
+   "Conclusion: control systems make autonomous vehicles possible and can improve safety, but because failures can cause harm they need ==extensive testing==, ==redundant sensors== and (for now) ==human supervision==;"
+  ],
+  "answer_note": "Not on the slides: the benefits and limitations (AV 1-4 describe the components and algorithms only). Links to the TOK question \"To what extent should computer systems not cause harm?\".",
+  "sources": [
+   "AV 1-4"
+  ],
+  "beyond_slides": true
+ }
+]

@@ -1,0 +1,1809 @@
+[
+ {
+  "statement": "A3.4.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term NoSQL database.",
+  "answer": [
+   "A database ==designed to handle large volumes of data and diverse data types==...",
+   "...that is ==structured differently from relational databases== (not tables with a fixed schema), e.g. key-value, document, columnar or graph."
+  ],
+  "sources": [
+   "ALT 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term cloud-based database.",
+  "answer": [
+   "A database system that ==follows a traditional structure== but is ==hosted on a remote computing platform== (the cloud, e.g. as PaaS)...",
+   "...so it can be ==accessed across the globe== and ==scale dynamically== depending on user requirements."
+  ],
+  "sources": [
+   "ALT 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term spatial database.",
+  "answer": [
+   "A database ==optimized to store and query data related to objects in space==...",
+   "...including ==points, lines, polygons, 3D shapes and coordinates== (with spatial data types, spatial indexes and geometric functions)."
+  ],
+  "sources": [
+   "ALT 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term in-memory database.",
+  "answer": [
+   "A database that ==stores data entirely in the main memory (RAM)== rather than on disk...",
+   "...providing ==extremely fast read and write operations==."
+  ],
+  "sources": [
+   "ALT 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.1",
+  "command": "List",
+  "marks": 4,
+  "question": "List the four types of NoSQL database.",
+  "answer": [
+   "==Key-value== databases",
+   "==Document== databases",
+   "==Columnar== databases",
+   "==Graph== databases"
+  ],
+  "sources": [
+   "ALT 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.1",
+  "command": "Identify",
+  "marks": 5,
+  "question": "Identify the most suitable database model (relational, NoSQL document, NoSQL graph, cloud, spatial or in-memory) for each scenario.",
+  "context": "(a) A food-delivery app that finds the nearest restaurants and plans routes.\n(b) A social media platform storing who follows whom.\n(c) An online game showing a live leaderboard.\n(d) An e-commerce site whose products (books, laptops, clothes) each have different attributes.\n(e) A small SaaS start-up whose number of users may grow very quickly worldwide.",
+  "answer": [
+   "(a) ==Spatial== – stores and queries locations, routes and distances (points, lines, coordinates).",
+   "(b) ==NoSQL graph== – data is highly ==interconnected== (users and their follower relationships = nodes and edges).",
+   "(c) ==In-memory== – ==real-time== leaderboard needs ==extremely fast reads and writes==.",
+   "(d) ==NoSQL document== – products have ==varied attributes==, needing a ==flexible schema==.",
+   "(e) ==Cloud== – a SaaS start-up needs ==global access== and ==dynamic scaling== without running its own servers (managed service)."
+  ],
+  "sources": [
+   "ALT 3-8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how a key-value database stores data.",
+  "answer": [
+   "Data is stored as ==simple key-value pairs==...",
+   "...where each ==key uniquely identifies a value== (the value is retrieved by looking up its key, e.g. a session ID → shopping cart)."
+  ],
+  "sources": [
+   "ALT 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how a document database stores data.",
+  "answer": [
+   "Data is stored as ==semi-structured documents== (e.g. ==JSON, BSON==)...",
+   "...allowing ==nested data== and ==flexible schemas== (each document can have different fields)."
+  ],
+  "sources": [
+   "ALT 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how a columnar database stores data.",
+  "answer": [
+   "Data is stored ==in columns rather than rows==...",
+   "...which is ==optimized for analytical queries on specific columns== (e.g. totalling one column over millions of records)."
+  ],
+  "sources": [
+   "ALT 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how a graph database stores data.",
+  "answer": [
+   "Data is stored as ==nodes (entities)== and ==edges (relationships)==...",
+   "...making it ==optimized for interconnected data== (e.g. friends of friends in a social network)."
+  ],
+  "sources": [
+   "ALT 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.1",
+  "command": "Outline",
+  "marks": 4,
+  "question": "Outline four benefits of NoSQL databases.",
+  "answer": [
+   "==Scalability==: designed for ==horizontal scaling==, distributing data across multiple servers (==sharding, replication==), e.g. Cassandra handles petabytes of IoT data.",
+   "==Flexibility==: ==schema-less or flexible schemas== adapt to changing data structures ==without costly migrations==, e.g. MongoDB storing varied document formats.",
+   "==Big data==: handles large volumes of ==unstructured or semi-structured data== efficiently, e.g. HBase for real-time analytics.",
+   "==Schema changes==: fields can be ==added or removed dynamically without downtime==, e.g. adding a location field to a MongoDB document."
+  ],
+  "sources": [
+   "ALT 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.1",
+  "command": "Outline",
+  "marks": 4,
+  "question": "Outline four limitations of NoSQL databases.",
+  "answer": [
+   "==Consistency==: many prioritize availability and partition tolerance, ==sacrificing immediate consistency for eventual consistency== (CAP theorem).",
+   "==Complexity==: managing distributed systems and eventual consistency ==increases operational complexity==.",
+   "==Maturity==: ==fewer established tools and less community support== than relational databases.",
+   "==Standardization==: ==no universal query language like SQL==; each type uses proprietary APIs/query methods.",
+   "==Querying==: ==limited support for complex relational queries (e.g. joins)==."
+  ],
+  "answer_note": "Award [1] per limitation, up to [4].",
+  "sources": [
+   "ALT 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe a cloud-based database, including one limitation.",
+  "answer": [
+   "A database with a ==traditional structure== that is ==hosted on a remote computing platform== (e.g. provided as ==PaaS==/a managed service).",
+   "It can be ==accessed across the globe== and can ==scale dynamically== according to user requirements.",
+   "Limitation: access is ==through a network==, which may create a ==bottleneck (latency)== and ==slow down service==."
+  ],
+  "sources": [
+   "ALT 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe a spatial database, including one limitation.",
+  "answer": [
+   "It is optimized to ==store and query data about objects in space== – points, lines, polygons, 3D shapes, coordinates.",
+   "It supports ==spatial data types==, ==spatial indexes== and ==geometric functions==, and is used for ==GIS==, location-based services and mapping.",
+   "Limitation: it uses ==complex data types and queries== that ==require specialized knowledge or experts==."
+  ],
+  "sources": [
+   "ALT 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe an in-memory database, including one limitation.",
+  "answer": [
+   "Data is stored ==entirely in main memory (RAM)== rather than on disk, giving ==extremely fast read/write== and transaction processing (==low latency==).",
+   "It is used for ==real-time analytics, caching and gaming== applications.",
+   "Limitation: RAM is ==volatile==, so ==if the database crashes, all data is lost==; ==NVRAM== can help but supports only a ==limited number of read/write cycles==."
+  ],
+  "answer_note": "The slide says in-memory databases “have low latency for read and write operations” as if it were a drawback; low latency is a benefit (it means fast access).",
+  "sources": [
+   "ALT 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.1",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between relational databases and NoSQL databases.",
+  "answer": [
+   "Relational databases store data in ==tables with a predefined (rigid) schema==...",
+   "...whereas NoSQL databases use ==key-value, document, columnar or graph== structures with ==flexible or no schemas==.",
+   "Relational databases use ==SQL== and support ==complex joins== and ==immediate consistency (ACID)==...",
+   "...whereas NoSQL has ==no standard query language==, ==limited joins==, often ==eventual consistency==, but ==scales horizontally== for big data."
+  ],
+  "sources": [
+   "ALT 3-5",
+   "DBF 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.1",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between horizontal scaling and vertical scaling.",
+  "answer": [
+   "==Horizontal scaling== adds ==more servers/nodes== and ==distributes data across them== (e.g. sharding)...",
+   "...whereas ==vertical scaling== makes ==one server more powerful== (more CPU, RAM, storage)."
+  ],
+  "answer_note": "Not on the slides: the slides mention horizontal scaling but not vertical scaling.",
+  "sources": [
+   "ALT 4",
+   "DIST 7"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A3.4.1",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between an in-memory database and a traditional disk-based database.",
+  "answer": [
+   "An ==in-memory database== keeps all data in ==RAM==, so reads/writes are ==extremely fast==, but data is ==lost if it crashes== (volatile)...",
+   "...whereas a ==disk-based database== stores data on ==disk==, which is ==slower== but ==non-volatile== (data survives a crash/power loss)."
+  ],
+  "sources": [
+   "ALT 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why NoSQL databases scale more easily than relational databases.",
+  "answer": [
+   "NoSQL databases are ==designed for horizontal scaling==: data is ==distributed across many servers== (==sharding==) and ==copied== (==replication==).",
+   "Records are ==self-contained== (e.g. documents or key-value pairs) and ==joins are rarely needed==, so data can be split without slow cross-server joins.",
+   "So more servers can simply be added as data grows (e.g. ==Cassandra== scaling to ==petabytes== for IoT), unlike relational databases where ==joins and indexing== become slow at big-data scale."
+  ],
+  "answer_note": "The “self-contained records, few joins” reason is standard knowledge rather than slide wording.",
+  "sources": [
+   "ALT 4",
+   "DBF 12"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A3.4.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a NoSQL document database suits data whose structure changes often.",
+  "answer": [
+   "Document databases have ==flexible (schema-less) schemas==: each document can have ==different fields==.",
+   "New fields (e.g. ==email==, ==location==) can be ==added without altering a schema== and ==without downtime==...",
+   "...avoiding the ==costly migrations== a relational database's ==rigid schema== would need (e.g. MongoDB storing varied document formats)."
+  ],
+  "sources": [
+   "ALT 3-4",
+   "DBF 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why consistency can be a limitation of NoSQL databases.",
+  "answer": [
+   "Many NoSQL databases are distributed and, under the ==CAP theorem==, ==prioritize availability and partition tolerance==.",
+   "They ==sacrifice immediate consistency for eventual consistency==: after an update, ==different servers may briefly return different (old) values==.",
+   "This is a problem where ==up-to-date, accurate data is essential== (e.g. bank balances), and managing it ==increases complexity==."
+  ],
+  "sources": [
+   "ALT 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a social media platform might choose a NoSQL database rather than a relational one.",
+  "answer": [
+   "Posts, comments, images and profiles are ==unstructured/semi-structured== and vary, which suits ==flexible schemas== (document NoSQL).",
+   "Hundreds of millions of users create ==big data==; NoSQL ==scales horizontally== across many servers.",
+   "Friend/follower links are ==interconnected data==, which a ==graph database== (nodes and edges) handles efficiently; and new features can add fields ==without downtime==."
+  ],
+  "sources": [
+   "ALT 3-4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why an in-memory database is suitable for real-time analytics or a gaming leaderboard.",
+  "answer": [
+   "Data is held ==entirely in RAM==, so reads and writes are ==extremely fast== (==low latency==).",
+   "Real-time applications must ==update and query data continuously== (e.g. scores changing every second)...",
+   "...and disk access would be ==too slow==; the risk of ==losing data on a crash== is acceptable or reduced with ==NVRAM==/copies."
+  ],
+  "sources": [
+   "ALT 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a geographic information system (GIS) would use a spatial database.",
+  "answer": [
+   "GIS data are ==objects in space==: points (shops), lines (roads), polygons (regions), coordinates.",
+   "A spatial database has ==spatial data types== and ==spatial indexes== to access such data efficiently...",
+   "...and ==geometric functions== (e.g. distance, “within this area”), so queries such as “nearest hospital” run quickly; ordinary tables lack these."
+  ],
+  "sources": [
+   "ALT 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.1",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "Suggest a type of NoSQL database for the shopping-cart feature and justify your choice.",
+  "context": "An e-commerce platform needs to store each visitor's shopping cart, which is read and updated many times per visit and looked up only by the visitor's session ID.",
+  "answer": [
+   "A ==key-value database==.",
+   "Each cart can be stored as a ==value== looked up by a ==unique key== (the session/user ID)...",
+   "...which gives ==very fast, simple lookups== and ==scales horizontally== for millions of shoppers; no complex joins are needed."
+  ],
+  "sources": [
+   "ALT 3-4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.1",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate the use of a cloud-based database for the start-up.",
+  "context": "A start-up is launching a SaaS project-management tool. It expects customers worldwide and does not know how fast it will grow.",
+  "answer": [
+   "Strength: the database is ==hosted remotely== (managed service), so the start-up does not need to buy and maintain its own servers.",
+   "Strength: it can ==scale dynamically== as users grow, and can be ==accessed across the globe== by customers in different countries.",
+   "Strength: it follows a ==traditional structure==, so existing relational/SQL skills can be used.",
+   "Limitation: all access is ==through a network==, which may cause a ==bottleneck (latency)== and ==slow the service==.",
+   "Limitation: the service depends on the ==network connection== and the ==provider== (outages, ongoing costs, data stored with a third party).",
+   "Conclusion: for a small, fast-growing SaaS company the ==scalability and global access outweigh the latency risk==, so a cloud database is a good choice."
+  ],
+  "answer_note": "Award up to [5] for strengths and limitations (both needed) and [1] for a conclusion; maximum [6]. The provider-dependence point is not on the slides.",
+  "sources": [
+   "ALT 6"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A3.4.1",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate replacing the shop's relational database with a NoSQL document database.",
+  "context": "A growing e-commerce platform stores products, customers, orders and payments in a relational database. Its product range now includes items with very different attributes.",
+  "answer": [
+   "Strength: products with ==different attributes== fit ==flexible-schema documents== (no rigid schema).",
+   "Strength: ==horizontal scaling== copes with big traffic peaks and ==big data== (e.g. clickstreams, reviews).",
+   "Strength: new fields can be added ==without downtime or migrations==.",
+   "Limitation: orders and payments need ==immediate consistency== and reliable transactions; many NoSQL systems offer only ==eventual consistency==.",
+   "Limitation: ==no standard query language== and ==limited joins== make reporting across customers/orders/products harder; ==fewer mature tools==.",
+   "Conclusion: use NoSQL for the ==product catalogue==, but keep orders and payments in a ==relational== database – a full replacement is not advisable."
+  ],
+  "answer_note": "Award up to [5] for strengths and limitations and [1] for a conclusion; maximum [6].",
+  "sources": [
+   "ALT 4-5",
+   "DBF 11-12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term data warehouse.",
+  "answer": [
+   "A ==specialized database== that serves as a ==centralized repository for large-scale, historical data==...",
+   "...to support ==business intelligence, reporting and analytics== (from diverse data sources)."
+  ],
+  "sources": [
+   "ALT 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.2",
+  "command": "List",
+  "marks": 3,
+  "question": "List the six characteristics of data in a data warehouse.",
+  "answer": [
+   "==Append-only==",
+   "==Subject-oriented==",
+   "==Integrated==",
+   "==Time-variant==",
+   "==Non-volatile==",
+   "==Optimized for query performance== (query-optimized)"
+  ],
+  "answer_note": "Award [1] for every two characteristics, up to [3].",
+  "sources": [
+   "ALT 11-12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.2",
+  "command": "Outline",
+  "marks": 3,
+  "question": "Outline the three stages of the ETL process.",
+  "answer": [
+   "==Extract==: ==gather data== from various operational databases, flat files, APIs, etc.",
+   "==Transform==: ==aggregate and transform== the data into a ==consistent format== suitable for analysis (resolving different formats/naming conventions).",
+   "==Load==: ==load the transformed data into the data warehouse==."
+  ],
+  "sources": [
+   "ALT 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by subject-oriented data in a data warehouse.",
+  "answer": [
+   "Data is ==organized around specific subjects== (e.g. ==sales, customers, inventory==)...",
+   "...==rather than operational processes==, giving a clear view of ==key business areas== for analysis."
+  ],
+  "sources": [
+   "ALT 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by time-variant data in a data warehouse.",
+  "answer": [
+   "The warehouse ==stores historical data over extended periods==, and data is ==timestamped== to track changes over time...",
+   "...==unlike operational databases==, which focus on ==current data==."
+  ],
+  "sources": [
+   "ALT 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.2",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between a data warehouse and an operational (transactional) database.",
+  "answer": [
+   "A data warehouse stores ==large-scale historical (time-variant) data==...",
+   "...whereas an operational database focuses on ==current data==.",
+   "A data warehouse is ==append-only / non-volatile== and ==optimized for complex analytical queries==...",
+   "...whereas an operational database is ==frequently updated== (inserts, updates, deletes) and optimized for ==transactional updates==.",
+   "A data warehouse is ==subject-oriented== and ==integrated== from many sources...",
+   "...whereas an operational database is organized around ==operational processes== of one system.",
+   "A data warehouse is often ==denormalized== and used for ==OLAP== (read-heavy analysis)...",
+   "...whereas an operational database is ==normalized== and used for ==OLTP== (many small day-to-day transactions where integrity is critical)."
+  ],
+  "answer_note": "Award [1] per paired contrast point, up to [4].",
+  "sources": [
+   "ALT 10-12",
+   "DBD2 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.2",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between append-only data and non-volatile data.",
+  "answer": [
+   "==Append-only== describes how data ==enters== the warehouse: new data is ==added==, rather than existing records being updated...",
+   "...whereas ==non-volatile== describes data ==once loaded==: it ==remains unchanged==, giving ==stability for analysis==."
+  ],
+  "sources": [
+   "ALT 11-12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.2",
+  "command": "Compare",
+  "marks": 2,
+  "question": "Compare append-only data and non-volatile data in a data warehouse.",
+  "answer": [
+   "Both mean that ==existing records are not updated or deleted== once they are in the warehouse.",
+   "Both ==preserve historical records==, giving ==stable, consistent data== for ==trend analysis and reporting==."
+  ],
+  "answer_note": "Compare = similarities only.",
+  "sources": [
+   "ALT 11-12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.2",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain the role of append-only data in a data warehouse.",
+  "answer": [
+   "Data warehouses ==primarily support adding new data rather than updating or deleting existing records==...",
+   "...so ==historical data is preserved==, which is needed for ==trend analysis and reporting== over time."
+  ],
+  "sources": [
+   "ALT 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.2",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain the role of subject-oriented data in supporting analysis.",
+  "answer": [
+   "Organizing data around ==subjects== (sales, customers, inventory) rather than operational processes...",
+   "...==focuses on analytical needs==, so analysts can ==easily find all data about one business area== and get a clear view of it."
+  ],
+  "sources": [
+   "ALT 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain the role of integrated data in a data warehouse.",
+  "answer": [
+   "A warehouse ==combines data from multiple sources== (e.g. CRM, ERP, other databases) into a ==unified, consistent format==.",
+   "Inconsistencies such as ==different data formats or naming conventions== are ==resolved during the ETL process==...",
+   "...so data from all sources can be ==analysed together accurately== (one version of the truth)."
+  ],
+  "sources": [
+   "ALT 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.2",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain the role of time-variant data in business intelligence.",
+  "answer": [
+   "Data is ==stored over extended periods== and ==timestamped==...",
+   "...so ==changes can be tracked over time==, enabling ==trend analysis and forecasting== (e.g. comparing sales across years)."
+  ],
+  "sources": [
+   "ALT 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.2",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain the role of non-volatile data in reporting.",
+  "answer": [
+   "Data ==remains unchanged once loaded== (no updates or deletions)...",
+   "...which ensures ==stability for analysis==: reports run at different times on the same period give ==reliable, consistent results==."
+  ],
+  "sources": [
+   "ALT 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.2",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why data in a data warehouse is optimized for query performance.",
+  "answer": [
+   "The warehouse is used for ==complex analytical queries== (e.g. ==aggregations, joins== over years of data) ==rather than transactional updates==...",
+   "...so it is designed (e.g. ==denormalized==, summarized) to answer these queries ==quickly==."
+  ],
+  "sources": [
+   "ALT 12",
+   "DBD2 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.2",
+  "command": "Explain",
+  "marks": 6,
+  "question": "Explain the primary objectives of a data warehouse in data management and business intelligence.",
+  "answer": [
+   "To provide a ==centralized repository== that ==integrates== data from ==diverse sources== (via ==ETL==) into one consistent format...",
+   "...so the organization has ==one reliable source== for analysis.",
+   "To keep ==large-scale historical (time-variant)== data that is ==append-only and non-volatile==...",
+   "...so that ==trends can be analysed== and ==forecasts== made from stable records.",
+   "To be ==subject-oriented== and ==optimized for complex queries==...",
+   "...so managers can run ==reports and analytics== (e.g. OLAP, data mining) quickly and make ==data-driven decisions==."
+  ],
+  "sources": [
+   "ALT 10-12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why data warehouses are often denormalized.",
+  "answer": [
+   "Data warehouses are ==read-heavy==: analytical queries (reads) are ==far more frequent than writes==.",
+   "Denormalizing ==combines related data into fewer tables== and uses ==precomputed fields==, so queries need ==fewer joins== and run ==faster==.",
+   "The usual disadvantage of redundancy (update anomalies) matters little because the data is ==non-volatile== – it is ==not updated== after loading."
+  ],
+  "answer_note": "The last point links the two slide decks; the slides do not state it directly.",
+  "sources": [
+   "DBD2 7",
+   "DBD2 12",
+   "ALT 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.2",
+  "command": "Explain",
+  "marks": 6,
+  "question": "Explain how a data warehouse would help the supermarket chain's managers make decisions.",
+  "context": "A supermarket chain has 200 stores, a website and a loyalty-card scheme, each with its own database.",
+  "answer": [
+   "==Integrated==: data from the tills, website and loyalty-card system is combined via ==ETL== into one ==consistent format==...",
+   "...so managers can see e.g. how online and in-store sales of each product compare.",
+   "==Time-variant/append-only==: years of ==timestamped== sales are kept...",
+   "...so ==seasonal trends== can be analysed and demand ==forecast== (e.g. stock before holidays).",
+   "==Subject-oriented and query-optimized==: data organized by ==sales, customers, inventory==...",
+   "...so complex reports (e.g. sales by region and month) run ==quickly== and support ==data-driven decisions==."
+  ],
+  "sources": [
+   "ALT 10-12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.2",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "Suggest how the ETL process would deal with the differences between the two systems' data.",
+  "context": "A retailer is building a data warehouse. Its online shop stores dates as YYYY-MM-DD and countries as “United Kingdom”; its store tills store dates as DD/MM/YY and countries as “UK”.",
+  "answer": [
+   "==Extract== the customer and sales data from ==both== systems (the online database and the store tills).",
+   "==Transform==: convert to a ==consistent format== – e.g. all dates to ==YYYY-MM-DD==, one naming convention for countries (“UK” not “United Kingdom”), the same customer ID scheme – and remove duplicates/aggregate as needed.",
+   "==Load== the cleaned, ==integrated== data into the warehouse, ==timestamped== for analysis."
+  ],
+  "sources": [
+   "ALT 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.2",
+  "command": "Discuss",
+  "marks": 6,
+  "question": "Discuss whether a small independent bookshop would benefit from a data warehouse.",
+  "answer": [
+   "Benefit: a warehouse ==integrates== data (till sales, online orders) and keeps ==historical, time-variant== data for ==trend analysis== (e.g. which genres sell in which months).",
+   "Benefit: ==query-optimized== reports would support ==data-driven decisions== about stock.",
+   "Drawback: a warehouse is designed for ==large-scale== data from ==diverse sources==; a small shop has ==little data== and probably ==one system==.",
+   "Drawback: building ==ETL== processes and a separate warehouse is ==costly and complex==, needing expertise the shop may not have.",
+   "Drawback: simple ==SQL reports / aggregate functions== on its existing database may give the same insights.",
+   "Conclusion: for a small bookshop the ==costs outweigh the benefits==; a warehouse becomes worthwhile only as the business and its data sources grow."
+  ],
+  "answer_note": "Partly beyond the slides: the cost/complexity of building a warehouse is not on the slides. Award marks for a balanced range of arguments and [1] for a supported conclusion; maximum [6].",
+  "sources": [
+   "ALT 10-12"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term online analytical processing (OLAP).",
+  "answer": [
+   "Software/processing that ==enables multidimensional analysis of large datasets==...",
+   "...allowing users to ==slice, dice, drill down or roll up== data (usually from a ==data warehouse==) for insights."
+  ],
+  "sources": [
+   "ALT 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term data mining.",
+  "answer": [
+   "The process of ==sorting through large data sets== to ==identify patterns and relationships==...",
+   "...that can help ==solve business problems==, using ==statistical and machine learning techniques== (extracting ==hidden== patterns, trends or relationships)."
+  ],
+  "sources": [
+   "ALT 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the terms antecedent and consequent in an association rule A → B.",
+  "answer": [
+   "==Antecedent== (A): the ==“if” part== of the rule (the item(s) already in the transaction).",
+   "==Consequent== (B): the ==“then” part== – the item(s) likely to occur when A occurs."
+  ],
+  "sources": [
+   "DM: Association rule poster"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "List",
+  "marks": 3,
+  "question": "List the six data mining techniques in the syllabus.",
+  "answer": [
+   "==Classification==",
+   "==Clustering==",
+   "==Regression==",
+   "==Association rule discovery==",
+   "==Sequential pattern discovery==",
+   "==Anomaly detection=="
+  ],
+  "answer_note": "Award [1] for every two techniques, up to [3].",
+  "sources": [
+   "ALT 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "List",
+  "marks": 3,
+  "question": "List three applications of clustering.",
+  "answer": [
+   "==Image processing==, data analysis and ==pattern recognition==",
+   "==Marketing==: finding distinct ==customer groups== from purchasing patterns",
+   "==Biology==: deriving ==animal and plant taxonomies==, identifying genes with similar capabilities",
+   "==Information discovery==: ==classifying documents on the web=="
+  ],
+  "answer_note": "Award [1] per application, up to [3].",
+  "sources": [
+   "DM: Clustering.pdf"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Identify",
+  "marks": 6,
+  "question": "Identify the data mining technique that would be used in each scenario.",
+  "context": "(a) A supermarket finds that customers who buy pasta often also buy tomato sauce.\n(b) An email provider labels each new email as spam or not spam, using emails already labelled by users.\n(c) A marketing team splits its customer base into groups with similar purchasing patterns.\n(d) An estate agent predicts the selling price of a house from its size, location and age.\n(e) A bank flags a card payment that is far larger than the customer's normal spending.\n(f) A website finds the order in which visitors usually view its pages before buying.",
+  "answer": [
+   "(a) ==Association rule discovery== (market basket analysis).",
+   "(b) ==Classification== (assign emails to the learnt categories spam / not spam).",
+   "(c) ==Clustering== (group customers by similarity, without predefined labels).",
+   "(d) ==Regression== (predict a continuous value).",
+   "(e) ==Anomaly detection== (rare cases that do not fit the trend).",
+   "(f) ==Sequential pattern discovery== (ordered sequences of events over time)."
+  ],
+  "sources": [
+   "ALT 15",
+   "DM: Clustering.pdf",
+   "DM: Classification poster",
+   "DM: Regression poster",
+   "DM: Association rule poster",
+   "DM: Sequential pattern discovery poster",
+   "DM: Anomaly detection poster"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Outline",
+  "marks": 4,
+  "question": "Outline the four OLAP operations slice, dice, drill-down and roll-up.",
+  "answer": [
+   "==Slice==: select ==one value of one dimension== to view a sub-set of the data (e.g. only the year 2025).",
+   "==Dice==: select ==specific values on two or more dimensions== (e.g. laptops and phones, in Europe, in Q1–Q2).",
+   "==Drill-down==: move from ==summary to more detailed== data (e.g. year → quarter → month).",
+   "==Roll-up==: ==aggregate== detailed data to a ==higher level== (e.g. cities → countries)."
+  ],
+  "answer_note": "Not on the slides: the slides name slice, dice, drill-down and roll-up but do not explain them.",
+  "sources": [
+   "ALT 13"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline classification as a data mining technique.",
+  "answer": [
+   "A ==supervised learning== technique: a model ==learns from data that is already labelled with categories==...",
+   "...in order to ==assign new data to the learnt categories== (e.g. “cake” → food, “macbook” → computer)."
+  ],
+  "sources": [
+   "DM: Classification poster",
+   "ALT 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline clustering as a data mining technique.",
+  "answer": [
+   "The process of ==making a group of abstract objects into classes of similar objects==: data is ==partitioned into groups based on similarity==...",
+   "...after which the groups ==can be labelled== (no labels are needed beforehand – ==unsupervised==)."
+  ],
+  "sources": [
+   "DM: Clustering.pdf",
+   "DM: Anomaly detection poster"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline regression as a data mining technique.",
+  "answer": [
+   "It ==models the relationship between variables== (e.g. at a constant rate of change for linear regression)...",
+   "...so that a ==continuous (numeric) value can be predicted== from the other variables (e.g. sales from advertising spend)."
+  ],
+  "answer_note": "The poster gives the types of regression; “predicts a continuous value” is also stated for decision-tree regression.",
+  "sources": [
+   "DM: Regression poster"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline association rule discovery as a data mining technique.",
+  "answer": [
+   "A technique used to ==find relationships between items in large datasets==...",
+   "...identifying rules of the form ==“If A occurs, B is likely to occur”== (A → B), e.g. ==market basket analysis==."
+  ],
+  "sources": [
+   "DM: Association rule poster"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline sequential pattern discovery as a data mining technique.",
+  "answer": [
+   "It ==mines large databases to find frequent ordered sequences of events/items== (sequences are ordered sets of related items)...",
+   "...analysing ==how actions occur over time== and finding patterns that ==repeat across different sequences== (e.g. using algorithms like ==PrefixSpan or GSP==)."
+  ],
+  "sources": [
+   "DM: Sequential pattern discovery poster"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline anomaly detection as a data mining technique.",
+  "answer": [
+   "The ==identification of rare cases or exceptions that do not fit the trend== (outliers)...",
+   "...e.g. flagging a ==fraudulent transaction== far larger than usual; because of the sheer volume of data, an algorithm is used rather than manual checking."
+  ],
+  "sources": [
+   "DM: Anomaly detection poster"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Outline",
+  "marks": 3,
+  "question": "Outline three methods that can be used to form clusters.",
+  "answer": [
+   "==Partitioning==: splits the data into a ==predetermined number of clusters== based on a parameter (e.g. ==distance==).",
+   "==Hierarchical==: builds clusters by ==splitting larger ones or merging smaller ones==.",
+   "==Density-based==: creates clusters based on ==dense regions of data==.",
+   "==Grid-based==: divides the data into a ==grid of cells== and clusters by ==cell density==.",
+   "==Model-based==: assumes a ==statistical model== for each cluster and fits the data to the best match.",
+   "==Constraint-based==: based on ==user-defined rules==."
+  ],
+  "answer_note": "Award [1] per method, up to [3].",
+  "sources": [
+   "DM: Clustering.pdf"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Outline",
+  "marks": 3,
+  "question": "Outline the three types of anomaly.",
+  "answer": [
+   "==Point anomaly==: ==one data point significantly differs== from the others.",
+   "==Contextual anomaly==: looks normal by itself but ==becomes anomalous in a specific context== (e.g. a temperature that is normal in summer but not in winter).",
+   "==Collective anomaly==: data points ==look normal individually== but are ==anomalous when considered as a whole== (as a group)."
+  ],
+  "sources": [
+   "DM: Anomaly detection poster"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline two types of classification.",
+  "answer": [
+   "==Binary classification==: assigns data to ==one of two possible categories== (a yes/no or true/false decision, e.g. spam / not spam).",
+   "==Multi-class classification==: the output can belong to ==more than two categories==, requiring ==more complex decision boundaries==."
+  ],
+  "sources": [
+   "DM: Classification poster"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Outline",
+  "marks": 3,
+  "question": "Outline three types of regression.",
+  "answer": [
+   "==Simple linear regression==: models the relationship between ==2 variables at a constant rate of change==.",
+   "==Multiple linear regression==: like linear regression but with ==more than 2 variables==.",
+   "==Polynomial regression==: models ==non-linear relationships== using higher-degree polynomial terms.",
+   "==Decision tree regression==: predicts continuous values by ==recursively splitting== the data into subsets (a tree).",
+   "==Random forest regression==: builds ==many decision trees== on different parts of the data and ==averages== them.",
+   "==Support vector regression==: fits a function to the data ==within an error margin==."
+  ],
+  "answer_note": "Award [1] per type, up to [3].",
+  "sources": [
+   "DM: Regression poster"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Outline",
+  "marks": 3,
+  "question": "Outline how association rule discovery works.",
+  "answer": [
+   "==Scan the dataset for frequent itemsets== (groups of items that appear together in transactions).",
+   "==Apply thresholds== – ==minimum support== and ==minimum confidence== – to keep only frequent, reliable combinations.",
+   "==Generate strong association rules== (A → B) from them, e.g. with the ==Apriori== algorithm (builds frequent itemsets step by step) or ==FP-Growth== (faster, avoids repeated scanning)."
+  ],
+  "sources": [
+   "DM: Association rule poster"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Outline",
+  "marks": 4,
+  "question": "Outline two techniques used to detect anomalies.",
+  "answer": [
+   "==Statistical (“factual”) technique==: based entirely on statistics, using measures like the ==mean and standard deviation== to decide what is anomalous.",
+   "==Density-based technique==: assesses ==how closely data points are grouped==; e.g. ==DBSCAN== treats points in a ==low-density area== below a threshold as anomalies.",
+   "==Distance-based technique==: measures the ==distance between data points==; e.g. ==k-NN== flags points whose distance to their nearest neighbours is ==significantly high==.",
+   "==Time-series analysis==: looks at ==sequential data== to find values that ==do not fit the predicted sequence==; an ==ensemble== strategy combines several techniques."
+  ],
+  "answer_note": "Award [1] for naming and [1] for outlining each technique, up to [4].",
+  "sources": [
+   "DM: Anomaly detection poster"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Calculate",
+  "marks": 4,
+  "question": "Calculate the support and the confidence of the rule {bread} → {butter}.",
+  "context": "Transactions at a café shop:\n\n| Transaction | Items |\n| --- | --- |\n| T1 | bread, milk |\n| T2 | bread, butter, milk |\n| T3 | bread, butter |\n| T4 | eggs, milk |\n| T5 | bread, butter, eggs |\n| T6 | bread, butter, milk |\n| T7 | butter |\n| T8 | bread, milk |",
+  "answer": [
+   "Transactions containing ==both bread and butter==: T2, T3, T5, T6 = ==4== (out of ==8==).",
+   "==Support== = transactions with A and B ÷ total transactions = 4 ÷ 8 = ==0.5 (50%)==.",
+   "Transactions containing ==bread==: T1, T2, T3, T5, T6, T8 = ==6==.",
+   "==Confidence== = transactions with A and B ÷ transactions with A = 4 ÷ 6 = ==0.67 (67%)==."
+  ],
+  "answer_note": "Formulas from the association rule poster. Checked in Python.",
+  "sources": [
+   "DM: Association rule poster"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Calculate",
+  "marks": 4,
+  "question": "Calculate the lift of the rules {bread} → {butter} and {milk} → {eggs}, and state what each value shows.",
+  "context": "Transactions at a café shop:\n\n| Transaction | Items |\n| --- | --- |\n| T1 | bread, milk |\n| T2 | bread, butter, milk |\n| T3 | bread, butter |\n| T4 | eggs, milk |\n| T5 | bread, butter, eggs |\n| T6 | bread, butter, milk |\n| T7 | butter |\n| T8 | bread, milk |",
+  "answer": [
+   "Lift(A → B) = confidence(A → B) ÷ support(B).",
+   "{bread} → {butter}: support(butter) = 5 ÷ 8 = 0.625; lift = 0.667 ÷ 0.625 = ==1.07== (> 1): buying bread makes buying butter ==slightly more likely== than chance – a (weak) ==positive relationship==.",
+   "{milk} → {eggs}: confidence = 1 ÷ 5 = 0.2 (milk in 5 transactions, milk and eggs only in T4); support(eggs) = 2 ÷ 8 = 0.25.",
+   "Lift = 0.2 ÷ 0.25 = ==0.8== (< 1): customers who buy milk are ==less likely== than average to buy eggs, so this is ==not a useful rule==."
+  ],
+  "answer_note": "The poster says lift is the “strength of the rule compared to random chance; lift > 1 → strong relationship” but gives no formula; the formula and the meaning of lift < 1 are standard knowledge. Checked in Python.",
+  "sources": [
+   "DM: Association rule poster"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how anomaly detection can be used to detect fraudulent bank transactions.",
+  "answer": [
+   "==Feature engineering==: extract data that seems suspicious (e.g. ==withdrawing a huge sum== of money).",
+   "==Unsupervised detection==: ==clustering== (e.g. DBSCAN) or ==isolation forests== find ==outliers without labelled data==; ==semi-supervised== models can also be trained on ==historical fraud records==.",
+   "==Real-time analysis==: each transaction is analysed ==as soon as it is received== and ==flagged as suspicious== immediately.",
+   "==Feedback loop==: results are ==fed back into the model== so it recognises anomalies ==more accurately== over time."
+  ],
+  "sources": [
+   "DM: Anomaly detection poster"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between OLAP and data mining.",
+  "answer": [
+   "==OLAP== provides ==structured, multidimensional analysis== (slice, dice, drill-down, roll-up) of ==historical, aggregated== data for ==reporting==...",
+   "...whereas ==data mining== ==uncovers deeper, hidden patterns== and makes ==predictive== insights using ==statistical/machine learning algorithms==.",
+   "OLAP answers questions the user ==already asks== (e.g. quarterly sales by store)...",
+   "...whereas data mining ==discovers patterns the user did not know to look for== (e.g. which products will sell best next quarter)."
+  ],
+  "sources": [
+   "ALT 13-14",
+   "ALT 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between classification and clustering.",
+  "answer": [
+   "==Classification== is ==supervised==: it needs ==labelled data==...",
+   "...whereas ==clustering== is ==unsupervised==: it groups data ==by similarity without predefined labels==.",
+   "Classification ==assigns new data to known categories==, whereas clustering ==discovers the groups==, which can then be labelled."
+  ],
+  "sources": [
+   "DM: Classification poster",
+   "DM: Clustering.pdf",
+   "DM: Anomaly detection poster"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between classification and regression.",
+  "answer": [
+   "==Classification== predicts a ==category (class label)==, e.g. spam / not spam...",
+   "...whereas ==regression== predicts a ==continuous numeric value==, e.g. a house price."
+  ],
+  "sources": [
+   "DM: Classification poster",
+   "DM: Regression poster"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between association rule discovery and sequential pattern discovery.",
+  "answer": [
+   "==Association rule discovery== finds items that ==occur together== (“if A, then B”) – the ==order does not matter== (e.g. bought in the same basket)...",
+   "...whereas ==sequential pattern discovery== finds ==ordered sequences== of events ==over time== (e.g. A, then B, then C)."
+  ],
+  "sources": [
+   "DM: Association rule poster",
+   "DM: Sequential pattern discovery poster"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between OLAP and OLTP.",
+  "answer": [
+   "==OLTP== (online transaction processing) handles ==day-to-day transactions== – many small inserts/updates – needing ==normalized== data and integrity...",
+   "...whereas ==OLAP== handles ==complex analytical queries== on ==historical, aggregated== data (often ==denormalized==) for decision-making."
+  ],
+  "answer_note": "OLTP is only named on the slides (DBD2 12); its definition is standard knowledge.",
+  "sources": [
+   "DBD2 12",
+   "ALT 13"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce which of the three sequences contain the sequential pattern <a, b, c>, and its support.",
+  "context": "S1 = ⟨a, b, e, x, c⟩\nS2 = ⟨a, q, d, c, b⟩\nS3 = ⟨a, b, u, c⟩",
+  "answer": [
+   "S1 ⟨a, b, e, x, c⟩: ==contains== the pattern – a, then b, then c appear ==in that order== (other items in between are allowed).",
+   "S2 ⟨a, q, d, c, b⟩: ==does not contain== it – ==c comes before b==, and the ==order matters== in a sequential pattern.",
+   "S3 ⟨a, b, u, c⟩: ==contains== it. So the pattern occurs in ==2 of 3 sequences== (support 67%)."
+  ],
+  "answer_note": "The class poster uses these sequences and says <a, b, c> is mined from all three; in S2 b comes after c, so the ordered pattern is only contained in S1 and S3. Checked in Python.",
+  "sources": [
+   "DM: Sequential pattern discovery poster"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain the role of OLAP in business intelligence.",
+  "answer": [
+   "OLAP ==uses data warehouses== to perform ==complex queries on aggregated data==, enabling ==multidimensional analysis== (e.g. by ==region, product and time period==).",
+   "Users can ==slice, dice, drill down or roll up== interactively, e.g. to identify ==top-performing markets==.",
+   "Results are often visualized in ==reports or dashboards==...",
+   "...so OLAP ==supports strategic decision-making== by providing ==interactive, fast analysis of historical data==."
+  ],
+  "sources": [
+   "ALT 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain the role of data mining in business intelligence.",
+  "answer": [
+   "Data mining ==extracts hidden patterns, trends or relationships== from ==large datasets==...",
+   "...by applying ==statistical and machine learning algorithms== (e.g. classification, clustering) to raw data.",
+   "This produces ==actionable insights==, e.g. ==mining customer data to recommend products==...",
+   "...which ==enhances decision-making== by ==identifying trends, predicting outcomes and optimizing operations==."
+  ],
+  "sources": [
+   "ALT 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how the retailer can use both OLAP and data mining.",
+  "context": "A retailer has a data warehouse containing five years of sales from all its stores.",
+  "answer": [
+   "==OLAP==: ==summarize quarterly sales by store== (and product, region) from the data warehouse...",
+   "...giving ==structured, multidimensional reports== on what has ==already happened== (e.g. drilling down into a weak store).",
+   "==Data mining==: apply algorithms (e.g. ==regression==, ==association rules==) to the historical data...",
+   "...to ==predict which products will sell best next quarter== – deeper, ==predictive== insight to plan stock and promotions."
+  ],
+  "sources": [
+   "ALT 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how clustering helps marketers extract meaningful information from a large customer database.",
+  "answer": [
+   "Clustering ==partitions customers into groups based on similarity== (e.g. ==purchasing patterns==).",
+   "Marketers can ==find the distinct groups== in their customer base and ==characterize== each group (e.g. “weekend bargain hunters”).",
+   "Each group can then be targeted with ==suitable promotions==, which is not possible by looking at millions of individual records."
+  ],
+  "sources": [
+   "DM: Clustering.pdf"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how classification can be used to filter spam emails.",
+  "answer": [
+   "A model is ==trained on labelled data==: emails already marked ==spam or not spam== (==supervised learning==).",
+   "It ==learns the features== that distinguish the categories...",
+   "...and then ==assigns each new email to a learnt category== (==binary classification==), moving spam out of the inbox automatically."
+  ],
+  "sources": [
+   "DM: Classification poster"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how association rule discovery can be used by an online shop to increase sales.",
+  "answer": [
+   "The shop ==scans transaction data for frequent itemsets== (products bought together).",
+   "Rules with high ==support== and ==confidence== (above chosen ==thresholds==) are kept, e.g. “customers who buy a camera often buy a memory card”.",
+   "These rules drive ==recommendations== (“frequently bought together”, as on Amazon), ==product placement== and ==bundles==, increasing sales."
+  ],
+  "sources": [
+   "DM: Association rule poster"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how sequential pattern discovery can be used to improve a website.",
+  "answer": [
+   "It finds ==frequent ordered sequences== of page visits across many users' ==sessions==.",
+   "This shows ==which areas of the website are most commonly accessed and which are ignored==, and the ==usual path== to a purchase.",
+   "The site can then be redesigned (e.g. links to popular next pages, fixing pages where users drop out), and ==future actions predicted==."
+  ],
+  "sources": [
+   "DM: Sequential pattern discovery poster"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how regression can be used by a business to support decisions.",
+  "answer": [
+   "Regression ==models the relationship between variables== in large historical datasets (e.g. sales vs advertising spend, season, price).",
+   "The model can ==predict a continuous value==, e.g. ==next month's sales== for a given advertising budget.",
+   "Managers can use the predictions to ==plan stock, budgets and staffing==; e.g. ==multiple linear regression== uses several factors at once."
+  ],
+  "sources": [
+   "DM: Regression poster"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why anomaly detection uses an algorithm rather than manual checking for business transactions.",
+  "answer": [
+   "There is a ==sheer volume== of transactions – far too many for people to check manually.",
+   "An algorithm can ==analyse each transaction in real time== as it is received and ==immediately flag== suspicious ones.",
+   "It can find ==outliers without labelled data== (unsupervised, e.g. clustering/isolation forests) and ==improves via a feedback loop==."
+  ],
+  "sources": [
+   "DM: Anomaly detection poster"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain the advantages and limitations of classification as a data mining technique.",
+  "answer": [
+   "Advantages: ==high predictive accuracy== and it ==handles large datasets==...",
+   "...and ==automates complex decision processes== (with some ==interpretability==, e.g. decision trees).",
+   "Limitations: it ==requires labelled data== and is ==sensitive to data quality==...",
+   "...and there is a risk of ==overfitting== and ==bias towards the majority class==, with ==high computational cost==."
+  ],
+  "sources": [
+   "DM: Classification poster"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain two limitations of association rule discovery.",
+  "answer": [
+   "It ==can generate too many rules==, which makes it hard to find the useful ones...",
+   "...and it ==may find irrelevant or obvious patterns== (e.g. “people who buy burgers buy burger buns”).",
+   "It ==requires careful threshold selection== (minimum support and confidence): too high misses rules, too low gives too many."
+  ],
+  "sources": [
+   "DM: Association rule poster"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.3",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate the bank's use of data mining on its customer and transaction data.",
+  "context": "A bank wants to use data mining on its customers' account and card transaction data.",
+  "answer": [
+   "Strength: ==anomaly detection== can flag ==fraudulent transactions== (e.g. unusually large amounts) ==in real time==, faster than manual checking.",
+   "Strength: ==classification== can predict e.g. which loan applicants are high risk, and ==clustering== can segment customers for targeted products – ==better decisions==.",
+   "Strength: it finds ==hidden patterns== in ==large datasets== that people would miss.",
+   "Limitation: models need good-quality (and for classification, ==labelled==) data; they can ==overfit== or be ==biased==, so some decisions may be wrong (e.g. ==false alarms== blocking genuine payments).",
+   "Limitation: algorithms are ==computationally costly== and need expertise; customers may also have ==privacy== concerns about how their data is analysed.",
+   "Conclusion: the ==benefits (fraud prevention, better decisions) outweigh the limitations== if models are monitored, improved via a ==feedback loop==, and used alongside human review."
+  ],
+  "answer_note": "Award up to [5] for strengths and limitations (both needed) and [1] for a conclusion; maximum [6]. The privacy point is not in the class materials.",
+  "sources": [
+   "ALT 14",
+   "DM: Anomaly detection poster",
+   "DM: Classification poster"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A3.4.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term distributed database.",
+  "answer": [
+   "A database that ==stores data across multiple physical locations or nodes==...",
+   "...often ==geographically dispersed==, to ==improve access and reliability==."
+  ],
+  "sources": [
+   "DIST 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.4",
+  "command": "List",
+  "marks": 5,
+  "question": "List five features of distributed databases.",
+  "answer": [
+   "==Concurrency control==",
+   "==Data consistency==",
+   "==Data partitioning==",
+   "==Data security==",
+   "==Distribution transparency==",
+   "==Fault tolerance==",
+   "==Global query processing==",
+   "==Location transparency==",
+   "==Replication==",
+   "==Scalability=="
+  ],
+  "answer_note": "Award [1] per feature, up to [5].",
+  "sources": [
+   "DIST 5-7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.4",
+  "command": "Outline",
+  "marks": 3,
+  "question": "Outline three mechanisms used to maintain data consistency in a distributed database.",
+  "answer": [
+   "==Replication==: copies data across nodes for availability and fault tolerance; ==updates must be synchronized== (e.g. a MySQL master node's updates propagate to slave nodes).",
+   "==Consensus protocols==: algorithms like ==Paxos or Raft== ensure ==nodes agree on data updates==.",
+   "==Conflict resolution==: handles conflicting updates, e.g. ==last-write-wins== or ==versioning== (DynamoDB chooses the most recent update by ==timestamp==)."
+  ],
+  "sources": [
+   "DIST 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.4",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by tunable consistency in a distributed database.",
+  "answer": [
+   "The system offers ==different consistency levels== (e.g. ==strong, eventual, causal==)...",
+   "...so it can ==balance performance and accuracy== for each use (e.g. Apache Cassandra)."
+  ],
+  "sources": [
+   "DIST 3",
+   "DIST 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.4",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe concurrency control as a feature of distributed databases.",
+  "answer": [
+   "It ==supports multiple users or processes accessing and modifying data simultaneously==...",
+   "...==across nodes==, without their changes interfering with each other (isolation)."
+  ],
+  "sources": [
+   "DIST 5",
+   "DIST 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.4",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe data consistency as a feature of distributed databases.",
+  "answer": [
+   "It ensures ==all nodes reflect the same data state== despite ==concurrent updates or network delays==...",
+   "...offering ==tunable consistency levels== (strong, eventual, causal) to ==balance performance and accuracy==."
+  ],
+  "sources": [
+   "DIST 2",
+   "DIST 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.4",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe data partitioning as a feature of distributed databases.",
+  "answer": [
+   "The data is ==divided across nodes== (each node holds part of the data)...",
+   "...to ==distribute the load== and ==improve performance==."
+  ],
+  "sources": [
+   "DIST 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.4",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe data security as a feature of distributed databases.",
+  "answer": [
+   "It implements ==encryption, authentication and access controls==...",
+   "...to ==protect distributed data== stored at, and sent between, many locations."
+  ],
+  "sources": [
+   "DIST 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.4",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe distribution transparency as a feature of distributed databases.",
+  "answer": [
+   "It ==hides the complexity of distribution==...",
+   "...allowing users to ==query as if using a single database==."
+  ],
+  "sources": [
+   "DIST 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.4",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe fault tolerance as a feature of distributed databases.",
+  "answer": [
+   "It ==ensures system reliability despite node failures==...",
+   "...through ==replication and redundancy== (other nodes hold copies and take over)."
+  ],
+  "sources": [
+   "DIST 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.4",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe global query processing as a feature of distributed databases.",
+  "answer": [
+   "It ==supports queries spanning multiple nodes==...",
+   "...==aggregating the results transparently== into one answer for the user."
+  ],
+  "sources": [
+   "DIST 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.4",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe location transparency as a feature of distributed databases.",
+  "answer": [
+   "It ==hides the physical or logical location== of resources and services (network addresses, server details)...",
+   "...from users and applications, which access data ==without knowing where it is stored==."
+  ],
+  "sources": [
+   "DIST 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.4",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe replication as a feature of distributed databases.",
+  "answer": [
+   "It ==maintains copies of data across nodes==...",
+   "...for ==availability and fault tolerance== (updates must be synchronized to stay consistent)."
+  ],
+  "sources": [
+   "DIST 3",
+   "DIST 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.4",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe scalability as a feature of distributed databases.",
+  "answer": [
+   "It ==scales horizontally by adding nodes==...",
+   "...to handle ==increased data or traffic==."
+  ],
+  "sources": [
+   "DIST 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.4",
+  "command": "Describe",
+  "marks": 8,
+  "question": "Describe the role of ACID in ensuring the reliable processing of transactions in a distributed database.",
+  "answer": [
+   "==Atomicity==: a distributed transaction is ==either committed across all nodes or rolled back completely== if any part fails...",
+   "...preventing ==partial updates== and keeping data consistent across nodes.",
+   "==Consistency==: ==all nodes have access to the same consistent view of the data== after a transaction is completed...",
+   "...so users at any location see valid, identical data.",
+   "==Isolation==: ==prevents interference between concurrent transactions== executing ==on different nodes==...",
+   "...it prevents ==two different transactions modifying the same data item== at once.",
+   "==Durability==: ==committed transactions are reliably stored==...",
+   "...and ==replicated across distributed nodes==, so they survive the failure of a node."
+  ],
+  "sources": [
+   "DIST 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.4",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between data partitioning and replication.",
+  "answer": [
+   "==Partitioning== ==divides== the data so that ==different nodes hold different parts== of it (to spread load)...",
+   "...whereas ==replication== ==copies the same data== onto ==several nodes== (for availability and fault tolerance)."
+  ],
+  "sources": [
+   "DIST 3",
+   "DIST 5",
+   "DIST 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.4",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between distribution transparency and location transparency.",
+  "answer": [
+   "==Distribution transparency== hides ==the fact that the database is distributed at all== – users query it ==as if it were a single database==...",
+   "...whereas ==location transparency== specifically hides ==where== each resource is (its ==network address or server==), so data is accessed without knowing its location."
+  ],
+  "sources": [
+   "DIST 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.4",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between strong consistency and eventual consistency.",
+  "answer": [
+   "With ==strong consistency==, ==every read returns the most recent committed value== on all nodes immediately after an update...",
+   "...whereas with ==eventual consistency==, nodes may ==briefly return older values==, but ==all copies become the same over time==."
+  ],
+  "answer_note": "The slides name strong and eventual consistency but do not define them.",
+  "sources": [
+   "DIST 3",
+   "DIST 5",
+   "ALT 5"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A3.4.4",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between a distributed database and a centralized database.",
+  "answer": [
+   "A ==distributed== database stores data ==across multiple nodes/locations==...",
+   "...whereas a ==centralized== database stores it ==in one location== (one server).",
+   "A distributed database is ==fault tolerant== (replicas take over if a node fails) and ==scales horizontally==...",
+   "...whereas a centralized database has a ==single point of failure== but is ==simpler to keep consistent== (no synchronization between nodes)."
+  ],
+  "answer_note": "Centralized databases are not described on the slides.",
+  "sources": [
+   "DIST 2-7"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A3.4.4",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain why it is necessary to maintain data consistency in a distributed database.",
+  "answer": [
+   "Data is held on ==many nodes== and updated ==concurrently==, with ==network delays==, so copies can ==differ==.",
+   "Consistency (all nodes reflecting the ==same data state==) is crucial for the ==reliability, accuracy and trustworthiness== of the data for all users.",
+   "It enables ==reliable decision-making== and ==avoids data corruption==...",
+   "...==maintaining data integrity== and ==increasing user satisfaction and trust== (e.g. a customer sees the same balance everywhere)."
+  ],
+  "sources": [
+   "DIST 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how replication provides fault tolerance in a distributed database.",
+  "answer": [
+   "Replication ==keeps copies of the same data on several nodes==.",
+   "If one node ==fails== (or its network link goes down), ==requests are served by another node== holding a copy...",
+   "...so the system ==remains available and no data is lost==; updates must be ==synchronized== between the copies."
+  ],
+  "sources": [
+   "DIST 3",
+   "DIST 6-7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how data partitioning improves the performance and scalability of a distributed database.",
+  "answer": [
+   "Data is ==divided across nodes==, so each node stores and processes ==only part== of the data.",
+   "Queries and updates are ==spread across many machines==, ==distributing the load== instead of overloading one server.",
+   "As data or traffic grows, ==more nodes can be added== (==horizontal scaling==) and data re-partitioned; data can also be placed ==near the users== who need it."
+  ],
+  "answer_note": "Placing partitions near their users is not on the slides.",
+  "sources": [
+   "DIST 5",
+   "DIST 7"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A3.4.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why atomicity is important when a single order updates data held on two different nodes.",
+  "answer": [
+   "The order must change data on ==both nodes== (e.g. the stock on one node and the order record on another).",
+   "If one update succeeded and the other failed, the nodes would hold ==inconsistent data== (a ==partial update==: stock reduced but no order).",
+   "Atomicity ensures the distributed transaction is ==committed on all nodes or rolled back on all of them==, so the database stays ==consistent==."
+  ],
+  "sources": [
+   "DIST 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how isolation prevents problems when two users on different nodes try to update the same item at the same time.",
+  "answer": [
+   "Two concurrent transactions on ==different nodes== could each read the old value and ==overwrite each other's change== (lost update / inconsistent data).",
+   "Isolation ==prevents interference between concurrent transactions==: it ==prevents the same data item being modified by two different transactions== at once.",
+   "One transaction must ==complete before the other== uses the item (==concurrency control==), so the final value is correct."
+  ],
+  "sources": [
+   "DIST 4-5",
+   "VIEW 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.4",
+  "command": "Explain",
+  "marks": 6,
+  "question": "Explain how the features of a distributed database would benefit the company.",
+  "context": "An online retailer with customers in Europe, Asia and America is moving from one central database server to a distributed database with data centres on each continent.",
+  "answer": [
+   "==Data partitioning==: customer and order data can be ==divided across nodes== (e.g. by region), ==distributing the load==...",
+   "...so each region's customers get ==faster responses==.",
+   "==Replication== and ==fault tolerance==: copies on several nodes mean that if one data centre ==fails==, another ==takes over==...",
+   "...keeping the shop ==available== 24/7.",
+   "==Distribution and location transparency==, with ==global query processing==: staff and applications ==query it as one database== without knowing where data is stored...",
+   "...while ==scalability== lets the company ==add nodes== as it grows; ==concurrency control== and ==ACID== keep orders consistent across nodes."
+  ],
+  "sources": [
+   "DIST 4-7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.4",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate the use of a distributed database by the international bank.",
+  "context": "An international bank with branches in 40 countries is considering a distributed database for its customer accounts.",
+  "answer": [
+   "Strength: ==fault tolerance== through ==replication==: if one site fails, others continue, so customers can always access accounts.",
+   "Strength: ==scalability== and ==data partitioning== spread load across sites; customers get ==faster access== from a nearby node.",
+   "Strength: ==ACID== across nodes (==atomicity==: commit everywhere or roll back) keeps transfers reliable; ==transparency== lets staff use it as one database.",
+   "Limitation: keeping ==all nodes consistent== needs ==synchronization==, consensus protocols and conflict resolution, which is ==complex== and can ==slow transactions== (network delays).",
+   "Limitation: data is stored and transmitted in ==many places==, increasing ==security risks== – strong ==encryption, authentication and access control== are needed.",
+   "Conclusion: for a bank, ==availability and reliability are essential==, so a distributed database is appropriate, provided ==strong consistency== is used for account balances despite the extra cost and complexity."
+  ],
+  "answer_note": "Award up to [5] for strengths and limitations (both needed) and [1] for a conclusion; maximum [6].",
+  "sources": [
+   "DIST 2-7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.4.4",
+  "command": "To what extent",
+  "marks": 8,
+  "question": "To what extent is the effectiveness of a distributed database determined by the network that connects its nodes?",
+  "answer": [
+   "Many features ==depend on communication between nodes==: ==replication== must ==synchronize== updates, and ==consensus protocols== (Paxos, Raft) need messages between nodes to agree.",
+   "==Global query processing== gathers results ==from several nodes==, so ==network latency/bandwidth== directly affects query speed.",
+   "Distributed ==ACID== transactions must ==commit on all nodes or roll back==; a slow or broken link ==delays commits== or forces roll-backs.",
+   "==Network delays== are a main cause of nodes holding ==different data states==, so consistency suffers on a poor network (or the system must accept ==eventual consistency==).",
+   "However, effectiveness also depends on ==design==: good ==data partitioning== keeps most queries ==local== to one node, reducing network traffic.",
+   "==Replication and fault tolerance== mean the system can ==keep working if a link or node fails==; ==tunable consistency== lets designers trade accuracy for speed.",
+   "Other factors also matter: ==security== (encryption, access control), ==concurrency control==, and the ==hardware== of each node.",
+   "Conclusion: the network is a ==major factor== – it limits speed and consistency – but ==good design== (partitioning, replication, consistency settings) can ==reduce its impact==, so it determines effectiveness ==to a large but not complete extent==."
+  ],
+  "answer_note": "This is one of the syllabus linking questions (A2 Networks). Award marks for a balanced range of arguments and [1] for a supported conclusion; maximum [8].",
+  "sources": [
+   "DIST 2-7"
+  ],
+  "beyond_slides": false
+ }
+]

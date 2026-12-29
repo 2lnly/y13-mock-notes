@@ -304,3 +304,59 @@ mark.hit{background:#ffd43b;color:#111;border-radius:2px;box-shadow:0 0 0 2px #f
   .slide,.pdfpage{break-inside:avoid;box-shadow:none}
   body{background:#fff}
 }
+
+/* ---------- CS question bank page ---------- */
+.qbank{max-width:1000px}
+.qbank [hidden]{display:none!important}
+.qbar select,.qrand{height:36px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);padding:0 10px;font:inherit;font-size:14px}
+.qrand{cursor:pointer;font-weight:600;color:var(--accent)}
+.qrand:hover{border-color:var(--accent)}
+.anstog{font-size:14px;color:var(--muted);cursor:pointer;user-select:none;display:flex;align-items:center;gap:6px}
+.anstog input{accent-color:var(--accent);margin:0}
+.qguide{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 18px;margin:14px 0 6px;font-size:14.5px}
+.qguide>summary{cursor:pointer;font-weight:650;color:var(--accent)}
+.qguide ul{padding-left:20px;margin:8px 0}
+.qguide li{margin:4px 0}
+.qstmt{margin:0 0 26px}
+.qsh{display:grid;grid-template-columns:70px minmax(0,1fr);gap:4px 14px;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:12px 18px;margin:0 0 10px;box-shadow:var(--shadow)}
+.qsh .code{font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums;font-size:15px;line-height:1.5}
+.qsh .stext{margin:0;font-weight:600}
+.qmix{margin:3px 0 0;font-size:12.5px;color:var(--muted);line-height:1.5}
+.qnone{color:var(--muted);font-size:14px;margin:0 0 0 24px}
+.q{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 16px 8px;margin:0 0 8px 24px}
+.q.flash{animation:qflash 1.6s ease-out}
+@keyframes qflash{0%{box-shadow:0 0 0 3px var(--accent)}100%{box-shadow:0 0 0 3px transparent}}
+.qh{display:flex;align-items:center;gap:10px;font-size:13px}
+.qn{font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
+.cmd{font-weight:650;font-size:12px;padding:1px 10px;border-radius:999px;cursor:help}
+.cmd.o1{background:color-mix(in srgb,#2f9e44 16%,transparent);color:#2b8a3e}
+.cmd.o2{background:color-mix(in srgb,#1c7ed6 16%,transparent);color:#1971c2}
+.cmd.o3{background:color-mix(in srgb,#ae3ec9 16%,transparent);color:#9c36b5}
+:root[data-theme="dark"] .cmd.o1{color:#69db7c} :root[data-theme="dark"] .cmd.o2{color:#74c0fc} :root[data-theme="dark"] .cmd.o3{color:#e599f7}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .cmd.o1{color:#69db7c}:root:not([data-theme="light"]) .cmd.o2{color:#74c0fc}:root:not([data-theme="light"]) .cmd.o3{color:#e599f7}}
+.mk{margin-left:auto;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.qt{margin:6px 0 4px;font-weight:560}
+.qt p,.qctx p,.ans li p{margin:4px 0}
+.qctx{border-left:3px solid var(--line);padding:2px 0 2px 12px;margin:6px 0 8px;font-size:14.5px}
+.qcode{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:8px 12px;margin:6px 0;font:13px/1.55 var(--mono);white-space:pre-wrap;overflow-x:auto}
+.qtbl{overflow-x:auto;margin:6px 0}
+.qtbl table{border-collapse:collapse;font-size:13.5px}
+.qtbl th,.qtbl td{border:1px solid var(--line);padding:3px 9px;text-align:left;vertical-align:top}
+.qtbl th{background:var(--panel2)}
+.ans{margin:4px 0 2px}
+.ans>summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:13.5px;width:max-content}
+.ans .pts{margin:6px 0 6px;padding-left:22px}
+.ans .pts li{margin:3px 0}
+.ans .pts li.blk{list-style:none;margin-left:-22px}
+.anote{font-size:13px;color:var(--muted);margin:4px 0}
+.qsrc{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font-size:12.5px;margin:6px 0 2px}
+.qsrc .xl{color:var(--muted)}
+.qsrc a{border:1px solid var(--line);border-radius:999px;padding:1px 10px;color:var(--ink)}
+.qsrc a:hover{border-color:var(--accent);text-decoration:none}
+.qsrc .ic{margin-right:5px;color:var(--muted);font-size:11px}
+.beyond{font-size:11px;font-weight:600;padding:1px 9px;border-radius:999px;background:color-mix(in srgb,#e8590c 15%,transparent);color:#d9480f}
+.syltoc .qc{color:var(--muted);font-size:11px;font-weight:400}
+@media (max-width:900px){ .q{margin-left:0} .qsh{grid-template-columns:1fr;padding:10px 14px} .qnone{margin-left:0} }
+@media print{ .qbar,.qguide{display:none} .ans{display:block} }
+html:has(.sylpage){scroll-padding-top:calc(var(--top) + 64px)}
+html:has(.qpage){scroll-padding-top:calc(var(--top) + 112px)}

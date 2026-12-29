@@ -1,0 +1,2442 @@
+[
+ {
+  "statement": "A3.2.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term database schema.",
+  "answer": [
+   "A ==blueprint of the database== that describes ==how data is organized and stored==.",
+   "It identifies the ==entities (tables)==, ==attributes (fields)== and ==relationships (links)==, including the ==constraints== on the data (but contains ==no actual data==)."
+  ],
+  "sources": [
+   "DBD 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.1",
+  "command": "State",
+  "marks": 1,
+  "question": "State what a database schema does not contain.",
+  "answer": [
+   "Any ==actual data== (it only describes the structure)."
+  ],
+  "sources": [
+   "DBD 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.1",
+  "command": "List",
+  "marks": 3,
+  "question": "List the three levels of database schema.",
+  "answer": [
+   "==Conceptual== schema",
+   "==Logical== schema",
+   "==Physical== schema"
+  ],
+  "sources": [
+   "DBD 3-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.1",
+  "command": "Identify",
+  "marks": 5,
+  "question": "Identify the level of schema (conceptual, logical or physical) at which each of the following is defined.",
+  "context": "(a) An ERD showing that a Student enrolls in a Course.\n(b) `Students(StudentID INT PRIMARY KEY, Name VARCHAR(50))`\n(c) A MySQL configuration specifying the InnoDB storage engine and where the index files are kept on disk.\n(d) The tables after normalization to 3NF.\n(e) How the Orders table is partitioned across disks.",
+  "answer": [
+   "(a) ==Conceptual==: an ERD showing a Student entity linked to a Course entity via an Enrollment relationship.",
+   "(b) ==Logical==: the table definition and its data types / primary key.",
+   "(c) ==Physical==: the storage engine and index files on disk.",
+   "(d) ==Logical==: normalization details are included in the logical schema.",
+   "(e) ==Physical==: storage mechanisms such as file formats and partitioning."
+  ],
+  "sources": [
+   "DBD 3-5",
+   "DBD 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of a database schema.",
+  "answer": [
+   "It provides a ==blueprint for organizing and accessing data==, ==ensuring consistency and efficiency==.",
+   "It organizes data to support ==efficient querying==, ==integrity== and ==scalability== (and separates design, structure and implementation)."
+  ],
+  "sources": [
+   "DBD 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by “separation of concerns” between the three levels of schema.",
+  "answer": [
+   "Each level deals with one concern: ==conceptual for design==, ==logical for structure==, ==physical for implementation==...",
+   "...so one level can be worked on/changed (e.g. moving to new hardware) ==without redesigning the others==."
+  ],
+  "answer_note": "The second point (changing one level without redesigning the others) goes slightly beyond the slide wording.",
+  "sources": [
+   "DBD 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe a conceptual schema.",
+  "answer": [
+   "A ==high-level, abstract representation== of the database structure, ==focusing on entities and their relationships==.",
+   "It is ==independent of database software or hardware== (defines what data is stored, not how).",
+   "It uses tools like ==ERDs== (e.g. Students, Courses, “enrolls in”) and ==guides initial design discussions==."
+  ],
+  "sources": [
+   "DBD 3",
+   "DBD 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe a logical schema.",
+  "answer": [
+   "Defines the database structure in terms of ==tables, columns, data types and constraints== (e.g. ==primary keys, foreign keys==).",
+   "It is ==independent of physical storage== but ==specific to a database model== (e.g. relational).",
+   "It ==includes normalization details== and ==defines SQL table creation==, e.g. `Students(StudentID INT PRIMARY KEY, Name VARCHAR(50))`."
+  ],
+  "sources": [
+   "DBD 4",
+   "DBD 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe a physical schema.",
+  "answer": [
+   "Specifies ==how data is stored on hardware==, including ==file structures, indexes and storage allocation== (e.g. storage paths, index types, partitioning).",
+   "It ==depends on the DBMS and hardware== used.",
+   "It is used to ==optimize performance in a specific DBMS==, e.g. a MySQL configuration specifying the ==InnoDB storage engine== and index files on disk."
+  ],
+  "sources": [
+   "DBD 5",
+   "DBD 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how the data structure is defined at each of the three levels of schema.",
+  "answer": [
+   "==Conceptual==: defines ==entities and relationships== without technical details (==what== data is stored, not how).",
+   "==Logical==: specifies ==tables, columns and constraints== (e.g. data types, primary/foreign keys).",
+   "==Physical==: details ==storage mechanisms==, such as ==file formats or partitioning==."
+  ],
+  "sources": [
+   "DBD 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.1",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the changes that were made to the logical design when it was converted into the physical schema.",
+  "context": "Logical design: Customer(Name, Address, Gender, Date of Birth) places Order(Date, Total); Order is linked many-to-many with Product(Name); Supplier(Name, Contact) supplies Product.\n\nPhysical schema: Customer(ID : integer(10), Name : varchar(255), Address : varchar(255), Gender : char(1), Date_of_Birth : date); Purchase_Order(ID : integer(10), CustomerID : integer, Date : date, Total : integer(10)); Order_Product(OrderID : integer, ProductID : integer, qty : int); Product(ID : integer, SupplierID : integer, Name : varchar(255)); Supplier(ID : integer, Name : varchar(255), Contact : varchar(10)).",
+  "answer": [
+   "==Column (data) types== were set for each column, e.g. `Name : varchar(255)`, `Gender : char(1)`.",
+   "==Primary and foreign keys== were defined (e.g. ID as the key of Customer; CustomerID as a foreign key in Purchase_Order).",
+   "Spaces in column names are forbidden in large DBMSs, so “Date of Birth” was renamed ==Date_of_Birth==; “Order” is a ==reserved word==, so the entity was renamed ==Purchase_Order==.",
+   "The ==many-to-many== relationship between Order and Product was converted into ==two one-to-many relationships== by adding the ==Order_Product== entity."
+  ],
+  "sources": [
+   "DBD 4",
+   "DBD 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.1",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between a conceptual schema and a logical schema.",
+  "answer": [
+   "A ==conceptual schema== shows only ==entities and relationships== at a high, abstract level, independent of any database model...",
+   "...whereas a ==logical schema== defines ==tables, columns, data types and constraints== (PK/FK, normalization) for a ==specific database model== (e.g. relational)."
+  ],
+  "sources": [
+   "DBD 3",
+   "DBD 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.1",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between a logical schema and a physical schema.",
+  "answer": [
+   "A ==logical schema== defines tables, columns, data types and keys but is ==independent of physical storage==...",
+   "...whereas a ==physical schema== specifies ==how data is stored on hardware== (file structures, indexes, storage allocation) and ==depends on the DBMS and hardware==."
+  ],
+  "sources": [
+   "DBD 4",
+   "DBD 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.1",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between a database schema and the data stored in a database.",
+  "answer": [
+   "The ==schema== is the ==structure/blueprint== (tables, fields, relationships, constraints) and ==contains no actual data==...",
+   "...whereas the ==data== is the actual ==values stored in the records== (rows) that follow that structure."
+  ],
+  "answer_note": "Not on the slides as a pair; built from the slide 2 definition.",
+  "sources": [
+   "DBD 2"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A3.2.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a conceptual schema is produced before the logical and physical schemas.",
+  "answer": [
+   "It is ==high-level and abstract== and ==independent of database software or hardware==...",
+   "...so designers and users can agree ==what data is needed== (entities and relationships) ==before deciding how== it is stored.",
+   "It ==guides initial design discussions==; the logical schema (tables, keys, normalization) and physical schema (storage) are then built from it, reducing costly redesign."
+  ],
+  "sources": [
+   "DBD 3",
+   "DBD 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why the physical schema depends on the DBMS being used.",
+  "answer": [
+   "Each DBMS has its own ==storage mechanisms== (storage engines, file structures, ==index types==, partitioning).",
+   "Each DBMS has its own rules, e.g. ==reserved words== (“Order” had to become Purchase_Order) and ==no spaces in column names== (Date_of_Birth).",
+   "So the physical schema is written to ==optimize performance in that specific DBMS== (e.g. PostgreSQL, MySQL InnoDB)."
+  ],
+  "sources": [
+   "DBD 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.1",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain how a logical schema helps to ensure accurate joins between tables.",
+  "answer": [
+   "The logical schema defines ==primary and foreign keys==, e.g. ==StudentID== as the PK of Students and a FK in Enrollments...",
+   "...so the tables can be ==joined on matching key values== and every enrollment links to a real student (==integrity==)."
+  ],
+  "sources": [
+   "DBD 4",
+   "DBD 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.1",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain what the school's database designer would include in the conceptual schema and in the physical schema of the library system.",
+  "context": "A school is designing a database for its library, which lends books to students.",
+  "answer": [
+   "Conceptual: the ==entities== (e.g. Student, Book, Loan) and ==relationships== between them (a Student borrows Books)...",
+   "...drawn as an ==ERD==, with ==no technical details== (independent of software/hardware).",
+   "Physical: ==how the data is stored== by the chosen DBMS, e.g. ==storage engine==, ==file structures==, ==indexes== (e.g. on BookID)...",
+   "...and ==storage allocation/paths==, chosen to ==optimize performance== on that DBMS and hardware."
+  ],
+  "sources": [
+   "DBD 3",
+   "DBD 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.2",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term entity relationship diagram (ERD).",
+  "answer": [
+   "A ==visual representation== of the ==entities== in a database and the ==relationships between them==."
+  ],
+  "sources": [
+   "DBD 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.2",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term cardinality in the context of an ERD.",
+  "answer": [
+   "The ==number of instances== in one entity that ==can relate to instances in another== entity (one-to-one, one-to-many, many-to-many)."
+  ],
+  "sources": [
+   "DBD 8",
+   "DBD 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.2",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term modality in the context of an ERD.",
+  "answer": [
+   "Indicates whether the entity is ==mandatory or not (optional)== within the relationship (i.e. the minimum: zero or one)."
+  ],
+  "sources": [
+   "DBD 8",
+   "DBD 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.2",
+  "command": "State",
+  "marks": 2,
+  "question": "State how entities and relationships are named and represented in an ERD.",
+  "answer": [
+   "Entities are named using a ==noun== and drawn as a ==rectangle==.",
+   "Relationships are named using a ==verb== (e.g. Student ==studies== Course) and drawn as a ==line== connecting the entities."
+  ],
+  "sources": [
+   "DBD 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.2",
+  "command": "Identify",
+  "marks": 3,
+  "question": "Identify the meaning of each of the following crow's foot line endings: (a) a single bar; (b) a double bar; (c) a circle and a bar.",
+  "answer": [
+   "(a) ==One==",
+   "(b) ==One and only one== (mandatory one)",
+   "(c) ==Zero or one== (optional one)"
+  ],
+  "sources": [
+   "DBD 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.2",
+  "command": "Identify",
+  "marks": 3,
+  "question": "Identify the meaning of each of the following crow's foot line endings: (a) a crow's foot on its own; (b) a bar and a crow's foot; (c) a circle and a crow's foot.",
+  "answer": [
+   "(a) ==Many==",
+   "(b) ==One or many== (mandatory many)",
+   "(c) ==Zero or many== (optional many)"
+  ],
+  "sources": [
+   "DBD 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.2",
+  "command": "Identify",
+  "marks": 2,
+  "question": "Identify the cardinality and the modality of the relationship from Customer to Order described here.",
+  "context": "In an online shop, each order must be placed by exactly one customer. A customer can place many orders, but a newly registered customer may not have placed any orders yet.",
+  "answer": [
+   "Cardinality: ==one-to-many== (one customer, many orders).",
+   "Modality: an order ==must== have one customer (==one and only one== at the Customer end), but a customer ==may have no orders== (==zero or many== at the Order end)."
+  ],
+  "sources": [
+   "DBD 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.2",
+  "command": "Outline",
+  "marks": 5,
+  "question": "Outline the steps followed to construct an ERD.",
+  "answer": [
+   "Step 1: identify the ==level of ERD== required (==conceptual, logical or physical==), which determines the detail required.",
+   "Step 2: identify the ==entities== involved and, if required, the ==attributes and data types==.",
+   "Step 3: identify the ==relationships== (using ==verbs==) between the entities.",
+   "Step 4: identify the ==cardinality== of each relationship (one-to-one, one-to-many or many-to-many).",
+   "Step 5: identify the ==modality== of the relationships (==optional or mandatory==)."
+  ],
+  "sources": [
+   "DBD 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.2",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between cardinality and modality in an ERD.",
+  "answer": [
+   "==Cardinality== gives the ==maximum number of instances== of one entity that can relate to an instance of another (one or many)...",
+   "...whereas ==modality== states whether the relationship is ==mandatory or optional== (the minimum: at least one, or zero)."
+  ],
+  "sources": [
+   "DBD 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.2",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between the line endings “one and only one” and “zero or one”.",
+  "answer": [
+   "“==One and only one==” (double bar) means the relationship is ==mandatory==: exactly one instance must exist...",
+   "...whereas “==zero or one==” (circle and bar) means it is ==optional==: there may be ==no instance== or at most one."
+  ],
+  "sources": [
+   "DBD 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.2",
+  "command": "Construct",
+  "marks": 2,
+  "question": "Construct an ERD for the airline scenario, describing it in words.",
+  "context": "Task 1: An airline can be assigned to fly many flights, but each flight is flown by only one airline.",
+  "answer": [
+   "Entities: ==AIRLINE== and ==FLIGHT== (rectangles), linked by the relationship “==flies==”.",
+   "==One-to-many==: single line at the AIRLINE end and a ==crow's foot at the FLIGHT end== (one airline flies many flights; each flight is flown by only one airline)."
+  ],
+  "sources": [
+   "DBD 10-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.2",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Construct an ERD for OmniCorp, describing it in words.",
+  "context": "Task 2: OmniCorp is a company with many divisions. Each of these divisions is composed of many departments. Each of the departments has many employees assigned to it, but each employee works for only one department. Each department is managed by one manager, and each of these managers can manage only one department at a time.",
+  "answer": [
+   "Entities: ==DIVISION==, ==DEPARTMENT==, ==EMPLOYEE==, ==MANAGER==.",
+   "DIVISION to DEPARTMENT: ==one-to-many== (crow's foot at DEPARTMENT): a division is composed of many departments.",
+   "DEPARTMENT to EMPLOYEE: ==one-to-many== (crow's foot at EMPLOYEE): a department has many employees; each employee works for only one department.",
+   "DEPARTMENT to MANAGER: ==one-to-one== (no crow's feet): each department is managed by one manager, who manages only one department."
+  ],
+  "answer_note": "The model answer has no COMPANY entity: there is only one company (OmniCorp), so it is not stored as an entity.",
+  "sources": [
+   "DBD 10-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.2",
+  "command": "Construct",
+  "marks": 2,
+  "question": "Construct an ERD for the company's factories, describing it in words.",
+  "context": "Task 3: A company operates many factories. Each factory is located in a region. Each region can be “home” to many factories. Each factory employs many employees, but each of these employees is employed by only one factory.",
+  "answer": [
+   "Entities: ==REGION==, ==FACTORY==, ==EMPLOYEE==; REGION to FACTORY is ==one-to-many== (crow's foot at FACTORY): a region is home to many factories; each factory is located in one region.",
+   "FACTORY to EMPLOYEE is ==one-to-many== (crow's foot at EMPLOYEE): a factory employs many employees; each employee is employed by only one factory."
+  ],
+  "sources": [
+   "DBD 10-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.2",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Construct an ERD showing the relationships between B&B's main entities, describing it in words.",
+  "context": "Task 4: Bodgeit & Bashem (B&B) Construction Company is a national building contractor. Its main entities are its customers, employees, projects and equipment. A customer can hire the company for more than one project, and employees sometimes work on more than one project at a time. Equipment, however, is assigned to only one project at a time.",
+  "answer": [
+   "Entities: ==CUSTOMER==, ==PROJECT==, ==EMPLOYEE==, ==EQUIPMENT==.",
+   "CUSTOMER to PROJECT: ==one-to-many== (crow's foot at PROJECT): a customer can hire the company for more than one project.",
+   "PROJECT to EMPLOYEE: ==many-to-many== (crow's feet at both ends): employees can work on more than one project, and a project has many employees.",
+   "PROJECT to EQUIPMENT: ==one-to-many== (crow's foot at EQUIPMENT): equipment is assigned to only one project at a time, and a project can use many items of equipment."
+  ],
+  "answer_note": "Before implementation the PROJECT–EMPLOYEE many-to-many would be resolved with a link entity (e.g. ASSIGNMENT).",
+  "sources": [
+   "DBD 10-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.2",
+  "command": "Construct",
+  "marks": 3,
+  "question": "Construct an ERD for the school clubs, including the attributes of each entity, describing it in words.",
+  "context": "A school records its students (ID, first name, last name, email) and its clubs (ID, title, the teacher in charge and location). Each student belongs to one club; one club has many students.",
+  "answer": [
+   "Entity ==STUDENT==(==StudentID==, FirstName, LastName, Email, ==ClubID==) and entity ==CLUB==(==ClubID==, Title, TeacherID, Location).",
+   "Relationship: CLUB “has” STUDENT, ==one-to-many== – single bar at the CLUB end and a ==crow's foot at the STUDENT end== (one club has many students).",
+   "ClubID is the ==primary key== of CLUB and is stored as a ==foreign key== in STUDENT to implement the relationship."
+  ],
+  "answer_note": "On the slide diagram ClubID is not shown in STUDENT; it is needed as a foreign key when the ERD is turned into tables.",
+  "sources": [
+   "DBD 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.2",
+  "command": "Construct",
+  "marks": 6,
+  "question": "Construct an ERD for the library, describing it in words. Include attributes, keys, cardinality and modality.",
+  "context": "A school library has members who borrow books. A member can borrow many books, and over time each book can be borrowed by many members. For each loan the library records the date borrowed, the date due and the date returned. New members may not have borrowed anything yet, and some books have never been borrowed.",
+  "answer": [
+   "Entities: ==MEMBER==(==MemberID==, FirstName, LastName, Email), ==BOOK==(==BookID==, Title, Author, ISBN) and a link entity ==LOAN==(==LoanID==, MemberID, BookID, DateBorrowed, DateDue, DateReturned).",
+   "MEMBER and BOOK have a ==many-to-many== relationship (a member borrows many books; over time a book is borrowed by many members), so it is ==resolved with the LOAN entity==.",
+   "MEMBER to LOAN: ==one-to-many== – MEMBER end ==one and only one== (each loan is for exactly one member); LOAN end ==zero or many== (a new member may have no loans).",
+   "BOOK to LOAN: ==one-to-many== – BOOK end ==one and only one==; LOAN end ==zero or many== (a book may never have been borrowed).",
+   "LOAN contains ==MemberID and BookID as foreign keys== referencing MEMBER and BOOK.",
+   "Relationships are labelled with ==verbs==, e.g. MEMBER “makes” LOAN, BOOK “is lent in” LOAN."
+  ],
+  "answer_note": "Accept a composite key (MemberID, BookID, DateBorrowed) for LOAN instead of LoanID.",
+  "sources": [
+   "DBD 8-9",
+   "DBD 5",
+   "DBF 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.2",
+  "command": "Construct",
+  "marks": 6,
+  "question": "Construct an ERD for the hospital, describing it in words. Include attributes, keys, cardinality and modality.",
+  "context": "A hospital stores data on its patients, doctors and wards. A patient can have many appointments, each with one doctor; a doctor sees many patients. Patients who are admitted stay in one ward; a ward holds many patients. Outpatients are not admitted to any ward.",
+  "answer": [
+   "Entities: ==PATIENT==(==PatientID==, Name, DateOfBirth, WardID), ==WARD==(==WardID==, WardName, Floor), ==DOCTOR==(==DoctorID==, Name, Specialism), ==APPOINTMENT==(==AppointmentID==, PatientID, DoctorID, Date, Time).",
+   "WARD to PATIENT: ==one-to-many== – a ward holds ==zero or many== patients; each patient is in ==zero or one== ward (an admitted patient in exactly one; outpatients in none).",
+   "PATIENT to APPOINTMENT: ==one-to-many== – a patient has ==zero or many== appointments; each appointment is for ==one and only one== patient.",
+   "DOCTOR to APPOINTMENT: ==one-to-many== – a doctor has ==zero or many== appointments; each appointment is with ==one and only one== doctor.",
+   "The ==many-to-many== between PATIENT and DOCTOR is therefore ==resolved by APPOINTMENT==, which holds ==PatientID and DoctorID as foreign keys==.",
+   "==WardID== is a ==foreign key== in PATIENT."
+  ],
+  "sources": [
+   "DBD 8-9",
+   "DBF 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.2",
+  "command": "Construct",
+  "marks": 6,
+  "question": "Construct a logical-level ERD for the online shop, describing it in words. Include the attributes with their data types, the keys and the cardinality of each relationship.",
+  "context": "An online shop records customers, the orders they place, the products in each order (with quantity), and the supplier of each product. A product is supplied by one supplier; a supplier supplies many products.",
+  "answer": [
+   "==CUSTOMER==(==CustomerID INTEGER PK==, Name VARCHAR(255), Address VARCHAR(255), Date_of_Birth DATE).",
+   "==PURCHASE_ORDER==(==OrderID INTEGER PK==, CustomerID INTEGER ==FK==, OrderDate DATE, Total REAL); CUSTOMER to PURCHASE_ORDER is ==one-to-many== (one customer places many orders).",
+   "==PRODUCT==(==ProductID INTEGER PK==, Name VARCHAR(255), Price REAL, SupplierID INTEGER ==FK==) and ==SUPPLIER==(==SupplierID INTEGER PK==, Name VARCHAR(255), Contact VARCHAR(20)); SUPPLIER to PRODUCT is ==one-to-many==.",
+   "ORDER and PRODUCT are ==many-to-many==, so a link entity ==ORDER_PRODUCT==(==OrderID + ProductID composite PK==, both ==FKs==, Qty INTEGER) is added.",
+   "PURCHASE_ORDER to ORDER_PRODUCT is ==one-to-many== and PRODUCT to ORDER_PRODUCT is ==one-to-many==.",
+   "The entity is named PURCHASE_ORDER because “Order” is a ==reserved word== in SQL."
+  ],
+  "sources": [
+   "DBD 4-5",
+   "DBD 9",
+   "DBD 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.2",
+  "command": "Construct",
+  "marks": 6,
+  "question": "Construct an ERD for the police crime-reporting system, describing it in words. Include attributes, keys and the cardinality of each relationship.",
+  "context": "A police force records crimes reported at its stations. Each crime report is filed by one officer; an officer files many reports. Each officer is based at one station. A crime can involve several suspects, and a suspect may be linked to several crimes. Some crimes have no suspect yet.",
+  "answer": [
+   "Entities: ==OFFICER==(==OfficerID==, Name, Rank, StationID), ==STATION==(==StationID==, StationName, Address), ==CRIME==(==CrimeID==, CrimeType, Date, Location, OfficerID), ==SUSPECT==(==SuspectID==, Name, DateOfBirth, Address).",
+   "STATION to OFFICER: ==one-to-many== (a station has many officers; each officer is based at one station).",
+   "OFFICER to CRIME: ==one-to-many== (an officer files many crime reports; each report is filed by one officer) – ==OfficerID is a FK== in CRIME.",
+   "CRIME and SUSPECT are ==many-to-many== (a crime can involve many suspects; a suspect can be linked to many crimes)...",
+   "...so a link entity ==CRIME_SUSPECT==(==CrimeID + SuspectID composite key==, Role) is added, with ==one-to-many== relationships from CRIME and from SUSPECT.",
+   "Modality: a crime may have ==zero or many== suspects (some are unsolved); each CRIME_SUSPECT row refers to ==one and only one== crime and suspect."
+  ],
+  "sources": [
+   "DBD 8-9",
+   "DBF 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.2",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce two facts about customers and orders that are shown by this relationship.",
+  "context": "An ERD shows: CUSTOMER –|| ———— o< ORDER (double bar at the CUSTOMER end; circle and crow's foot at the ORDER end), with the relationship labelled “places”.",
+  "answer": [
+   "Each order is placed by ==one and only one customer== (mandatory: an order cannot exist without a customer).",
+   "A customer can place ==zero or many orders== (optional: a customer may have no orders yet)."
+  ],
+  "sources": [
+   "DBD 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.2",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce what the following ERD shows about departments and managers.",
+  "context": "An ERD shows DEPARTMENT and MANAGER joined by a line with a single bar at both ends, labelled “is managed by”.",
+  "answer": [
+   "The relationship is ==one-to-one==: each department is managed by ==one manager==...",
+   "...and each manager manages ==only one department== at a time."
+  ],
+  "sources": [
+   "DBD 10-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.2",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain the significance of ERDs in designing an organised, efficient database for a specific application.",
+  "answer": [
+   "An ERD gives a ==visual representation== of the ==entities and relationships==, so the structure can be ==agreed and checked before tables are built== (it is the basis of the ==conceptual schema== and guides design discussions).",
+   "Identifying ==cardinality== shows where ==foreign keys== must go and reveals ==many-to-many== relationships that must be ==resolved with link entities==...",
+   "...so data is stored ==once== in the right entity, ==reducing redundancy== and supporting ==integrity==.",
+   "Identifying ==modality== shows which relationships are ==mandatory==, which become constraints (e.g. NOT NULL foreign keys), so the design is ==tailored== to the application's rules."
+  ],
+  "answer_note": "Not on the slides: the slides define ERDs and give the construction steps but do not explain their significance; this answer is from standard IB CS knowledge.",
+  "sources": [
+   "DBD 3",
+   "DBD 8-9"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A3.2.2",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain the roles of cardinality and modality in defining the relationships in an ERD.",
+  "answer": [
+   "==Cardinality== defines ==how many instances== of one entity can relate to an instance of another (1:1, 1:M, M:N)...",
+   "...which determines the table structure, e.g. a 1:M puts the ==foreign key on the “many” side== and an M:N needs a ==link table==.",
+   "==Modality== defines whether participation is ==mandatory or optional==...",
+   "...e.g. an order ==must== have a customer (the foreign key cannot be empty), whereas a customer ==may have no orders==."
+  ],
+  "answer_note": "Not on the slides: how cardinality/modality map to foreign keys and constraints is standard knowledge; the definitions are from DBD 8.",
+  "sources": [
+   "DBD 8-9",
+   "DBD 5"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A3.2.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how a many-to-many relationship in an ERD is resolved before the database is implemented.",
+  "answer": [
+   "A foreign key can hold only ==one value==, so M:N cannot be stored directly.",
+   "A new ==link (junction) entity== is added between the two entities, e.g. ==Order_Product== between Order and Product...",
+   "...turning the M:N into ==two one-to-many relationships==; the link entity holds ==both primary keys as foreign keys== (together a ==composite key==) plus any data about the link (e.g. qty)."
+  ],
+  "sources": [
+   "DBD 5",
+   "DBF 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.2",
+  "command": "Suggest",
+  "marks": 4,
+  "question": "Suggest the entities and relationships (with cardinality) that should appear in an ERD for the cinema.",
+  "context": "A cinema wants a database to record its films, its screens, the times each film is shown on each screen, its customers and the seats they book.",
+  "answer": [
+   "Entities: ==FILM==, ==SCREEN==, ==SHOWING==, ==CUSTOMER==, ==BOOKING==.",
+   "FILM to SHOWING: ==one-to-many== (a film is shown many times; each showing is of one film); SCREEN to SHOWING: ==one-to-many==.",
+   "CUSTOMER to BOOKING: ==one-to-many== (a customer makes many bookings; each booking is by one customer).",
+   "SHOWING to BOOKING: ==one-to-many== (a showing has many bookings); BOOKING thus ==resolves the many-to-many== between CUSTOMER and SHOWING."
+  ],
+  "answer_note": "Accept other sensible designs (e.g. a SEAT entity) if relationships and cardinalities are consistent.",
+  "sources": [
+   "DBD 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.3",
+  "command": "State",
+  "marks": 1,
+  "question": "State the data type that should be used to store a whole number.",
+  "answer": [
+   "==INTEGER==."
+  ],
+  "sources": [
+   "DBD 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.3",
+  "command": "State",
+  "marks": 1,
+  "question": "State the data type that should be used to store a number with a decimal part.",
+  "answer": [
+   "==REAL== (or DECIMAL/FLOAT)."
+  ],
+  "sources": [
+   "DBD 12",
+   "DBD 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.3",
+  "command": "State",
+  "marks": 2,
+  "question": "State the format in which the DATE and TIME data types store values.",
+  "answer": [
+   "DATE: ==YYYY-MM-DD==.",
+   "TIME: ==HH:MM:SS==."
+  ],
+  "sources": [
+   "DBD 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.3",
+  "command": "State",
+  "marks": 2,
+  "question": "State what VARCHAR(50) means as a data type.",
+  "answer": [
+   "==Variable length text==...",
+   "...with a ==maximum of 50 characters== (n = maximum number of characters)."
+  ],
+  "sources": [
+   "DBD 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.3",
+  "command": "List",
+  "marks": 4,
+  "question": "List four data types used in relational databases.",
+  "answer": [
+   "==CHARACTER==",
+   "==VARCHAR(n)==",
+   "==INTEGER==",
+   "==REAL==",
+   "==DATE==",
+   "==TIME==",
+   "==BOOLEAN=="
+  ],
+  "answer_note": "Award [1] per data type, up to [4].",
+  "sources": [
+   "DBD 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.3",
+  "command": "Identify",
+  "marks": 6,
+  "question": "Identify the most appropriate data type for each field of the Student table.",
+  "context": "A school's Student table has the fields: StudentID (e.g. 1042), Surname, Gender (a single letter M, F or X), DateOfBirth, HasPaidFees (yes/no) and AverageGrade (e.g. 5.75).",
+  "answer": [
+   "StudentID (e.g. 1042): ==INTEGER==",
+   "Surname: ==VARCHAR(n)== (variable length text)",
+   "Gender (M/F/X): ==CHARACTER== (fixed length text, 1 character)",
+   "DateOfBirth: ==DATE==",
+   "HasPaidFees: ==BOOLEAN==",
+   "AverageGrade (e.g. 5.75): ==REAL=="
+  ],
+  "sources": [
+   "DBD 12",
+   "DBD 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.3",
+  "command": "Identify",
+  "marks": 5,
+  "question": "Identify the most appropriate data type for each field of the Appointment table.",
+  "context": "A hospital's Appointment table has the fields: AppointmentID (e.g. 55871), AppointmentDate, StartTime, Fee (e.g. 45.50) and PatientPhone (e.g. +44 7700-900123).",
+  "answer": [
+   "AppointmentID (e.g. 55871): ==INTEGER==",
+   "AppointmentDate: ==DATE== (YYYY-MM-DD)",
+   "StartTime: ==TIME== (HH:MM:SS)",
+   "Fee (e.g. 45.50): ==REAL== (or DECIMAL)",
+   "PatientPhone (e.g. +44 7700-900123): ==VARCHAR(n)== (text, so it can include “+” and “-”)"
+  ],
+  "sources": [
+   "DBD 12",
+   "DBD 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.3",
+  "command": "Identify",
+  "marks": 2,
+  "question": "Identify two inappropriate data types in this table design.",
+  "context": "Product(ProductID INTEGER, Name VARCHAR(100), Price VARCHAR(10), DateAdded VARCHAR(10), InStock INTEGER)  – InStock only ever holds “yes” or “no”.",
+  "answer": [
+   "==Price== is stored as ==VARCHAR==; it should be ==REAL/DECIMAL== so that it can be used in calculations.",
+   "==DateAdded== is stored as ==VARCHAR==; it should be ==DATE== so that dates sort and compare correctly.",
+   "==InStock== is stored as ==INTEGER==; ==BOOLEAN== (true/false) is more appropriate."
+  ],
+  "answer_note": "Award [1] each for any two, up to [2].",
+  "sources": [
+   "DBD 12",
+   "DBD 14-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.3",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of assigning a data type to each column in a relational database.",
+  "answer": [
+   "It ==defines the kind of data a column can store== (numbers, text, dates), ensuring ==proper storage and operations==.",
+   "It ==enforces rules on data input==, preventing ==invalid or mismatched entries== (so data integrity is maintained)."
+  ],
+  "sources": [
+   "DBD 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.3",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by data type consistency.",
+  "answer": [
+   "Each column stores values of ==one defined data type== only, and the same kind of data uses ==the same type== everywhere (e.g. an ID is INTEGER in every table where it appears).",
+   "The DBMS ==enforces rules on data input==, so values always ==match their intended format==."
+  ],
+  "answer_note": "The second half of the first point (same type for the same data in every table, e.g. a PK and its FK) goes slightly beyond the slide wording.",
+  "sources": [
+   "DBD 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.3",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between the CHARACTER and VARCHAR(n) data types.",
+  "answer": [
+   "==CHARACTER== stores ==fixed length text== (always the same number of characters, e.g. a 1-letter gender code)...",
+   "...whereas ==VARCHAR(n)== stores ==variable length text== up to a ==maximum of n characters== (e.g. names)."
+  ],
+  "sources": [
+   "DBD 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.3",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between the INTEGER and REAL data types.",
+  "answer": [
+   "==INTEGER== stores ==whole numbers== (e.g. quantities, IDs)...",
+   "...whereas ==REAL== stores ==numbers with a decimal part== (e.g. prices, measurements)."
+  ],
+  "sources": [
+   "DBD 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.3",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the output of the query, and explain why it is not in price order.",
+  "context": "The Price column was created as VARCHAR(10) instead of a numeric type.\n\n**Product**\n\n| Name | Price |\n| --- | --- |\n| Pen | 9.99 |\n| Bag | 10.50 |\n| Lamp | 100.00 |\n| Mug | 25.00 |\n\n```sql\nSELECT Name, Price FROM Product ORDER BY Price;\n```",
+  "answer": [
+   "| Name | Price |\n| --- | --- |\n| Bag | 10.50 |\n| Lamp | 100.00 |\n| Mug | 25.00 |\n| Pen | 9.99 |",
+   "Because Price is ==VARCHAR (text)==, the values are sorted ==character by character (alphabetically)==, not numerically: “1…” comes before “2…” and “9…”, so ==100.00 is placed before 25.00==."
+  ],
+  "answer_note": "Checked in SQLite. [1] for the correct order, [1] for the explanation.",
+  "sources": [
+   "DBD 14-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.3",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the result of the query and state the correct answer had a numeric data type been used.",
+  "context": "Using the same Product table, where Price is VARCHAR(10):\n\n```sql\nSELECT MAX(Price) FROM Product;\n```",
+  "answer": [
+   "Output: ==9.99== – as text, “9” is the ==largest first character==, so MAX returns 9.99.",
+   "With a ==numeric type== (REAL/DECIMAL) MAX would return ==100.00==, the actual highest price."
+  ],
+  "answer_note": "Checked in SQLite (text comparison of VARCHAR values).",
+  "sources": [
+   "DBD 14-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.3",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the output of each query and explain what this shows about storing dates as text.",
+  "context": "DOB is stored as VARCHAR(10) in the format DD/MM/YYYY.\n\n**Student**\n\n| StudentID | Name | DOB |\n| --- | --- | --- |\n| ST6 | James | 30/01/2000 |\n| ST7 | Charlotte | 12/05/2000 |\n| ST8 | Julie | 03/10/2000 |\n\n```sql\n-- Query 1\nSELECT Name FROM Student ORDER BY DOB;\n-- Query 2\nSELECT Name FROM Student WHERE DOB > '15/03/2000';\n```",
+  "answer": [
+   "Query 1 output (in this order): ==Julie, Charlotte, James== – the reverse of the true chronological order (James, Charlotte, Julie).",
+   "Query 2 output: ==James only==, although Charlotte (May) and Julie (October) were born after 15 March and James (January) was not.",
+   "Text is compared ==character by character== starting with the ==day==, so ==sorting and comparisons of dates are wrong==; DOB should use the ==DATE== type (YYYY-MM-DD)."
+  ],
+  "answer_note": "Checked in SQLite.",
+  "sources": [
+   "DBD 14",
+   "DBD 22"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.3",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain the importance of data type consistency in a relational database.",
+  "answer": [
+   "Data types ==enforce rules on data input==, ==preventing invalid or mismatched entries== (e.g. letters in a quantity).",
+   "This ==maintains data integrity== because values ==match their intended format==, e.g. ==numbers for calculations==, ==dates for time-based queries==.",
+   "It ==enables efficient storage and retrieval==, since each type uses an appropriate amount of space and can be indexed efficiently.",
+   "It ==supports accurate query execution and prevents errors==, e.g. sorting, comparisons and aggregate functions give correct results."
+  ],
+  "sources": [
+   "DBD 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.3",
+  "command": "Explain",
+  "marks": 6,
+  "question": "Explain the potential effects of choosing the wrong data type for a column.",
+  "answer": [
+   "==Data integrity issues==: invalid data can be stored, e.g. ==storing numbers as text prevents arithmetic operations==.",
+   "e.g. using VARCHAR for a date instead of DATE causes ==sorting or comparison errors==.",
+   "==Performance impact==: inappropriate types ==increase storage requirements== (e.g. TEXT for short strings wastes space)...",
+   "...and ==slow query execution== due to ==type conversions== or ==inefficient indexing==.",
+   "==Query errors==: operations may fail or give incorrect results, e.g. ==averaging text-based numbers fails==; prices as VARCHAR cause errors in ==financial calculations==.",
+   "==Maintenance challenges==: validation is harder and fixing it needs ==costly schema changes==, e.g. changing INTEGER to FLOAT in a large database requires ==data migration and downtime==."
+  ],
+  "sources": [
+   "DBD 14-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.3",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why a phone number should be stored as VARCHAR rather than INTEGER.",
+  "answer": [
+   "A phone number can include ==symbols like “+” or “-”== (and spaces), which a numeric type cannot store; storing it as ==text (VARCHAR)== keeps them.",
+   "A phone number is ==never used in calculations==, and as an INTEGER a ==leading zero== (e.g. 0771…) would be ==lost==."
+  ],
+  "answer_note": "The leading-zero point is not on the slides but is a standard mark-scheme point.",
+  "sources": [
+   "DBD 13"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A3.2.3",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why storing prices as VARCHAR instead of a numeric type such as DECIMAL could cause problems for an online shop.",
+  "answer": [
+   "Text values ==cannot be used reliably in arithmetic==, so totals, discounts and averages may fail or be wrong...",
+   "...leading to ==errors in financial calculations== (and prices would ==sort alphabetically==, not by value)."
+  ],
+  "sources": [
+   "DBD 14-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why correcting a wrong data type after a large database is in use is costly.",
+  "answer": [
+   "Changing a column's type is a ==schema change== (e.g. INTEGER to FLOAT)...",
+   "...which needs ==data migration==: every existing value must be converted and checked...",
+   "...causing ==downtime== while the table is rebuilt, and any applications/validation that rely on the old type must also be updated."
+  ],
+  "sources": [
+   "DBD 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.3",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "Suggest a suitable data type for each of these fields in a library database, justifying each choice.",
+  "context": "Fields: ISBN (e.g. 978-0-14-103614-4), DueDate, OnLoan (whether the book is currently borrowed).",
+  "answer": [
+   "ISBN (e.g. 978-0-14-103614-4): ==VARCHAR(n)== – it contains ==hyphens== and is ==not used in calculations==.",
+   "DueDate: ==DATE== – allows ==sorting/comparison== to find overdue books.",
+   "OnLoan: ==BOOLEAN== – it can only be ==True or False==."
+  ],
+  "sources": [
+   "DBD 12-14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term concatenated key.",
+  "answer": [
+   "A key made by ==combining (concatenating) multiple columns==...",
+   "...to create a ==unique identifier== for each record (when no single column is unique)."
+  ],
+  "answer_note": "Composite and concatenated keys are usually treated as the same idea (a primary key made of 2+ attributes); the slide describes both.",
+  "sources": [
+   "DBD 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term referential integrity.",
+  "answer": [
+   "Every ==foreign key value== must ==refer to a primary key value that exists== in the related table...",
+   "...e.g. a CourseID in Enrollments must exist in Courses (no “orphan” records)."
+  ],
+  "sources": [
+   "DBD 18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.4",
+  "command": "State",
+  "marks": 4,
+  "question": "State the role of each of the following in the relationship between tables: primary key, foreign key, composite key, concatenated key.",
+  "answer": [
+   "==Primary key==: ensures ==no duplicate entries==.",
+   "==Foreign key==: ==establishes a relationship== with another table.",
+   "==Composite key==: ==ensures uniqueness== when a ==single column is insufficient==.",
+   "==Concatenated key==: ==combines multiple columns== to create a unique identifier."
+  ],
+  "sources": [
+   "DBD 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.4",
+  "command": "Identify",
+  "marks": 4,
+  "question": "Identify the primary key, the foreign key and the composite key in these tables, and state which table is the link table.",
+  "context": "Students(StudentID, Name, YearGroup)\nCourses(CourseID, Title)\nEnrollments(StudentID, CourseID, EnrolDate)\n\nA student can take many courses and a course has many students.",
+  "answer": [
+   "Primary key of Students: ==StudentID==; primary key of Courses: ==CourseID==.",
+   "==Enrollments== is the ==link table== resolving the many-to-many relationship between Students and Courses.",
+   "Its ==composite key== is ==StudentID + CourseID==.",
+   "==StudentID and CourseID== in Enrollments are ==foreign keys== (referencing Students and Courses)."
+  ],
+  "sources": [
+   "DBD 16-18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.4",
+  "command": "Outline",
+  "marks": 4,
+  "question": "Outline the principles that should be followed when designing tables for a relational database.",
+  "answer": [
+   "Assign ==appropriate data types== (e.g. INT for IDs, VARCHAR for names) to ensure ==accurate data storage==.",
+   "Use ==primary keys== to ==enforce uniqueness== and ==prevent duplicate records==.",
+   "Implement ==foreign keys== to maintain ==referential integrity==...",
+   "...ensuring ==valid relationships between tables==."
+  ],
+  "sources": [
+   "DBD 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.4",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe entity integrity.",
+  "answer": [
+   "Each table has a ==primary key== that ensures ==each record is unique==...",
+   "...and ==not null== (e.g. no two students with the same StudentID, and no student without one)."
+  ],
+  "sources": [
+   "DBD 18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.4",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe domain integrity.",
+  "answer": [
+   "==Data types and constraints== (e.g. ==NOT NULL==, ==CHECK==)...",
+   "...==restrict values to valid ranges or formats== (e.g. YearGroup must be between 7 and 13)."
+  ],
+  "sources": [
+   "DBD 18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.4",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between entity integrity and referential integrity.",
+  "answer": [
+   "==Entity integrity== is enforced by ==primary keys==: each record is ==unique and not null==...",
+   "...whereas ==referential integrity== is enforced by ==foreign keys==: every referenced value ==must exist== in the related table."
+  ],
+  "sources": [
+   "DBD 18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.4",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between a primary key and a composite key when constructing tables.",
+  "answer": [
+   "A (simple) ==primary key== is a ==single column== whose value is unique for each record (e.g. StudentID)...",
+   "...whereas a ==composite key== uses ==two or more columns== whose ==combination== is unique, used ==when a single column is insufficient== (e.g. StudentID + CourseID in Enrollments)."
+  ],
+  "sources": [
+   "DBD 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.4",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Construct the two tables needed to implement this ERD, showing the fields, the primary key of each table and the foreign key.",
+  "context": "ERD: CLUB (ClubID, Title, TeacherID, Location) has a one-to-many relationship with STUDENT (StudentID, FirstName, LastName, Email): one club has many students; each student belongs to one club.",
+  "answer": [
+   "**CLUB**(==ClubID== (PK), Title, TeacherID, Location)",
+   "**STUDENT**(==StudentID== (PK), FirstName, LastName, Email, ==ClubID== (FK → CLUB.ClubID))",
+   "The ==foreign key goes on the “many” side==: ClubID is added to STUDENT because one club has many students.",
+   "Example: | StudentID | FirstName | LastName | Email | ClubID |\n| --- | --- | --- | --- | --- |\n| S101 | Ana | Silva | ana@school.org | C3 |"
+  ],
+  "sources": [
+   "DBD 9",
+   "DBD 16-17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.4",
+  "command": "Construct",
+  "marks": 5,
+  "question": "Construct tables, with suitable data types, primary keys and foreign keys, for the school's courses and enrollments.",
+  "context": "A school records students, the courses they take and the date each student enrolled on each course. Each course is taught by one teacher (teachers are already stored in a Teachers table with primary key TeacherID). A student takes many courses; a course has many students.",
+  "answer": [
+   "**Students**(==StudentID INTEGER (PK)==, Name VARCHAR(50), YearGroup INTEGER)",
+   "**Courses**(==CourseID VARCHAR(5) (PK)==, Title VARCHAR(50), TeacherID INTEGER ==(FK → Teachers)==)",
+   "**Enrollments**(==StudentID== INTEGER ==(FK → Students)==, ==CourseID== VARCHAR(5) ==(FK → Courses)==, EnrolDate DATE)",
+   "The primary key of Enrollments is the ==composite key StudentID + CourseID==, so a student cannot be enrolled on the same course twice.",
+   "Enrollments ==resolves the many-to-many relationship== between Students and Courses into two one-to-many relationships."
+  ],
+  "sources": [
+   "DBD 16-18",
+   "DBD 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.4",
+  "command": "Construct",
+  "marks": 6,
+  "question": "Construct tables for the library, showing fields, data types, primary keys and foreign keys.",
+  "context": "A library lends books to members. It records each member's name and email; each book's ISBN, title and author; and for each loan, the member, the book, the date borrowed, the due date and whether it has been returned. Each copy of a book has its own BookID.",
+  "answer": [
+   "**Member**(==MemberID INTEGER (PK)==, FirstName VARCHAR(30), LastName VARCHAR(30), Email VARCHAR(100))",
+   "**Book**(==BookID INTEGER (PK)==, ISBN VARCHAR(17), Title VARCHAR(100), Author VARCHAR(60))",
+   "**Loan**(==LoanID INTEGER (PK)==, MemberID INTEGER ==(FK → Member)==, BookID INTEGER ==(FK → Book)==, DateBorrowed DATE, DateDue DATE, Returned BOOLEAN)",
+   "Each table has a ==primary key== to ensure ==no duplicate records== (entity integrity).",
+   "The ==foreign keys== in Loan enforce ==referential integrity==: a loan can only refer to an existing member and book.",
+   "Appropriate ==data types== (DATE for dates, BOOLEAN for Returned, VARCHAR for ISBN) give ==domain integrity==."
+  ],
+  "sources": [
+   "DBD 16-18",
+   "DBD 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.4",
+  "command": "Construct",
+  "marks": 6,
+  "question": "Construct tables for the hospital appointment system, showing fields, primary keys and foreign keys.",
+  "context": "A hospital records patients (name, date of birth, phone), doctors (name, specialism) and appointments. Each appointment is for one patient with one doctor in one consulting room on a given date and time. A patient can have many appointments and a doctor has many appointments.",
+  "answer": [
+   "**Patient**(==PatientID (PK)==, FirstName, LastName, DateOfBirth, Phone)",
+   "**Doctor**(==DoctorID (PK)==, Name, Specialism)",
+   "**Room**(==RoomNo (PK)==, Floor)",
+   "**Appointment**(==AppointmentID (PK)==, ==PatientID (FK → Patient)==, ==DoctorID (FK → Doctor)==, ==RoomNo (FK → Room)==, AppDate, AppTime)",
+   "Appointment ==links== Patient and Doctor (resolving their ==many-to-many== relationship): each appointment refers to ==one patient, one doctor and one room==.",
+   "Patient details are stored ==once== in Patient, not repeated in every appointment, ==reducing redundancy==."
+  ],
+  "answer_note": "Accept a composite key (DoctorID, AppDate, AppTime) for Appointment.",
+  "sources": [
+   "DBD 16-18",
+   "DBF 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.4",
+  "command": "Construct",
+  "marks": 3,
+  "question": "Construct the Artist and Item tables so that each item is linked to the artist who made it, showing the primary and foreign keys.",
+  "context": "An online gallery sells items. Each item has a description and a cost and is made by one artist; an artist can make many items.",
+  "answer": [
+   "**Artist**(==ArtistID int NOT NULL (PK)==, ArtistName varchar(255))",
+   "**Item**(==ItemID int NOT NULL (PK)==, ItemDesc varchar(255), ItemCost real, ==ArtistID int (FK → Artist.ArtistID)==)",
+   "ArtistID is ==created as an attribute in Item and then identified as a foreign key==, creating the ==link between the Artist and Item== entities (one artist, many items)."
+  ],
+  "sources": [
+   "SQL 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.4",
+  "command": "Deduce",
+  "marks": 5,
+  "question": "Deduce whether each INSERT statement is accepted or rejected by the DBMS. For each rejected statement, state the type of integrity it protects.",
+  "context": "Table definitions:\n\n```sql\nStudents(StudentID VARCHAR(4) NOT NULL PRIMARY KEY, Name VARCHAR(30) NOT NULL,\n         YearGroup INTEGER CHECK (YearGroup BETWEEN 7 AND 13))\nCourses(CourseID VARCHAR(4) NOT NULL PRIMARY KEY, Title VARCHAR(30) NOT NULL)\nEnrollments(StudentID, CourseID, PRIMARY KEY (StudentID, CourseID),\n            FOREIGN KEY (StudentID) REFERENCES Students(StudentID),\n            FOREIGN KEY (CourseID) REFERENCES Courses(CourseID))\n```\n\n**Students**\n\n| StudentID | Name | YearGroup |\n| --- | --- | --- |\n| S1 | Ana | 11 |\n| S2 | Ben | 12 |\n| S3 | Cai | 11 |\n\n**Courses**\n\n| CourseID | Title |\n| --- | --- |\n| C1 | Maths |\n| C2 | Physics |\n| C3 | Computer Science |\n\n**Enrollments**\n\n| StudentID | CourseID |\n| --- | --- |\n| S1 | C1 |\n| S1 | C3 |\n| S2 | C2 |\n\nEach statement is run separately:\n\n```sql\n-- (a) INSERT INTO Students VALUES ('S2', 'Bea', 12);\n-- (b) INSERT INTO Students VALUES ('S4', 'Dev', 15);\n-- (c) INSERT INTO Enrollments VALUES ('S3', 'C4');\n-- (d) INSERT INTO Enrollments VALUES ('S1', 'C1');\n-- (e) INSERT INTO Enrollments VALUES ('S3', 'C2');\n```",
+  "answer": [
+   "(a) ==Rejected==: StudentID S2 already exists – ==duplicate primary key== (==entity integrity==).",
+   "(b) ==Rejected==: YearGroup 15 fails the ==CHECK== constraint (==domain integrity==).",
+   "(c) ==Rejected==: CourseID C4 does not exist in Courses – ==foreign key== violation (==referential integrity==).",
+   "(d) ==Rejected==: the ==composite key== (S1, C1) already exists in Enrollments (==entity integrity==).",
+   "(e) ==Accepted==: S3 and C2 both exist and the pair is new."
+  ],
+  "answer_note": "Checked in SQLite with foreign keys enabled.",
+  "sources": [
+   "DBD 16-18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.4",
+  "command": "Explain",
+  "marks": 6,
+  "question": "Explain the importance of well-defined tables in ensuring data integrity.",
+  "answer": [
+   "==Primary keys== ensure each record is ==unique and not null== (==entity integrity==)...",
+   "...so there are ==no duplicate records==, e.g. no two students with the same StudentID.",
+   "==Foreign keys== ensure ==referenced values exist== (==referential integrity==)...",
+   "...so relationships are always valid, e.g. a CourseID in Enrollments must exist in Courses.",
+   "==Data types and constraints== (NOT NULL, CHECK) ==restrict values to valid ranges or formats== (==domain integrity==)...",
+   "...so invalid data (e.g. text in a numeric field, a missing name) is rejected at entry."
+  ],
+  "sources": [
+   "DBD 17-18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a composite key is needed as the primary key of an Enrollments table that links Students and Courses.",
+  "answer": [
+   "==Neither StudentID nor CourseID is unique on its own==: a student appears once per course and a course once per student.",
+   "A ==single column is insufficient==, so the ==combination== StudentID + CourseID is used, which is ==unique== for each enrollment.",
+   "This also ==prevents the same student being enrolled on the same course twice==."
+  ],
+  "sources": [
+   "DBD 16",
+   "DBD 28"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.4",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain what happens when a user tries to add an order for a CustomerID that does not exist, if referential integrity is enforced.",
+  "answer": [
+   "The ==foreign key== CustomerID in Orders must ==match an existing primary key== in Customers...",
+   "...so the DBMS ==rejects the insert==, preventing an ==orphan record== (an order with no valid customer)."
+  ],
+  "sources": [
+   "DBD 18",
+   "VIEW 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.4",
+  "command": "Suggest",
+  "marks": 2,
+  "question": "Suggest a suitable primary key for the Member table and justify your choice.",
+  "context": "A library's Member table has the fields FirstName, LastName, Email and DateJoined.",
+  "answer": [
+   "A new ==MemberID== field (e.g. an INTEGER assigned by the library)...",
+   "...because names are ==not unique== (two members could share a name) and email addresses can ==change==, whereas MemberID is ==unique and never changes==."
+  ],
+  "sources": [
+   "DBD 16-17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term normalization.",
+  "answer": [
+   "The process of converting a ==flat file database (a single table)== into a ==relational database (many related tables)==...",
+   "...in stages (==normal forms==) that ==remove repetition/redundancy== to a greater or lesser extent."
+  ],
+  "sources": [
+   "DBD 21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define first normal form (1NF).",
+  "answer": [
+   "A table is in 1NF if it has ==no repeating groups or arrays== and all attributes are ==atomic== (each field contains ==only one value==)...",
+   "...and ==each record is unique==, identified by a ==primary key==."
+  ],
+  "answer_note": "DBD 22 adds “all the attributes in a table are dependent on the primary key” to the 1NF definition. Standard definitions of 1NF only require atomic values, no repeating groups and a primary key; full dependency on the key is what 2NF and 3NF add.",
+  "sources": [
+   "DBD 22",
+   "DBD 27"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define second normal form (2NF).",
+  "answer": [
+   "A table is in 2NF if it is ==in 1NF==...",
+   "...and contains ==no partial dependencies==: every non-key attribute is ==fully functionally dependent on the entire primary key==."
+  ],
+  "sources": [
+   "DBD 25",
+   "DBD 28"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define third normal form (3NF).",
+  "answer": [
+   "A table is in 3NF if it is ==in 2NF==...",
+   "...and contains ==no transitive dependencies==: every non-key attribute ==depends directly on the primary key== (not on another non-key attribute)."
+  ],
+  "answer_note": "The slide 29 example (a table with StudentID, CourseID and TeacherName, where TeacherName depends on CourseID) is really a partial dependency if the key is StudentID + CourseID. A clean transitive example is CourseID → TeacherID → TeacherName in a Course table (DBD 32). Likewise DBD 25 calls Teacher ID “partially dependent” on Course ID in a table keyed on Enrolment ID; with a single-attribute key that is a transitive dependency.",
+  "sources": [
+   "DBD 26",
+   "DBD 29"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term atomicity in the context of normalization.",
+  "answer": [
+   "Each column holds ==indivisible (single) values==...",
+   "...e.g. ==no lists or sets in a single cell==; it supports ==1NF== by preventing multi-valued attributes."
+  ],
+  "sources": [
+   "DBD 30"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term unique identification in the context of normalization.",
+  "answer": [
+   "==Primary keys== (single or composite) ==uniquely identify each record==, ensuring ==no duplicates==...",
+   "...which is essential for ==all normal forms== to maintain data consistency and referential integrity."
+  ],
+  "sources": [
+   "DBD 30"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term functional dependency.",
+  "answer": [
+   "A relationship where ==one attribute (or set of attributes) determines another==...",
+   "...e.g. ==StudentID determines StudentName== (each StudentID has exactly one StudentName)."
+  ],
+  "sources": [
+   "DBD 31"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term partial-key dependency.",
+  "answer": [
+   "A ==non-key attribute== depends on ==only part of a composite key== (not the whole key)...",
+   "...e.g. StudentName depends only on StudentID in a table with key (StudentID, CourseID); it ==violates 2NF==."
+  ],
+  "sources": [
+   "DBD 28",
+   "DBD 32"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term transitive dependency.",
+  "answer": [
+   "A ==non-key attribute depends on another non-key attribute== (rather than directly on the primary key): if A depends on B and B depends on C, then A is transitively dependent on C...",
+   "...e.g. TeacherName depends on TeacherID, which depends on the key CourseID; it ==violates 3NF==."
+  ],
+  "sources": [
+   "DBD 26",
+   "DBD 32"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term non-key dependency.",
+  "answer": [
+   "A dependency involving ==attributes that are not part of the primary key==...",
+   "...e.g. a non-key attribute determining another non-key attribute; these are ==addressed in 2NF and 3NF==."
+  ],
+  "sources": [
+   "DBD 31"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "State",
+  "marks": 2,
+  "question": "State which normal form removes partial dependencies and which removes transitive dependencies.",
+  "answer": [
+   "Partial dependencies: ==2NF==.",
+   "Transitive dependencies: ==3NF==."
+  ],
+  "sources": [
+   "DBD 28-29"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "List",
+  "marks": 3,
+  "question": "List three issues caused by unnormalized data.",
+  "answer": [
+   "==Data duplication== (redundant data)",
+   "==Missing data== (null values / incomplete records)",
+   "==Update anomalies== caused by dependency problems",
+   "Dependency concerns: ==data dependencies==, ==composite key dependencies==, ==transitive dependencies==, ==multi-valued dependencies=="
+  ],
+  "answer_note": "Award [1] per issue, up to [3].",
+  "sources": [
+   "DBD2 2-3",
+   "DBD 19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Identify",
+  "marks": 4,
+  "question": "Identify the highest normal form (unnormalized, 1NF, 2NF or 3NF) of each of the following tables. Primary keys are underlined as [key].",
+  "context": "(a) Customer([CustomerID], Name, Phones) where Phones contains e.g. \"123-456, 789-012\"\n(b) OrderLine([OrderID, ProductID], ProductName, Quantity)\n(c) Employee([EmpID], EmpName, DeptID, DeptName)\n(d) Course([CourseID], CourseName, TeacherID) where TeacherID is a foreign key to Teacher([TeacherID], TeacherName)",
+  "answer": [
+   "(a) ==Unnormalized== (not 1NF): Phones holds ==multiple values== (not atomic).",
+   "(b) ==1NF== only: ProductName depends on ==only part== of the composite key (ProductID) – a ==partial dependency==.",
+   "(c) ==2NF== only: DeptName depends on DeptID, a ==non-key attribute== – a ==transitive dependency==.",
+   "(d) ==3NF==: every non-key attribute depends on the whole key and nothing but the key."
+  ],
+  "sources": [
+   "DBD 27-29"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Identify",
+  "marks": 2,
+  "question": "Identify the partial dependency in this table and state which normal form it violates.",
+  "context": "Enrollment([StudentID, CourseID], StudentName, Grade)  – the primary key is the composite key StudentID + CourseID.",
+  "answer": [
+   "==StudentName depends only on StudentID==, which is ==only part of the composite key== (StudentID, CourseID).",
+   "It violates ==2NF==."
+  ],
+  "sources": [
+   "DBD 28",
+   "DBD 32"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Identify",
+  "marks": 2,
+  "question": "Identify the transitive dependency in this table and state which normal form it violates.",
+  "context": "Course([CourseID], CourseName, TeacherID, TeacherName)",
+  "answer": [
+   "==TeacherName depends on TeacherID==, which is a ==non-key attribute== that itself depends on the key CourseID (CourseID → TeacherID → TeacherName).",
+   "It violates ==3NF==."
+  ],
+  "sources": [
+   "DBD 26",
+   "DBD 32"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Identify",
+  "marks": 3,
+  "question": "Identify three functional dependencies in this table.",
+  "context": "Results([StudentID, CourseID], StudentName, DOB, Gender, Postcode, CourseName, TeacherID, TeacherName, Grade)",
+  "answer": [
+   "==StudentID → StudentName== (and DOB, Gender, Postcode).",
+   "==CourseID → CourseName== (and TeacherID).",
+   "==TeacherID → TeacherName==.",
+   "==(StudentID, CourseID) → Grade==."
+  ],
+  "answer_note": "Award [1] per correct dependency, up to [3].",
+  "sources": [
+   "DBD 31"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline why data duplication is a problem in unnormalized tables.",
+  "answer": [
+   "Unnormalized tables store ==redundant data==, e.g. ==repeating StudentName for each enrollment==...",
+   "...==wasting storage== and ==risking inconsistencies== when only some copies are changed."
+  ],
+  "sources": [
+   "DBD2 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how poorly designed tables can lead to missing data.",
+  "answer": [
+   "Improper dependencies lead to ==null values or incomplete records==...",
+   "...e.g. storing TeacherName in an Enrollments table gives ==nulls if a course has no teacher assigned==; 3NF fixes this by moving TeacherName to a Courses table."
+  ],
+  "sources": [
+   "DBD2 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by a multi-valued dependency.",
+  "answer": [
+   "One attribute determines ==a set of several values== of another attribute (e.g. a StudentID determines several phone numbers or several clubs)...",
+   "...independently of the other attributes; storing these sets in one table causes ==repeating groups or many duplicated rows==, so they are moved to a ==separate table==."
+  ],
+  "answer_note": "Not on the slides: the slides list multi-valued dependencies as a normalization issue but do not explain them.",
+  "sources": [],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by a composite key dependency problem.",
+  "answer": [
+   "When a table has a ==composite key==, a non-key attribute may depend on ==only part of the key== (a partial dependency)...",
+   "...so that data is ==repeated== for every value of the other part of the key; it is removed in ==2NF==."
+  ],
+  "sources": [
+   "DBD 28",
+   "DBD 32",
+   "DBD2 1"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Describe",
+  "marks": 6,
+  "question": "Describe the insertion, update and deletion anomalies that can occur in this unnormalized table.",
+  "context": "Enrolments(EnrolmentID, StudentID, StudentName, CourseID, CourseName, TeacherID, TeacherName)  – one row per student per course.",
+  "answer": [
+   "==Update anomaly==: a teacher's name is stored in ==many rows==; if it is changed in one row but not the others...",
+   "...the data becomes ==inconsistent== (two different names for the same TeacherID).",
+   "==Insertion anomaly==: a new course cannot be recorded (with its teacher) ==until a student enrols on it==...",
+   "...because every row is an enrolment, so a course with no students would need a row with ==no StudentID== (an incomplete/fake enrolment).",
+   "==Deletion anomaly==: if the only enrolment on a course is deleted...",
+   "...the ==course and teacher details are lost== as well."
+  ],
+  "answer_note": "Partly beyond the slides: the slides say partial and transitive dependencies “cause update anomalies” and that normalization prevents anomalies “during updates, inserts, or deletes”, but do not describe each anomaly.",
+  "sources": [
+   "DBD2 3",
+   "DBD2 5",
+   "DBD 23"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between 1NF and 2NF.",
+  "answer": [
+   "==1NF== requires ==atomic values==, ==no repeating groups== and a ==primary key== that makes each record unique...",
+   "...whereas ==2NF== additionally requires ==no partial dependencies== (every non-key attribute depends on the ==whole== primary key)."
+  ],
+  "sources": [
+   "DBD 27-28"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between 2NF and 3NF.",
+  "answer": [
+   "==2NF== removes ==partial dependencies== (non-key attributes depending on part of a composite key)...",
+   "...whereas ==3NF== also removes ==transitive dependencies== (non-key attributes depending on other ==non-key== attributes)."
+  ],
+  "sources": [
+   "DBD 28-29"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between a partial-key dependency and a transitive dependency.",
+  "answer": [
+   "In a ==partial-key dependency== a non-key attribute depends on ==part of a composite primary key== (violates 2NF)...",
+   "...whereas in a ==transitive dependency== a non-key attribute depends on ==another non-key attribute== (violates 3NF)."
+  ],
+  "sources": [
+   "DBD 32"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the highest normal form of the table, justifying your answer.",
+  "context": "OrderItems([OrderID, ProductID], OrderDate, CustomerID, CustomerName, ProductName, UnitPrice, Quantity)\n\nFunctional dependencies: OrderID → OrderDate, CustomerID; CustomerID → CustomerName; ProductID → ProductName, UnitPrice; (OrderID, ProductID) → Quantity.",
+  "answer": [
+   "The table is in ==1NF==: all values are ==atomic== and the composite key (OrderID, ProductID) ==uniquely identifies== each row.",
+   "It is ==not in 2NF==: OrderDate and CustomerID depend only on ==OrderID==, and ProductName and UnitPrice only on ==ProductID== – each is ==part of the composite key== (==partial dependencies==).",
+   "(It would also fail 3NF: CustomerName depends on ==CustomerID==, a non-key attribute – a ==transitive dependency==.) So the highest normal form is ==1NF==."
+  ],
+  "sources": [
+   "DBD 27-29"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Explain",
+  "marks": 6,
+  "question": "Explain the differences between first, second and third normal form.",
+  "answer": [
+   "==1NF==: ==no repeating groups or arrays==; every attribute is ==atomic== (one value per field)...",
+   "...and ==each record is unique==, identified by a ==primary key==.",
+   "==2NF==: the table is ==in 1NF== and has ==no partial dependencies==...",
+   "...i.e. every non-key attribute is ==fully dependent on the entire primary key== (only relevant when the key is ==composite==).",
+   "==3NF==: the table is ==in 2NF== and has ==no transitive dependencies==...",
+   "...i.e. no non-key attribute depends on ==another non-key attribute==; all depend ==directly on the primary key==."
+  ],
+  "sources": [
+   "DBD 27-29"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why this table is not in first normal form.",
+  "context": "Table:\n\n| Student ID | Course ID | Teacher ID | DOB | Gender | Postcode |\n| --- | --- | --- | --- | --- | --- |\n| ST6, James | 67TY, 67UI, 67PM | TYM1, TYM3, TYM8 | 30/01/2000 | M | OX68TY |\n| ST7, Charlotte | 67TY, 67UI, 67PM | TYM1, TYM3, TYM8 | 12/05/2000 | F | CA80GH |\n| ST8, Julie | 67TY, 67UI, 67PM | TYM1, TYM3, TYM8 | 03/10/2000 | F | WR168UY |",
+  "answer": [
+   "The Course ID and Teacher ID fields hold ==several values in one field== (e.g. “67TY, 67UI, 67PM”), and Student ID holds both an ID and a name, so the values are ==not atomic==.",
+   "These are ==repeating groups==; 1NF requires ==each field to contain only one piece of data==."
+  ],
+  "sources": [
+   "DBD 22",
+   "DBD 27"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Each field in this table now holds a single value. Explain why the table is still not fully normalized.",
+  "context": "| Enrolment ID | Student ID | Student name | Course ID | Teacher ID | DOB | Gender | Postcode |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| E1 | ST6 | James | 67TY | TYM1 | 30/01/2000 | M | OX68TY |\n| E2 | ST6 | James | 67UI | TYM3 | 30/01/2000 | M | OX68TY |\n| E3 | ST6 | James | 67PM | TYM8 | 30/01/2000 | M | OX68TY |\n| E4 | ST7 | Charlotte | 67TY | TYM1 | 12/05/2000 | F | CA80GH |\n| E5 | ST7 | Charlotte | 67UI | TYM3 | 12/05/2000 | F | CA80GH |\n| E6 | ST7 | Charlotte | 67PM | TYM8 | 12/05/2000 | F | CA80GH |\n| E7 | ST8 | Julie | 67TY | TYM1 | 03/10/2000 | F | WR168UY |\n| E8 | ST8 | Julie | 67UI | TYM3 | 03/10/2000 | F | WR168UY |\n| E9 | ST8 | Julie | 67PM | TYM8 | 03/10/2000 | F | WR168UY |",
+  "answer": [
+   "Student name, DOB, Gender and Postcode ==depend on Student ID==, not on the key Enrolment ID, so they are ==repeated for every enrolment== (James appears three times).",
+   "Teacher ID ==depends on Course ID== (a non-key attribute), so the same Teacher ID appears in many enrolments.",
+   "These ==dependencies on non-key attributes== cause ==redundancy and update anomalies==, so the student and course/teacher data must be moved into ==separate tables== (Students, Course) linked by keys."
+  ],
+  "sources": [
+   "DBD 23-24",
+   "DBD2 2-3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why the Course table below is in 2NF but not in 3NF, and how it is changed to reach 3NF.",
+  "context": "**Course**\n\n| Course ID | Course name | Teacher ID | Teacher name | Postcode |\n| --- | --- | --- | --- | --- |\n| 67TY | Maths | TYM1 | Mr Smith | CA80GH |\n| 67UI | Computer Science | TYM3 | Mrs Jones | WR168UZ |\n| 67PM | Physics | TYM8 | Ms Pratt | WR168UB |",
+  "answer": [
+   "It is in ==2NF== because its key, ==Course ID, is a single attribute==, so there can be ==no partial dependencies==.",
+   "Teacher name and Postcode ==depend on Teacher ID==, a ==non-key attribute== (Course ID → Teacher ID → Teacher name): a ==transitive dependency==.",
+   "To reach 3NF, Teacher name and Postcode are moved to a ==Teachers table== with primary key Teacher ID; Teacher ID stays in Course as a ==foreign key==."
+  ],
+  "sources": [
+   "DBD 25-26"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Explain",
+  "marks": 2,
+  "question": "In the normalized school database, the Enrolment table repeats each StudentID and CourseID several times. Explain why this does not count as data redundancy.",
+  "answer": [
+   "StudentID and CourseID in Enrolment are ==foreign keys==; ==primary and foreign keys are essential for linking the tables together==...",
+   "...so they ==don't count as repeated attributes==: the actual student and course ==details== (names, DOB, teacher) are ==stored only once== in their own tables."
+  ],
+  "sources": [
+   "DBD 24"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how partial and transitive dependencies cause update anomalies.",
+  "answer": [
+   "With a partial or transitive dependency, a fact (e.g. a StudentName or TeacherName) is ==stored in many rows== because it depends on only part of the key or on a non-key attribute.",
+   "When the fact changes, ==every copy must be updated==; if it is ==changed in one record but not others== the data becomes ==inconsistent== (an update anomaly).",
+   "Normalization ==moves the dependent attribute to its own table== so the fact is stored once, ==reducing anomalies and improving data integrity==."
+  ],
+  "sources": [
+   "DBD2 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why a table that is in 1NF and has a single-attribute primary key is automatically in 2NF.",
+  "answer": [
+   "A partial dependency means depending on ==only part of a composite key==.",
+   "A ==single-attribute key has no parts==, so there can be ==no partial dependencies==; the table therefore meets 2NF."
+  ],
+  "answer_note": "Not stated on the slides; follows from the 2NF definition on DBD 28.",
+  "sources": [
+   "DBD 28"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain how the customer phone numbers should be stored so that the table meets 1NF.",
+  "context": "Customer(CustomerID, Name, Phones) – Phones holds values such as \"123-456, 789-012\".",
+  "answer": [
+   "A column storing several phone numbers (e.g. \"123-456, 789-012\") ==is not atomic== – it is a ==repeating group==.",
+   "The numbers should be ==split into separate rows== (e.g. a CustomerPhone table with one row per CustomerID + PhoneNumber) ==or separate columns==, so each field holds ==one value==."
+  ],
+  "sources": [
+   "DBD 27"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain how moving to 3NF can reduce missing (null) data.",
+  "answer": [
+   "If a dependent attribute (e.g. TeacherName) is stored in the wrong table (Enrollments), rows can have ==nulls== when the value is not known yet (a course with no teacher assigned).",
+   "In 3NF it is moved to the table of the attribute it ==depends on== (Courses), so each fact is stored ==once, only where it exists==, avoiding incomplete records."
+  ],
+  "sources": [
+   "DBD2 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain the role of functional dependencies in normalization.",
+  "answer": [
+   "Functional dependencies show ==which attribute determines which== (e.g. StudentID determines StudentName)...",
+   "...so they are the ==basis for deciding which table each attribute belongs in==: partial and transitive dependencies show attributes that must be ==moved to a separate table==."
+  ],
+  "sources": [
+   "DBD 31"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.5",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why unique identification is essential for every normal form.",
+  "answer": [
+   "Every normal form relies on a ==primary key== (single or composite) that ==uniquely identifies each record==, ensuring ==no duplicates==.",
+   "Dependencies (partial, transitive) are defined ==relative to the key==, and keys are needed to ==link tables== with foreign keys, maintaining ==consistency and referential integrity==."
+  ],
+  "sources": [
+   "DBD 30"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.6",
+  "command": "Identify",
+  "marks": 4,
+  "question": "Identify the functional dependencies in the library loan data, once it is in 1NF with the key (MemberID, BookID, LoanDate).",
+  "context": "A library keeps all its loan records in one table. A member can borrow the same book again on a different date.\n\n| MemberID | MemberName | MemberEmail | Loans (BookID, Title, AuthorID, AuthorName, LoanDate, DueDate) |\n| --- | --- | --- | --- |\n| M01 | Priya Shah | priya@mail.com | B10, Dune, A3, Frank Herbert, 2026-01-05, 2026-01-19; B22, Emma, A7, Jane Austen, 2026-01-05, 2026-01-19 |\n| M02 | Tom Lee | tom@mail.com | B10, Dune, A3, Frank Herbert, 2026-02-01, 2026-02-15 |\n| M03 | Ana Ruiz | ana@mail.com | B35, Persuasion, A7, Jane Austen, 2026-02-03, 2026-02-17 |",
+  "answer": [
+   "==MemberID → MemberName, MemberEmail== (partial dependency).",
+   "==BookID → Title, AuthorID== (partial dependency).",
+   "==AuthorID → AuthorName== (transitive dependency via BookID).",
+   "==(MemberID, BookID, LoanDate) → DueDate== (full dependency on the whole key)."
+  ],
+  "answer_note": "There are no slides for A3.2.6; the method follows the A3.2.5 normalization slides (DBD 21-32).",
+  "sources": [
+   "DBD 31-32"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.6",
+  "command": "Identify",
+  "marks": 3,
+  "question": "Identify the transitive dependencies in the hospital's Appointments table.",
+  "context": "**Appointments** (PK AppointmentID)\n\n| AppointmentID | AppDate | PatientID | PatientName | PatientDOB | DoctorID | DoctorName | DeptID | DeptName |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| AP101 | 2026-03-02 | P17 | L. Moreau | 1988-07-14 | D4 | Dr Okafor | CAR | Cardiology |\n| AP102 | 2026-03-02 | P22 | K. Tanaka | 1975-11-30 | D9 | Dr Novak | ORT | Orthopaedics |\n| AP103 | 2026-03-03 | P17 | L. Moreau | 1988-07-14 | D9 | Dr Novak | ORT | Orthopaedics |\n| AP104 | 2026-03-04 | P31 | S. Haddad | 2001-02-09 | D4 | Dr Okafor | CAR | Cardiology |\n\nEach doctor works in one department.",
+  "answer": [
+   "==PatientID → PatientName, PatientDOB== (PatientID is a non-key attribute).",
+   "==DoctorID → DoctorName, DeptID==.",
+   "==DeptID → DeptName== (DeptName depends on DoctorID only through DeptID)."
+  ],
+  "answer_note": "There are no slides for A3.2.6; the method follows the A3.2.5 normalization slides (DBD 21-32).",
+  "sources": [
+   "DBD 26",
+   "DBD 32"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.6",
+  "command": "Identify",
+  "marks": 2,
+  "question": "Identify the partial dependencies in the inventory table, whose primary key is (ProductID, WarehouseID).",
+  "context": "**Inventory** (PK ProductID + WarehouseID)\n\n| ProductID | WarehouseID | ProductName | CategoryID | CategoryName | SupplierID | SupplierName | SupplierPhone | WarehouseCity | QtyInStock |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| P100 | W1 | Desk lamp | C2 | Lighting | S5 | BrightCo | 555-0101 | Leeds | 40 |\n| P100 | W2 | Desk lamp | C2 | Lighting | S5 | BrightCo | 555-0101 | Bristol | 15 |\n| P200 | W1 | Office chair | C4 | Furniture | S8 | SitWell | 555-0199 | Leeds | 8 |\n| P300 | W2 | Floor lamp | C2 | Lighting | S5 | BrightCo | 555-0101 | Bristol | 22 |",
+  "answer": [
+   "==ProductID → ProductName, CategoryID, CategoryName, SupplierID, SupplierName, SupplierPhone== (depend on only part of the key).",
+   "==WarehouseID → WarehouseCity==."
+  ],
+  "answer_note": "There are no slides for A3.2.6; the method follows the A3.2.5 normalization slides (DBD 21-32).",
+  "sources": [
+   "DBD 28",
+   "DBD 32"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.6",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the steps taken to normalize a flat file table to third normal form.",
+  "answer": [
+   "==1NF==: remove ==repeating groups== so every field is ==atomic==, and choose a ==primary key== (possibly composite) that makes each record unique.",
+   "==2NF==: find attributes that depend on ==only part of a composite key== (partial dependencies) and ==move them to a new table== with that part as its key.",
+   "==3NF==: find non-key attributes that depend on ==another non-key attribute== (transitive dependencies) and ==move them to a new table== keyed on that attribute.",
+   "Leave the key of each new table behind as a ==foreign key== so the tables stay ==linked==."
+  ],
+  "answer_note": "There are no slides for A3.2.6; the method follows the A3.2.5 normalization slides (DBD 21-32).",
+  "sources": [
+   "DBD 21-29"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.6",
+  "command": "Construct",
+  "marks": 8,
+  "question": "Normalize the school's data to 3NF. Construct the final tables, showing primary and foreign keys and the data.",
+  "context": "Unnormalized data (one row per student):\n\n| Student | DOB | Gender | Postcode | Courses | Teachers |\n| --- | --- | --- | --- | --- | --- |\n| ST6, James | 30/01/2000 | M | OX68TY | Maths (67TY), Computer Science (67UI), Physics (67PM) | TYM1 Mr Smith CA80GH, TYM3 Mrs Jones WR168UZ, TYM8 Ms Pratt WR168UB |\n| ST7, Charlotte | 12/05/2000 | F | CA80GH | Maths (67TY), Computer Science (67UI), Physics (67PM) | TYM1 Mr Smith CA80GH, TYM3 Mrs Jones WR168UZ, TYM8 Ms Pratt WR168UB |\n| ST8, Julie | 03/10/2000 | F | WR168UY | Maths (67TY), Computer Science (67UI), Physics (67PM) | TYM1 Mr Smith CA80GH, TYM3 Mrs Jones WR168UZ, TYM8 Ms Pratt WR168UB |\n\nEach course is taught by one teacher. The teacher's postcode is stored with the teacher.",
+  "answer": [
+   "==1NF==: split the lists so each field is ==atomic==: one row per student per course (9 rows), identified by the composite key ==(StudentID, CourseID)==.",
+   "==2NF==: student details (name, DOB, gender, postcode) depend only on ==StudentID==, and CourseName and TeacherID only on ==CourseID== – each is ==part of the composite key== (==partial dependencies==) – so they move to a ==Students== table and a ==Course== table.",
+   "==3NF==: TeacherName and TeacherPostcode ==depend on TeacherID==, a non-key attribute of Course (==transitive dependency==), so they move to a ==Teachers== table.",
+   "**Enrolment** (PK ==StudentID + CourseID==; FK StudentID → Students, CourseID → Course)\n\n| StudentID | CourseID |\n| --- | --- |\n| ST6 | 67TY |\n| ST6 | 67UI |\n| ST6 | 67PM |\n| ST7 | 67TY |\n| ST7 | 67UI |\n| ST7 | 67PM |\n| ST8 | 67TY |\n| ST8 | 67UI |\n| ST8 | 67PM |",
+   "**Students** (PK ==StudentID==)\n\n| StudentID | StudentName | DOB | Gender | StudentPostcode |\n| --- | --- | --- | --- | --- |\n| ST6 | James | 30/01/2000 | M | OX68TY |\n| ST7 | Charlotte | 12/05/2000 | F | CA80GH |\n| ST8 | Julie | 03/10/2000 | F | WR168UY |",
+   "**Course** (PK ==CourseID==; FK TeacherID → Teachers)\n\n| CourseID | CourseName | TeacherID |\n| --- | --- | --- |\n| 67TY | Maths | TYM1 |\n| 67UI | Computer Science | TYM3 |\n| 67PM | Physics | TYM8 |",
+   "**Teachers** (PK ==TeacherID==)\n\n| TeacherID | TeacherName | TeacherPostcode |\n| --- | --- | --- |\n| TYM1 | Mr Smith | CA80GH |\n| TYM3 | Mrs Jones | WR168UZ |\n| TYM8 | Ms Pratt | WR168UB |",
+   "All non-key attributes now depend on ==the key, the whole key and nothing but the key==; ==foreign keys== (CourseID, StudentID, TeacherID) link the tables."
+  ],
+  "answer_note": "There are no slides for A3.2.6; the method follows the A3.2.5 normalization slides (DBD 21-32). This is the slides' worked example (DBD 22-26). The slides (DBD 23-25) add an Enrolment ID and call this step 2NF; with a single-attribute key these would strictly be transitive dependencies. Accept EnrolmentID as the key of Enrolment.",
+  "sources": [
+   "DBD 22-26"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.6",
+  "command": "Construct",
+  "marks": 8,
+  "question": "Normalize the library data to 3NF. Construct the final tables, showing primary and foreign keys and the data.",
+  "context": "A library keeps all its loan records in one table. A member can borrow the same book again on a different date.\n\n| MemberID | MemberName | MemberEmail | Loans (BookID, Title, AuthorID, AuthorName, LoanDate, DueDate) |\n| --- | --- | --- | --- |\n| M01 | Priya Shah | priya@mail.com | B10, Dune, A3, Frank Herbert, 2026-01-05, 2026-01-19; B22, Emma, A7, Jane Austen, 2026-01-05, 2026-01-19 |\n| M02 | Tom Lee | tom@mail.com | B10, Dune, A3, Frank Herbert, 2026-02-01, 2026-02-15 |\n| M03 | Ana Ruiz | ana@mail.com | B35, Persuasion, A7, Jane Austen, 2026-02-03, 2026-02-17 |",
+  "answer": [
+   "==1NF==: remove the ==repeating group== of loans: one row per loan; primary key ==(MemberID, BookID, LoanDate)== (composite).",
+   "==2NF==: MemberName and MemberEmail depend only on ==MemberID==, and Title, AuthorID, AuthorName only on ==BookID== – ==partial dependencies== – so they move to Member and Book tables.",
+   "==3NF==: AuthorName depends on ==AuthorID==, a non-key attribute of Book (==transitive dependency==), so it moves to an Author table.",
+   "**Member** (PK ==MemberID==)\n\n| MemberID | MemberName | MemberEmail |\n| --- | --- | --- |\n| M01 | Priya Shah | priya@mail.com |\n| M02 | Tom Lee | tom@mail.com |\n| M03 | Ana Ruiz | ana@mail.com |",
+   "**Book** (PK ==BookID==; FK AuthorID → Author)\n\n| BookID | Title | AuthorID |\n| --- | --- | --- |\n| B10 | Dune | A3 |\n| B22 | Emma | A7 |\n| B35 | Persuasion | A7 |",
+   "**Author** (PK ==AuthorID==)\n\n| AuthorID | AuthorName |\n| --- | --- |\n| A3 | Frank Herbert |\n| A7 | Jane Austen |",
+   "**Loan** (PK ==MemberID + BookID + LoanDate==; FK MemberID → Member, BookID → Book)\n\n| MemberID | BookID | LoanDate | DueDate |\n| --- | --- | --- | --- |\n| M01 | B10 | 2026-01-05 | 2026-01-19 |\n| M01 | B22 | 2026-01-05 | 2026-01-19 |\n| M02 | B10 | 2026-02-01 | 2026-02-15 |\n| M03 | B35 | 2026-02-03 | 2026-02-17 |",
+   "DueDate depends on the ==whole composite key== of Loan, so every table is in ==3NF==."
+  ],
+  "answer_note": "There are no slides for A3.2.6; the method follows the A3.2.5 normalization slides (DBD 21-32). Accept a surrogate LoanID as the key of Loan.",
+  "sources": [
+   "DBD 27-32"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.6",
+  "command": "Construct",
+  "marks": 7,
+  "question": "The hospital's Appointments table is in 1NF. Normalize it to 3NF, constructing the final tables with primary and foreign keys and the data.",
+  "context": "**Appointments** (PK AppointmentID)\n\n| AppointmentID | AppDate | PatientID | PatientName | PatientDOB | DoctorID | DoctorName | DeptID | DeptName |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| AP101 | 2026-03-02 | P17 | L. Moreau | 1988-07-14 | D4 | Dr Okafor | CAR | Cardiology |\n| AP102 | 2026-03-02 | P22 | K. Tanaka | 1975-11-30 | D9 | Dr Novak | ORT | Orthopaedics |\n| AP103 | 2026-03-03 | P17 | L. Moreau | 1988-07-14 | D9 | Dr Novak | ORT | Orthopaedics |\n| AP104 | 2026-03-04 | P31 | S. Haddad | 2001-02-09 | D4 | Dr Okafor | CAR | Cardiology |\n\nEach doctor works in one department.",
+  "answer": [
+   "The key ==AppointmentID is a single attribute==, so there are ==no partial dependencies==: the table is already in ==2NF==.",
+   "==Transitive dependencies==: PatientName and PatientDOB depend on ==PatientID==; DoctorName and DeptID depend on ==DoctorID==; DeptName depends on ==DeptID== (all non-key attributes).",
+   "Move each group to its own table, leaving the determinant as a ==foreign key==:",
+   "**Appointment** (PK ==AppointmentID==; FK PatientID → Patient, DoctorID → Doctor)\n\n| AppointmentID | AppDate | PatientID | DoctorID |\n| --- | --- | --- | --- |\n| AP101 | 2026-03-02 | P17 | D4 |\n| AP102 | 2026-03-02 | P22 | D9 |\n| AP103 | 2026-03-03 | P17 | D9 |\n| AP104 | 2026-03-04 | P31 | D4 |",
+   "**Patient** (PK ==PatientID==)\n\n| PatientID | PatientName | PatientDOB |\n| --- | --- | --- |\n| P17 | L. Moreau | 1988-07-14 |\n| P22 | K. Tanaka | 1975-11-30 |\n| P31 | S. Haddad | 2001-02-09 |",
+   "**Doctor** (PK ==DoctorID==; FK DeptID → Department)\n\n| DoctorID | DoctorName | DeptID |\n| --- | --- | --- |\n| D4 | Dr Okafor | CAR |\n| D9 | Dr Novak | ORT |",
+   "**Department** (PK ==DeptID==)\n\n| DeptID | DeptName |\n| --- | --- |\n| CAR | Cardiology |\n| ORT | Orthopaedics |",
+   "Now ==no non-key attribute depends on another non-key attribute==, so all tables are in ==3NF==."
+  ],
+  "answer_note": "There are no slides for A3.2.6; the method follows the A3.2.5 normalization slides (DBD 21-32).",
+  "sources": [
+   "DBD 26",
+   "DBD 29",
+   "DBD 32"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.6",
+  "command": "Construct",
+  "marks": 8,
+  "question": "Normalize the shop's order data to 3NF. Construct the final tables, showing primary and foreign keys and the data.",
+  "context": "An online shop stores each order as one record:\n\n| OrderID | OrderDate | CustomerID | CustomerName | CustomerEmail | Items |\n| --- | --- | --- | --- | --- | --- |\n| O501 | 2026-04-10 | C08 | Mia Chen | mia@shop.net | P1 USB cable 4.99 x2; P7 Keyboard 29.50 x1 |\n| O502 | 2026-04-11 | C15 | Raj Patel | raj@shop.net | P7 Keyboard 29.50 x1 |\n| O503 | 2026-04-12 | C08 | Mia Chen | mia@shop.net | P3 Mouse 12.00 x3 |",
+  "answer": [
+   "==1NF==: the Items field is a ==repeating group==; make one row per order per product with atomic fields (ProductID, ProductName, UnitPrice, Quantity); key ==(OrderID, ProductID)==.",
+   "==2NF==: OrderDate, CustomerID, CustomerName, CustomerEmail depend only on ==OrderID==; ProductName and UnitPrice only on ==ProductID== (==partial dependencies==) – move them to Order and Product tables; Quantity depends on the ==whole key== and stays in OrderLine.",
+   "==3NF==: CustomerName and CustomerEmail depend on ==CustomerID==, a non-key attribute of Order (==transitive==) – move them to a Customer table.",
+   "**Customer** (PK ==CustomerID==)\n\n| CustomerID | CustomerName | CustomerEmail |\n| --- | --- | --- |\n| C08 | Mia Chen | mia@shop.net |\n| C15 | Raj Patel | raj@shop.net |",
+   "**Purchase_Order** (PK ==OrderID==; FK CustomerID → Customer)\n\n| OrderID | OrderDate | CustomerID |\n| --- | --- | --- |\n| O501 | 2026-04-10 | C08 |\n| O502 | 2026-04-11 | C15 |\n| O503 | 2026-04-12 | C08 |",
+   "**Product** (PK ==ProductID==)\n\n| ProductID | ProductName | UnitPrice |\n| --- | --- | --- |\n| P1 | USB cable | 4.99 |\n| P7 | Keyboard | 29.5 |\n| P3 | Mouse | 12 |",
+   "**OrderLine** (PK ==OrderID + ProductID==; FK OrderID → Purchase_Order, ProductID → Product)\n\n| OrderID | ProductID | Quantity |\n| --- | --- | --- |\n| O501 | P1 | 2 |\n| O501 | P7 | 1 |\n| O502 | P7 | 1 |\n| O503 | P3 | 3 |",
+   "OrderLine ==resolves the many-to-many== relationship between orders and products."
+  ],
+  "answer_note": "There are no slides for A3.2.6; the method follows the A3.2.5 normalization slides (DBD 21-32). The order table is named Purchase_Order because ORDER is a reserved word (DBD 5). In a real shop the price paid might also be copied into OrderLine so that later price changes do not alter old orders.",
+  "sources": [
+   "DBD 27-29",
+   "DBD 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.6",
+  "command": "Construct",
+  "marks": 8,
+  "question": "Normalize the employee data to 3NF. Construct the final tables, showing primary and foreign keys and the data.",
+  "context": "A company records which projects its employees work on, and for how many hours per week:\n\n| EmpID | EmpName | JobTitle | DeptID | DeptName | DeptLocation | Projects (code, name, hours) |\n| --- | --- | --- | --- | --- | --- | --- |\n| E1 | Ola Berg | Analyst | D2 | Finance | Floor 3 | PR9 Audit 2026 12; PR4 New Payroll 20 |\n| E2 | Sam Diaz | Developer | D5 | IT | Floor 1 | PR4 New Payroll 35 |\n| E3 | Lin Wu | Developer | D5 | IT | Floor 1 | PR7 Website 18 |",
+  "answer": [
+   "==1NF==: the Projects field is a ==repeating group==; make one row per employee per project; key ==(EmpID, ProjectCode)==.",
+   "==2NF==: EmpName, JobTitle, DeptID, DeptName, DeptLocation depend only on ==EmpID==, and ProjectName only on ==ProjectCode== (==partial dependencies==); Hours depends on the ==whole key==.",
+   "==3NF==: DeptName and DeptLocation depend on ==DeptID==, a non-key attribute of Employee (==transitive dependency==) – move them to a Department table.",
+   "**Employee** (PK ==EmpID==; FK DeptID → Department)\n\n| EmpID | EmpName | JobTitle | DeptID |\n| --- | --- | --- | --- |\n| E1 | Ola Berg | Analyst | D2 |\n| E2 | Sam Diaz | Developer | D5 |\n| E3 | Lin Wu | Developer | D5 |",
+   "**Department** (PK ==DeptID==)\n\n| DeptID | DeptName | DeptLocation |\n| --- | --- | --- |\n| D2 | Finance | Floor 3 |\n| D5 | IT | Floor 1 |",
+   "**Project** (PK ==ProjectCode==)\n\n| ProjectCode | ProjectName |\n| --- | --- |\n| PR9 | Audit 2026 |\n| PR4 | New Payroll |\n| PR7 | Website |",
+   "**Assignment** (PK ==EmpID + ProjectCode==; FK EmpID → Employee, ProjectCode → Project)\n\n| EmpID | ProjectCode | Hours |\n| --- | --- | --- |\n| E1 | PR9 | 12 |\n| E1 | PR4 | 20 |\n| E2 | PR4 | 35 |\n| E3 | PR7 | 18 |"
+  ],
+  "answer_note": "There are no slides for A3.2.6; the method follows the A3.2.5 normalization slides (DBD 21-32).",
+  "sources": [
+   "DBD 27-29"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.6",
+  "command": "Construct",
+  "marks": 8,
+  "question": "The inventory table is in 1NF with the composite key (ProductID, WarehouseID). Normalize it to 3NF, constructing the final tables with primary and foreign keys and the data.",
+  "context": "**Inventory** (PK ProductID + WarehouseID)\n\n| ProductID | WarehouseID | ProductName | CategoryID | CategoryName | SupplierID | SupplierName | SupplierPhone | WarehouseCity | QtyInStock |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| P100 | W1 | Desk lamp | C2 | Lighting | S5 | BrightCo | 555-0101 | Leeds | 40 |\n| P100 | W2 | Desk lamp | C2 | Lighting | S5 | BrightCo | 555-0101 | Bristol | 15 |\n| P200 | W1 | Office chair | C4 | Furniture | S8 | SitWell | 555-0199 | Leeds | 8 |\n| P300 | W2 | Floor lamp | C2 | Lighting | S5 | BrightCo | 555-0101 | Bristol | 22 |\n\nEach product belongs to one category and has one supplier.",
+  "answer": [
+   "==2NF==: ProductName, CategoryID, CategoryName, SupplierID, SupplierName, SupplierPhone depend only on ==ProductID==, and WarehouseCity only on ==WarehouseID== (==partial dependencies==) – move them to Product and Warehouse tables. QtyInStock depends on the ==whole key== and stays in Stock.",
+   "==3NF==: in Product, CategoryName depends on ==CategoryID== and SupplierName, SupplierPhone depend on ==SupplierID== (==transitive dependencies==) – move them to Category and Supplier tables.",
+   "**Stock** (PK ==ProductID + WarehouseID==; FK ProductID → Product, WarehouseID → Warehouse)\n\n| ProductID | WarehouseID | QtyInStock |\n| --- | --- | --- |\n| P100 | W1 | 40 |\n| P100 | W2 | 15 |\n| P200 | W1 | 8 |\n| P300 | W2 | 22 |",
+   "**Product** (PK ==ProductID==; FK CategoryID → Category, SupplierID → Supplier)\n\n| ProductID | ProductName | CategoryID | SupplierID |\n| --- | --- | --- | --- |\n| P100 | Desk lamp | C2 | S5 |\n| P200 | Office chair | C4 | S8 |\n| P300 | Floor lamp | C2 | S5 |",
+   "**Category** (PK ==CategoryID==)\n\n| CategoryID | CategoryName |\n| --- | --- |\n| C2 | Lighting |\n| C4 | Furniture |",
+   "**Supplier** (PK ==SupplierID==)\n\n| SupplierID | SupplierName | SupplierPhone |\n| --- | --- | --- |\n| S5 | BrightCo | 555-0101 |\n| S8 | SitWell | 555-0199 |",
+   "**Warehouse** (PK ==WarehouseID==)\n\n| WarehouseID | WarehouseCity |\n| --- | --- |\n| W1 | Leeds |\n| W2 | Bristol |"
+  ],
+  "answer_note": "There are no slides for A3.2.6; the method follows the A3.2.5 normalization slides (DBD 21-32).",
+  "sources": [
+   "DBD 28-29",
+   "DBD 32"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.6",
+  "command": "Construct",
+  "marks": 8,
+  "question": "Normalize the crime report data to 3NF. Construct the final tables, showing primary and foreign keys and the data.",
+  "context": "A police force records crime reports. Each report is filed by one officer, and each officer is based at one station. A crime can have several suspects and a suspect can be linked to several crimes.\n\n| CrimeID | CrimeDate | CrimeType | OfficerID | OfficerName | StationID | StationName | Suspects |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| CR1 | 2026-05-01 | Burglary | OF3 | Sgt Kaur | ST1 | Central | SU1 J. Doe, SU4 A. Roe |\n| CR2 | 2026-05-03 | Fraud | OF6 | PC Mensah | ST2 | Northside | SU4 A. Roe |\n| CR3 | 2026-05-07 | Vandalism | OF3 | Sgt Kaur | ST1 | Central | SU9 M. Ito |",
+  "answer": [
+   "==1NF==: Suspects is a ==repeating group==; make one row per crime per suspect with SuspectID and SuspectName in separate fields; key ==(CrimeID, SuspectID)==.",
+   "==2NF==: CrimeDate, CrimeType, OfficerID, OfficerName, StationID, StationName depend only on ==CrimeID==, and SuspectName only on ==SuspectID== (==partial dependencies==) – move them to Crime and Suspect tables.",
+   "==3NF==: OfficerName and StationID depend on ==OfficerID==, and StationName on ==StationID== (==transitive dependencies==) – move them to Officer and Station tables.",
+   "**Crime** (PK ==CrimeID==; FK OfficerID → Officer)\n\n| CrimeID | CrimeDate | CrimeType | OfficerID |\n| --- | --- | --- | --- |\n| CR1 | 2026-05-01 | Burglary | OF3 |\n| CR2 | 2026-05-03 | Fraud | OF6 |\n| CR3 | 2026-05-07 | Vandalism | OF3 |",
+   "**Officer** (PK ==OfficerID==; FK StationID → Station)\n\n| OfficerID | OfficerName | StationID |\n| --- | --- | --- |\n| OF3 | Sgt Kaur | ST1 |\n| OF6 | PC Mensah | ST2 |",
+   "**Station** (PK ==StationID==)\n\n| StationID | StationName |\n| --- | --- |\n| ST1 | Central |\n| ST2 | Northside |",
+   "**Suspect** (PK ==SuspectID==)\n\n| SuspectID | SuspectName |\n| --- | --- |\n| SU1 | J. Doe |\n| SU4 | A. Roe |\n| SU9 | M. Ito |",
+   "**CrimeSuspect** (PK ==CrimeID + SuspectID==; FK CrimeID → Crime, SuspectID → Suspect)\n\n| CrimeID | SuspectID |\n| --- | --- |\n| CR1 | SU1 |\n| CR1 | SU4 |\n| CR2 | SU4 |\n| CR3 | SU9 |"
+  ],
+  "answer_note": "There are no slides for A3.2.6; the method follows the A3.2.5 normalization slides (DBD 21-32).",
+  "sources": [
+   "DBD 27-29"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.6",
+  "command": "Construct",
+  "marks": 3,
+  "question": "Construct the customer data in first normal form.",
+  "context": "| CustomerID | Name | Phones |\n| --- | --- | --- |\n| C1 | Ivy Brown | 123-456, 789-012 |\n| C2 | Leo Grant | 555-010 |",
+  "answer": [
+   "| CustomerID | Name | Phone |\n| --- | --- | --- |\n| C1 | Ivy Brown | 123-456 |\n| C1 | Ivy Brown | 789-012 |\n| C2 | Leo Grant | 555-010 |",
+   "Each field now holds ==one atomic value==; the primary key is the ==composite key (CustomerID, Phone)==.",
+   "Better (also removing the repetition of Name): **Customer**(==CustomerID== PK, Name) and **CustomerPhone**(==CustomerID + Phone== PK, CustomerID ==FK==)."
+  ],
+  "answer_note": "There are no slides for A3.2.6; the method follows the A3.2.5 normalization slides (DBD 21-32).",
+  "sources": [
+   "DBD 27",
+   "DBD 30"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.6",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why the final library design (Member, Book, Author, Loan) is in 3NF.",
+  "answer": [
+   "It is in ==1NF==: every field is ==atomic== and each table has a ==primary key== (Loan has the composite key MemberID + BookID + LoanDate).",
+   "It is in ==2NF==: the only composite key is in Loan, and its non-key attribute DueDate depends on the ==whole key== – ==no partial dependencies==.",
+   "It is in ==3NF==: no non-key attribute depends on another non-key attribute – e.g. AuthorName is in Author, ==not in Book== – so there are ==no transitive dependencies==."
+  ],
+  "answer_note": "There are no slides for A3.2.6; the method follows the A3.2.5 normalization slides (DBD 21-32).",
+  "sources": [
+   "DBD 27-29"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.6",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "Suggest how the school should store each student's sports clubs so that the database is in 3NF.",
+  "context": "A school's Student table has a field Clubs containing values such as \"Chess, Football, Choir\". Club names and the teacher in charge of each club also need to be stored.",
+  "answer": [
+   "A list of clubs in one field is ==not atomic== (a ==multi-valued attribute==, breaking 1NF).",
+   "Create a ==Club== table (==ClubID== PK, ClubName, ...) holding each club's details once.",
+   "Create a link table ==StudentClub== (==StudentID + ClubID== composite PK, both ==foreign keys==), one row per student per club, which resolves the ==many-to-many== relationship."
+  ],
+  "answer_note": "There are no slides for A3.2.6; the method follows the A3.2.5 normalization slides (DBD 21-32).",
+  "sources": [
+   "DBD 27",
+   "DBD 30",
+   "DBF 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.7",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term denormalization.",
+  "answer": [
+   "==Intentionally introducing redundancy== into a (normalized) database, by ==combining related data into fewer tables== (or storing precomputed values)...",
+   "...to ==optimize read-heavy operations== (reduce query complexity and execution time)."
+  ],
+  "sources": [
+   "DBD2 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.7",
+  "command": "State",
+  "marks": 1,
+  "question": "State the type of system for which normalization is recommended and the type for which selective denormalization is recommended.",
+  "answer": [
+   "Normalize ==transactional systems (OLTP)==, where integrity and updates are critical; denormalize selectively for ==read-heavy systems (OLAP)== such as data warehouses and reporting."
+  ],
+  "sources": [
+   "DBD2 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.7",
+  "command": "List",
+  "marks": 3,
+  "question": "List three advantages of normalizing a database.",
+  "answer": [
+   "==Reduces data redundancy== by organizing data into separate tables",
+   "Ensures ==data integrity== through constraints (primary/foreign keys)",
+   "==Prevents anomalies== during updates, inserts or deletes",
+   "==Simplifies maintenance== by keeping data consistent across tables"
+  ],
+  "answer_note": "Award [1] per advantage, up to [3].",
+  "sources": [
+   "DBD2 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.7",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline two disadvantages of normalization.",
+  "answer": [
+   "==Increases complexity== due to ==multiple tables and joins==, requiring ==more sophisticated queries==.",
+   "Can ==degrade performance for read-heavy operations== due to ==frequent joins== (e.g. retrieving order details with customer and product data)."
+  ],
+  "sources": [
+   "DBD2 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.7",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline two advantages of denormalization.",
+  "answer": [
+   "==Improves read performance== by ==reducing the need for joins== (related data stored in a single table).",
+   "==Simplifies queries==, making them ==faster and easier to write== for read-intensive applications."
+  ],
+  "sources": [
+   "DBD2 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.7",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline two disadvantages of denormalization.",
+  "answer": [
+   "==Increases data redundancy==, leading to ==higher storage requirements== and potential ==inconsistencies==.",
+   "==Complicates updates==: redundant data must be ==modified in multiple places==, risking ==anomalies==."
+  ],
+  "sources": [
+   "DBD2 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.7",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe two techniques used to denormalize a database.",
+  "answer": [
+   "==Combining related data into fewer tables==, e.g. storing ==ProductName in an OrderDetails table== instead of joining with Products...",
+   "...so the data needed by a report is in ==one table==.",
+   "Using ==precomputed fields==, e.g. storing the ==total order value==, to ==avoid runtime calculations==."
+  ],
+  "sources": [
+   "DBD2 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.7",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe situations in which denormalization can enhance performance.",
+  "answer": [
+   "==Read-intensive applications== where ==reads (e.g. analytics) are far more frequent than writes==...",
+   "...such as ==data warehouses== and ==reporting systems== (e.g. a denormalized Sales table for fast report generation).",
+   "==Real-time analytics== or ==customer-facing reports==, where avoiding multi-table joins gives faster responses."
+  ],
+  "sources": [
+   "DBD2 7",
+   "DBD2 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.7",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between normalization and denormalization.",
+  "answer": [
+   "==Normalization== splits data into ==many related tables== to ==remove redundancy==...",
+   "...whereas ==denormalization== ==intentionally adds redundancy==, combining data into ==fewer tables==.",
+   "Normalization favours ==data integrity and easy updates== (OLTP)...",
+   "...whereas denormalization favours ==fast reads and simple queries== (OLAP/reporting)."
+  ],
+  "sources": [
+   "DBD2 5-8",
+   "DBD2 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.7",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the problem that has occurred in this denormalized database and its cause.",
+  "context": "**Customers**\n\n| CustomerID | CustomerName |\n| --- | --- |\n| C1 | Joanna Smith |\n\n**Orders** (denormalized: CustomerName is copied in)\n\n| OrderID | CustomerID | CustomerName | Total |\n| --- | --- | --- | --- |\n| O1 | C1 | Jo Smith | 25 |\n| O2 | C1 | Jo Smith | 40 |\n\nThe customer recently asked for her name to be changed from “Jo Smith” to “Joanna Smith”.",
+  "answer": [
+   "The customer C1 now has ==two different names== (Joanna Smith in Customers, Jo Smith in Orders): the data is ==inconsistent== (an ==update anomaly==).",
+   "Cause: CustomerName is stored ==redundantly== in Orders, and the ==update was made in one table but not the other== (not synchronized)."
+  ],
+  "sources": [
+   "DBD2 9",
+   "DBD2 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.7",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why denormalization improves read performance.",
+  "answer": [
+   "In a normalized database, data for one report is spread across ==many tables==, so queries need ==multi-table joins==, which are ==slow== on large tables.",
+   "Denormalization ==stores related data in a single table== (e.g. CustomerName and ProductName in Orders)...",
+   "...so queries ==avoid joins== and (with ==precomputed fields==) ==runtime calculations==, reducing ==execution time==."
+  ],
+  "sources": [
+   "DBD2 6-8",
+   "DBD2 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.7",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain the risk of data redundancy in a denormalized schema and how it can be managed.",
+  "answer": [
+   "Redundant copies ==increase storage== and ==risk inconsistencies during updates==, e.g. changing CustomerName in one table but not others.",
+   "So ==all denormalized tables must be updated== whenever the source data changes (e.g. Orders when CustomerName changes).",
+   "This requires ==careful management==, such as ==triggers== or ==batch updates==, to avoid discrepancies."
+  ],
+  "sources": [
+   "DBD2 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.7",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain the balance between straightforward query structures and the risk of data redundancy in denormalized schemas.",
+  "answer": [
+   "Denormalization ==reduces the need for multi-table joins==, making queries ==simpler and faster== (e.g. one Orders table with CustomerName and ProductName).",
+   "But the price is ==redundant data==, which ==increases storage== and ==risks inconsistencies== when updates are not synchronized.",
+   "So it is used ==selectively==, where ==reads greatly outnumber writes==, keeping the ==normalized tables as the master copy== for transactions."
+  ],
+  "sources": [
+   "DBD2 10-12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.7",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "Suggest a balanced database design for the retailer, justifying your suggestion.",
+  "context": "A retailer takes thousands of online orders per day. Managers also run large daily sales reports by product, region and customer, which are currently very slow.",
+  "answer": [
+   "Keep a ==normalized== Customers / Orders / Products database for ==transactions (OLTP)==...",
+   "...because ==data integrity and updates are critical== when orders are placed and stock changes.",
+   "Add a ==denormalized SalesReport table== (e.g. with CustomerName, ProductName and precomputed totals) for ==analytics (OLAP)==, refreshed by ==batch updates==, so managers' reports are fast without slowing transactions."
+  ],
+  "sources": [
+   "DBD2 12",
+   "DBD2 7",
+   "DBD2 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.7",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate the decision to denormalize the online shop's Orders table by adding CustomerName and ProductName to it.",
+  "context": "An online shop's order history page is slow because each page view joins Orders, Customers and Products. The developer proposes storing CustomerName and ProductName directly in the Orders table.",
+  "answer": [
+   "Strength: order history pages and reports can be produced ==without joining== Customers and Products, ==improving read performance==.",
+   "Strength: queries become ==simpler and faster to write== (a ==single table==).",
+   "Limitation: CustomerName and ProductName are now stored ==redundantly==, ==increasing storage==.",
+   "Limitation: when a customer or product name changes, ==every Orders row must be updated== too; if not ==synchronized==, data becomes ==inconsistent== (anomalies).",
+   "Limitation: extra work (==triggers/batch updates==) is needed to keep copies in step, and ==writes become slower==.",
+   "Conclusion: worthwhile only if order data is ==read far more often than names change== (read-intensive); otherwise keep the table ==normalized== or use a separate ==reporting table==."
+  ],
+  "answer_note": "Award up to [3] for strengths/limitations on each side and [1] for a conclusion; maximum [6].",
+  "sources": [
+   "DBD2 5-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.7",
+  "command": "Discuss",
+  "marks": 6,
+  "question": "Discuss whether a school should denormalize its student database to speed up the production of end-of-term reports.",
+  "answer": [
+   "For: reports draw on Students, Classes, Teachers and Grades; a ==denormalized reporting table== ==avoids frequent joins==, so reports are ==generated faster==.",
+   "For: report queries become ==simpler==, and end-of-term reporting is ==read-intensive== (many reads, few writes at that time).",
+   "Against: during term, grades and student details are ==updated frequently== (transactional/OLTP use), where ==integrity is critical==.",
+   "Against: redundant copies (e.g. student names in a grades table) risk ==inconsistencies== and ==update anomalies==, and use ==more storage==.",
+   "Against: the school's data volume is ==relatively small==, so join performance may already be acceptable.",
+   "Conclusion: keep the main database ==normalized==, and if reports are too slow create a ==separate denormalized report table/view== refreshed at the end of term – a ==balanced approach==."
+  ],
+  "answer_note": "Award marks for a balanced range of arguments and [1] for a supported conclusion; maximum [6].",
+  "sources": [
+   "DBD2 5-12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A3.2.7",
+  "command": "To what extent",
+  "marks": 8,
+  "question": "To what extent should the hospital denormalize its database?",
+  "context": "A hospital stores patient records, appointments, prescriptions and ward data in a normalized database. Managers complain that the bed-occupancy and waiting-time dashboards, which are refreshed every few minutes, are slow.",
+  "answer": [
+   "Normalization ==reduces redundancy== and ==ensures data integrity== through primary/foreign keys...",
+   "...which matters greatly for patient records, prescriptions and appointments, where an ==inconsistent record could harm a patient==.",
+   "Normalized data ==prevents anomalies== during updates, inserts and deletes, which are frequent in a hospital (==OLTP==).",
+   "However, normalized queries need ==many joins==, which can ==degrade read performance== for large dashboards and analytics.",
+   "Denormalization (e.g. a table combining patient, ward and doctor names, or ==precomputed== bed-occupancy totals) would make such ==read-intensive== reports ==simpler and faster==.",
+   "But redundant data ==increases storage== and requires ==careful synchronization== (triggers/batch updates) to avoid ==discrepancies==.",
+   "A ==balanced approach== keeps the clinical records ==normalized== and uses ==denormalized reporting tables or a data warehouse== for analytics.",
+   "Conclusion: the hospital should denormalize ==only to a limited extent== – for read-heavy reporting copies, ==never== for the core patient records where integrity is critical."
+  ],
+  "answer_note": "Award marks for arguments on both sides (up to [7]) and [1] for a clear, supported conclusion; maximum [8].",
+  "sources": [
+   "DBD2 5-12"
+  ],
+  "beyond_slides": false
+ }
+]

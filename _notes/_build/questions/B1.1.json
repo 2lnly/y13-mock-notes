@@ -1,0 +1,2271 @@
+[
+ {
+  "statement": "B1.1.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term problem statement.",
+  "answer": [
+   "A statement that ==clearly defines the problem== to be solved, ==in detail==.",
+   "It needs to be ==concise== and ==specific== (e.g. it says ==who== is affected, ==what== the problem is and ==why== it matters)."
+  ],
+  "sources": [
+   "CT 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.1",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term constraint in the context of a problem specification.",
+  "answer": [
+   "A ==restriction== or ==boundary== that ==impacts the solution== (e.g. limited time, budget, hardware or regulations)."
+  ],
+  "sources": [
+   "CT 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term specific goal in a problem specification.",
+  "answer": [
+   "A ==quantifiable target== that acts as a ==milestone== towards achieving a ==high-level objective==.",
+   "It is ==directly measurable== and usually ==time-constrained== (e.g. \"reduce page load time by 20% within 6 months\")."
+  ],
+  "sources": [
+   "CT 6",
+   "CTX"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.1",
+  "command": "List",
+  "marks": 3,
+  "question": "List three components, other than the problem statement, that may be included in a problem specification.",
+  "answer": [
+   "==Constraints and limitations==",
+   "==Objectives and goals==",
+   "==Input specifications==",
+   "==Output specifications==",
+   "==Evaluation criteria=="
+  ],
+  "answer_note": "Award [1] per component, up to [3].",
+  "sources": [
+   "CT 2-8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.1",
+  "command": "List",
+  "marks": 2,
+  "question": "List the \"5Ws\" that can be used to help write a good problem statement.",
+  "answer": [
+   "==Who==",
+   "==What==",
+   "==Where==",
+   "==When==",
+   "==Why=="
+  ],
+  "answer_note": "Award [2] for all five, [1] for three or four.",
+  "sources": [
+   "CT 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.1",
+  "command": "List",
+  "marks": 2,
+  "question": "List four criteria that could be used to evaluate the success of a solution.",
+  "answer": [
+   "==Effectiveness==",
+   "==Efficiency==",
+   "==Accuracy==",
+   "==Usability==",
+   "==Maintainability=="
+  ],
+  "answer_note": "Award [1] for every two correct criteria, up to [2].",
+  "sources": [
+   "CT 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.1",
+  "command": "List",
+  "marks": 3,
+  "question": "List a set of input specifications for an online customer feedback system. Include the types of data the system should collect and the expected data formats.",
+  "answer": [
+   "==Satisfaction rating==: ==quantitative== feedback as an ==integer on a 1-5 scale==.",
+   "==Comments==: ==qualitative== feedback as ==open-ended text== (a string).",
+   "==Attachments== such as ==images== (e.g. JPEG or PNG files)."
+  ],
+  "answer_note": "Answer from the class exercise answers. Other valid inputs: customer email address (string in email format), date of the feedback (date), order number (integer).",
+  "sources": [
+   "CTX",
+   "CT 7, 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.1",
+  "command": "Identify",
+  "marks": 6,
+  "question": "A canteen is replacing its manual ordering system. Identify which part of a problem specification each of the statements (a) to (f) belongs to.",
+  "context": "(a) The system must be installed for no more than $5,000.\n(b) Reduce the average customer waiting time by 30% within three months of launch.\n(c) Customers choose meals on a touchscreen; each order holds a meal ID (integer) and a quantity (integer 1-5).\n(d) The kitchen screen shows the list of orders, sorted by collection time.\n(e) Improve the experience of canteen customers.\n(f) The percentage of meals wasted each day, compared with the old system.",
+  "answer": [
+   "(a) ==Constraint== (a ==resource limitation==: budget).",
+   "(b) ==Specific goal== (measurable and time-constrained).",
+   "(c) ==Input specification== (the data required, its ==type/format== and how it is collected).",
+   "(d) ==Output specification== (the ==content and presentation== of results).",
+   "(e) ==High-level objective== (broad and aspirational, not measurable).",
+   "(f) ==Evaluation criterion== (a ==benchmark== to measure success)."
+  ],
+  "sources": [
+   "CT 4-8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the role of evaluation criteria in a problem specification.",
+  "answer": [
+   "Evaluation criteria are ==benchmarks== used to ==measure the success== of the solution.",
+   "The finished solution is judged against them, e.g. its ==effectiveness==, ==efficiency==, ==accuracy==, ==usability== and ==maintainability==."
+  ],
+  "sources": [
+   "CT 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the features of a good problem statement.",
+  "answer": [
+   "It ==clearly defines the problem== to be solved ==in detail==.",
+   "It is ==concise== (short and to the point).",
+   "It is ==specific==, e.g. it names the ==group affected== (\"urban professionals aged 25-45\") rather than \"people\".",
+   "It answers the ==5Ws==: who, what, where, when and why.",
+   "It states the ==consequences/impact== of the problem (e.g. \"wasted time, increased costs\")."
+  ],
+  "answer_note": "Award [1] per feature, up to [3].",
+  "sources": [
+   "CT 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.1",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe two types of constraint that may affect a solution, giving an example of each.",
+  "answer": [
+   "==Resource limitations==: the solution is limited by the resources available...",
+   "...e.g. ==time==, ==budget== or ==materials== (a fixed $5,000 budget or a deadline).",
+   "==Technical constraints==: the solution must work with particular technology...",
+   "...e.g. ==software or hardware== (it must run on the existing tablets / operating system).",
+   "==External factors==: things outside the project that the solution must respect...",
+   "...e.g. ==regulations== (data protection law) or ==dependencies on other systems== (an existing payment system)."
+  ],
+  "answer_note": "Award [1] for each type described and [1] for a matching example, for two types, up to [4].",
+  "sources": [
+   "CT 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "A mobile banking application is being developed. Describe constraints and limitations for the application, considering security, user interface and network reliability.",
+  "answer": [
+   "==Security==: the application must use ==end-to-end encryption== for ==all transactions==.",
+   "==User interface==: it must provide an ==intuitive user interface== for users with ==minimal technical skills==.",
+   "==Network reliability==: it must ==function reliably== even on ==low-bandwidth networks==."
+  ],
+  "answer_note": "Answer from the class exercise answers. Other valid points: two-factor authentication on login; it must comply with banking/data protection regulations; a transaction interrupted by a lost connection must not be processed twice.",
+  "sources": [
+   "CTX",
+   "CT 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.1",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between high-level objectives and specific goals in a problem specification.",
+  "answer": [
+   "==High-level objectives== are ==broad desired results== for an area of the system, whereas ==specific goals== are ==quantifiable targets==.",
+   "Objectives are ==directional and aspirational==, whereas goals are ==directly measurable==.",
+   "Objectives are not usually tied to a deadline, whereas goals are usually ==time-constrained==.",
+   "Goals act as ==milestones== towards achieving an objective, whereas the objective is the ==overall aim== the goals contribute to.",
+   "Example: objective \"==improve overall user experience==\", whereas goal \"==reduce page load time by 20% within 6 months==\""
+  ],
+  "answer_note": "Award [1] per paired point, up to [4].",
+  "sources": [
+   "CT 6",
+   "CTX"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.1",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between input specifications and output specifications.",
+  "answer": [
+   "Input specifications describe the data or information the solution ==requires==, whereas output specifications describe the ==results generated== by the solution.",
+   "Input specifications give the ==format, type and expected characteristics== of the data, whereas output specifications give the ==format, content and presentation== of the results.",
+   "Input specifications answer \"what data is required?\" and \"==how is it collected==?\", whereas output specifications answer \"what data will be presented?\" and \"==how is it presented==?\"",
+   "Example (canteen): input = a ==meal order== (meal ID, quantity), whereas output = the ==kitchen order list== on a screen."
+  ],
+  "answer_note": "Award [1] per paired point, up to [4].",
+  "sources": [
+   "CT 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.1",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between a constraint and a goal in a problem specification.",
+  "answer": [
+   "A constraint is a ==restriction or boundary== the solution must ==work within== (e.g. a budget), whereas a goal is a ==target== the solution ==aims to achieve== (e.g. cut waiting time by 30%).",
+   "A constraint ==limits how== the problem can be solved, whereas a goal is ==measured== to show whether the solution ==succeeded==."
+  ],
+  "sources": [
+   "CT 5-6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.1",
+  "command": "Construct",
+  "marks": 3,
+  "question": "Construct a problem statement for a software system designed to manage patient scheduling in a hospital.",
+  "answer": [
+   "Says ==who== is affected: ==hospital staff== (and their patients).",
+   "Says ==what== the problem is: they are ==unable to efficiently schedule patient treatments==.",
+   "Says ==why it matters== (the consequences): ==long waiting times== and ==equipment underutilisation==.",
+   "Model answer: \"Hospital staff are unable to efficiently schedule patient treatments, leading to long waiting times and equipment underutilization.\""
+  ],
+  "answer_note": "Model answer from the class exercise answers. Award [1] per element, up to [3].",
+  "sources": [
+   "CTX",
+   "CT 3, 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.1",
+  "command": "Construct",
+  "marks": 3,
+  "question": "At a secondary school, homework is set verbally or on paper, and there is no single place where students can see their deadlines. Construct a problem statement for this situation.",
+  "answer": [
+   "==Who==: students (e.g. aged 11-18) and their ==teachers==.",
+   "==What==: there is ==no central record== of homework tasks and ==deadlines==.",
+   "==Where/when==: at the school, ==every time homework is set== on paper or verbally.",
+   "==Why it matters==: students ==miss or forget deadlines==, leading to ==late work==, lower grades and extra chasing by teachers.",
+   "Model answer: \"Students aged 11-18 at the school have no central place to see homework tasks and deadlines, so work is often forgotten or handed in late, lowering grades and wasting teachers' time.\""
+  ],
+  "answer_note": "Practice scenario not on the slides; points follow the slide 3 advice (concise, specific, 5Ws). Award [1] per element, up to [3].",
+  "sources": [
+   "CT 3"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.1",
+  "command": "Construct",
+  "marks": 3,
+  "question": "Construct a set of objectives and goals for a web-based e-commerce platform, differentiating between high-level objectives and specific measurable goals.",
+  "answer": [
+   "==High-level objective==: ==improve overall user experience==.",
+   "==Specific goal==: ==reduce page load time by 20%== ==within 6 months==.",
+   "==Specific goal==: achieve a ==10% increase in completed purchases== by ==reducing cart abandonment== through improved checkout processes."
+  ],
+  "answer_note": "Answer from the class exercise answers. The objective must be broad; each goal must be measurable (a number) and ideally time-constrained.",
+  "sources": [
+   "CTX",
+   "CT 6, 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.1",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Construct evaluation criteria to assess the effectiveness and efficiency of an AI-based chatbot used for customer service, ensuring that both user satisfaction and task completion rates are considered.",
+  "answer": [
+   "==Effectiveness==: the ==task completion rate== = the ==percentage of queries resolved without human intervention==.",
+   "==User satisfaction==: ==customer satisfaction ratings== from ==post-interaction surveys==.",
+   "==Efficiency==: the ==average response time== of the chatbot.",
+   "==Efficiency==: the ==reduction in workload for live agents== (e.g. fewer queries passed to staff)."
+  ],
+  "answer_note": "Answer from the class exercise answers.",
+  "sources": [
+   "CTX",
+   "CT 8, 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.1",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Construct the constraints and limitations for a solution to the canteen problem described below.",
+  "context": "A business is looking to improve their canteen system. The current canteen system lacks automation and intelligent features for meal ordering, production planning, and inventory management. As a result, customers experience long wait times, and the kitchen staff struggle with overproduction or underproduction of meals. This leads to poor user experience and unnecessary food waste.",
+  "answer": [
+   "==Budget== (resource): limited money for new hardware such as ==ordering kiosks/tablets== and software.",
+   "==Time== (resource): the system must be ==installed and staff trained== without closing the canteen (e.g. during a holiday).",
+   "==Technical==: it must work with the canteen's ==existing hardware, network and payment system==.",
+   "==External / regulations==: it must follow ==data protection== law for customer accounts and payments, and ==food-safety / allergen labelling== rules.",
+   "==Dependencies on other systems==: stock ordering depends on the ==suppliers' systems==.",
+   "==Users==: kitchen staff may have ==limited IT skills==, so the interface must be simple."
+  ],
+  "answer_note": "The slide sets this task but gives no model answer: these points apply the slide definitions to the context. Award [1] per valid constraint linked to the canteen, up to [4].",
+  "sources": [
+   "CT 4-5"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.1",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Construct objectives and goals for a solution to the canteen problem described below, differentiating between high-level objectives and specific goals.",
+  "context": "A business is looking to improve their canteen system. The current canteen system lacks automation and intelligent features for meal ordering, production planning, and inventory management. As a result, customers experience long wait times, and the kitchen staff struggle with overproduction or underproduction of meals. This leads to poor user experience and unnecessary food waste.",
+  "answer": [
+   "==High-level objective==: ==reduce food waste== from overproduction.",
+   "==Specific goal==: reduce the number of ==unsold meals by 25%== ==within the first three months==.",
+   "==High-level objective==: ==improve the customer experience== / reduce waiting.",
+   "==Specific goal==: cut the ==average waiting time to under 5 minutes== ==by the end of the first term==.",
+   "==Specific goal==: ==90% of orders== placed through the new system ==within six months==."
+  ],
+  "answer_note": "The slide sets this task but gives no model answer: these points apply the slide definitions to the context. Award [1] per objective and [1] per matching measurable, time-constrained goal, up to [4].",
+  "sources": [
+   "CT 4, 6"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.1",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Construct the input specifications for a solution to the canteen problem described below. For each input, state the data required, its format and how it is collected.",
+  "context": "A business is looking to improve their canteen system. The current canteen system lacks automation and intelligent features for meal ordering, production planning, and inventory management. As a result, customers experience long wait times, and the kitchen staff struggle with overproduction or underproduction of meals. This leads to poor user experience and unnecessary food waste.",
+  "answer": [
+   "==Meal orders==: meal ID (integer) or name (string), ==quantity== (integer) and ==collection time== (time, HH:MM), entered by customers on an ==online form / kiosk==.",
+   "==Customer ID== (string, e.g. 8 characters) from a ==login or ID-card scan==.",
+   "==Inventory / stock data==: ingredient name (string) and ==stock level== (real, kg), entered by kitchen staff or by ==barcode scan== on delivery.",
+   "==Historical sales data==: number of each meal sold per day (integer, with a date), ==collected automatically== from past orders for ==production planning==.",
+   "==Payment==: method (card / pre-paid account) and amount (currency, 2 d.p.) from the ==payment terminal==."
+  ],
+  "answer_note": "The slide sets this task but gives no model answer: these points apply the slide definitions to the context. Award [1] per input with a suitable data type/format and collection method, up to [4].",
+  "sources": [
+   "CT 4, 7"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.1",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Construct the output specifications for a solution to the canteen problem described below. For each output, state its content and how it is presented.",
+  "context": "A business is looking to improve their canteen system. The current canteen system lacks automation and intelligent features for meal ordering, production planning, and inventory management. As a result, customers experience long wait times, and the kitchen staff struggle with overproduction or underproduction of meals. This leads to poor user experience and unnecessary food waste.",
+  "answer": [
+   "==Order confirmation== for the customer: order number, items, price and collection time, shown ==on screen / in the app==.",
+   "==Kitchen order list==: orders due, ==sorted by collection time==, on a ==kitchen display==.",
+   "==Production plan==: the ==predicted number of each meal== to prepare each day, as a ==table/report== for the chef.",
+   "==Stock alerts==: ==low-stock warnings== and a ==reorder list== of ingredients.",
+   "==Management reports==: daily sales and ==food waste== figures as ==charts==."
+  ],
+  "answer_note": "The slide sets this task but gives no model answer: these points apply the slide definitions to the context. Award [1] per output with its content and presentation, up to [4].",
+  "sources": [
+   "CT 4, 7"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.1",
+  "command": "Construct",
+  "marks": 10,
+  "question": "Construct a problem specification for an app that addresses the problem statement below. Set out your answer under the headings: constraints and limitations, objectives and goals, input specifications, output specifications, evaluation criteria.",
+  "context": "Problem statement: \"Urban professionals aged 25-45 face difficulty finding sustainable grocery delivery options, resulting in wasted time, increased costs, and lower adoption of eco-friendly practices.\"",
+  "answer": [
+   "==Constraints and limitations==: ==budget and time== for development (e.g. a launch within 6 months); it must run on ==iOS and Android==.",
+   "==Constraints and limitations==: it ==depends on partner shops' stock systems== and must follow ==data protection and payment regulations==.",
+   "==Objectives and goals==: ==high-level objective==: make sustainable grocery delivery ==easy and affordable== for urban professionals.",
+   "==Objectives and goals==: ==specific goal==: 10,000 active users and an ==average order time under 3 minutes== ==within 6 months== of launch.",
+   "==Input specifications==: user ==postcode== (string) and ==delivery time slot== (date/time), entered in the app.",
+   "==Input specifications==: ==basket items== (product ID integer, quantity integer) and payment details, entered by the user; ==sustainability rating== of each product (integer 1-5) supplied by shops.",
+   "==Output specifications==: list of ==sustainable products== with price and ==eco-rating==, shown on screen, filterable.",
+   "==Output specifications==: ==order confirmation== and ==delivery tracking== (time, map), shown in the app / by notification.",
+   "==Evaluation criteria==: ==effectiveness== (% of users who complete an order each week), ==efficiency== (average time to place an order), ==accuracy== (% of orders delivered correctly and on time).",
+   "==Evaluation criteria==: ==usability== (user survey rating, e.g. at least 4/5), ==maintainability== (new shops/products can be added without changing code)."
+  ],
+  "answer_note": "The problem statement is the slide 3 example; the rest is a model answer written for this bank. Award [2] per heading with two relevant, context-linked points, up to [10].",
+  "sources": [
+   "CT 3-8"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.1",
+  "command": "Construct",
+  "marks": 12,
+  "question": "Construct a full problem specification for a software system designed to manage patient scheduling in a hospital. Use the headings: problem statement, constraints and limitations, objectives and goals, input specifications, output specifications, evaluation criteria.",
+  "answer": [
+   "==Problem statement==: \"Hospital staff are ==unable to efficiently schedule patient treatments==, leading to ==long waiting times== and ==equipment underutilization==.\"",
+   "==Problem statement== covers who (hospital staff, patients), what (scheduling), why (waiting times, unused equipment).",
+   "==Constraints and limitations==: patient data must be protected under ==health data-protection law== (access control, encryption).",
+   "==Constraints and limitations==: must ==integrate with the existing patient-record system==; limited ==budget== and staff training time.",
+   "==Objectives and goals==: ==objective==: ==reduce patient waiting times==.",
+   "==Objectives and goals==: ==goal==: reduce the average wait for a treatment slot from 14 to ==7 days within 6 months==; increase scanner use to ==85% of available hours==.",
+   "==Input specifications==: ==patient ID== (string), treatment type (from a list), ==urgency level== (integer 1-5), entered by staff on a form.",
+   "==Input specifications==: ==staff rotas== and ==equipment availability== (dates/times), imported from the rota system.",
+   "==Output specifications==: ==daily schedule== for each department/machine, shown as a ==timetable== on screen and printable.",
+   "==Output specifications==: ==appointment confirmations== sent to patients by SMS/email (date, time, location).",
+   "==Evaluation criteria==: ==effectiveness==: average waiting time and % of equipment hours used, compared with before.",
+   "==Evaluation criteria==: ==usability== (staff can book an appointment in under 2 minutes), ==accuracy== (no double bookings), ==maintainability==."
+  ],
+  "answer_note": "The problem statement is the class exercise answer; the other headings are a model answer written for this bank. Award [2] per heading, up to [12].",
+  "sources": [
+   "CTX",
+   "CT 3-8"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.1",
+  "command": "Construct",
+  "marks": 10,
+  "question": "A school library still records book loans on paper cards. Books are often lost, and students cannot find out whether a book is available. Construct a problem specification for a computerised loan system, under the headings: problem statement, constraints and limitations, objectives and goals, input and output specifications, evaluation criteria.",
+  "answer": [
+   "==Problem statement==: \"Students and the librarian at the school ==cannot see which books are available or overdue== because loans are recorded on paper, so books are ==lost== and students ==waste time== searching.\"",
+   "==Constraints and limitations==: small ==budget== (must use existing school PCs and network); must ==comply with data protection== for student records.",
+   "==Constraints and limitations==: must work with the school's ==existing student ID cards==; the librarian has limited time for training.",
+   "==Objectives and goals==: ==objective==: ==reduce lost books== and make availability easy to check.",
+   "==Objectives and goals==: ==goal==: ==halve the number of lost books== ==within one school year==; ==all== books searchable online ==by the end of term 1==.",
+   "==Input specifications==: ==book ISBN/barcode== (13-digit string) and ==student ID== (string), ==scanned== with a barcode reader; ==loan date== (date) from the system clock.",
+   "==Output specifications==: ==search results== showing title, author and ==availability==, on screen; ==overdue list== / reminder emails for the librarian and students.",
+   "==Evaluation criteria==: ==effectiveness== (number of lost books per term compared with before), ==efficiency== (time to issue a book), ==usability== (students can search without help).",
+   "==Evaluation criteria==: ==accuracy== (records match the books on the shelves in a stock check), ==maintainability== (new books added easily).",
+   "==Evaluation criteria== are ==measurable==, so the success of the system can be checked against the goals."
+  ],
+  "answer_note": "Practice scenario and model answer written for this bank (not on the slides). Award [2] per heading with relevant, context-linked points, up to [10].",
+  "sources": [
+   "CT 3-8"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.1",
+  "command": "Suggest",
+  "marks": 5,
+  "question": "The canteen in the scenario below introduces a new automated ordering and production-planning system. Suggest how the success of the solution could be evaluated using the five evaluation criteria on the slides.",
+  "context": "A business is looking to improve their canteen system. The current canteen system lacks automation and intelligent features for meal ordering, production planning, and inventory management. As a result, customers experience long wait times, and the kitchen staff struggle with overproduction or underproduction of meals. This leads to poor user experience and unnecessary food waste.",
+  "answer": [
+   "==Effectiveness==: compare ==food waste== (meals thrown away per day) and ==waiting times== before and after the system.",
+   "==Efficiency==: measure the ==average time to place and serve an order== at peak times.",
+   "==Accuracy==: compare the ==predicted number of meals== with the ==number actually sold==, and check stock records against real stock.",
+   "==Usability==: ==customer and staff surveys== / observe whether customers can order ==without help==.",
+   "==Maintainability==: check that staff can ==update menus and prices== easily and the system is easy to ==fix or extend==."
+  ],
+  "answer_note": "The slide sets this task but gives no model answer: these points apply the slide definitions to the context. Award [1] per criterion applied to the canteen, up to [5].",
+  "sources": [
+   "CT 4, 8"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why \"People don't have an easy way to shop online.\" is a poor problem statement.",
+  "answer": [
+   "It is ==not specific== about ==who== is affected (\"people\"), so the target users of the solution are unknown.",
+   "It does not say ==what== exactly is difficult (which products, which part of shopping), so the ==scope== of the solution is unclear.",
+   "It does not state the ==consequences / why it matters==, so there is nothing to ==measure success== against.",
+   "By contrast, the good example names the group (==urban professionals aged 25-45==), the problem (==finding sustainable grocery delivery==) and the impact (==wasted time, increased costs, lower adoption of eco-friendly practices==)."
+  ],
+  "answer_note": "Award [1] per reason, up to [3].",
+  "sources": [
+   "CT 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why the specific goals in a problem specification should be measurable and time-constrained.",
+  "answer": [
+   "Goals are ==quantifiable targets==, so ==progress can be measured objectively== (e.g. \"reduce page load time by ==20%==\").",
+   "They act as ==milestones==, so the team can see ==how close they are== to achieving the ==high-level objective==.",
+   "A ==time limit== (e.g. \"==within 6 months==\") gives a point at which ==success or failure can be judged==.",
+   "Measurable goals link to the ==evaluation criteria==, so the finished solution can be shown to have ==met its requirements==."
+  ],
+  "answer_note": "The slides define goals as measurable, time-constrained milestones; the reasons are added. Award [1] per linked reason, up to [3].",
+  "sources": [
+   "CT 6, 8",
+   "CTX"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.1",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain why a problem specification should be constructed before a solution is developed.",
+  "answer": [
+   "The ==problem statement== makes sure everyone ==agrees on the problem== being solved, so effort is not wasted on the wrong problem.",
+   "Knowing the ==constraints== early means the design stays ==within the budget, time, hardware and regulations==.",
+   "==Objectives and goals== give the development ==clear, measurable targets==, so it has direction.",
+   "==Input and output specifications== define the ==data needed and results expected==, so the solution can be ==designed and tested== against them.",
+   "==Evaluation criteria== set in advance allow the success of the solution to be ==measured objectively== at the end."
+  ],
+  "answer_note": "Not on the slides: the reasons for writing a specification first. Award [1] per linked reason, up to [4].",
+  "sources": [
+   "CT 3-8"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.1",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate the problem specification below, which a student wrote for a gym's session-booking app.",
+  "context": "Problem statement: \"The gym booking is bad.\"\nObjective: Make booking better.\nGoal: Reduce the number of double-booked sessions to zero within two months.\nInput specification: member ID (6-digit integer), session date (DD/MM/YYYY), session time (HH:MM).\nOutput specification: a confirmation on screen.\nEvaluation criteria: users like it.",
+  "answer": [
+   "Strength: the ==specific goal== is ==measurable and time-constrained== (\"zero double bookings within two months\").",
+   "Strength: the ==input specification== gives the ==type and format== of each item (6-digit integer, DD/MM/YYYY, HH:MM).",
+   "Limitation: the ==problem statement== is ==vague== - it does not say ==who== is affected, ==what== is wrong or ==why== it matters.",
+   "Limitation: the ==objective== \"Make booking better\" is too general to guide design, and there are ==no constraints and limitations== (budget, devices, data protection).",
+   "Limitation: the ==output specification== lacks ==content and format== detail, and the ==evaluation criterion== \"Users like it\" is ==not measurable== (no benchmark such as a survey score or booking time).",
+   "Conclusion: the specification is ==incomplete==; the problem statement, objective, outputs and evaluation criteria must be made ==specific and measurable== and constraints added before it can guide development."
+  ],
+  "answer_note": "Award up to [2] for strengths, up to [3] for limitations and [1] for a conclusion supported by the points.",
+  "sources": [
+   "CT 3-8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.2",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term decomposition.",
+  "answer": [
+   "==Breaking down== a ==complex problem== into ==smaller, manageable components==."
+  ],
+  "sources": [
+   "CT 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.2",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term pattern recognition.",
+  "answer": [
+   "The ability to ==identify recurring similarities==, ==trends== or ==regularities== within ==data, problems or solutions==."
+  ],
+  "sources": [
+   "CT 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term abstraction.",
+  "answer": [
+   "The process of ==filtering out unnecessary details== to focus on the ==essential elements or properties== of a problem or system...",
+   "...and ==representing== them with a ==simplified model==."
+  ],
+  "sources": [
+   "CT 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.2",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term algorithmic design.",
+  "answer": [
+   "Producing ==step-by-step instructions== to ==solve a problem== or ==achieve a desired outcome==."
+  ],
+  "sources": [
+   "CT 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.2",
+  "command": "List",
+  "marks": 2,
+  "question": "List the four fundamental concepts of computational thinking.",
+  "answer": [
+   "==Decomposition==",
+   "==Pattern recognition==",
+   "==Abstraction==",
+   "==Algorithmic design=="
+  ],
+  "answer_note": "Award [2] for all four, [1] for two or three.",
+  "sources": [
+   "CT 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.2",
+  "command": "Identify",
+  "marks": 4,
+  "question": "Identify the computational thinking concept being used in each of the situations (a) to (d).",
+  "context": "(a) A team splits the development of a video game into graphics, physics, sound and player controls.\n(b) A metro map shows only the stations, the lines and where they connect, not the real distances or streets.\n(c) A programmer notices that five different reports all need the same list of names sorted alphabetically.\n(d) A librarian writes down, in order, every step needed to issue a book to a student.",
+  "answer": [
+   "(a) ==Decomposition== - the game is broken down into smaller components.",
+   "(b) ==Abstraction== - unnecessary details (real distances, streets) are filtered out to leave a simplified model.",
+   "(c) ==Pattern recognition== - a recurring similarity between the reports is identified.",
+   "(d) ==Algorithmic design== - step-by-step instructions to achieve an outcome."
+  ],
+  "sources": [
+   "CT 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.2",
+  "command": "Identify",
+  "marks": 4,
+  "question": "Identify the computational thinking concept being used in each of the real-world examples (a) to (d).",
+  "context": "(a) Database design: a shop's database stores each customer's name, address and order history, but not their hobbies.\n(b) Network security: an intrusion detection system flags any IP address with many failed logins in one minute.\n(c) Data analysis: an analyst writes down, in order, the exact steps to clean, sort and chart a month of sales data.\n(d) Machine learning: a project is split into data collection, data cleaning, model training and model testing.",
+  "answer": [
+   "(a) ==Abstraction== - only the essential details are kept; unnecessary details (hobbies) are filtered out.",
+   "(b) ==Pattern recognition== - a recurring regularity (repeated failed logins from one address) is identified.",
+   "(c) ==Algorithmic design== - an ordered, step-by-step set of instructions is produced.",
+   "(d) ==Decomposition== - a complex project is broken down into smaller, manageable components."
+  ],
+  "sources": [
+   "CT 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe decomposition.",
+  "answer": [
+   "A ==complex problem== is ==broken down== into ==smaller, manageable components== (sub-problems).",
+   "Each sub-problem can be ==broken down further== until each part is ==simple enough to solve== (top-down design).",
+   "Each part can be ==solved / worked on separately==, then the solutions are ==combined== to solve the whole problem.",
+   "e.g. an online shop is decomposed into ==user accounts, product catalogue, shopping basket and payment==."
+  ],
+  "answer_note": "The slide gives only the definition (first point); the rest is standard IB CS. Award [1] per point, up to [3].",
+  "sources": [
+   "CT 9"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe pattern recognition.",
+  "answer": [
+   "Identifying ==recurring similarities==, ==trends== or ==regularities==...",
+   "...within ==data==, ==problems== or ==solutions==.",
+   "Once a pattern is found, the ==same solution can be reused== for similar problems / steps that repeat can be handled the same way.",
+   "Patterns in data can be used to make ==predictions== (e.g. sales rise every Friday)."
+  ],
+  "answer_note": "The slide gives the definition (first two points); reuse and prediction are standard IB CS. Award [1] per point, up to [3].",
+  "sources": [
+   "CT 9"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe abstraction, using an example.",
+  "answer": [
+   "==Filtering out unnecessary details== that are not needed to solve the problem.",
+   "Focusing only on the ==essential elements or properties== of the problem or system.",
+   "Representing them with a ==simplified model==.",
+   "Example: a ==metro / underground map== keeps only ==stations, lines and connections== and removes real distances, streets and buildings."
+  ],
+  "answer_note": "The example is not on the slides. Award [1] per point, up to [3].",
+  "sources": [
+   "CT 9"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe algorithmic design.",
+  "answer": [
+   "Creating a ==step-by-step== set of ==instructions== to ==solve a problem== or achieve a desired outcome.",
+   "The steps are ==precise / unambiguous== and in a ==logical order==, and the algorithm must ==finish== (finite).",
+   "It is built from ==sequence==, ==selection== (decisions) and ==iteration== (loops).",
+   "It can be represented as a ==flowchart== or ==pseudocode== before it is coded."
+  ],
+  "answer_note": "The slide gives only the definition (first point); the rest is standard IB CS. Award [1] per point, up to [3].",
+  "sources": [
+   "CT 9, 12"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how decomposition could be applied when developing an online shop website.",
+  "answer": [
+   "The whole website is ==broken down into smaller components==, e.g. ==user accounts==, ==product catalogue==, ==shopping basket==, ==payment== and ==delivery tracking==.",
+   "Each component is ==broken down further==, e.g. payment into ==validate card details==, ==take payment==, ==send receipt==.",
+   "Each part is small enough to be ==designed, coded and tested separately==, possibly by ==different developers==.",
+   "The parts are then ==combined== to make the complete website."
+  ],
+  "answer_note": "Application of the slide definition. Award [1] per point, up to [3].",
+  "sources": [
+   "CT 9"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how abstraction is used when designing a route-planning (sat-nav) application.",
+  "answer": [
+   "Only the ==essential details== are kept: ==roads, junctions, distances, speed limits== and one-way streets.",
+   "==Unnecessary details are filtered out==: buildings, trees, the colour of cars, scenery.",
+   "The road network is represented as a ==simplified model== (e.g. a graph of junctions joined by roads with distances/times).",
+   "The simpler model makes the ==route calculation== faster and easier."
+  ],
+  "answer_note": "Application of the slide definition. Award [1] per point, up to [3].",
+  "sources": [
+   "CT 9"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how pattern recognition could be used by a music streaming service to recommend songs.",
+  "answer": [
+   "The service looks for ==recurring trends== in a user's listening data, e.g. ==genres or artists played repeatedly== or the ==time of day== they listen.",
+   "It identifies ==similarities between users== with ==similar listening patterns==.",
+   "It ==recommends songs== that users with similar patterns liked / songs with similar features.",
+   "As more data is collected, the patterns, and so the recommendations, become ==more accurate==."
+  ],
+  "answer_note": "Application of the slide definition. Award [1] per point, up to [3].",
+  "sources": [
+   "CT 9"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how algorithmic design could be applied to withdrawing cash from an ATM.",
+  "answer": [
+   "The process is written as ==step-by-step instructions in order==: insert card, enter PIN, choose amount, dispense cash, return card.",
+   "==Selection== (decisions) are included, e.g. \"==is the PIN correct?==\", \"==is the balance high enough?==\".",
+   "==Iteration== is included, e.g. allow ==up to three PIN attempts==.",
+   "The steps must be ==precise== so that every case gives the correct outcome (e.g. the ==balance is updated== after cash is dispensed), and can be drawn as a ==flowchart==."
+  ],
+  "answer_note": "Application of the slide definition. Award [1] per point, up to [3].",
+  "sources": [
+   "CT 9, 12"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.2",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between decomposition and abstraction.",
+  "answer": [
+   "==Decomposition== ==breaks a problem into smaller parts==, whereas ==abstraction== ==removes unnecessary details== from a problem.",
+   "Decomposition ==keeps all of the problem== but splits it up, whereas abstraction ==discards== the parts that are not essential.",
+   "Decomposition produces ==sub-problems / components== to solve separately, whereas abstraction produces a ==simplified model==.",
+   "e.g. a school timetable system: decomposition splits it into ==rooms, teachers and lessons==, whereas abstraction ignores details such as ==room colour or teachers' ages==."
+  ],
+  "answer_note": "Built from the slide definitions; the example is added. Award [1] per paired point, up to [4].",
+  "sources": [
+   "CT 9"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.2",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between pattern recognition and abstraction.",
+  "answer": [
+   "==Pattern recognition== looks for what is ==common / recurring== (similarities, trends, regularities), whereas ==abstraction== ==filters out== what is ==unnecessary==.",
+   "Pattern recognition finds ==similarities between problems or data==, whereas abstraction ==simplifies one problem== into a ==model== of its essential elements."
+  ],
+  "sources": [
+   "CT 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.3",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by computational thinking.",
+  "answer": [
+   "A ==toolkit of problem-solving techniques==: ==decomposition==, ==pattern recognition==, ==abstraction== and ==algorithmic design==...",
+   "...used to ==approach and solve problems== - it ==does not necessarily involve programming==."
+  ],
+  "sources": [
+   "CT 2, 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.3",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between an algorithm and a program.",
+  "answer": [
+   "An ==algorithm== is a ==step-by-step set of instructions== to solve a problem, whereas a ==program== is an algorithm ==written in a programming language== so a computer can ==execute== it.",
+   "An algorithm is ==language-independent== (flowchart, pseudocode, plain English), whereas a program follows the ==syntax== of one particular language."
+  ],
+  "answer_note": "Not on the slides: the difference between an algorithm and a program.",
+  "sources": [
+   "CT 2, 9"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.3",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "A hospital wants to reduce the time patients wait for appointments. Suggest how pattern recognition could help.",
+  "answer": [
+   "Analyse past appointment data to find ==busy times== (e.g. Monday mornings) and ==schedule more staff== then.",
+   "Identify ==patterns of missed appointments== (no-shows), e.g. by time or age group, and send ==reminders== or ==overbook== those slots.",
+   "Find ==which treatments regularly take longer== than booked and ==allocate longer slots==, so delays do not build up."
+  ],
+  "answer_note": "Application of the slide definition. Award [1] per suggestion, up to [3].",
+  "sources": [
+   "CT 9",
+   "CTX"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why computational thinking does not necessarily involve programming.",
+  "answer": [
+   "Computational thinking is a ==toolkit of problem-solving techniques== (ways of thinking), ==not a programming language==.",
+   "Decomposition, pattern recognition, abstraction and algorithmic design can be applied to ==any problem==, e.g. ==planning an event== or writing a recipe.",
+   "The result can be a ==plan, algorithm or flowchart== that a ==person== follows, rather than code.",
+   "Programming is just ==one way to implement== a solution once the thinking has been done."
+  ],
+  "answer_note": "The slide states the idea (CT is a toolkit and does not necessarily involve programming); the reasons and examples are added. Award [1] per linked point, up to [3].",
+  "sources": [
+   "CT 2"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.3",
+  "command": "Explain",
+  "marks": 6,
+  "question": "Explain how computational thinking could be used to plan a school sports day, without any programming.",
+  "answer": [
+   "==Decomposition==: the event is broken into ==smaller tasks== - venue, ==timetable of events==, equipment, staff, registering competitors, recording results - so each can be planned (or given to a different teacher) separately.",
+   "==Pattern recognition==: many events ==share the same structure== (e.g. all running races need a start, timing and a results sheet), so ==one plan can be reused== for each of them.",
+   "==Abstraction==: the organiser focuses on the ==essential details== - events, times, places, numbers of competitors - and ==ignores unnecessary details== such as the colour of the medals.",
+   "This gives a ==simplified model== (e.g. a timetable grid) that is easy to check for clashes.",
+   "==Algorithmic design==: ==step-by-step procedures== are written, e.g. registration -> heats -> final -> record result -> award points to houses.",
+   "The procedures include ==decisions== (e.g. if it rains, use the sports hall), so any helper can follow them and get the ==same correct outcome==."
+  ],
+  "answer_note": "Application of the slide definitions to a non-programming problem. Award [1] per point, up to [6]; at least three concepts should be applied to the context for full marks.",
+  "sources": [
+   "CT 2, 9"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.3",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how decomposition is used to approach and solve problems in software development.",
+  "answer": [
+   "A large system is ==broken down into modules / components== (e.g. login, product catalogue, basket, payment) because the whole system is ==too complex== to design at once.",
+   "Each module is ==small and manageable==, so it can be ==designed, coded and tested separately==.",
+   "Modules can be given to ==different developers / teams== and built ==in parallel==, so the project is ==finished faster==.",
+   "==Errors are easier to find and fix==, because each module can be tested on its own.",
+   "Modules can be ==reused== in other programs, saving development time."
+  ],
+  "answer_note": "Not on the slides beyond the definition. Award [1] per linked point, up to [4].",
+  "sources": [
+   "CT 9"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.3",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how pattern recognition is used to approach and solve problems in data analysis.",
+  "answer": [
+   "Analysts look for ==recurring trends and regularities== in large data sets (e.g. a supermarket's ==sales rise every Friday== and in December).",
+   "These patterns are used to make ==predictions and decisions==, e.g. ==order more stock== before busy days.",
+   "Data that ==does not fit the pattern== (an ==anomaly/outlier==) can be detected, e.g. a ==fraudulent card payment==.",
+   "Recognising that different data sets have the ==same structure== means the ==same analysis method== (algorithm) can be ==reused==."
+  ],
+  "answer_note": "Not on the slides beyond the definition. Award [1] per linked point, up to [4].",
+  "sources": [
+   "CT 9"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.3",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how pattern recognition is used in machine learning, for example in an email spam filter.",
+  "answer": [
+   "A machine learning model is ==trained== on a ==large data set== of emails already labelled spam / not spam.",
+   "It ==identifies patterns / features== that occur repeatedly in spam, e.g. certain ==words==, many ==links==, unknown senders.",
+   "It uses these learned patterns to ==classify / predict== whether ==new, unseen emails== are spam.",
+   "The more training data it has, the ==better the patterns== it learns, so its ==accuracy improves==."
+  ],
+  "answer_note": "Not on the slides beyond the definition. Award [1] per linked point, up to [4].",
+  "sources": [
+   "CT 9"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.3",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how abstraction is used in database design.",
+  "answer": [
+   "Real-world things are modelled as ==entities== (e.g. Student, Course) with only the ==attributes relevant== to the system - a ==simplified model==.",
+   "==Unnecessary details are left out== (a school database stores a student's ID, name and form, not their favourite food), which ==reduces storage== and ==complexity==.",
+   "Users are shown ==views / forms== that ==hide how the data is stored==, so they only see what they need.",
+   "The simpler model is ==easier to design, query and maintain==."
+  ],
+  "answer_note": "Not on the slides beyond the definition. Award [1] per linked point, up to [4].",
+  "sources": [
+   "CT 9"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how decomposition is used in database design.",
+  "answer": [
+   "The data is ==broken down into separate tables==, each about ==one entity== (e.g. Students, Courses, Enrolments).",
+   "Each table is ==smaller and easier to manage==, and data is ==not repeated== (less ==redundancy==, fewer update errors).",
+   "The tables are ==linked by primary and foreign keys==, so the full information can still be ==combined in queries==."
+  ],
+  "answer_note": "Not on the slides beyond the definition. Award [1] per linked point, up to [3].",
+  "sources": [
+   "CT 9"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.3",
+  "command": "Explain",
+  "marks": 6,
+  "question": "Explain how computational thinking is used to approach and solve problems in network security.",
+  "answer": [
+   "==Decomposition==: security is broken into ==smaller areas== - ==firewall==, ==authentication==, ==encryption==, ==monitoring== - so each can be planned and tested separately.",
+   "==Pattern recognition==: traffic is examined for ==recurring patterns== such as ==repeated failed logins==, known ==malware signatures== or sudden ==traffic spikes==...",
+   "...so ==attacks can be detected== and blocked automatically (e.g. by an intrusion detection system).",
+   "==Abstraction==: the network is modelled with only the ==essential details== - devices, connections, ==IP addresses, ports, protocols== - ignoring irrelevant details, so threats are easier to analyse.",
+   "==Algorithmic design==: ==step-by-step rules== are written, e.g. ==firewall rules== (if port is not allowed, drop the packet) and an ==incident-response procedure==.",
+   "Clear algorithms mean responses are ==consistent and fast==, and can be ==automated==."
+  ],
+  "answer_note": "Not on the slides beyond the definitions. Award [1] per linked point, up to [6]; at least three concepts for full marks.",
+  "sources": [
+   "CT 9"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.3",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how pattern recognition can be used to identify different types of traffic flowing across a network.",
+  "answer": [
+   "Each packet has features such as its ==protocol==, ==port number==, ==packet size== and ==timing==, which form ==recurring patterns== for each type of traffic.",
+   "e.g. web traffic uses ==ports 80/443==; video streaming is a ==steady flow of large packets==; email uses mail ports such as 25.",
+   "Matching packets to these known patterns lets the network ==classify== the traffic, so it can be ==prioritised== (e.g. video calls before downloads) or ==blocked==.",
+   "Traffic that ==does not fit normal patterns== (e.g. a sudden flood from many addresses) can be flagged as a possible ==attack such as DDoS==."
+  ],
+  "answer_note": "Linking question to A2 (networks). Not on these slides: port numbers and traffic features. Award [1] per linked point, up to [4].",
+  "sources": [
+   "CT 9"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.3",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how the concepts of computational thinking are used in code when designing algorithms.",
+  "answer": [
+   "==Decomposition==: the problem is split into ==subprograms (functions/procedures)==, each doing one task, so the code is easier to write and test.",
+   "==Pattern recognition==: steps that ==repeat== are written once as a ==loop== or a ==reusable function==, instead of copying code.",
+   "==Abstraction==: a function ==hides how it works== - the programmer only needs its ==name, parameters and return value==; ==classes== model only the relevant attributes.",
+   "==Algorithmic design==: the logic is planned as ==sequence, selection and iteration== in a ==flowchart or pseudocode== before coding, so errors are found early."
+  ],
+  "answer_note": "Linking question to B2 (programming). Not on these slides. Award [1] per linked point, up to [4].",
+  "sources": [
+   "CT 9"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.3",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how pattern recognition and abstraction can be used together to produce a general solution to a set of similar problems.",
+  "answer": [
+   "==Pattern recognition== identifies the ==features the problems have in common== (e.g. every room needs its floor area calculated).",
+   "==Abstraction== then ==removes the details that differ== between them (the actual room, its use, its colour).",
+   "This leaves a ==general model== in which the differences become ==inputs/parameters== (length and width) - ==generalisation==.",
+   "One ==algorithm== (area = length x width) can then ==solve every problem== in the set, so solutions are ==reused== instead of solving each separately."
+  ],
+  "answer_note": "Not on the slides beyond the definitions. Award [1] per linked point, up to [4].",
+  "sources": [
+   "CT 9"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why algorithmic design is carried out before a solution is programmed.",
+  "answer": [
+   "The algorithm gives a ==precise step-by-step plan==, so the programmer knows exactly ==what the code must do==.",
+   "It can be ==checked and traced== (e.g. a ==flowchart with a trace table== and test data) to find ==logic errors before coding==, when they are cheaper to fix.",
+   "It is ==language-independent==, so it can be ==implemented in any language== and ==understood by the whole team==."
+  ],
+  "answer_note": "Not on the slides beyond the definition. Award [1] per linked point, up to [3].",
+  "sources": [
+   "CT 9, 12-13"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.3",
+  "command": "Explain",
+  "marks": 8,
+  "question": "Explain how each of the four concepts of computational thinking could be applied to developing a solution for the canteen problem below.",
+  "context": "A business is looking to improve their canteen system. The current canteen system lacks automation and intelligent features for meal ordering, production planning, and inventory management. As a result, customers experience long wait times, and the kitchen staff struggle with overproduction or underproduction of meals. This leads to poor user experience and unnecessary food waste.",
+  "answer": [
+   "==Decomposition==: the system is broken into ==meal ordering==, ==production planning== and ==inventory management== components...",
+   "...each is smaller and can be ==designed and tested separately== (e.g. ordering split into menu display, basket, payment).",
+   "==Pattern recognition==: ==past sales data== is analysed for ==trends== (e.g. more pasta sold on cold days, busy at 12:30)...",
+   "...so the system can ==predict demand== and plan production, ==reducing over- and underproduction==.",
+   "==Abstraction==: each meal is modelled with only the ==essential details== (name, price, ingredients, quantity sold), ignoring details such as plate colour...",
+   "...giving a ==simplified model== that is easier to store and process.",
+   "==Algorithmic design==: ==step-by-step algorithms== are designed, e.g. take order -> check stock -> confirm -> send to kitchen; or calculate tomorrow's production from the average of past sales...",
+   "...which can be represented as ==flowcharts== and ==traced== to check them before coding."
+  ],
+  "answer_note": "Application of the slide definitions to the slide 4 scenario. Award [2] per concept clearly applied to the canteen, up to [8].",
+  "sources": [
+   "CT 4, 9"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.3",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate the use of abstraction when creating a computer model of a real-world system, such as a traffic simulation for a town.",
+  "answer": [
+   "Strength: removing unnecessary details ==reduces complexity==, so the model is ==quicker to build and to run==.",
+   "Strength: focusing on the ==essential elements== (roads, junctions, traffic lights, numbers of cars) makes the model ==easier to understand and test==.",
+   "Strength: a ==simplified, general model== can be ==reused== for other towns by changing its inputs.",
+   "Limitation: if ==important details are removed== (e.g. weather, roadworks, school times), the model's ==results may be inaccurate==.",
+   "Limitation: deciding ==which details are essential== needs ==expert knowledge== and testing against real data.",
+   "Conclusion: abstraction is ==essential== to make modelling possible, but the ==level of detail== must suit the ==purpose== and the model should be ==validated against real data==."
+  ],
+  "answer_note": "Not on the slides beyond the definition. Award up to [3] for strengths, up to [2] for limitations and [1] for a supported conclusion.",
+  "sources": [
+   "CT 9"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term flowchart.",
+  "answer": [
+   "A ==graphical representation== of an ==algorithm== (using standard symbols joined by flowlines)."
+  ],
+  "sources": [
+   "CT 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term trace table.",
+  "answer": [
+   "A table used to ==record the value of each variable== ==each time it changes== (with a column for each variable and for any ==output==)."
+  ],
+  "sources": [
+   "CT 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "State",
+  "marks": 2,
+  "question": "State the shape and the purpose of the Start/End (terminator) symbol in a flowchart.",
+  "answer": [
+   "Shape: a ==rounded rectangle== (oval / \"pill\" shape).",
+   "Purpose: marks the ==beginning and end points== of the algorithm (START / END or STOP)."
+  ],
+  "sources": [
+   "CT 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "State",
+  "marks": 2,
+  "question": "State the shape and the purpose of the Process symbol in a flowchart.",
+  "answer": [
+   "Shape: a ==rectangle==.",
+   "Purpose: an ==instruction or command==, e.g. a ==calculation or assignment== such as Total ← Total + Mark."
+  ],
+  "sources": [
+   "CT 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "State",
+  "marks": 2,
+  "question": "State the shape and the purpose of the Decision symbol in a flowchart.",
+  "answer": [
+   "Shape: a ==diamond==.",
+   "Purpose: a ==decision / question== with a ==yes or no== answer; it has ==two exit flowlines== (Yes and No)."
+  ],
+  "sources": [
+   "CT 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "State",
+  "marks": 2,
+  "question": "State the shape and the purpose of the Input/Output symbol in a flowchart.",
+  "answer": [
+   "Shape: a ==parallelogram==.",
+   "Purpose: an ==input== (data received by the computer, e.g. INPUT Mark) or an ==output== (a signal or data sent from the computer, e.g. OUTPUT Total)."
+  ],
+  "sources": [
+   "CT 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "State",
+  "marks": 2,
+  "question": "State the shape and the purpose of the Connector symbol in a flowchart.",
+  "answer": [
+   "Shape: a ==small circle== (usually with a label such as A).",
+   "Purpose: shows a ==jump from one point in the sequence to another== (a matching connector), e.g. to avoid long or crossing flowlines or to continue on another page."
+  ],
+  "answer_note": "The slide gives the shape and \"a jump from one point in the sequence to another\"; the reasons for using one are added.",
+  "sources": [
+   "CT 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "State",
+  "marks": 2,
+  "question": "State the shape and the purpose of a flowline in a flowchart.",
+  "answer": [
+   "Shape: a ==line with an arrowhead==.",
+   "Purpose: ==connects the symbols==; the ==arrow shows the direction of flow== of the instructions (the order they are carried out)."
+  ],
+  "sources": [
+   "CT 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "State",
+  "marks": 2,
+  "question": "For the data Y, Y, Y, N, Y, Y, Y, Y, N, Y, Y, Y, Y, state how many values are input before the algorithm stops, and the condition that ends the input.",
+  "context": "This is an algorithm to find if a batch of parts has been manufactured successfully (class flowchart exercise 3).\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents                                        Flowline goes to\n1    Start/End     START                                           → 2\n2    Process       Accept ← 0 ; Reject ← 0                         → 3\n3    Input/Output  INPUT PartOK                                    → 4\n4    Decision      IS PartOK = 'Y' ?                               Yes → 6   No → 5\n5    Process       Reject ← Reject + 1                             → 3\n6    Process       Accept ← Accept + 1                             → 7\n7    Decision      IS Accept = 10 ?                                Yes → 8   No → 3\n8    Decision      IS Reject > 1 ?                                 Yes → 9   No → 11\n9    Process       Error ← Reject / Accept * 100                   → 10\n10   Input/Output  OUTPUT \"Too many rejected \", Error, \"% error\"   → 12\n11   Input/Output  OUTPUT \"Success\"                                → 12\n12   Start/End     STOP                                            (end of flowchart)\n```",
+  "answer": [
+   "==12== values are input (the ==last Y is never read==).",
+   "Input ends when ==Accept = 10== (the ==10th accepted part==), box 7."
+  ],
+  "answer_note": "Checked by running equivalent Python.",
+  "sources": [
+   "FCX"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "State",
+  "marks": 1,
+  "question": "State how many passes through the list (how many times box 2 is executed) the flowchart makes for Nums = [5, 1, 4, 2].",
+  "context": "Nums is a list of 4 integers: Nums = [5, 1, 4, 2] (Nums[0] = 5).\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents                                             Flowline goes to\n1    Start/End     START                                                → 2\n2    Process       Swapped ← FALSE ; Index ← 0                          → 3\n3    Decision      IS Nums[Index] > Nums[Index + 1] ?                   Yes → 4   No → 6\n4    Process       Temp ← Nums[Index] ; Nums[Index] ← Nums[Index + 1]   → 5\n5    Process       Nums[Index + 1] ← Temp ; Swapped ← TRUE              → 6\n6    Process       Index ← Index + 1                                    → 7\n7    Decision      IS Index = 3 ?                                       Yes → 8   No → 3\n8    Decision      IS Swapped = TRUE ?                                  Yes → 2   No → 9\n9    Input/Output  OUTPUT Nums                                          → 10\n10   Start/End     END                                                  (end of flowchart)\n```",
+  "answer": [
+   "==3== passes (swaps happen in passes 1 and 2; pass 3 makes ==no swaps==, so Swapped stays FALSE and the loop ends)."
+  ],
+  "answer_note": "Practice flowchart written for this bank (not from the class materials); trace checked by running equivalent Python.",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Identify",
+  "marks": 3,
+  "question": "Identify the name of the standard flowchart symbol drawn as each of the shapes (a) to (f).",
+  "context": "(a) a rounded rectangle\n(b) a rectangle\n(c) a diamond\n(d) a parallelogram\n(e) a small circle\n(f) an arrow",
+  "answer": [
+   "(a) ==Start/Stop== (terminator)",
+   "(b) ==Process==",
+   "(c) ==Decision==",
+   "(d) ==Input/Output==",
+   "(e) ==Connector==",
+   "(f) ==Flowline / direction of flow=="
+  ],
+  "answer_note": "Based on Exercise 1 of the class flowchart exercises (match the symbols to their names). Award [1] for every two correct, up to [3].",
+  "sources": [
+   "CT 12",
+   "FCX"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Identify",
+  "marks": 5,
+  "question": "Identify the flowchart symbol that should be used for each of the boxes (a) to (e).",
+  "context": "(a) Total ← Total + Mark\n(b) IS Count > 10 ?\n(c) OUTPUT \"Average: \", Average\n(d) START\n(e) INPUT Name",
+  "answer": [
+   "(a) ==Process== (rectangle) - an assignment/calculation.",
+   "(b) ==Decision== (diamond) - a yes/no question.",
+   "(c) ==Input/Output== (parallelogram) - an output.",
+   "(d) ==Start/End== (rounded rectangle).",
+   "(e) ==Input/Output== (parallelogram) - an input."
+  ],
+  "sources": [
+   "CT 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of a trace table.",
+  "answer": [
+   "It is used, with ==test data==, to ==record the results at each stage== of an algorithm...",
+   "...in order to ==determine the purpose== of the algorithm (and check that it ==works correctly== / find ==logic errors==)."
+  ],
+  "answer_note": "The slide gives \"determine the purpose of an algorithm\"; finding logic errors is an accepted extra point.",
+  "sources": [
+   "CT 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of the two connector symbols labelled A in the flowchart.",
+  "context": "A login system checks a password. Boxes 7 and 11 are a matching pair of connectors labelled A.\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents                   Flowline goes to\n1    Start/End     START                      → 2\n2    Process       Attempts ← 0               → 3\n3    Input/Output  INPUT Password             → 4\n4    Process       Attempts ← Attempts + 1    → 5\n5    Decision      IS Password = \"Tiger7\" ?   Yes → 6   No → 8\n6    Input/Output  OUTPUT \"Access granted\"    → 7\n7    Connector     (A)                        jumps to the matching connector (A) in box 11\n8    Decision      IS Attempts = 3 ?          Yes → 10   No → 9\n9    Input/Output  OUTPUT \"Try again\"         → 3\n10   Input/Output  OUTPUT \"Account locked\"    → 11\n11   Connector     (A)                        → 12\n12   Start/End     END                        (end of flowchart)\n```",
+  "answer": [
+   "A ==connector== shows a ==jump from one point in the flowchart to another==: from box 7 the flow ==continues at the matching connector A== (box 11).",
+   "This joins the \"Access granted\" path to the ==END== without drawing a ==long or crossing flowline==."
+  ],
+  "answer_note": "The slide defines a connector as \"a jump from one point in the sequence to another\".",
+  "sources": [
+   "CT 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how a trace table is set up and completed for a flowchart.",
+  "answer": [
+   "Set up a ==column for each variable== and a ==column for any output==.",
+   "Choose ==test data== (the input values) to run through the algorithm.",
+   "Follow the flowchart ==box by box== along the flowlines, taking the Yes/No branch each decision gives.",
+   "Write the ==new value of a variable each time it changes== (moving down a row as the algorithm progresses), and record every ==output== in the output column."
+  ],
+  "answer_note": "Award [1] per point, up to [3].",
+  "sources": [
+   "CT 13-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how sequence, selection and iteration are shown in a flowchart.",
+  "answer": [
+   "==Sequence==: symbols are joined one after another by ==flowlines==, and the arrows show the ==order== the steps are carried out.",
+   "==Selection==: a ==decision (diamond)== asks a yes/no question with ==two exit flowlines== labelled ==Yes and No==, leading to different paths.",
+   "==Iteration==: a flowline ==loops back== to an ==earlier symbol==, so a group of steps ==repeats==...",
+   "...until a ==decision== condition lets the flow ==leave the loop== (e.g. \"IS Count = 10 ?\" Yes -> continue)."
+  ],
+  "answer_note": "The slides show these in the example flowchart but do not name sequence/selection/iteration. Award [1] per point, up to [4].",
+  "sources": [
+   "CT 12, 14"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between a Process symbol and a Decision symbol in a flowchart.",
+  "answer": [
+   "A Process is a ==rectangle== containing an ==instruction or command== (e.g. an assignment), whereas a Decision is a ==diamond== containing a ==yes/no question==.",
+   "A Process has ==one exit flowline==, whereas a Decision has ==two exit flowlines== (Yes and No) so the ==path through the algorithm can branch==."
+  ],
+  "sources": [
+   "CT 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between a flowline and a connector in a flowchart.",
+  "answer": [
+   "A ==flowline== is an ==arrow that joins two symbols== and shows the ==direction of flow==, whereas a ==connector== is a ==small circle== that shows a ==jump from one point in the sequence to another==.",
+   "A flowline is ==drawn all the way== between symbols, whereas connectors are used in ==matching (labelled) pairs== so that a long or crossing line (or a page break) does not need to be drawn."
+  ],
+  "answer_note": "The slide gives the meaning of each symbol; matching labelled pairs is added.",
+  "sources": [
+   "CT 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Trace",
+  "marks": 4,
+  "question": "Trace the flowchart for the input values 4, 3, -1 by completing a trace table with the columns A, B, C and OUTPUT.",
+  "context": "Flowchart from the class slides (Theme B example).\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents        Flowline goes to\n1    Start/End     START           → 2\n2    Input/Output  INPUT A         → 3\n3    Decision      IS A > 0 ?      Yes → 4   No → 8\n4    Process       B ← A ; C ← A   → 5\n5    Process       B ← B + A       → 6\n6    Process       C ← C − 1       → 7\n7    Decision      IS C <= 1 ?     Yes → 9   No → 5\n8    Input/Output  OUTPUT 'Exit'   → 10\n9    Input/Output  OUTPUT B        → 2\n10   Start/End     END             (end of flowchart)\n```",
+  "answer": [
+   "| A | B | C | OUTPUT |\n|---|---|---|---|\n| 4 | 4 | 4 |  |\n|  | 8 | 3 |  |\n|  | 12 | 2 |  |\n|  | 16 | 1 | 16 |\n| 3 | 3 | 3 |  |\n|  | 6 | 2 |  |\n|  | 9 | 1 | 9 |\n| -1 |  |  | Exit |",
+   "Column ==A==: 4, 3, -1",
+   "Column ==B==: 4, 8, 12, 16, 3, 6, 9",
+   "Column ==C==: 4, 3, 2, 1, 3, 2, 1",
+   "==OUTPUT==: ==16==, ==9==, ==Exit=="
+  ],
+  "answer_note": "Award [1] per correct column (values in the right order), up to the marks shown. The row layout may differ: what matters is the order of the values in each column. This is the slide 14 example; the answer matches the slide 15 answer table.",
+  "sources": [
+   "CT 14-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Trace",
+  "marks": 4,
+  "question": "Trace the flowchart for the input values 5, 1, 0 by completing a trace table with the columns A, B, C and OUTPUT.",
+  "context": "Flowchart from the class slides (Theme B example).\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents        Flowline goes to\n1    Start/End     START           → 2\n2    Input/Output  INPUT A         → 3\n3    Decision      IS A > 0 ?      Yes → 4   No → 8\n4    Process       B ← A ; C ← A   → 5\n5    Process       B ← B + A       → 6\n6    Process       C ← C − 1       → 7\n7    Decision      IS C <= 1 ?     Yes → 9   No → 5\n8    Input/Output  OUTPUT 'Exit'   → 10\n9    Input/Output  OUTPUT B        → 2\n10   Start/End     END             (end of flowchart)\n```",
+  "answer": [
+   "| A | B | C | OUTPUT |\n|---|---|---|---|\n| 5 | 5 | 5 |  |\n|  | 10 | 4 |  |\n|  | 15 | 3 |  |\n|  | 20 | 2 |  |\n|  | 25 | 1 | 25 |\n| 1 | 1 | 1 |  |\n|  | 2 | 0 | 2 |\n| 0 |  |  | Exit |",
+   "Column ==A==: 5, 1, 0",
+   "Column ==B==: 5, 10, 15, 20, 25, 1, 2",
+   "Column ==C==: 5, 4, 3, 2, 1, 1, 0",
+   "==OUTPUT==: ==25==, ==2==, ==Exit=="
+  ],
+  "answer_note": "Award [1] per correct column (values in the right order), up to the marks shown. The row layout may differ: what matters is the order of the values in each column. Slide 14 flowchart with new test data; trace checked by running equivalent Python.",
+  "sources": [
+   "CT 14-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Trace",
+  "marks": 5,
+  "question": "Trace the flowchart using the data Y, Y, Y, N, Y, Y, Y, Y, N, Y, Y, Y, Y by completing a trace table with the columns Accept, Reject, PartOK, Error and OUTPUT.",
+  "context": "This is an algorithm to find if a batch of parts has been manufactured successfully (class flowchart exercise 3).\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents                                        Flowline goes to\n1    Start/End     START                                           → 2\n2    Process       Accept ← 0 ; Reject ← 0                         → 3\n3    Input/Output  INPUT PartOK                                    → 4\n4    Decision      IS PartOK = 'Y' ?                               Yes → 6   No → 5\n5    Process       Reject ← Reject + 1                             → 3\n6    Process       Accept ← Accept + 1                             → 7\n7    Decision      IS Accept = 10 ?                                Yes → 8   No → 3\n8    Decision      IS Reject > 1 ?                                 Yes → 9   No → 11\n9    Process       Error ← Reject / Accept * 100                   → 10\n10   Input/Output  OUTPUT \"Too many rejected \", Error, \"% error\"   → 12\n11   Input/Output  OUTPUT \"Success\"                                → 12\n12   Start/End     STOP                                            (end of flowchart)\n```",
+  "answer": [
+   "| Accept | Reject | PartOK | Error | OUTPUT |\n|---|---|---|---|---|\n| 0 | 0 | Y |  |  |\n| 1 |  | Y |  |  |\n| 2 |  | Y |  |  |\n| 3 |  | N |  |  |\n|  | 1 | Y |  |  |\n| 4 |  | Y |  |  |\n| 5 |  | Y |  |  |\n| 6 |  | Y |  |  |\n| 7 |  | N |  |  |\n|  | 2 | Y |  |  |\n| 8 |  | Y |  |  |\n| 9 |  | Y |  |  |\n| 10 |  |  | 20 | Too many rejected 20 % error |",
+   "Column ==Accept==: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10",
+   "Column ==Reject==: 0, 1, 2",
+   "Column ==PartOK==: Y, Y, Y, N, Y, Y, Y, Y, N, Y, Y, Y",
+   "Column ==Error==: 20",
+   "==OUTPUT==: ==Too many rejected 20 % error=="
+  ],
+  "answer_note": "Award [1] per correct column (values in the right order), up to the marks shown. The row layout may differ: what matters is the order of the values in each column. Only 12 of the 13 values are input: the algorithm stops when Accept reaches 10. Error = 2 / 10 * 100 = 20. Trace checked by running equivalent Python.",
+  "sources": [
+   "FCX"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace the CheckWeight() flowchart for the data given, by completing a trace table with the columns Count, Index and OUTPUT.",
+  "context": "A chocolate factory stores the weight of each bar in a box in the list BarWeight. The flowchart for the procedure CheckWeight() counts how many bars weigh more than MaxWeight and compares the count with Threshold (adapted from class flowchart exercise 4, with a box of 6 bars instead of 100).\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents                                                          Flowline goes to\n1    Start/End     START                                                             → 2\n2    Process       Count ← 0 ; Index ← 0                                             → 3\n3    Decision      IS BarWeight[Index] > MaxWeight ?                                 Yes → 4   No → 5\n4    Process       Count ← Count + 1                                                 → 5\n5    Process       Index ← Index + 1                                                 → 6\n6    Decision      IS Index = 6 ?                                                    Yes → 7   No → 3\n7    Decision      IS Count > Threshold ?                                            Yes → 8   No → 9\n8    Input/Output  OUTPUT \"WARNING! Over threshold level!\"                           → 10\n9    Input/Output  OUTPUT \"Shipping Box OK – weight exceeded by \", Count, \" times\"   → 10\n10   Start/End     END                                                               (end of flowchart)\n```\n\nBarWeight = [52, 49, 55, 50, 58, 51] (the first element is BarWeight[0]), MaxWeight = 51, Threshold = 2",
+  "answer": [
+   "| Count | Index | OUTPUT |\n|---|---|---|\n| 0 | 0 |  |\n| 1 | 1 |  |\n|  | 2 |  |\n| 2 | 3 |  |\n|  | 4 |  |\n| 3 | 5 |  |\n|  | 6 | WARNING! Over threshold level! |",
+   "Column ==Count==: 0, 1, 2, 3",
+   "Column ==Index==: 0, 1, 2, 3, 4, 5, 6",
+   "==OUTPUT==: ==WARNING! Over threshold level!=="
+  ],
+  "answer_note": "Award [1] per correct column (values in the right order), up to the marks shown. The row layout may differ: what matters is the order of the values in each column. Bars over 51: 52, 55, 58, so Count = 3 > 2. The class exercise asks students to draw this flowchart; here it is given to trace. Trace checked by running equivalent Python.",
+  "sources": [
+   "FCX"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Trace",
+  "marks": 6,
+  "question": "Trace the flowchart for the input values 8, 15, 3, 20, 9 by completing a trace table with the columns Num, Total, Count, Largest, Average and OUTPUT.",
+  "context": "The flowchart inputs 5 unique integers, then outputs the largest value and the average of the values excluding the largest (adapted from class flowchart exercise 2a, which uses 50 values).\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents                                    Flowline goes to\n1    Start/End     START                                       → 2\n2    Process       Total ← 0 ; Count ← 0 ; Largest ← 0         → 3\n3    Input/Output  INPUT Num                                   → 4\n4    Process       Total ← Total + Num ; Count ← Count + 1     → 5\n5    Decision      IS Num > Largest ?                          Yes → 6   No → 7\n6    Process       Largest ← Num                               → 7\n7    Decision      IS Count = 5 ?                              Yes → 8   No → 3\n8    Process       Average ← (Total − Largest) / (Count − 1)   → 9\n9    Input/Output  OUTPUT Largest                              → 10\n10   Input/Output  OUTPUT Average                              → 11\n11   Start/End     END                                         (end of flowchart)\n```",
+  "answer": [
+   "| Num | Total | Count | Largest | Average | OUTPUT |\n|---|---|---|---|---|---|\n|  | 0 | 0 | 0 |  |  |\n| 8 | 8 | 1 | 8 |  |  |\n| 15 | 23 | 2 | 15 |  |  |\n| 3 | 26 | 3 |  |  |  |\n| 20 | 46 | 4 | 20 |  |  |\n| 9 | 55 | 5 |  | 8.75 | 20 |\n|  |  |  |  |  | 8.75 |",
+   "Column ==Num==: 8, 15, 3, 20, 9",
+   "Column ==Total==: 0, 8, 23, 26, 46, 55",
+   "Column ==Count==: 0, 1, 2, 3, 4, 5",
+   "Column ==Largest==: 0, 8, 15, 20",
+   "Column ==Average==: 8.75",
+   "==OUTPUT==: ==20==, ==8.75=="
+  ],
+  "answer_note": "Award [1] per correct column (values in the right order), up to the marks shown. The row layout may differ: what matters is the order of the values in each column. Average = (55 - 20) / 4 = 8.75. Trace checked by running equivalent Python.",
+  "sources": [
+   "FCX"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Trace",
+  "marks": 5,
+  "question": "Trace the flowchart for the input values 12, 7, 9, 4, -1 by completing a trace table with the columns Mark, Total, Count, Average and OUTPUT.",
+  "context": "A teacher enters test marks one at a time; the value -1 is entered to show there are no more marks.\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents                  Flowline goes to\n1    Start/End     START                     → 2\n2    Process       Total ← 0 ; Count ← 0     → 3\n3    Input/Output  INPUT Mark                → 4\n4    Decision      IS Mark = −1 ?            Yes → 7   No → 5\n5    Process       Total ← Total + Mark      → 6\n6    Process       Count ← Count + 1         → 3\n7    Decision      IS Count > 0 ?            Yes → 8   No → 10\n8    Process       Average ← Total / Count   → 9\n9    Input/Output  OUTPUT Average            → 11\n10   Input/Output  OUTPUT \"No data\"          → 11\n11   Start/End     END                       (end of flowchart)\n```",
+  "answer": [
+   "| Mark | Total | Count | Average | OUTPUT |\n|---|---|---|---|---|\n|  | 0 | 0 |  |  |\n| 12 | 12 | 1 |  |  |\n| 7 | 19 | 2 |  |  |\n| 9 | 28 | 3 |  |  |\n| 4 | 32 | 4 |  |  |\n| -1 |  |  | 8 | 8 |",
+   "Column ==Mark==: 12, 7, 9, 4, -1",
+   "Column ==Total==: 0, 12, 19, 28, 32",
+   "Column ==Count==: 0, 1, 2, 3, 4",
+   "Column ==Average==: 8",
+   "==OUTPUT==: ==8=="
+  ],
+  "answer_note": "Award [1] per correct column (values in the right order), up to the marks shown. The row layout may differ: what matters is the order of the values in each column. Practice flowchart written for this bank (not from the class materials); trace checked by running equivalent Python.",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Trace",
+  "marks": 4,
+  "question": "Trace the flowchart for the input value 3947 by completing a trace table with the columns Num, Digit, Sum and OUTPUT.",
+  "context": "MOD gives the remainder after whole-number division; DIV gives the whole-number quotient (e.g. 17 MOD 5 = 2, 17 DIV 5 = 3).\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents             Flowline goes to\n1    Start/End     START                → 2\n2    Input/Output  INPUT Num            → 3\n3    Process       Sum ← 0              → 4\n4    Decision      IS Num > 0 ?         Yes → 5   No → 8\n5    Process       Digit ← Num MOD 10   → 6\n6    Process       Sum ← Sum + Digit    → 7\n7    Process       Num ← Num DIV 10     → 4\n8    Input/Output  OUTPUT Sum           → 9\n9    Start/End     END                  (end of flowchart)\n```",
+  "answer": [
+   "| Num | Digit | Sum | OUTPUT |\n|---|---|---|---|\n| 3947 |  | 0 |  |\n|  | 7 | 7 |  |\n| 394 | 4 | 11 |  |\n| 39 | 9 | 20 |  |\n| 3 | 3 | 23 |  |\n| 0 |  |  | 23 |",
+   "Column ==Num==: 3947, 394, 39, 3, 0",
+   "Column ==Digit==: 7, 4, 9, 3",
+   "Column ==Sum==: 0, 7, 11, 20, 23",
+   "==OUTPUT==: ==23=="
+  ],
+  "answer_note": "Award [1] per correct column (values in the right order), up to the marks shown. The row layout may differ: what matters is the order of the values in each column. Practice flowchart written for this bank (not from the class materials); trace checked by running equivalent Python.",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace the flowchart for the input value 13 by completing a trace table with the columns Num, Bit and OUTPUT.",
+  "context": "MOD gives the remainder after whole-number division; DIV gives the whole-number quotient (e.g. 17 MOD 5 = 2, 17 DIV 5 = 3).\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents          Flowline goes to\n1    Start/End     START             → 2\n2    Input/Output  INPUT Num         → 3\n3    Decision      IS Num > 0 ?      Yes → 4   No → 7\n4    Process       Bit ← Num MOD 2   → 5\n5    Input/Output  OUTPUT Bit        → 6\n6    Process       Num ← Num DIV 2   → 3\n7    Start/End     END               (end of flowchart)\n```",
+  "answer": [
+   "| Num | Bit | OUTPUT |\n|---|---|---|\n| 13 | 1 | 1 |\n| 6 | 0 | 0 |\n| 3 | 1 | 1 |\n| 1 | 1 | 1 |\n| 0 |  |  |",
+   "Column ==Num==: 13, 6, 3, 1, 0",
+   "Column ==Bit==: 1, 0, 1, 1",
+   "==OUTPUT==: ==1==, ==0==, ==1==, ==1=="
+  ],
+  "answer_note": "Award [1] per correct column (values in the right order), up to the marks shown. The row layout may differ: what matters is the order of the values in each column. Practice flowchart written for this bank (not from the class materials); trace checked by running equivalent Python.",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace the flowchart for the input values 85, 50, 49, 80, -5 by completing a trace table with the columns Score and OUTPUT.",
+  "context": "A teacher uses this flowchart to give a grade for each test score. A negative score ends the input.\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents               Flowline goes to\n1    Start/End     START                  → 2\n2    Input/Output  INPUT Score            → 3\n3    Decision      IS Score < 0 ?         Yes → 9   No → 4\n4    Decision      IS Score >= 80 ?       Yes → 5   No → 6\n5    Input/Output  OUTPUT \"Distinction\"   → 2\n6    Decision      IS Score >= 50 ?       Yes → 7   No → 8\n7    Input/Output  OUTPUT \"Pass\"          → 2\n8    Input/Output  OUTPUT \"Fail\"          → 2\n9    Start/End     END                    (end of flowchart)\n```",
+  "answer": [
+   "| Score | OUTPUT |\n|---|---|\n| 85 | Distinction |\n| 50 | Pass |\n| 49 | Fail |\n| 80 | Distinction |\n| -5 |  |",
+   "Column ==Score==: 85, 50, 49, 80, -5",
+   "==85== -> ==Distinction==; ==50== -> ==Pass==; ==49== -> ==Fail==",
+   "==80== -> ==Distinction== (80 >= 80 is Yes); ==-5== ends the input with ==no output=="
+  ],
+  "answer_note": "Award [1] per point. Practice flowchart written for this bank (not from the class materials); trace checked by running equivalent Python.",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace the flowchart for the inputs A = 48 and B = 18 by completing a trace table with the columns A, B and OUTPUT.",
+  "context": "The flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents     Flowline goes to\n1    Start/End     START        → 2\n2    Input/Output  INPUT A, B   → 3\n3    Decision      IS A = B ?   Yes → 7   No → 4\n4    Decision      IS A > B ?   Yes → 5   No → 6\n5    Process       A ← A − B    → 3\n6    Process       B ← B − A    → 3\n7    Input/Output  OUTPUT A     → 8\n8    Start/End     END          (end of flowchart)\n```",
+  "answer": [
+   "| A | B | OUTPUT |\n|---|---|---|\n| 48 | 18 |  |\n| 30 |  |  |\n| 12 | 6 |  |\n| 6 |  | 6 |",
+   "Column ==A==: 48, 30, 12, 6",
+   "Column ==B==: 18, 6",
+   "==OUTPUT==: ==6=="
+  ],
+  "answer_note": "Award [1] per correct column (values in the right order), up to the marks shown. The row layout may differ: what matters is the order of the values in each column. Practice flowchart written for this bank (not from the class materials); trace checked by running equivalent Python.",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace the flowchart for the inputs tiger7, Tiger 7, Tiger7 by completing a trace table with the columns Password, Attempts and OUTPUT.",
+  "context": "A login system checks a password. Boxes 7 and 11 are a matching pair of connectors labelled A.\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents                   Flowline goes to\n1    Start/End     START                      → 2\n2    Process       Attempts ← 0               → 3\n3    Input/Output  INPUT Password             → 4\n4    Process       Attempts ← Attempts + 1    → 5\n5    Decision      IS Password = \"Tiger7\" ?   Yes → 6   No → 8\n6    Input/Output  OUTPUT \"Access granted\"    → 7\n7    Connector     (A)                        jumps to the matching connector (A) in box 11\n8    Decision      IS Attempts = 3 ?          Yes → 10   No → 9\n9    Input/Output  OUTPUT \"Try again\"         → 3\n10   Input/Output  OUTPUT \"Account locked\"    → 11\n11   Connector     (A)                        → 12\n12   Start/End     END                        (end of flowchart)\n```",
+  "answer": [
+   "| Password | Attempts | OUTPUT |\n|---|---|---|\n|  | 0 |  |\n| tiger7 | 1 | Try again |\n| Tiger 7 | 2 | Try again |\n| Tiger7 | 3 | Access granted |",
+   "Column ==Password==: tiger7, Tiger 7, Tiger7",
+   "Column ==Attempts==: 0, 1, 2, 3",
+   "==OUTPUT==: ==Try again==, ==Try again==, ==Access granted=="
+  ],
+  "answer_note": "Award [1] per correct column (values in the right order), up to the marks shown. The row layout may differ: what matters is the order of the values in each column. The comparison is case-sensitive and spaces count, so only the third input matches. Practice flowchart written for this bank (not from the class materials); trace checked by running equivalent Python.",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Trace",
+  "marks": 4,
+  "question": "Trace the flowchart for the input value 5 by completing a trace table with the columns N, Result, Count and OUTPUT.",
+  "context": "The flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents                  Flowline goes to\n1    Start/End     START                     → 2\n2    Input/Output  INPUT N                   → 3\n3    Process       Result ← 1 ; Count ← 1    → 4\n4    Decision      IS Count <= N ?           Yes → 5   No → 7\n5    Process       Result ← Result × Count   → 6\n6    Process       Count ← Count + 1         → 4\n7    Input/Output  OUTPUT Result             → 8\n8    Start/End     END                       (end of flowchart)\n```",
+  "answer": [
+   "| N | Result | Count | OUTPUT |\n|---|---|---|---|\n| 5 | 1 | 1 |  |\n|  | 1 | 2 |  |\n|  | 2 | 3 |  |\n|  | 6 | 4 |  |\n|  | 24 | 5 |  |\n|  | 120 | 6 | 120 |",
+   "Column ==N==: 5",
+   "Column ==Result==: 1, 1, 2, 6, 24, 120",
+   "Column ==Count==: 1, 2, 3, 4, 5, 6",
+   "==OUTPUT==: ==120=="
+  ],
+  "answer_note": "Award [1] per correct column (values in the right order), up to the marks shown. The row layout may differ: what matters is the order of the values in each column. Practice flowchart written for this bank (not from the class materials); trace checked by running equivalent Python.",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace the flowchart by completing a trace table with the columns Count, Total and OUTPUT.",
+  "context": "MOD gives the remainder after whole-number division.\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents                Flowline goes to\n1    Start/End     START                   → 2\n2    Process       Count ← 1 ; Total ← 0   → 3\n3    Decision      IS Count MOD 3 = 0 ?    Yes → 4   No → 6\n4    Input/Output  OUTPUT Count            → 5\n5    Process       Total ← Total + Count   → 6\n6    Process       Count ← Count + 1       → 7\n7    Decision      IS Count > 10 ?         Yes → 8   No → 3\n8    Input/Output  OUTPUT Total            → 9\n9    Start/End     END                     (end of flowchart)\n```",
+  "answer": [
+   "| Count | Total | OUTPUT |\n|---|---|---|\n| 1 | 0 |  |\n| 2 |  |  |\n| 3 | 3 | 3 |\n| 4 |  |  |\n| 5 |  |  |\n| 6 | 9 | 6 |\n| 7 |  |  |\n| 8 |  |  |\n| 9 | 18 | 9 |\n| 10 |  |  |\n| 11 |  | 18 |",
+   "Column ==Count==: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11",
+   "Column ==Total==: 0, 3, 9, 18",
+   "==OUTPUT==: ==3==, ==6==, ==9==, ==18=="
+  ],
+  "answer_note": "Award [1] per correct column (values in the right order), up to the marks shown. The row layout may differ: what matters is the order of the values in each column. Practice flowchart written for this bank (not from the class materials); trace checked by running equivalent Python.",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Trace",
+  "marks": 5,
+  "question": "Trace the flowchart by completing a trace table with the columns Swapped, Index, Temp, Nums[0], Nums[1], Nums[2], Nums[3] and OUTPUT. The first row shows the starting values of the list.",
+  "context": "Nums is a list of 4 integers: Nums = [5, 1, 4, 2] (Nums[0] = 5).\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents                                             Flowline goes to\n1    Start/End     START                                                → 2\n2    Process       Swapped ← FALSE ; Index ← 0                          → 3\n3    Decision      IS Nums[Index] > Nums[Index + 1] ?                   Yes → 4   No → 6\n4    Process       Temp ← Nums[Index] ; Nums[Index] ← Nums[Index + 1]   → 5\n5    Process       Nums[Index + 1] ← Temp ; Swapped ← TRUE              → 6\n6    Process       Index ← Index + 1                                    → 7\n7    Decision      IS Index = 3 ?                                       Yes → 8   No → 3\n8    Decision      IS Swapped = TRUE ?                                  Yes → 2   No → 9\n9    Input/Output  OUTPUT Nums                                          → 10\n10   Start/End     END                                                  (end of flowchart)\n```",
+  "answer": [
+   "| Swapped | Index | Temp | Nums[0] | Nums[1] | Nums[2] | Nums[3] | OUTPUT |\n|---|---|---|---|---|---|---|---|\n|  |  |  | 5 | 1 | 4 | 2 |  |\n| FALSE | 0 |  |  |  |  |  |  |\n| TRUE | 1 | 5 | 1 | 5 |  |  |  |\n| TRUE | 2 | 5 |  | 4 | 5 |  |  |\n| TRUE | 3 | 5 |  |  | 2 | 5 |  |\n| FALSE | 0 |  |  |  |  |  |  |\n|  | 1 |  |  |  |  |  |  |\n| TRUE | 2 | 4 |  | 2 | 4 |  |  |\n|  | 3 |  |  |  |  |  |  |\n| FALSE | 0 |  |  |  |  |  |  |\n|  | 1 |  |  |  |  |  |  |\n|  | 2 |  |  |  |  |  |  |\n|  | 3 |  |  |  |  |  | 1, 2, 4, 5 |",
+   "Column ==Swapped==: FALSE, TRUE, TRUE, TRUE, FALSE, TRUE, FALSE",
+   "Column ==Index==: 0, 1, 2, 3, 0, 1, 2, 3, 0, 1, 2, 3",
+   "Column ==Temp==: 5, 5, 5, 4",
+   "Nums columns: the list changes ==5,1,4,2 -> 1,5,4,2 -> 1,4,5,2 -> 1,4,2,5== (pass 1) -> ==1,2,4,5== (pass 2); no swaps in pass 3.",
+   "==OUTPUT==: ==1, 2, 4, 5=="
+  ],
+  "answer_note": "Award [1] per correct column or column group. The row layout may differ: here each row after the first shows one pass of the comparison box (box 3) and what it changed. Practice flowchart written for this bank (not from the class materials); trace checked by running equivalent Python.",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace the flowchart for the input Dev by completing a trace table with the columns Target, Index and OUTPUT.",
+  "context": "Names is a list of 6 names: Names = [\"Ali\", \"Ben\", \"Cara\", \"Dev\", \"Eve\", \"Finn\"] (Names[0] = \"Ali\").\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents                             Flowline goes to\n1    Start/End     START                                → 2\n2    Input/Output  INPUT Target                         → 3\n3    Process       Index ← 0                            → 4\n4    Decision      IS Index = 6 ?                       Yes → 8   No → 5\n5    Decision      IS Names[Index] = Target ?           Yes → 7   No → 6\n6    Process       Index ← Index + 1                    → 4\n7    Input/Output  OUTPUT \"Found at position \", Index   → 9\n8    Input/Output  OUTPUT \"Not found\"                   → 9\n9    Start/End     END                                  (end of flowchart)\n```",
+  "answer": [
+   "| Target | Index | OUTPUT |\n|---|---|---|\n| Dev | 0 |  |\n|  | 1 |  |\n|  | 2 |  |\n|  | 3 | Found at position 3 |",
+   "Column ==Target==: Dev",
+   "Column ==Index==: 0, 1, 2, 3",
+   "==OUTPUT==: ==Found at position 3=="
+  ],
+  "answer_note": "Award [1] per correct column (values in the right order), up to the marks shown. The row layout may differ: what matters is the order of the values in each column. Practice flowchart written for this bank (not from the class materials); trace checked by running equivalent Python.",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace the flowchart for the input Zoe by completing a trace table with the columns Target, Index and OUTPUT.",
+  "context": "Names is a list of 6 names: Names = [\"Ali\", \"Ben\", \"Cara\", \"Dev\", \"Eve\", \"Finn\"] (Names[0] = \"Ali\").\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents                             Flowline goes to\n1    Start/End     START                                → 2\n2    Input/Output  INPUT Target                         → 3\n3    Process       Index ← 0                            → 4\n4    Decision      IS Index = 6 ?                       Yes → 8   No → 5\n5    Decision      IS Names[Index] = Target ?           Yes → 7   No → 6\n6    Process       Index ← Index + 1                    → 4\n7    Input/Output  OUTPUT \"Found at position \", Index   → 9\n8    Input/Output  OUTPUT \"Not found\"                   → 9\n9    Start/End     END                                  (end of flowchart)\n```",
+  "answer": [
+   "| Target | Index | OUTPUT |\n|---|---|---|\n| Zoe | 0 |  |\n|  | 1 |  |\n|  | 2 |  |\n|  | 3 |  |\n|  | 4 |  |\n|  | 5 |  |\n|  | 6 | Not found |",
+   "Column ==Target==: Zoe",
+   "Column ==Index==: 0, 1, 2, 3, 4, 5, 6",
+   "==OUTPUT==: ==Not found==",
+   "Box 5 compares Zoe with ==all 6 names== before Index reaches 6."
+  ],
+  "answer_note": "Award [1] per correct column (values in the right order), up to the marks shown. The row layout may differ: what matters is the order of the values in each column. Practice flowchart written for this bank (not from the class materials); trace checked by running equivalent Python.",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Trace",
+  "marks": 4,
+  "question": "Trace the flowchart for each of the inputs 2024, 1900, 2000 and 2023, giving the boxes visited in order and the output.",
+  "context": "The flowchart is run once for each input. MOD gives the remainder after whole-number division; DIV gives the whole-number quotient (e.g. 17 MOD 5 = 2, 17 DIV 5 = 3).\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents                   Flowline goes to\n1    Start/End     START                      → 2\n2    Input/Output  INPUT Year                 → 3\n3    Decision      IS Year MOD 4 = 0 ?        Yes → 4   No → 7\n4    Decision      IS Year MOD 100 = 0 ?      Yes → 5   No → 6\n5    Decision      IS Year MOD 400 = 0 ?      Yes → 6   No → 7\n6    Input/Output  OUTPUT \"Leap year\"         → 8\n7    Input/Output  OUTPUT \"Not a leap year\"   → 8\n8    Start/End     END                        (end of flowchart)\n```",
+  "answer": [
+   "| Year | Boxes visited | OUTPUT |\n|---|---|---|\n| 2024 | 1 -> 2 -> 3 -> 4 -> 6 -> 8 | Leap year |\n| 1900 | 1 -> 2 -> 3 -> 4 -> 5 -> 7 -> 8 | Not a leap year |\n| 2000 | 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 8 | Leap year |\n| 2023 | 1 -> 2 -> 3 -> 7 -> 8 | Not a leap year |",
+   "==2024==: boxes 1 -> 2 -> 3 -> 4 -> 6 -> 8, output ==\"Leap year==\"",
+   "==1900==: boxes 1 -> 2 -> 3 -> 4 -> 5 -> 7 -> 8, output ==\"Not a leap year==\"",
+   "==2000==: boxes 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 8, output ==\"Leap year==\"",
+   "==2023==: boxes 1 -> 2 -> 3 -> 7 -> 8, output ==\"Not a leap year==\""
+  ],
+  "answer_note": "Award [1] per input with the correct path and output. Practice flowchart written for this bank (not from the class materials); trace checked by running equivalent Python.",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace the flowchart for the inputs A = 3 and B = 7 by completing a trace table with the columns A, B and OUTPUT.",
+  "context": "The flowchart is meant to swap the values of A and B and output them.\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents      Flowline goes to\n1    Start/End     START         → 2\n2    Input/Output  INPUT A, B    → 3\n3    Process       A ← B         → 4\n4    Process       B ← A         → 5\n5    Input/Output  OUTPUT A, B   → 6\n6    Start/End     END           (end of flowchart)\n```",
+  "answer": [
+   "| A | B | OUTPUT |\n|---|---|---|\n| 3 | 7 |  |\n| 7 | 7 | 7 7 |",
+   "Column ==A==: 3, 7",
+   "Column ==B==: 7, 7",
+   "==OUTPUT==: ==7 7=="
+  ],
+  "answer_note": "Award [1] per correct column (values in the right order), up to the marks shown. The row layout may differ: what matters is the order of the values in each column. Practice flowchart written for this bank (not from the class materials); trace checked by running equivalent Python.",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Trace",
+  "marks": 6,
+  "question": "Trace the flowchart for the input value 7 by completing a trace table with the columns N, A, B, Count, Next and OUTPUT.",
+  "context": "The flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents            Flowline goes to\n1    Start/End     START               → 2\n2    Input/Output  INPUT N             → 3\n3    Process       A ← 0 ; B ← 1       → 4\n4    Input/Output  OUTPUT A            → 5\n5    Input/Output  OUTPUT B            → 6\n6    Process       Count ← 2           → 7\n7    Decision      IS Count < N ?      Yes → 8   No → 12\n8    Process       Next ← A + B        → 9\n9    Input/Output  OUTPUT Next         → 10\n10   Process       A ← B ; B ← Next    → 11\n11   Process       Count ← Count + 1   → 7\n12   Start/End     END                 (end of flowchart)\n```",
+  "answer": [
+   "| N | A | B | Count | Next | OUTPUT |\n|---|---|---|---|---|---|\n| 7 | 0 | 1 |  |  | 0 |\n|  |  |  | 2 |  | 1 |\n|  | 1 | 1 | 3 | 1 | 1 |\n|  | 1 | 2 | 4 | 2 | 2 |\n|  | 2 | 3 | 5 | 3 | 3 |\n|  | 3 | 5 | 6 | 5 | 5 |\n|  | 5 | 8 | 7 | 8 | 8 |",
+   "Column ==N==: 7",
+   "Column ==A==: 0, 1, 1, 2, 3, 5",
+   "Column ==B==: 1, 1, 2, 3, 5, 8",
+   "Column ==Count==: 2, 3, 4, 5, 6, 7",
+   "Column ==Next==: 1, 2, 3, 5, 8",
+   "==OUTPUT==: ==0==, ==1==, ==1==, ==2==, ==3==, ==5==, ==8=="
+  ],
+  "answer_note": "Award [1] per correct column (values in the right order), up to the marks shown. The row layout may differ: what matters is the order of the values in each column. Practice flowchart written for this bank (not from the class materials); trace checked by running equivalent Python.",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Trace",
+  "marks": 2,
+  "question": "Trace the flowchart by completing a trace table with the columns Count and OUTPUT.",
+  "context": "The flowchart is meant to output the numbers 1 to 5.\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents            Flowline goes to\n1    Start/End     START               → 2\n2    Process       Count ← 1           → 3\n3    Decision      IS Count < 5 ?      Yes → 4   No → 6\n4    Input/Output  OUTPUT Count        → 5\n5    Process       Count ← Count + 1   → 3\n6    Start/End     END                 (end of flowchart)\n```",
+  "answer": [
+   "| Count | OUTPUT |\n|---|---|\n| 1 | 1 |\n| 2 | 2 |\n| 3 | 3 |\n| 4 | 4 |\n| 5 |  |",
+   "Column ==Count==: 1, 2, 3, 4, 5",
+   "==OUTPUT==: ==1==, ==2==, ==3==, ==4=="
+  ],
+  "answer_note": "Award [1] per correct column (values in the right order), up to the marks shown. The row layout may differ: what matters is the order of the values in each column. Practice flowchart written for this bank (not from the class materials); trace checked by running equivalent Python.",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace the flowchart by completing a trace table with the columns Row, Col and OUTPUT.",
+  "context": "The flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents           Flowline goes to\n1    Start/End     START              → 2\n2    Process       Row ← 1            → 3\n3    Process       Col ← 1            → 4\n4    Input/Output  OUTPUT Row × Col   → 5\n5    Process       Col ← Col + 1      → 6\n6    Decision      IS Col > 3 ?       Yes → 7   No → 4\n7    Process       Row ← Row + 1      → 8\n8    Decision      IS Row > 2 ?       Yes → 9   No → 3\n9    Start/End     END                (end of flowchart)\n```",
+  "answer": [
+   "| Row | Col | OUTPUT |\n|---|---|---|\n| 1 | 1 | 1 |\n|  | 2 | 2 |\n|  | 3 | 3 |\n|  | 4 |  |\n| 2 | 1 | 2 |\n|  | 2 | 4 |\n|  | 3 | 6 |\n|  | 4 |  |\n| 3 |  |  |",
+   "Column ==Row==: 1, 2, 3",
+   "Column ==Col==: 1, 2, 3, 4, 1, 2, 3, 4",
+   "==OUTPUT==: ==1==, ==2==, ==3==, ==2==, ==4==, ==6==",
+   "The ==inner loop== (boxes 4-6) runs ==3 times== for each pass of the ==outer loop== (boxes 3-8), which runs ==2 times==: ==6 outputs==."
+  ],
+  "answer_note": "Award [1] per correct column (values in the right order), up to the marks shown. The row layout may differ: what matters is the order of the values in each column. Practice flowchart written for this bank (not from the class materials); trace checked by running equivalent Python.",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the purpose of the flowchart that repeatedly inputs A and outputs B.",
+  "context": "Flowchart from the class slides (Theme B example).\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents        Flowline goes to\n1    Start/End     START           → 2\n2    Input/Output  INPUT A         → 3\n3    Decision      IS A > 0 ?      Yes → 4   No → 8\n4    Process       B ← A ; C ← A   → 5\n5    Process       B ← B + A       → 6\n6    Process       C ← C − 1       → 7\n7    Decision      IS C <= 1 ?     Yes → 9   No → 5\n8    Input/Output  OUTPUT 'Exit'   → 10\n9    Input/Output  OUTPUT B        → 2\n10   Start/End     END             (end of flowchart)\n```",
+  "answer": [
+   "It outputs the ==square== of each ==positive whole number== input (==A × A==), worked out by ==repeated addition== of A (correct for inputs of 2 or more).",
+   "It ==keeps asking for numbers== until a number ==less than or equal to 0== is input, then it outputs ==\"Exit\"== and ends."
+  ],
+  "answer_note": "Checked in Python for inputs 2-29 (e.g. 4 -> 16, 3 -> 9). It does not work for an input of 1, which outputs 2.",
+  "sources": [
+   "CT 14-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the output of the flowchart for the data N, Y, Y, Y, Y, Y, Y, Y, Y, Y, Y.",
+  "context": "This is an algorithm to find if a batch of parts has been manufactured successfully (class flowchart exercise 3).\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents                                        Flowline goes to\n1    Start/End     START                                           → 2\n2    Process       Accept ← 0 ; Reject ← 0                         → 3\n3    Input/Output  INPUT PartOK                                    → 4\n4    Decision      IS PartOK = 'Y' ?                               Yes → 6   No → 5\n5    Process       Reject ← Reject + 1                             → 3\n6    Process       Accept ← Accept + 1                             → 7\n7    Decision      IS Accept = 10 ?                                Yes → 8   No → 3\n8    Decision      IS Reject > 1 ?                                 Yes → 9   No → 11\n9    Process       Error ← Reject / Accept * 100                   → 10\n10   Input/Output  OUTPUT \"Too many rejected \", Error, \"% error\"   → 12\n11   Input/Output  OUTPUT \"Success\"                                → 12\n12   Start/End     STOP                                            (end of flowchart)\n```",
+  "answer": [
+   "After 10 Ys, ==Accept = 10== and ==Reject = 1==.",
+   "Reject > 1 is ==No==, so the output is ==\"Success\"==."
+  ],
+  "answer_note": "Checked by running equivalent Python.",
+  "sources": [
+   "FCX"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the output of the flowchart for the data Y, N, N, Y, Y, N, Y, Y, Y, Y, Y, Y, Y.",
+  "context": "This is an algorithm to find if a batch of parts has been manufactured successfully (class flowchart exercise 3).\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents                                        Flowline goes to\n1    Start/End     START                                           → 2\n2    Process       Accept ← 0 ; Reject ← 0                         → 3\n3    Input/Output  INPUT PartOK                                    → 4\n4    Decision      IS PartOK = 'Y' ?                               Yes → 6   No → 5\n5    Process       Reject ← Reject + 1                             → 3\n6    Process       Accept ← Accept + 1                             → 7\n7    Decision      IS Accept = 10 ?                                Yes → 8   No → 3\n8    Decision      IS Reject > 1 ?                                 Yes → 9   No → 11\n9    Process       Error ← Reject / Accept * 100                   → 10\n10   Input/Output  OUTPUT \"Too many rejected \", Error, \"% error\"   → 12\n11   Input/Output  OUTPUT \"Success\"                                → 12\n12   Start/End     STOP                                            (end of flowchart)\n```",
+  "answer": [
+   "At the end ==Accept = 10== and ==Reject = 3==, so Reject > 1 is Yes and ==Error = 3 / 10 * 100 = 30==.",
+   "Output: ==\"Too many rejected 30 % error\"==."
+  ],
+  "answer_note": "Checked by running equivalent Python.",
+  "sources": [
+   "FCX"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the output of the CheckWeight() flowchart if Threshold is 3 instead of 2.",
+  "context": "A chocolate factory stores the weight of each bar in a box in the list BarWeight. The flowchart for the procedure CheckWeight() counts how many bars weigh more than MaxWeight and compares the count with Threshold (adapted from class flowchart exercise 4, with a box of 6 bars instead of 100).\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents                                                          Flowline goes to\n1    Start/End     START                                                             → 2\n2    Process       Count ← 0 ; Index ← 0                                             → 3\n3    Decision      IS BarWeight[Index] > MaxWeight ?                                 Yes → 4   No → 5\n4    Process       Count ← Count + 1                                                 → 5\n5    Process       Index ← Index + 1                                                 → 6\n6    Decision      IS Index = 6 ?                                                    Yes → 7   No → 3\n7    Decision      IS Count > Threshold ?                                            Yes → 8   No → 9\n8    Input/Output  OUTPUT \"WARNING! Over threshold level!\"                           → 10\n9    Input/Output  OUTPUT \"Shipping Box OK – weight exceeded by \", Count, \" times\"   → 10\n10   Start/End     END                                                               (end of flowchart)\n```\n\nBarWeight = [52, 49, 55, 50, 58, 51] (the first element is BarWeight[0]), MaxWeight = 51, Threshold = 3",
+  "answer": [
+   "==Count = 3== (bars 52, 55 and 58 are over 51), and ==3 > 3 is No==.",
+   "Output: ==\"Shipping Box OK – weight exceeded by 3 times\"==."
+  ],
+  "answer_note": "Checked by running equivalent Python.",
+  "sources": [
+   "FCX"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the output of the flowchart if the first value input is -1.",
+  "context": "A teacher enters test marks one at a time; the value -1 is entered to show there are no more marks.\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents                  Flowline goes to\n1    Start/End     START                     → 2\n2    Process       Total ← 0 ; Count ← 0     → 3\n3    Input/Output  INPUT Mark                → 4\n4    Decision      IS Mark = −1 ?            Yes → 7   No → 5\n5    Process       Total ← Total + Mark      → 6\n6    Process       Count ← Count + 1         → 3\n7    Decision      IS Count > 0 ?            Yes → 8   No → 10\n8    Process       Average ← Total / Count   → 9\n9    Input/Output  OUTPUT Average            → 11\n10   Input/Output  OUTPUT \"No data\"          → 11\n11   Start/End     END                       (end of flowchart)\n```",
+  "answer": [
+   "Mark = -1 so the flow goes straight to box 7 with ==Count = 0==.",
+   "0 > 0 is ==No==, so the output is ==\"No data\"==."
+  ],
+  "answer_note": "Practice flowchart written for this bank (not from the class materials); trace checked by running equivalent Python.",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the purpose of the flowchart that inputs Num and outputs Sum.",
+  "context": "MOD gives the remainder after whole-number division; DIV gives the whole-number quotient (e.g. 17 MOD 5 = 2, 17 DIV 5 = 3).\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents             Flowline goes to\n1    Start/End     START                → 2\n2    Input/Output  INPUT Num            → 3\n3    Process       Sum ← 0              → 4\n4    Decision      IS Num > 0 ?         Yes → 5   No → 8\n5    Process       Digit ← Num MOD 10   → 6\n6    Process       Sum ← Sum + Digit    → 7\n7    Process       Num ← Num DIV 10     → 4\n8    Input/Output  OUTPUT Sum           → 9\n9    Start/End     END                  (end of flowchart)\n```",
+  "answer": [
+   "It ==adds up the digits== of a ==positive whole number== and outputs the total (e.g. 3947 -> 3 + 9 + 4 + 7 = ==23==).",
+   "==Num MOD 10== gives the ==last digit==; ==Num DIV 10== ==removes the last digit==; the loop repeats until Num is 0."
+  ],
+  "answer_note": "Practice flowchart written for this bank (not from the class materials); trace checked by running equivalent Python. Also checked for 5, 10, 999, 12345 and 80706.",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the purpose of the flowchart that inputs Num and outputs a series of Bit values.",
+  "context": "MOD gives the remainder after whole-number division; DIV gives the whole-number quotient (e.g. 17 MOD 5 = 2, 17 DIV 5 = 3).\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents          Flowline goes to\n1    Start/End     START             → 2\n2    Input/Output  INPUT Num         → 3\n3    Decision      IS Num > 0 ?      Yes → 4   No → 7\n4    Process       Bit ← Num MOD 2   → 5\n5    Input/Output  OUTPUT Bit        → 6\n6    Process       Num ← Num DIV 2   → 3\n7    Start/End     END               (end of flowchart)\n```",
+  "answer": [
+   "It ==converts a denary (decimal) number into binary== by repeatedly ==dividing by 2== and outputting the ==remainder==.",
+   "The bits are output in ==reverse order== (==least significant bit first==): for 13 the outputs 1, 0, 1, 1 read backwards give ==1101==."
+  ],
+  "answer_note": "Practice flowchart written for this bank (not from the class materials); trace checked by running equivalent Python. Also checked for 1, 6, 37 and 200.",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the purpose of the flowchart that inputs A and B and outputs A.",
+  "context": "The flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents     Flowline goes to\n1    Start/End     START        → 2\n2    Input/Output  INPUT A, B   → 3\n3    Decision      IS A = B ?   Yes → 7   No → 4\n4    Decision      IS A > B ?   Yes → 5   No → 6\n5    Process       A ← A − B    → 3\n6    Process       B ← B − A    → 3\n7    Input/Output  OUTPUT A     → 8\n8    Start/End     END          (end of flowchart)\n```",
+  "answer": [
+   "It finds the ==highest common factor (HCF / greatest common divisor)== of two positive whole numbers A and B (48 and 18 -> ==6==).",
+   "It ==repeatedly subtracts the smaller number from the larger== until the two are ==equal==; that value is the HCF."
+  ],
+  "answer_note": "Practice flowchart written for this bank (not from the class materials); trace checked by running equivalent Python. Also checked for (12, 8), (35, 14), (7, 5) and (100, 75).",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the output of the flowchart for the inputs abc, 123, tiger7.",
+  "context": "A login system checks a password. Boxes 7 and 11 are a matching pair of connectors labelled A.\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents                   Flowline goes to\n1    Start/End     START                      → 2\n2    Process       Attempts ← 0               → 3\n3    Input/Output  INPUT Password             → 4\n4    Process       Attempts ← Attempts + 1    → 5\n5    Decision      IS Password = \"Tiger7\" ?   Yes → 6   No → 8\n6    Input/Output  OUTPUT \"Access granted\"    → 7\n7    Connector     (A)                        jumps to the matching connector (A) in box 11\n8    Decision      IS Attempts = 3 ?          Yes → 10   No → 9\n9    Input/Output  OUTPUT \"Try again\"         → 3\n10   Input/Output  OUTPUT \"Account locked\"    → 11\n11   Connector     (A)                        → 12\n12   Start/End     END                        (end of flowchart)\n```",
+  "answer": [
+   "==\"Try again\"== is output after the first and second inputs (Attempts 1 and 2).",
+   "The third input is also wrong and ==Attempts = 3==, so ==\"Account locked\"== is output and the flowchart ends."
+  ],
+  "answer_note": "Practice flowchart written for this bank (not from the class materials); trace checked by running equivalent Python.",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the purpose of the flowchart that inputs N and outputs Result.",
+  "context": "The flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents                  Flowline goes to\n1    Start/End     START                     → 2\n2    Input/Output  INPUT N                   → 3\n3    Process       Result ← 1 ; Count ← 1    → 4\n4    Decision      IS Count <= N ?           Yes → 5   No → 7\n5    Process       Result ← Result × Count   → 6\n6    Process       Count ← Count + 1         → 4\n7    Input/Output  OUTPUT Result             → 8\n8    Start/End     END                       (end of flowchart)\n```",
+  "answer": [
+   "It calculates the ==factorial== of N (==N!==)...",
+   "...by ==multiplying== Result by every whole number ==from 1 to N== (5 -> 1 × 2 × 3 × 4 × 5 = ==120==)."
+  ],
+  "answer_note": "Practice flowchart written for this bank (not from the class materials); trace checked by running equivalent Python. Also checked for N = 0 to 8.",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the output of the flowchart if the decision in box 7 is changed to IS Count > 20 ?",
+  "context": "MOD gives the remainder after whole-number division.\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents                Flowline goes to\n1    Start/End     START                   → 2\n2    Process       Count ← 1 ; Total ← 0   → 3\n3    Decision      IS Count MOD 3 = 0 ?    Yes → 4   No → 6\n4    Input/Output  OUTPUT Count            → 5\n5    Process       Total ← Total + Count   → 6\n6    Process       Count ← Count + 1       → 7\n7    Decision      IS Count > 10 ?         Yes → 8   No → 3\n8    Input/Output  OUTPUT Total            → 9\n9    Start/End     END                     (end of flowchart)\n```",
+  "answer": [
+   "The multiples of 3 up to 20 are output: ==3, 6, 9, 12, 15, 18==",
+   "followed by their total, ==63==."
+  ],
+  "answer_note": "Practice flowchart written for this bank (not from the class materials); trace checked by running equivalent Python.",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the purpose of the flowchart that processes the list Nums.",
+  "context": "Nums is a list of 4 integers: Nums = [5, 1, 4, 2] (Nums[0] = 5).\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents                                             Flowline goes to\n1    Start/End     START                                                → 2\n2    Process       Swapped ← FALSE ; Index ← 0                          → 3\n3    Decision      IS Nums[Index] > Nums[Index + 1] ?                   Yes → 4   No → 6\n4    Process       Temp ← Nums[Index] ; Nums[Index] ← Nums[Index + 1]   → 5\n5    Process       Nums[Index + 1] ← Temp ; Swapped ← TRUE              → 6\n6    Process       Index ← Index + 1                                    → 7\n7    Decision      IS Index = 3 ?                                       Yes → 8   No → 3\n8    Decision      IS Swapped = TRUE ?                                  Yes → 2   No → 9\n9    Input/Output  OUTPUT Nums                                          → 10\n10   Start/End     END                                                  (end of flowchart)\n```",
+  "answer": [
+   "It ==sorts the list into ascending order== (a ==bubble sort==) and outputs it.",
+   "It ==compares each pair of adjacent items== and ==swaps them if they are in the wrong order==, repeating ==passes== until a pass makes no swaps."
+  ],
+  "answer_note": "Practice flowchart written for this bank (not from the class materials); trace checked by running equivalent Python.",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the purpose of the flowchart that inputs Target and processes the list Names.",
+  "context": "Names is a list of 6 names: Names = [\"Ali\", \"Ben\", \"Cara\", \"Dev\", \"Eve\", \"Finn\"] (Names[0] = \"Ali\").\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents                             Flowline goes to\n1    Start/End     START                                → 2\n2    Input/Output  INPUT Target                         → 3\n3    Process       Index ← 0                            → 4\n4    Decision      IS Index = 6 ?                       Yes → 8   No → 5\n5    Decision      IS Names[Index] = Target ?           Yes → 7   No → 6\n6    Process       Index ← Index + 1                    → 4\n7    Input/Output  OUTPUT \"Found at position \", Index   → 9\n8    Input/Output  OUTPUT \"Not found\"                   → 9\n9    Start/End     END                                  (end of flowchart)\n```",
+  "answer": [
+   "It performs a ==linear search==: it checks each name in the list ==in turn, from position 0==, against the Target.",
+   "It outputs the ==position (index)== of the target if it is found, or ==\"Not found\"== if it reaches the ==end of the list==."
+  ],
+  "answer_note": "Practice flowchart written for this bank (not from the class materials); trace checked by running equivalent Python.",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the purpose of the flowchart that inputs N and outputs A, B and then Next on each pass of the loop.",
+  "context": "The flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents            Flowline goes to\n1    Start/End     START               → 2\n2    Input/Output  INPUT N             → 3\n3    Process       A ← 0 ; B ← 1       → 4\n4    Input/Output  OUTPUT A            → 5\n5    Input/Output  OUTPUT B            → 6\n6    Process       Count ← 2           → 7\n7    Decision      IS Count < N ?      Yes → 8   No → 12\n8    Process       Next ← A + B        → 9\n9    Input/Output  OUTPUT Next         → 10\n10   Process       A ← B ; B ← Next    → 11\n11   Process       Count ← Count + 1   → 7\n12   Start/End     END                 (end of flowchart)\n```",
+  "answer": [
+   "It outputs the ==first N terms of the Fibonacci sequence== (for N = 7: ==0, 1, 1, 2, 3, 5, 8==).",
+   "Each new term (==Next==) is the ==sum of the previous two terms== (A + B); A and B then ==move along== one term."
+  ],
+  "answer_note": "Practice flowchart written for this bank (not from the class materials); trace checked by running equivalent Python. It always outputs at least the first two terms (0 and 1), so it only gives exactly N terms for N >= 2.",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce how many values the flowchart outputs, and the last value output, if the decision in box 8 is changed to IS Row > 4 ?",
+  "context": "The flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents           Flowline goes to\n1    Start/End     START              → 2\n2    Process       Row ← 1            → 3\n3    Process       Col ← 1            → 4\n4    Input/Output  OUTPUT Row × Col   → 5\n5    Process       Col ← Col + 1      → 6\n6    Decision      IS Col > 3 ?       Yes → 7   No → 4\n7    Process       Row ← Row + 1      → 8\n8    Decision      IS Row > 2 ?       Yes → 9   No → 3\n9    Start/End     END                (end of flowchart)\n```",
+  "answer": [
+   "The outer loop now runs ==4 times== and the inner loop ==3 times== each: ==4 × 3 = 12== values are output.",
+   "The last value is Row × Col = 4 × 3 = ==12==."
+  ],
+  "answer_note": "Practice flowchart written for this bank (not from the class materials); trace checked by running equivalent Python.",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Suggest",
+  "marks": 2,
+  "question": "Suggest a change to the flowchart so that it stops checking a batch as soon as it is known to have failed.",
+  "context": "This is an algorithm to find if a batch of parts has been manufactured successfully (class flowchart exercise 3).\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents                                        Flowline goes to\n1    Start/End     START                                           → 2\n2    Process       Accept ← 0 ; Reject ← 0                         → 3\n3    Input/Output  INPUT PartOK                                    → 4\n4    Decision      IS PartOK = 'Y' ?                               Yes → 6   No → 5\n5    Process       Reject ← Reject + 1                             → 3\n6    Process       Accept ← Accept + 1                             → 7\n7    Decision      IS Accept = 10 ?                                Yes → 8   No → 3\n8    Decision      IS Reject > 1 ?                                 Yes → 9   No → 11\n9    Process       Error ← Reject / Accept * 100                   → 10\n10   Input/Output  OUTPUT \"Too many rejected \", Error, \"% error\"   → 12\n11   Input/Output  OUTPUT \"Success\"                                → 12\n12   Start/End     STOP                                            (end of flowchart)\n```",
+  "answer": [
+   "Add a ==decision after box 5==: ==IS Reject > 1 ?==",
+   "If ==Yes==, output a ==failure message== (e.g. \"Too many rejected\") and go to ==STOP==; if No, go back to the input (box 3). This also ==prevents an infinite loop== if all parts are faulty."
+  ],
+  "answer_note": "Not on the slides. Other sensible changes (e.g. a maximum number of parts to check) are acceptable.",
+  "sources": [
+   "FCX"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "When 1 is input, the flowchart outputs 2 instead of 1. Explain why.",
+  "context": "Flowchart from the class slides (Theme B example).\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents        Flowline goes to\n1    Start/End     START           → 2\n2    Input/Output  INPUT A         → 3\n3    Decision      IS A > 0 ?      Yes → 4   No → 8\n4    Process       B ← A ; C ← A   → 5\n5    Process       B ← B + A       → 6\n6    Process       C ← C − 1       → 7\n7    Decision      IS C <= 1 ?     Yes → 9   No → 5\n8    Input/Output  OUTPUT 'Exit'   → 10\n9    Input/Output  OUTPUT B        → 2\n10   Start/End     END             (end of flowchart)\n```",
+  "answer": [
+   "After box 4, ==B = 1 and C = 1==.",
+   "Boxes 5 and 6 are carried out ==before== the condition ==C <= 1== is tested (the test is at the ==end of the loop==), so the loop body always runs ==at least once==.",
+   "So A is ==added once too often==: B becomes ==2== (and C becomes 0) before the test is Yes and B is output."
+  ],
+  "answer_note": "Checked by running equivalent Python: input 1 gives output 2.",
+  "sources": [
+   "CT 14-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain what would happen if every part input to the flowchart was faulty (every input is N).",
+  "context": "This is an algorithm to find if a batch of parts has been manufactured successfully (class flowchart exercise 3).\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents                                        Flowline goes to\n1    Start/End     START                                           → 2\n2    Process       Accept ← 0 ; Reject ← 0                         → 3\n3    Input/Output  INPUT PartOK                                    → 4\n4    Decision      IS PartOK = 'Y' ?                               Yes → 6   No → 5\n5    Process       Reject ← Reject + 1                             → 3\n6    Process       Accept ← Accept + 1                             → 7\n7    Decision      IS Accept = 10 ?                                Yes → 8   No → 3\n8    Decision      IS Reject > 1 ?                                 Yes → 9   No → 11\n9    Process       Error ← Reject / Accept * 100                   → 10\n10   Input/Output  OUTPUT \"Too many rejected \", Error, \"% error\"   → 12\n11   Input/Output  OUTPUT \"Success\"                                → 12\n12   Start/End     STOP                                            (end of flowchart)\n```",
+  "answer": [
+   "Every N goes to box 5 and ==loops back to the input==; ==Accept never increases==, so ==Accept = 10 is never true==.",
+   "There is ==no limit on rejects==, so the algorithm ==never ends== (an ==infinite loop==) and ==never produces an output==."
+  ],
+  "answer_note": "Not on the slides: reasoning about the class exercise flowchart.",
+  "sources": [
+   "FCX"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why the bar with a weight of 51 is not counted by the CheckWeight() flowchart.",
+  "context": "A chocolate factory stores the weight of each bar in a box in the list BarWeight. The flowchart for the procedure CheckWeight() counts how many bars weigh more than MaxWeight and compares the count with Threshold (adapted from class flowchart exercise 4, with a box of 6 bars instead of 100).\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents                                                          Flowline goes to\n1    Start/End     START                                                             → 2\n2    Process       Count ← 0 ; Index ← 0                                             → 3\n3    Decision      IS BarWeight[Index] > MaxWeight ?                                 Yes → 4   No → 5\n4    Process       Count ← Count + 1                                                 → 5\n5    Process       Index ← Index + 1                                                 → 6\n6    Decision      IS Index = 6 ?                                                    Yes → 7   No → 3\n7    Decision      IS Count > Threshold ?                                            Yes → 8   No → 9\n8    Input/Output  OUTPUT \"WARNING! Over threshold level!\"                           → 10\n9    Input/Output  OUTPUT \"Shipping Box OK – weight exceeded by \", Count, \" times\"   → 10\n10   Start/End     END                                                               (end of flowchart)\n```\n\nBarWeight = [52, 49, 55, 50, 58, 51] (the first element is BarWeight[0]), MaxWeight = 51, Threshold = 2",
+  "answer": [
+   "The decision tests ==BarWeight[Index] > MaxWeight== (==strictly greater than==).",
+   "51 is ==equal to== MaxWeight (51), so the answer is ==No== and Count is ==not increased== - a bar only counts if it ==exceeds== the maximum."
+  ],
+  "sources": [
+   "FCX"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "The flowchart is tested with the values -5, -2, -9, -1, -7. Explain why it gives the wrong results, and how box 2 could be changed to fix this.",
+  "context": "The flowchart inputs 5 unique integers, then outputs the largest value and the average of the values excluding the largest (adapted from class flowchart exercise 2a, which uses 50 values).\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents                                    Flowline goes to\n1    Start/End     START                                       → 2\n2    Process       Total ← 0 ; Count ← 0 ; Largest ← 0         → 3\n3    Input/Output  INPUT Num                                   → 4\n4    Process       Total ← Total + Num ; Count ← Count + 1     → 5\n5    Decision      IS Num > Largest ?                          Yes → 6   No → 7\n6    Process       Largest ← Num                               → 7\n7    Decision      IS Count = 5 ?                              Yes → 8   No → 3\n8    Process       Average ← (Total − Largest) / (Count − 1)   → 9\n9    Input/Output  OUTPUT Largest                              → 10\n10   Input/Output  OUTPUT Average                              → 11\n11   Start/End     END                                         (end of flowchart)\n```",
+  "answer": [
+   "==Largest is initialised to 0==, and ==no negative value is greater than 0==, so Largest ==stays 0== - a value that was never input (the largest should be ==-1==).",
+   "The average is therefore also wrong: (Total - 0) / 4 = -24 / 4 = ==-6== instead of (-24 + 1) / 4 = -5.75. The outputs are ==0== and ==-6==.",
+   "Fix: ==initialise Largest to the first value input== (or to a value ==smaller than any possible input==), so it is always one of the actual values."
+  ],
+  "answer_note": "Checked by running equivalent Python: outputs 0 and -6. Not on the slides: reasoning about initial values.",
+  "sources": [
+   "FCX"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain the purpose of the decision in box 7 of the flowchart.",
+  "context": "A teacher enters test marks one at a time; the value -1 is entered to show there are no more marks.\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents                  Flowline goes to\n1    Start/End     START                     → 2\n2    Process       Total ← 0 ; Count ← 0     → 3\n3    Input/Output  INPUT Mark                → 4\n4    Decision      IS Mark = −1 ?            Yes → 7   No → 5\n5    Process       Total ← Total + Mark      → 6\n6    Process       Count ← Count + 1         → 3\n7    Decision      IS Count > 0 ?            Yes → 8   No → 10\n8    Process       Average ← Total / Count   → 9\n9    Input/Output  OUTPUT Average            → 11\n10   Input/Output  OUTPUT \"No data\"          → 11\n11   Start/End     END                       (end of flowchart)\n```",
+  "answer": [
+   "If no marks were entered, ==Count is 0==, and box 8 would ==divide by zero==...",
+   "...which is impossible and would cause a ==run-time error==; box 7 avoids this and outputs \"No data\" instead."
+  ],
+  "answer_note": "Not on the slides: division by zero.",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why the decision IS Score >= 80 ? must come before the decision IS Score >= 50 ? in the flowchart.",
+  "context": "A teacher uses this flowchart to give a grade for each test score. A negative score ends the input.\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents               Flowline goes to\n1    Start/End     START                  → 2\n2    Input/Output  INPUT Score            → 3\n3    Decision      IS Score < 0 ?         Yes → 9   No → 4\n4    Decision      IS Score >= 80 ?       Yes → 5   No → 6\n5    Input/Output  OUTPUT \"Distinction\"   → 2\n6    Decision      IS Score >= 50 ?       Yes → 7   No → 8\n7    Input/Output  OUTPUT \"Pass\"          → 2\n8    Input/Output  OUTPUT \"Fail\"          → 2\n9    Start/End     END                    (end of flowchart)\n```",
+  "answer": [
+   "Any score of 80 or more is ==also >= 50==, so if the ==>= 50 test came first== it would be ==Yes for 85== and output ==\"Pass\"==.",
+   "The flow would ==never reach the >= 80 test== for high scores, so \"Distinction\" could ==never be output== - the ==highest boundary must be tested first==."
+  ],
+  "answer_note": "Not on the slides: order of nested decisions.",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Explain",
+  "marks": 2,
+  "question": "The test data for the flowchart included the values 80, 50 and 49. Explain why these values were chosen.",
+  "context": "A teacher uses this flowchart to give a grade for each test score. A negative score ends the input.\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents               Flowline goes to\n1    Start/End     START                  → 2\n2    Input/Output  INPUT Score            → 3\n3    Decision      IS Score < 0 ?         Yes → 9   No → 4\n4    Decision      IS Score >= 80 ?       Yes → 5   No → 6\n5    Input/Output  OUTPUT \"Distinction\"   → 2\n6    Decision      IS Score >= 50 ?       Yes → 7   No → 8\n7    Input/Output  OUTPUT \"Pass\"          → 2\n8    Input/Output  OUTPUT \"Fail\"          → 2\n9    Start/End     END                    (end of flowchart)\n```",
+  "answer": [
+   "They are ==boundary values==: 80 and 50 are the ==lowest scores== for Distinction and Pass, and 49 is ==just below== the Pass boundary.",
+   "They check that the decisions use the ==correct operator== (greater than or equal to, >=, rather than >), where ==off-by-one errors== are most likely."
+  ],
+  "answer_note": "Not on the slides: boundary test data.",
+  "sources": [
+   "CT 13"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why the input Tiger7 on the third attempt outputs \"Access granted\" rather than \"Account locked\".",
+  "context": "A login system checks a password. Boxes 7 and 11 are a matching pair of connectors labelled A.\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents                   Flowline goes to\n1    Start/End     START                      → 2\n2    Process       Attempts ← 0               → 3\n3    Input/Output  INPUT Password             → 4\n4    Process       Attempts ← Attempts + 1    → 5\n5    Decision      IS Password = \"Tiger7\" ?   Yes → 6   No → 8\n6    Input/Output  OUTPUT \"Access granted\"    → 7\n7    Connector     (A)                        jumps to the matching connector (A) in box 11\n8    Decision      IS Attempts = 3 ?          Yes → 10   No → 9\n9    Input/Output  OUTPUT \"Try again\"         → 3\n10   Input/Output  OUTPUT \"Account locked\"    → 11\n11   Connector     (A)                        → 12\n12   Start/End     END                        (end of flowchart)\n```",
+  "answer": [
+   "The ==password is checked (box 5) before== the number of attempts (box 8).",
+   "Tiger7 is ==correct==, so the ==Yes branch== is taken to \"Access granted\" and ==box 8 is never reached== on that attempt."
+  ],
+  "answer_note": "Practice flowchart written for this bank (not from the class materials); trace checked by running equivalent Python.",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain the purpose of the variable Swapped in the flowchart.",
+  "context": "Nums is a list of 4 integers: Nums = [5, 1, 4, 2] (Nums[0] = 5).\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents                                             Flowline goes to\n1    Start/End     START                                                → 2\n2    Process       Swapped ← FALSE ; Index ← 0                          → 3\n3    Decision      IS Nums[Index] > Nums[Index + 1] ?                   Yes → 4   No → 6\n4    Process       Temp ← Nums[Index] ; Nums[Index] ← Nums[Index + 1]   → 5\n5    Process       Nums[Index + 1] ← Temp ; Swapped ← TRUE              → 6\n6    Process       Index ← Index + 1                                    → 7\n7    Decision      IS Index = 3 ?                                       Yes → 8   No → 3\n8    Decision      IS Swapped = TRUE ?                                  Yes → 2   No → 9\n9    Input/Output  OUTPUT Nums                                          → 10\n10   Start/End     END                                                  (end of flowchart)\n```",
+  "answer": [
+   "Swapped is a ==flag==: it is set to ==FALSE at the start of each pass== and to ==TRUE whenever a swap is made==.",
+   "If a whole pass makes ==no swaps==, the list ==is already sorted==, so the algorithm ==stops== instead of making unnecessary passes."
+  ],
+  "answer_note": "Not on the slides: the bubble sort flag.",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why the decision IS Index = 6 ? (box 4) comes before the decision IS Names[Index] = Target ? (box 5).",
+  "context": "Names is a list of 6 names: Names = [\"Ali\", \"Ben\", \"Cara\", \"Dev\", \"Eve\", \"Finn\"] (Names[0] = \"Ali\").\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents                             Flowline goes to\n1    Start/End     START                                → 2\n2    Input/Output  INPUT Target                         → 3\n3    Process       Index ← 0                            → 4\n4    Decision      IS Index = 6 ?                       Yes → 8   No → 5\n5    Decision      IS Names[Index] = Target ?           Yes → 7   No → 6\n6    Process       Index ← Index + 1                    → 4\n7    Input/Output  OUTPUT \"Found at position \", Index   → 9\n8    Input/Output  OUTPUT \"Not found\"                   → 9\n9    Start/End     END                                  (end of flowchart)\n```",
+  "answer": [
+   "When the target is not in the list, Index reaches ==6==, but the list only has positions ==0 to 5==.",
+   "Testing Index = 6 first ==stops the search before Names[6] is accessed==, which would be ==out of range== and cause a ==run-time error==."
+  ],
+  "answer_note": "Not on the slides: index out of range.",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "The flowchart does not swap A and B correctly. Explain why, and how it should be changed.",
+  "context": "The flowchart is meant to swap the values of A and B and output them.\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents      Flowline goes to\n1    Start/End     START         → 2\n2    Input/Output  INPUT A, B    → 3\n3    Process       A ← B         → 4\n4    Process       B ← A         → 5\n5    Input/Output  OUTPUT A, B   → 6\n6    Start/End     END           (end of flowchart)\n```",
+  "answer": [
+   "Box 3 ==overwrites A== with the value of B ==before the original value of A has been saved==.",
+   "So box 4 copies the ==new== A (7) into B: ==both variables end up as 7== and the output is 7 7.",
+   "Fix: use a ==temporary variable==: ==Temp ← A==, then ==A ← B==, then ==B ← Temp== (output 7 3)."
+  ],
+  "answer_note": "Not on the slides: the temporary-variable swap. The corrected version was checked in Python (outputs 7 3).",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why the flowchart does not output the numbers 1 to 5 as intended, and suggest a correction.",
+  "context": "The flowchart is meant to output the numbers 1 to 5.\n\nThe flowchart is written as numbered boxes: each line gives the box number, its symbol, what is written in it, and where its flowline leads (a Decision box has a Yes and a No flowline).\n\n```\nBox  Symbol        Contents            Flowline goes to\n1    Start/End     START               → 2\n2    Process       Count ← 1           → 3\n3    Decision      IS Count < 5 ?      Yes → 4   No → 6\n4    Input/Output  OUTPUT Count        → 5\n5    Process       Count ← Count + 1   → 3\n6    Start/End     END                 (end of flowchart)\n```",
+  "answer": [
+   "When ==Count = 5==, the test ==5 < 5 is No==, so the flow goes to END ==before 5 is output==.",
+   "So only ==1, 2, 3, 4== are output - an ==off-by-one (logic) error==.",
+   "Correction: change the decision to ==IS Count <= 5 ?== (or ==IS Count < 6 ?==)."
+  ],
+  "answer_note": "Not on the slides: off-by-one errors. The corrected flowchart was checked in Python (outputs 1 to 5).",
+  "sources": [
+   "CT 12-15"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B1.1.4",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate the use of flowcharts to represent algorithms.",
+  "answer": [
+   "Strength: a ==graphical representation== makes the ==flow of control== (decisions and loops) ==easy to see and follow==.",
+   "Strength: they use ==standard symbols== and are ==language-independent==, so they can be understood by ==non-programmers== and implemented in any language.",
+   "Strength: they can be ==traced with test data== (trace tables) to find ==logic errors before coding==.",
+   "Limitation: flowcharts for ==large or complex algorithms== become ==big and hard to follow== (many crossing lines / connectors).",
+   "Limitation: they are ==time-consuming to draw and to modify==, and cannot be ==executed directly== - they still have to be converted into code.",
+   "Conclusion: flowcharts are very useful for ==planning and explaining small algorithms== and for tracing, but ==pseudocode or code== is better for large, detailed algorithms."
+  ],
+  "answer_note": "Not on the slides: advantages and disadvantages of flowcharts. Award up to [3] for strengths, up to [2] for limitations and [1] for a supported conclusion.",
+  "sources": [
+   "CT 12-13"
+  ],
+  "beyond_slides": true
+ }
+]

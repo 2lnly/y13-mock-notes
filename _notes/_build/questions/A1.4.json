@@ -1,0 +1,656 @@
+[
+ {
+  "statement": "A1.4.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term interpreter.",
+  "answer": [
+   "A translator that ==executes code line by line==, ==translating and running each statement in real time==",
+   "==without creating an intermediate (executable) file==, e.g. the Python interpreter"
+  ],
+  "sources": [
+   "TR 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term compiler.",
+  "answer": [
+   "A translator that ==translates the entire source code== into ==machine code (or bytecode) before execution==",
+   "==producing an executable file==, e.g. a C++ compiler generating an .exe file"
+  ],
+  "sources": [
+   "TR 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term just-in-time (JIT) compilation.",
+  "answer": [
+   "A translation method that ==combines interpreter and compiler traits==",
+   "by ==compiling code at runtime into machine code== for faster execution (e.g. Java's JVM compiling bytecode dynamically)"
+  ],
+  "sources": [
+   "TR 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term bytecode.",
+  "answer": [
+   "An ==intermediate representation== of a program produced by compilers (e.g. Java, Python), ==lower-level than source code but not machine code==",
+   "which is ==platform-independent== and is ==executed by a virtual machine== (e.g. JVM, Python VM) that interprets or JIT-compiles it"
+  ],
+  "sources": [
+   "TR 3, 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term lexical analysis.",
+  "answer": [
+   "The translation stage in which the ==source code is broken down into tokens==",
+   "such as ==keywords, identifiers, operators== and literals"
+  ],
+  "sources": [
+   "TR 3, 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term syntax analysis.",
+  "answer": [
+   "The translation stage in which the ==token stream is parsed== (by a syntax parser)",
+   "to check that it ==conforms to the language's grammar rules==, constructing a ==syntax tree=="
+  ],
+  "sources": [
+   "TR 3, 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term semantic analysis.",
+  "answer": [
+   "The translation stage that checks the parsed code for ==semantic errors== such as ==type mismatches and undeclared variables==",
+   "ensuring the ==logic/meaning of the program is sound== (e.g. that a function called exists and accepts those arguments)"
+  ],
+  "sources": [
+   "TR 3, 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "List",
+  "marks": 3,
+  "question": "List, in order, the stages a compiler goes through between lexical analysis and producing an executable file.",
+  "answer": [
+   "==Syntax analysis==",
+   "==Semantic analysis==",
+   "==Optimisation==",
+   "==Code generation=="
+  ],
+  "answer_note": "Award [3] for all four in order, [2] for all four in the wrong order or three in order, [1] for two correct.",
+  "sources": [
+   "TR 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "State",
+  "marks": 2,
+  "question": "State two differences between compiled and interpreted programming languages.",
+  "answer": [
+   "==Execution process==: compiled languages are ==translated to machine code before execution==, while interpreted languages are ==translated at runtime==",
+   "==Error detection timing==: compiled languages ==detect errors during compilation==, whereas interpreted languages ==detect errors at runtime==",
+   "A compiler ==produces an executable file==; an interpreter does not",
+   "Compiled programs ==run faster==; interpreted programs are ==more portable=="
+  ],
+  "answer_note": "Award [1] per difference, up to [2]; the mark scheme's two expected differences are the first two points.",
+  "sources": [
+   "A1REV",
+   "TR 2, 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Identify",
+  "marks": 3,
+  "question": "Identify the translation stage described in each statement: (a) the source code is split into keywords, identifiers, operators and literals; (b) the program is checked for type mismatches and undeclared variables; (c) instructions are reordered and redundant code is removed without changing what the program does.",
+  "answer": [
+   "(a) ==Lexical analysis==",
+   "(b) ==Semantic analysis==",
+   "(c) ==Optimisation=="
+  ],
+  "sources": [
+   "TR 3, 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Identify",
+  "marks": 2,
+  "question": "Identify the tokens that lexical analysis would produce for the Python statement print(\"Hello World!\").",
+  "answer": [
+   "`print`: an ==identifier== (the name of a built-in function)",
+   "`(` and `)`: ==operators / delimiters==; `\"Hello World!\"`: a ==string literal=="
+  ],
+  "answer_note": "The slide calls print a keyword; in Python 3 print is not a keyword but a built-in function, so the lexer tokenises it as a name/identifier (checked with Python's tokenize and keyword modules). It was a keyword in Python 2.",
+  "sources": [
+   "TR 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the use-cases of interpreters.",
+  "answer": [
+   "==Rapid development, scripting and testing== (quick prototyping, iterative development), because code runs immediately",
+   "==Dynamic environments== such as ==web scripting== (JavaScript in browsers) or ==interactive shells==, and ==cross-platform== scripts (e.g. Python)"
+  ],
+  "sources": [
+   "TR 2, 8, 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the use-cases of compilers.",
+  "answer": [
+   "==Performance-critical applications== such as ==games and embedded systems==, because the CPU executes the ==optimised machine code directly==",
+   "e.g. ==C++ for game engines== such as Unreal Engine; used when ==performance outweighs development speed=="
+  ],
+  "sources": [
+   "TR 8-9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Describe",
+  "marks": 6,
+  "question": "Describe the stages of the compilation process.",
+  "answer": [
+   "==Lexical analysis==: the compiler breaks the source code into ==tokens== (keywords, identifiers, operators...)",
+   "==Syntax analysis==: the token stream is checked against the ==grammar rules== and a ==syntax tree== is built",
+   "==Semantic analysis==: checks for ==type mismatches and undeclared variables==, ensuring the program's logic is sound",
+   "==Optimisation==: improves performance ==without changing functionality== (reordering instructions, ==eliminating redundant code==, optimising data storage)",
+   "==Code generation==: the optimised code is translated into ==machine code==, producing an ==executable file for the target platform== (e.g. main.exe)",
+   "==Execution== is a ==separate step==, started later by the user or OS, and runs ==without re-translating the source code=="
+  ],
+  "answer_note": "Award [1] per stage described, up to [6].",
+  "sources": [
+   "TR 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Describe",
+  "marks": 5,
+  "question": "Describe the translation process followed by an interpreter such as Python's.",
+  "answer": [
+   "The user ==initiates execution== (e.g. clicks Run in an IDE)",
+   "==Lexical analysis==: the source code is decomposed into ==tokens==; ==syntax analysis==: the tokens are ==parsed== to check the ==grammar rules==",
+   "==Semantic analysis==: checks for ==type mismatches and undeclared variables==",
+   "==Code generation==: the parsed code is translated into ==bytecode== (an intermediate representation, not yet machine code) for a ==virtual machine== (the Python Virtual Machine)",
+   "==Execution==: the interpreter ==executes the bytecode instructions one at a time== (fetching, decoding and executing each operation)"
+  ],
+  "answer_note": "Award [1] per point, up to [5].",
+  "sources": [
+   "TR 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe just-in-time (JIT) compilation.",
+  "answer": [
+   "JIT ==combines interpreter and compiler traits==",
+   "Code (usually ==bytecode==) is ==compiled into machine code at runtime==, while the program is running, rather than all before execution",
+   "giving ==faster execution== than interpreting; e.g. ==Java's JVM== uses JIT to compile bytecode dynamically"
+  ],
+  "sources": [
+   "TR 6-7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how a Java program is translated and run using bytecode and the Java Virtual Machine (JVM).",
+  "answer": [
+   "The Java program is ==compiled into Java bytecode==, an ==intermediate representation==",
+   "==Each type of computer has its own JVM== created for it",
+   "When the program is run, the ==bytecode is interpreted (or JIT-compiled) by the JVM== into machine code for that computer",
+   "The ==same bytecode can be transferred to any computer with a JVM== installed (==\"write once, run anywhere\"==)"
+  ],
+  "sources": [
+   "TR 7, 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between how a compiler and an interpreter detect errors.",
+  "answer": [
+   "A compiler detects errors ==during compilation, before the program runs==, whereas an interpreter detects errors ==during runtime==",
+   "A compiler ==catches errors across the entire program== (e.g. syntax, type errors), whereas an interpreter ==stops at the first error encountered==",
+   "A compiler ==prevents execution until all errors are fixed==, whereas an interpreter ==runs the code up to the error==, giving ==immediate feedback==",
+   "With a compiler the program must be ==recompiled after fixes==, whereas with an interpreter ==errors in later code may go unnoticed== until that code is executed"
+  ],
+  "sources": [
+   "TR 2, 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between compilers and interpreters in terms of translation time and execution speed.",
+  "answer": [
+   "A compiler requires a ==separate compilation phase== before the program can run, whereas an interpreter has ==no separate translation phase== — execution is ==immediate==",
+   "Compilation ==can be time-consuming==, whereas an interpreter can start running straight away",
+   "A compiled program ==executes faster== (the CPU runs optimised machine code directly), whereas an interpreted program is ==slower due to real-time translation==",
+   "A compiled program is ==translated once== and can be run many times, whereas interpreted code is ==translated every time it runs=="
+  ],
+  "sources": [
+   "TR 2, 4, 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between compilers and interpreters in terms of portability.",
+  "answer": [
+   "Interpreted code is ==highly portable==: it runs on ==any platform with the interpreter installed== (e.g. Python on any OS)",
+   "whereas compiled executables are ==platform-specific==: machine code for one platform will not run on another",
+   "To run compiled code on another platform it must be ==recompiled for each platform==, requiring more effort",
+   "unless the compiler targets a ==virtual machine==, e.g. ==Java bytecode== on the JVM"
+  ],
+  "sources": [
+   "TR 2, 4, 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between syntax analysis and semantic analysis.",
+  "answer": [
+   "Syntax analysis checks that the code ==follows the grammar rules== of the language (structure), whereas semantic analysis checks that the code ==makes sense== (meaning)",
+   "Syntax analysis would find e.g. a ==missing bracket or wrong order of tokens==, whereas semantic analysis finds ==type mismatches and undeclared variables==",
+   "Syntax analysis ==builds the syntax tree==, whereas semantic analysis ==checks the parsed structure== (the tree)"
+  ],
+  "sources": [
+   "TR 3, 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between JIT compilation and a traditional (ahead-of-time) compiler.",
+  "answer": [
+   "A traditional compiler translates the ==whole program before execution==, whereas JIT ==compiles at runtime==, while the program runs",
+   "A traditional compiler produces a ==platform-specific executable==, whereas JIT usually starts from ==platform-independent bytecode== that runs on a virtual machine",
+   "So a traditional compiler needs ==recompiling for each platform==, whereas a JIT program is ==portable== to any machine with the VM, though some translation work happens ==while it runs=="
+  ],
+  "sources": [
+   "TR 4, 6-7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Compare",
+  "marks": 3,
+  "question": "Compare the translation processes of compilers and interpreters.",
+  "answer": [
+   "Both ==translate high-level source code== into a form the computer can execute",
+   "Both perform ==lexical analysis== (tokens), ==syntax analysis== (grammar rules) and ==semantic analysis== (type mismatches, undeclared variables)",
+   "Both ==detect syntax and semantic errors== and report them to the programmer",
+   "Both may produce ==bytecode== as an intermediate representation run by a virtual machine (e.g. Python, Java)"
+  ],
+  "answer_note": "Similarities only. Award [1] per similarity, up to [3].",
+  "sources": [
+   "TR 3, 5, 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "The Python program below is run using the Python interpreter. Deduce the output.",
+  "context": "```python\nprint(\"Start\")\ntotal = 10\nprint(\"Total is\", total)\nprint(\"Average is\", total / count)\nprint(\"End\")\n```",
+  "answer": [
+   "`Start` is displayed",
+   "`Total is 10` is displayed",
+   "Line 4 causes a ==runtime error== (==NameError: count is not defined==) and the interpreter ==stops at that error==, so `End` is ==never displayed=="
+  ],
+  "answer_note": "Checked by running it. The interpreter runs the lines before the error because count is only found to be undefined when line 4 executes. In real Python a syntax error anywhere in the file stops the program before any line runs, because Python first compiles the whole file to bytecode (TR 3), so this line-by-line behaviour shows for runtime errors, not syntax errors (TR 2 lists both).",
+  "sources": [
+   "TR 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "If the same program were written in a compiled language that checks for undeclared variables, deduce what would happen when the programmer tries to compile and run it.",
+  "context": "```python\nprint(\"Start\")\ntotal = 10\nprint(\"Total is\", total)\nprint(\"Average is\", total / count)\nprint(\"End\")\n```",
+  "answer": [
+   "The ==undeclared variable== (count) would be found during ==semantic analysis at compile time==",
+   "so ==no executable is produced== and ==nothing is output== (not even \"Start\") until the error is fixed and the program is ==recompiled=="
+  ],
+  "sources": [
+   "TR 4-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a compiled program usually executes faster than the same program run by an interpreter.",
+  "answer": [
+   "A compiler translates the program ==once, before execution==, into ==optimised machine code==",
+   "which the ==CPU can execute directly== with no translation while running (the optimisation stage also removes redundant code)",
+   "whereas an interpreter must ==translate each statement in real time==, every time the program runs, which ==slows execution=="
+  ],
+  "sources": [
+   "TR 2, 4-5, 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why interpreters are preferred for rapid development and testing.",
+  "answer": [
+   "There is ==no separate compilation phase==, so code ==runs immediately== after each change",
+   "Errors are reported ==during execution as they are reached==, giving ==immediate feedback== to the programmer",
+   "so small changes can be ==tested quickly and iteratively== (quick prototyping, scripting), whereas a compiler ==requires recompilation after every fix=="
+  ],
+  "sources": [
+   "TR 2, 4, 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a compiled executable is less portable than interpreted source code.",
+  "answer": [
+   "A compiler generates ==machine code for a specific target platform== (processor and OS)",
+   "so the executable ==cannot run on a different platform== without being ==recompiled== for it",
+   "whereas interpreted source code runs on ==any platform that has the interpreter installed=="
+  ],
+  "sources": [
+   "TR 2, 4-5, 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how Java achieves \"write once, run anywhere\".",
+  "answer": [
+   "The Java program is ==compiled once into Java bytecode==, which is ==platform-independent==",
+   "==Each type of computer has its own Java Virtual Machine (JVM)==",
+   "The ==same bytecode can be copied to any computer with a JVM installed==",
+   "and the JVM ==interprets or JIT-compiles the bytecode into that computer's machine code==, so the program ==does not need recompiling for each platform=="
+  ],
+  "sources": [
+   "TR 7, 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain one advantage and one disadvantage of the way a compiler detects errors.",
+  "answer": [
+   "Advantage: it ==catches errors across the entire program before it runs==",
+   "so a program with syntax or type errors is ==never executed==, and errors in rarely used code are not missed",
+   "Disadvantage: the program ==must be recompiled after every fix==, which ==slows development=="
+  ],
+  "sources": [
+   "TR 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why JIT compilation can give better performance than a pure bytecode interpreter.",
+  "answer": [
+   "A bytecode interpreter ==translates each bytecode instruction every time it is executed==",
+   "JIT ==compiles the bytecode into machine code at runtime==",
+   "so the compiled code ==runs directly on the CPU== and can be reused, giving ==faster execution==, while still keeping the ==portability of bytecode=="
+  ],
+  "sources": [
+   "TR 6-7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "A data analyst writes short scripts to explore a new dataset, changing them many times an hour. Suggest whether an interpreted or a compiled language is more suitable, with reasons.",
+  "answer": [
+   "An ==interpreted== language (e.g. ==Python==)",
+   "Interpreters are preferred for ==rapid development, scripting and testing==, because code ==runs immediately== with ==no compilation phase==",
+   "and errors give ==immediate feedback==; the slower execution matters little for short scripts"
+  ],
+  "sources": [
+   "TR 2, 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Suggest",
+  "marks": 4,
+  "question": "A software company wants to sell a desktop application to customers using Windows, macOS and Linux, but does not want to maintain three separate versions. Suggest a suitable translation approach, with reasons.",
+  "answer": [
+   "Compile the program to ==bytecode== run by a ==virtual machine== (e.g. ==Java and the JVM==), or use an ==interpreted== language (e.g. Python)",
+   "The ==same bytecode runs on any computer with a JVM==, so only ==one version== needs to be built and distributed (\"write once, run anywhere\")",
+   "==JIT compilation== in the JVM gives ==better performance== than pure interpretation",
+   "A traditional compiler would need ==recompiling for each platform==, which requires more effort"
+  ],
+  "sources": [
+   "TR 7, 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Justify",
+  "marks": 3,
+  "question": "A car manufacturer is writing the software for the embedded braking controller in its cars. Justify the use of a compiled language.",
+  "answer": [
+   "The braking controller is ==performance-critical==: it must respond ==as fast as possible==",
+   "A compiler produces ==optimised machine code which the CPU executes directly==, with ==no translation at runtime==",
+   "Errors are ==caught across the whole program before it runs== (it cannot run with syntax/type errors); the controller only ever runs on ==one known platform==, so the lack of portability does not matter"
+  ],
+  "sources": [
+   "TR 4, 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Justify",
+  "marks": 3,
+  "question": "A games studio is building a new 3D game engine. Justify the use of a compiled language such as C++.",
+  "answer": [
+   "Games are ==performance-critical==: the engine must process graphics, physics and input ==many times per second==",
+   "Compiled C++ gives ==optimised machine code that the CPU executes directly==, so it ==runs faster== than interpreted code",
+   "This is why compiled C++ is used for engines such as ==Unreal Engine==; interpreters are ==less suitable due to slower line-by-line execution=="
+  ],
+  "sources": [
+   "TR 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate the use of an interpreter for rapid development and testing.",
+  "answer": [
+   "Strength: ==no separate translation phase== — code ==executes immediately==, so changes can be tested straight away",
+   "Strength: errors are reported ==as they are reached==, giving ==immediate feedback== during development",
+   "Strength: ==highly portable== — the same script runs on any platform with the interpreter, and suits ==quick prototyping and scripting==",
+   "Limitation: ==slower execution== because each statement is ==translated in real time==",
+   "Limitation: it ==stops at the first error==, and ==errors in later code may go unnoticed== until that code is executed, so untested paths can hide bugs",
+   "Conclusion: an interpreter is ==well suited to rapid development and testing==, where ==development speed matters more than run-time performance==; the finished product may later be compiled if performance becomes important"
+  ],
+  "answer_note": "Award up to [5] for strengths and limitations (at least one of each) and [1] for a reasoned conclusion.",
+  "sources": [
+   "TR 2, 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate the use of a compiler for performance-critical applications.",
+  "answer": [
+   "Strength: the compiler produces ==optimised machine code which the CPU executes directly==, so programs ==run faster==",
+   "Strength: the ==optimisation stage== reorders instructions and removes redundant code without changing functionality",
+   "Strength: errors are ==detected across the entire program before it runs==, and the executable runs ==without needing the source code or a translator==",
+   "Limitation: the ==compilation phase can be time-consuming== and the program must be ==recompiled after each fix==, slowing development",
+   "Limitation: the executable is ==platform-specific==, so it must be ==recompiled for each platform==",
+   "Conclusion: for ==games, game engines (C++) and embedded systems==, where ==performance outweighs development speed==, a compiler is the best choice"
+  ],
+  "answer_note": "Award up to [5] for strengths and limitations (at least one of each) and [1] for a reasoned conclusion.",
+  "sources": [
+   "TR 4-5, 8-9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate the translation approaches available for cross-platform development.",
+  "answer": [
+   "Interpreters: code runs on ==any system with the interpreter== (e.g. Python scripts run identically on Windows, macOS and Linux) — strength: ==excellent portability==",
+   "but limitation: ==slower execution== due to real-time translation, and every user needs the ==interpreter installed==",
+   "Bytecode + virtual machine (e.g. Java): ==compiled once to bytecode== that runs on ==any computer with a JVM== (\"write once, run anywhere\")",
+   "and ==JIT compilation== recovers much of the speed of compiled code; limitation: each platform needs a ==JVM==",
+   "Traditional compilers: ==fastest code==, but executables are ==platform-specific==, so the program must be ==recompiled for each platform==, requiring more effort",
+   "Conclusion: for cross-platform development, ==interpreters or bytecode with a VM/JIT== are usually preferred; native compilation is used only when ==maximum performance== justifies building a version per platform"
+  ],
+  "answer_note": "Award up to [5] for strengths and limitations and [1] for a reasoned conclusion.",
+  "sources": [
+   "TR 2, 4, 6-7, 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate the use of just-in-time (JIT) compilation.",
+  "answer": [
+   "Strength: compiling to ==machine code at runtime== gives ==faster execution== than interpreting bytecode line by line",
+   "Strength: the program is distributed as ==bytecode==, so it keeps the ==portability== of an interpreted approach (any machine with the VM, e.g. JVM)",
+   "Strength: it ==combines interpreter and compiler traits==, getting some benefits of each",
+   "Limitation: translation still happens ==while the program is running==, so there is ==extra work at runtime== (e.g. a slower start) compared with code compiled in advance",
+   "Limitation: every target machine needs a ==virtual machine== (e.g. JVM) installed",
+   "Conclusion: JIT is a good compromise for applications that need ==both portability and good performance== (e.g. Java programs), but fully compiled code may still be preferred for the most ==performance-critical== systems"
+  ],
+  "answer_note": "Award up to [5] for strengths and limitations and [1] for a reasoned conclusion. Not on the slides: the runtime overhead / slower start of JIT.",
+  "sources": [
+   "TR 6-7, 10"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "Evaluate",
+  "marks": 8,
+  "question": "Evaluate the translation processes of interpreters and compilers.",
+  "answer": [
+   "Mechanics: an interpreter ==translates and runs code line by line== (via bytecode for a VM in Python); a compiler ==translates the whole program== through lexical, syntax, semantic analysis, ==optimisation== and code generation into an ==executable==",
+   "Interpreter strength: ==immediate execution== and ==immediate feedback==, ideal for ==rapid development and testing==",
+   "Interpreter strength: ==highly portable== — runs on any platform with the interpreter",
+   "Interpreter limitation: ==slower execution== (real-time translation) and ==errors in later code may go unnoticed==",
+   "Compiler strength: ==faster execution== of optimised machine code, ideal for ==performance-critical== applications (games, embedded systems)",
+   "Compiler strength: ==errors across the whole program are caught before it runs==",
+   "Compiler limitation: ==time-consuming compilation==, ==recompilation after every fix==, and ==platform-specific== executables",
+   "Conclusion: neither is best in all cases; ==JIT and bytecode interpreters== (e.g. Java's JVM) combine portability with good performance, so the choice depends on whether ==development speed, performance or portability== matters most"
+  ],
+  "answer_note": "Award up to [7] for strengths and limitations of both approaches (at least two of each) and [1] for a reasoned conclusion.",
+  "sources": [
+   "TR 2-10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.4.1",
+  "command": "To what extent",
+  "marks": 6,
+  "question": "To what extent is an interpreter more suitable than a compiler for a student who is learning to program?",
+  "answer": [
+   "An interpreter runs code ==immediately== with ==no compilation phase==, so the student can ==try out small changes quickly==",
+   "Errors are reported ==as soon as they are reached== (==immediate feedback==), and the output up to the error helps the student ==see where the program went wrong==",
+   "==Interactive shells== let beginners test single statements",
+   "However, ==errors in code that has not been run may go unnoticed==, so the student may wrongly think the program is correct; a compiler ==checks the whole program before it runs==",
+   "A compiler's ==strict checks (e.g. type errors)== can teach careful programming, but ==recompiling after every fix slows== learning; execution speed rarely matters for small student programs",
+   "Conclusion: to a ==large extent== an interpreter is more suitable for learning, because ==fast feedback== matters more than ==execution speed==; compiled languages become useful later for performance-critical work"
+  ],
+  "answer_note": "Award up to [5] for arguments for and against and [1] for a reasoned conclusion. Either conclusion is acceptable if justified.",
+  "sources": [
+   "TR 2, 4, 8"
+  ],
+  "beyond_slides": false
+ }
+]

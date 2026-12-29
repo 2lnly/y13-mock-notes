@@ -1,0 +1,1213 @@
+[
+ {
+  "statement": "B2.3.1",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term sequence, as a programming construct.",
+  "answer": [
+   "==Sequence== means the instructions are executed ==one after another==, in the ==order in which they are written=="
+  ],
+  "answer_note": "Not on the slides: a definition of sequence.",
+  "sources": [
+   "PC 2"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.3.1",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term infinite loop.",
+  "answer": [
+   "An ==infinite loop== is a loop whose ==end condition is never met==, so it ==repeats forever== (the program never continues past it)"
+  ],
+  "sources": [
+   "PC 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term deadlock.",
+  "answer": [
+   "==Deadlock== occurs when ==two processes need access to the same resource(s) at the same time==",
+   "and each ==waits for the other== to release a resource, so ==neither can continue=="
+  ],
+  "answer_note": "Not on the slides: the \"each waits for the other\" part (the slide gives the first point).",
+  "sources": [
+   "PC 2"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.3.1",
+  "command": "Identify",
+  "marks": 2,
+  "question": "The following code is intended to output the numbers 1 to 5 and then \"Done\". Identify why it produces an infinite loop and the change that is needed.",
+  "context": "```python\ncount = 1\nwhile count <= 5:\n    print(count)\nprint(\"Done\")\n```",
+  "answer": [
+   "`count` is ==never incremented== inside the loop, so `count <= 5` is ==always True== (it prints 1 forever)",
+   "Add `count = count + 1` ==inside the loop== (indented, after the print)"
+  ],
+  "sources": [
+   "PC 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline two causes of an infinite loop.",
+  "answer": [
+   "The loop ==counter is not incremented== (or not changed), so the condition never changes",
+   "The ==start value / base case is beyond the end condition== (e.g. the counter skips past the stopping value), so the end condition is ==never met=="
+  ],
+  "sources": [
+   "PC 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how deadlock can be avoided by the sequencing of instructions.",
+  "answer": [
+   "==Clear sequencing== of instructions means two processes ==use the shared resource at different times==",
+   "e.g. one process finishes with a memory location / file and ==releases== it before the other accesses it, so they never wait for each other"
+  ],
+  "sources": [
+   "PC 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how errors caused by incorrect inputs can be avoided.",
+  "answer": [
+   "==Input validation== checks that the input is ==sensible / in range== before it is used (and asks again if not)",
+   "==Error handling== with ==try and except== catches inputs of the wrong type (e.g. a string when an integer is expected) so the program does not break"
+  ],
+  "sources": [
+   "PC 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.1",
+  "command": "Describe",
+  "marks": 4,
+  "question": "An ATM allows a user to withdraw money only if the amount is positive and does not exceed their balance. Describe the correct sequence of steps the program should follow.",
+  "answer": [
+   "==Input== the amount to withdraw (and validate that it is a number)",
+   "==Check== that the amount is ==greater than 0== AND ==not greater than the balance==",
+   "If the check passes, ==subtract== the amount from the balance and display a ==success== message with the new balance",
+   "Otherwise (==else==), leave the balance ==unchanged== and display a ==failure== message"
+  ],
+  "sources": [
+   "PCX",
+   "PC 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.1",
+  "command": "Trace",
+  "marks": 3,
+  "question": "Trace the following code, showing the values of `x` and `y` after each line, and state the output.",
+  "context": "```python\nx = 4\ny = x * 3\nx = y - x\ny = y // x\nprint(x, y)\n```",
+  "answer": [
+   "| Line | x | y |\n|---|---|---|\n| 1 | 4 |  |\n| 2 | 4 | 12 |\n| 3 | 8 | 12 |\n| 4 | 8 | 1 |",
+   "Each line uses the ==current values== of the variables, so ==line order== matters (line 3 uses the new y = 12)",
+   "`12 // 8` = ==1== (integer division)",
+   "Output: ==8 1=="
+  ],
+  "sources": [
+   "PC 2",
+   "PF 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.1",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "Programs A and B contain the same instructions in a different order. Deduce the output of each program and explain the difference.",
+  "context": "```python\n# Program A\ntotal = 0\nfor n in [2, 4, 6]:\n    total = total + n\n    print(total)\n\n# Program B\ntotal = 0\nfor n in [2, 4, 6]:\n    print(total)\n    total = total + n\n```",
+  "answer": [
+   "Program A outputs ==2, 6, 12==",
+   "Program B outputs ==0, 2, 6==",
+   "In A, total is ==updated before== it is printed, so each output includes the current value of n",
+   "In B, total is ==printed before== it is updated, so each output is the ==previous== running total: the ==order of instructions== changes the output"
+  ],
+  "sources": [
+   "PC 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.1",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "The following code is meant to swap the values of `a` and `b`. Deduce its output.",
+  "context": "```python\na = 5\nb = 9\na = b\nb = a\nprint(a, b)\n```",
+  "answer": [
+   "Output: `9 9`",
+   "`a = b` ==overwrites== 5 with 9 before it is saved, so `b = a` copies the new value 9 back into b – the original 5 is ==lost=="
+  ],
+  "sources": [
+   "PC 2",
+   "SORT 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why the following loop never ends, and suggest a condition that would make it end.",
+  "context": "```python\ni = 10\nwhile i != 0:\n    print(i)\n    i = i - 3\n```",
+  "answer": [
+   "i takes the values 10, 7, 4, 1, ==−2==, −5, ...",
+   "It ==skips over 0==, so the condition `i != 0` is ==never False== – the ==end condition is never met==",
+   "Using `while i > 0:` would stop the loop once i ==goes below== 1"
+  ],
+  "sources": [
+   "PC 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain what happens when the following code is run and how the order of the instructions should be changed.",
+  "context": "```python\nprice = 20\ntotal = price * quantity\nquantity = 3\nprint(total)\n```",
+  "answer": [
+   "Line 2 uses `quantity` ==before it has been assigned== a value",
+   "so a ==NameError== (variable not defined) occurs and the program ==crashes== at line 2",
+   "The assignment `quantity = 3` must come ==before== the calculation (sequence matters); the output would then be 60"
+  ],
+  "answer_note": "Not on the slides: the NameError name.",
+  "sources": [
+   "PC 2"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.3.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how a temporary variable allows the values of two variables to be swapped correctly, as in the sort algorithms.",
+  "answer": [
+   "The first value is ==copied into a temporary variable== (`temp = a`) ==before== it is overwritten",
+   "Then `a = b` copies the second value into a",
+   "Finally `b = temp` puts the ==saved original value== of a into b, so ==neither value is lost== (the order of the three instructions is essential)"
+  ],
+  "sources": [
+   "SORT 7",
+   "PC 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain the impact of instruction order on the functionality of a program.",
+  "answer": [
+   "Instructions are executed in ==sequence==, so each instruction uses the values produced by the ==instructions before it==",
+   "If a variable is used ==before it is assigned== or updated, the program ==crashes== or uses an ==old value== (e.g. printing a total before adding to it gives ==incorrect output==)",
+   "Order also affects whether a loop ends (e.g. the counter must be ==incremented inside== the loop) and whether resources are used at different times (avoiding ==deadlock==)"
+  ],
+  "sources": [
+   "PC 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Two programs run at the same time. Program 1 has opened a file and is waiting to use the printer; Program 2 is using the printer and is waiting to open the same file. Explain why the programs stop making progress and how this could be avoided.",
+  "answer": [
+   "This is ==deadlock==: each program is ==holding a resource== that the other needs",
+   "and each is ==waiting== for the other to release it, so ==neither can continue==",
+   "It can be avoided by ==clear sequencing==, e.g. each program requests the resources ==in the same order== / releases the file before waiting for the printer, so the resources are ==used at different times=="
+  ],
+  "answer_note": "Not on the slides: the \"same order\" strategy.",
+  "sources": [
+   "PC 2"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.3.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how a program can produce incorrect output even though it runs without any error messages, and how this can be avoided.",
+  "answer": [
+   "A ==logic error== (e.g. instructions in the ==wrong order==, a wrong ==condition== or an ==off-by-one== loop) does not stop the program running",
+   "so it ==completes== but gives ==incorrect output==",
+   "It can be avoided by ==testing== with normal, boundary and invalid data and comparing with ==expected results==, using ==trace tables== / debugging to check each step"
+  ],
+  "answer_note": "Not on the slides: the testing strategy.",
+  "sources": [
+   "PC 2",
+   "PF 14"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.3.2",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term selection, as a programming construct.",
+  "answer": [
+   "==Selection== is a construct that ==executes different blocks of code== depending on whether a ==condition== is ==true or false== (e.g. if / elif / else)"
+  ],
+  "answer_note": "Not on the slides: a definition (the slide shows the syntax).",
+  "sources": [
+   "PC 3"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.3.2",
+  "command": "State",
+  "marks": 2,
+  "question": "State the keyword used for \"else if\" in Python and in Java.",
+  "answer": [
+   "Python: ==elif==",
+   "Java: ==else if=="
+  ],
+  "answer_note": "Not on the slides: the Java keyword (named in the syllabus).",
+  "sources": [
+   "PC 3"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.3.2",
+  "command": "State",
+  "marks": 3,
+  "question": "State the meaning of each of the Boolean operators and, or and not.",
+  "answer": [
+   "==and==: ==all== conditions need to be true",
+   "==or==: ==one or more== conditions need to be true",
+   "==not==: the condition needs to be ==false== (reverses the result)"
+  ],
+  "sources": [
+   "PF 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.2",
+  "command": "List",
+  "marks": 3,
+  "question": "List the six relational operators used in Python.",
+  "answer": [
+   "`<` ==less than==",
+   "`<=` ==less than or equal to==",
+   "`>` ==more than==",
+   "`>=` ==more than or equal to==",
+   "`==` ==equal to==: compares whether two things are the same, e.g. `x == y`",
+   "`!=` ==not equal to=="
+  ],
+  "answer_note": "Award [1] per two correct operators. The slide also lists `=` as \"Equal to\", but in Python `=` is ==assignment==; the equality test is the double equals sign.",
+  "sources": [
+   "PF 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of the else branch in a selection structure.",
+  "answer": [
+   "The ==else== block runs only when ==none of the preceding conditions== (if / elif) are true",
+   "so it handles ==all other cases==, e.g. displaying \"Invalid option\" in a menu"
+  ],
+  "sources": [
+   "PC 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.2",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between the `=` and `==` operators in Python.",
+  "answer": [
+   "`=` is the ==assignment== operator: it ==stores a value== in a variable, e.g. `x = 5`",
+   "whereas `==` is a ==relational== operator that ==compares== two values and gives True or False, e.g. `if x == 5:`"
+  ],
+  "answer_note": "The slide lists `=` as \"Equal to\"; in Python `=` is assignment, and using it in a condition is a ==syntax error==.",
+  "sources": [
+   "PF 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.2",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between an if–elif–else structure and a series of separate if statements.",
+  "answer": [
+   "In an ==if–elif–else== structure ==at most one== block runs: the ==first== condition that is true",
+   "whereas with ==separate if statements== ==every== condition is checked, so ==several blocks== may run",
+   "Once a condition in an elif chain is true the ==rest are not checked== (more efficient), whereas separate ifs are all evaluated"
+  ],
+  "sources": [
+   "PC 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.2",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "Deduce the output of the following Python code, which evaluates Boolean expressions.",
+  "context": "```python\nage = 18\nyearGroup = 12\nschool = \"DCSG\"\nphase = \"LSS\"\nprint(age >= 16 and age <= 19)\nprint(yearGroup == 12 or yearGroup == 13)\nprint(school == \"DCSG\" and phase == \"USS\")\nprint(not school == \"DCSG\")\n```",
+  "answer": [
+   "`True`: both conditions are true and ==and== needs ==all== to be true",
+   "`True`: the first condition is true and ==or== needs ==one or more==",
+   "`False`: phase is not \"USS\", so one condition of the ==and== is false",
+   "`False`: school equals \"DCSG\", and ==not== reverses True to False"
+  ],
+  "sources": [
+   "PF 7",
+   "PF 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.2",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "Deduce the value of each expression printed by the following code, where x = 4 and y = 9.",
+  "context": "```python\nx = 4\ny = 9\nprint(x > 3 and y < 5)\nprint(x > 3 or y < 5)\nprint(not (x == y))\nprint(x != 4 or y >= 9)\n```",
+  "answer": [
+   "`False`: `y < 5` is false, so the ==and== is false",
+   "`True`: `x > 3` is true, so the ==or== is true",
+   "`True`: x is not equal to y, so the comparison `x == y` gives False and ==not== reverses it: `not (x == y)` is True",
+   "`True`: `x != 4` is false but `y >= 9` is true (==greater than or equal to==), so the or is true"
+  ],
+  "sources": [
+   "PF 7",
+   "PF 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.2",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "The following code should output \"Distinction\" for a score of 85. Deduce what it actually outputs and explain why.",
+  "context": "```python\nscore = 85\nif score >= 50:\n    grade = \"Pass\"\nelif score >= 70:\n    grade = \"Merit\"\nelif score >= 80:\n    grade = \"Distinction\"\nelse:\n    grade = \"Fail\"\nprint(grade)\n```",
+  "answer": [
+   "Output: `Pass`",
+   "The ==first true condition== (`score >= 50`) is selected and the ==remaining elif conditions are not checked==, so \"Merit\"/\"Distinction\" can never be reached for these scores"
+  ],
+  "sources": [
+   "PC 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.2",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the output of the following Python code, which uses three separate if statements.",
+  "context": "```python\nscore = 85\nif score >= 50:\n    print(\"Pass\")\nif score >= 70:\n    print(\"Merit\")\nif score >= 80:\n    print(\"Distinction\")\n```",
+  "answer": [
+   "Output: `Pass`, `Merit`, `Distinction` (on three lines)",
+   "Each ==separate if== is checked ==independently==, and all three conditions are true for 85, so ==all three blocks run=="
+  ],
+  "sources": [
+   "PC 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.2",
+  "command": "Deduce",
+  "marks": 5,
+  "question": "A cinema calculates ticket prices with the following function. Deduce the output.",
+  "context": "```python\ndef ticket(age, student):\n    if age < 5:\n        return 0\n    elif age < 18 or student:\n        return 6\n    elif age >= 65:\n        return 5\n    else:\n        return 10\n\nprint(ticket(3, False), ticket(16, False), ticket(30, True), ticket(70, False), ticket(40, False))\n```",
+  "answer": [
+   "`ticket(3, False)` → ==0== (age < 5 is the first true condition)",
+   "`ticket(16, False)` → ==6== (age < 18 is true, so the ==or== is true)",
+   "`ticket(30, True)` → ==6== (student is True, so the or is true)",
+   "`ticket(70, False)` → ==5== (only `age >= 65` is true)",
+   "`ticket(40, False)` → ==10== (no condition is true, so the ==else== runs); output: `0 6 6 5 10`"
+  ],
+  "sources": [
+   "PC 3",
+   "PF 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.2",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "Deduce the output of the following Python code, which uses nested selection.",
+  "context": "```python\ndef classify(x, y):\n    if x > 5:\n        if y > 5:\n            return \"A\"\n        else:\n            return \"B\"\n    elif y > 2:\n        return \"C\"\n    else:\n        return \"D\"\n\nprint(classify(7, 3), classify(4, 3), classify(4, 1), classify(6, 6))\n```",
+  "answer": [
+   "`classify(7, 3)` → ==B==: x > 5, then the ==nested== condition y > 5 is false",
+   "`classify(4, 3)` → ==C==: x > 5 is false, so the ==elif== y > 2 is checked and is true",
+   "`classify(4, 1)` → ==D==: both conditions false, so ==else==",
+   "`classify(6, 6)` → ==A==: both conditions true; output `B C D A`"
+  ],
+  "sources": [
+   "PC 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.2",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "A password strength checker requires at least 8 characters, an uppercase letter and a digit. Deduce the output of the following code.",
+  "context": "```python\ndef strength(pw):\n    has_upper = False\n    has_digit = False\n    for ch in pw:\n        if ch.isupper():\n            has_upper = True\n        elif ch.isdigit():\n            has_digit = True\n    if len(pw) >= 8 and has_upper and has_digit:\n        return \"Strong\"\n    else:\n        return \"Weak\"\n\nfor p in [\"password1\", \"Password1\", \"Pass1\"]:\n    print(p, strength(p))\n```",
+  "answer": [
+   "`password1 Weak`: ==no uppercase letter==, so `has_upper` stays False",
+   "`Password1 Strong`: 9 characters, an uppercase letter and a digit, so ==all three conditions== joined by ==and== are true",
+   "`Pass1 Weak`: ==fewer than 8 characters=="
+  ],
+  "answer_note": "isupper() and isdigit() come from the class exercise (PCX 2).",
+  "sources": [
+   "PCX",
+   "PF 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "The following code is meant to accept only ages from 16 to 19. Explain why it is incorrect and how it should be corrected.",
+  "context": "```python\nage = 30\nif age >= 16 or age <= 19:\n    print(\"Eligible for the 16-19 programme\")\n```",
+  "answer": [
+   "With ==or==, the condition is true if ==either== part is true",
+   "Every number is either ≥ 16 or ≤ 19, so the condition is ==always True== (e.g. age 30 is accepted)",
+   "It should use ==and==: `age >= 16 and age <= 19`, so ==both== conditions must be true"
+  ],
+  "sources": [
+   "PF 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.2",
+  "command": "Explain",
+  "marks": 4,
+  "question": "An ATM program uses the condition `amount > 0 and amount <= balance` before allowing a withdrawal. Using the output of the code below, explain why both relational conditions and the Boolean operator and are needed.",
+  "context": "```python\nbalance = 200\nfor amount in [-20, 50, 500]:\n    if amount > 0 and amount <= balance:\n        balance = balance - amount\n        print(\"Withdrawn\", amount, \"- balance\", balance)\n    else:\n        print(\"Transaction failed\")\n```",
+  "answer": [
+   "−20 is rejected (\"Transaction failed\") because `amount > 0` is ==false== – this stops a ==negative withdrawal== increasing the balance",
+   "50 is accepted because ==both== conditions are true; the balance becomes 150",
+   "500 is rejected because `amount <= balance` is ==false== – the user cannot withdraw ==more than the balance==",
+   "==and== is needed because ==both== conditions must hold; with ==or==, −20 (≤ balance) and 500 (> 0) would ==both be accepted=="
+  ],
+  "sources": [
+   "PCX",
+   "PF 7",
+   "PF 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.2",
+  "command": "Explain",
+  "marks": 2,
+  "question": "A menu offers options 0 to 3. Explain why an if–elif–else structure is more appropriate than four separate if statements for processing the chosen option.",
+  "answer": [
+   "Only ==one option== can be chosen, so only ==one block should run==; in an if–elif chain the remaining conditions are ==not checked== once one is true (more efficient)",
+   "The final ==else== can catch ==any other input== and output \"Invalid option\", which separate ifs cannot do simply"
+  ],
+  "sources": [
+   "PC 3",
+   "FARM 32-33"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.2",
+  "command": "Suggest",
+  "marks": 2,
+  "question": "Suggest how the order of the conditions in this grading code should be changed so that it works correctly, and explain why.",
+  "context": "```python\nscore = 85\nif score >= 50:\n    grade = \"Pass\"\nelif score >= 70:\n    grade = \"Merit\"\nelif score >= 80:\n    grade = \"Distinction\"\nelse:\n    grade = \"Fail\"\nprint(grade)\n```",
+  "answer": [
+   "Test the ==highest boundary first==: `if score >= 80` → Distinction, `elif score >= 70` → Merit, `elif score >= 50` → Pass, else Fail",
+   "because in an if–elif chain only the ==first true condition== runs, so the ==most restrictive== condition must come first"
+  ],
+  "sources": [
+   "PC 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.3",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term iteration.",
+  "answer": [
+   "==Iteration== is the ==repetition== of a block of instructions (a ==loop==), either a set number of times or while a condition is true"
+  ],
+  "answer_note": "Not on the slides: a definition (the slide shows the loop syntax).",
+  "sources": [
+   "PC 4"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.3.3",
+  "command": "State",
+  "marks": 4,
+  "question": "State the values produced by each of the following: (a) `range(5)`; (b) `range(1, 5)`; (c) `range(2, 11, 3)`; (d) `range(10, 0, -2)`.",
+  "answer": [
+   "(a) ==0, 1, 2, 3, 4== (starts at 0, ==stops before== 5)",
+   "(b) ==1, 2, 3, 4==",
+   "(c) ==2, 5, 8== (==step== of 3; 11 is not reached)",
+   "(d) ==10, 8, 6, 4, 2== (a ==negative step== counts down, stopping before 0)"
+  ],
+  "sources": [
+   "PC 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.3",
+  "command": "Identify",
+  "marks": 4,
+  "question": "Identify whether a counted loop or a conditional loop is more appropriate for each task: (a) recording a student's attendance (Y/N) for each of 30 days; (b) letting a player guess a secret number until they get it right; (c) asking for a number until it is between 1 and 25; (d) printing every name in a list.",
+  "answer": [
+   "(a) ==counted== – exactly ==30== repetitions, known in advance",
+   "(b) ==conditional== – the number of guesses is ==not known in advance==",
+   "(c) ==conditional== – repeat ==while the input is invalid==",
+   "(d) ==counted== (for each item) – once per item in the list"
+  ],
+  "sources": [
+   "PC 4",
+   "PCX",
+   "PYX"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.3",
+  "command": "Outline",
+  "marks": 3,
+  "question": "Outline the purpose of each of the three parameters in `range(start, end, step)`.",
+  "answer": [
+   "==start==: the ==first value== (included); defaults to 0",
+   "==end==: the loop ==stops before== this value (it is ==not included==)",
+   "==step==: the amount added each time (==increment==); defaults to 1 and can be ==negative== to count down"
+  ],
+  "sources": [
+   "PC 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.3",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how a conditional loop is used in the sub-program inputInRange(), which must keep asking for a number until the user enters a number from 1 to 25 inclusive, outputting a message whenever the number is out of range, and then return the valid number.",
+  "answer": [
+   "==Input== a number before the loop",
+   "Use a ==while loop== with the condition `(K < 1) or (K > 25)` (repeat while the number is ==out of range==)",
+   "Inside the loop, ==output a message== (not in the range 1 to 25, please try again) and ==input the number again==",
+   "When the loop ends the number is valid, so ==return K=="
+  ],
+  "answer_note": "Mark scheme: [1] correct while loop, [1] correct condition, [1] input repeated within the loop, [1] appropriate messages, [1] return statement.",
+  "sources": [
+   "B2MS",
+   "B2QP"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.3",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between a counted loop and a conditional loop.",
+  "answer": [
+   "A ==counted loop== (`for`) repeats a ==fixed number of times== / once for each item, whereas a ==conditional loop== (`while`) repeats ==while a condition is true==",
+   "For a counted loop the number of iterations is ==known before it starts==, whereas for a conditional loop it is ==not known in advance== (it depends on data/input)",
+   "A counted loop ==updates its counter automatically==, whereas in a conditional loop the program must ==change a variable== in the condition (or it becomes an ==infinite loop==)",
+   "A counted loop suits processing ==every item== in a list/string, whereas a conditional loop suits ==validation== or ==repeat until correct== (e.g. a guessing game)"
+  ],
+  "answer_note": "Not on the slides in words: the comparison (the slide shows the syntax). Award [1] per paired difference, up to [4].",
+  "sources": [
+   "PC 4",
+   "PC 2"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.3.3",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate how many times the print statement is executed in each of these code fragments: (a) `for i in range(3):` containing `for j in range(4):` containing `print(i, j)`; (b) `for i in range(5):` containing `for j in range(i):` containing `print(j)`.",
+  "answer": [
+   "(a) the inner loop runs 4 times for each of the 3 outer iterations: 3 × 4 = ==12==",
+   "(b) the inner loop runs i times: 0 + 1 + 2 + 3 + 4 = ==10=="
+  ],
+  "sources": [
+   "PC 4",
+   "BIGO 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.3",
+  "command": "Trace",
+  "marks": 4,
+  "question": "Trace the following nested loops in a trace table (columns i, j, line, output) and state the output.",
+  "context": "```python\nfor i in range(1, 4):\n    line = \"\"\n    for j in range(i):\n        line = line + \"*\"\n    print(line)\n```",
+  "answer": [
+   "| i | j | line | Output |\n|---|---|---|---|\n| 1 | 0 | `*` | `*` |\n| 2 | 0 | `*` |  |\n| 2 | 1 | `**` | `**` |\n| 3 | 0 | `*` |  |\n| 3 | 1 | `**` |  |\n| 3 | 2 | `***` | `***` |",
+   "The ==inner loop== runs ==i times== for each value of the outer loop",
+   "`line` is ==reset== to \"\" at the start of each outer iteration",
+   "Output: `*`, `**`, `***` on three lines"
+  ],
+  "sources": [
+   "PC 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.3",
+  "command": "Trace",
+  "marks": 4,
+  "question": "Trace the following code in a trace table with columns total, n and the loop condition, and state the output.",
+  "context": "```python\ntotal = 0\nn = 1\nwhile total < 20 and n <= 10:\n    total = total + n\n    n = n + 1\nprint(total, n)\n```",
+  "answer": [
+   "| total | n | total < 20 and n <= 10 |\n|---|---|---|\n| 0 | 1 | True |\n| 1 | 2 | True |\n| 3 | 3 | True |\n| 6 | 4 | True |\n| 10 | 5 | True |\n| 15 | 6 | True |\n| 21 | 7 | False |",
+   "==total== is a running total: 1, 3, 6, 10, 15, 21",
+   "==n== is incremented each time: 2 to 7",
+   "The loop stops when `total < 20` becomes ==False== (both conditions must be true for ==and==); output ==21 7=="
+  ],
+  "sources": [
+   "PC 4",
+   "PF 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.3",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the output of the following Python code, which loops over a string.",
+  "context": "```python\nfor ch in \"LOOP\":\n    print(ch * 2)\n```",
+  "answer": [
+   "Output on four lines: `LL`, `OO`, `OO`, `PP`",
+   "A for loop over a ==string== visits ==each character in turn==; `ch * 2` repeats it twice"
+  ],
+  "sources": [
+   "PC 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.3",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "In a guessing game the player's guesses are 10, 17 and 13 and the secret number is 13. Deduce the output of the following code.",
+  "context": "```python\nsecret = 13\nguesses = [10, 17, 13]\nattempts = 0\nfound = False\nwhile not found:\n    guess = guesses[attempts]\n    attempts = attempts + 1\n    if guess < secret:\n        print(\"Too low\")\n    elif guess > secret:\n        print(\"Too high\")\n    else:\n        found = True\nprint(\"Guessed in\", attempts, \"attempts\")\n```",
+  "answer": [
+   "`Too low` (10 < 13)",
+   "`Too high` (17 > 13)",
+   "`Guessed in 3 attempts`: when the guess equals the secret, `found` becomes ==True==, so the ==conditional loop== ends; ==attempts== has been ==incremented== on every iteration"
+  ],
+  "sources": [
+   "PCX",
+   "PYX",
+   "PC 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.3",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "The user enters 30, then 0, then 15. Deduce the output of the following code (ignore the input prompts) and the value stored in n.",
+  "context": "```python\ndef inputInRange():\n    k = int(input(\"Enter a number: \"))\n    while k < 1 or k > 25:\n        print(\"The number is not in the range 1 to 25.\")\n        k = int(input(\"Enter a number: \"))\n    print(\"Your number is valid.\")\n    return k\n\nn = inputInRange()\nprint(n)\n```",
+  "answer": [
+   "`The number is not in the range 1 to 25.` (30 > 25, so the loop condition is ==true==)",
+   "`The number is not in the range 1 to 25.` (0 < 1)",
+   "`Your number is valid.` then `15`: the condition is ==false== for 15, so the loop ends and ==n = 15=="
+  ],
+  "sources": [
+   "B2MS",
+   "PC 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.3",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the output of the following while loop, which counts down in steps of 3.",
+  "context": "```python\nn = 10\nwhile n > 0:\n    print(n)\n    n = n - 3\n```",
+  "answer": [
+   "Output: `10`, `7`, `4`, `1` on four lines",
+   "After 1, n becomes ==−2== and the condition `n > 0` is ==false==, so the loop ==ends== (the condition is checked ==before== each iteration)"
+  ],
+  "sources": [
+   "PC 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.3",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "A student attendance tracker records \"Y\" or \"N\" for each day. Deduce the output of the following code.",
+  "context": "```python\ndays = [\"Y\", \"N\", \"Y\", \"Y\", \"N\", \"Y\", \"Y\"]\npresent = 0\nfor d in days:\n    if d == \"Y\":\n        present = present + 1\nprint(\"Present\", present, \"out of\", len(days))\n```",
+  "answer": [
+   "Output: `Present 5 out of 7`",
+   "The ==for loop== visits each day and the ==if== inside the loop ==counts== only the \"Y\" entries (5); `len(days)` is 7"
+  ],
+  "sources": [
+   "PCX",
+   "PC 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.3",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the output of the following code, which uses a condition inside a counted loop.",
+  "context": "```python\ntotal = 0\nfor i in range(1, 11):\n    if i % 2 == 0:\n        total = total + i\nprint(total)\n```",
+  "answer": [
+   "Output: `30`",
+   "i takes the values ==1 to 10==; `i % 2` is 0 only for ==even== numbers, so 2 + 4 + 6 + 8 + 10 = 30 is ==accumulated=="
+  ],
+  "sources": [
+   "PC 4",
+   "PF 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.3",
+  "command": "Explain",
+  "marks": 2,
+  "question": "A validation loop is written as `loop while (LEN < 1) AND (LEN > 100)`. Explain why this loop never rejects an invalid length.",
+  "answer": [
+   "A length ==cannot be both== less than 1 ==and== greater than 100 at the same time, so the condition is ==always false==",
+   "so the loop body ==never runs== and every length is accepted; it should be ==OR== (repeat if ==either== condition is true)"
+  ],
+  "sources": [
+   "B2MS"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.3",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why a conditional (while) loop, rather than a counted (for) loop, is used for a number-guessing game.",
+  "answer": [
+   "The ==number of guesses is not known in advance== – it depends on the player's input",
+   "so the loop must ==repeat while a condition is true== (the guess is wrong), which is what a ==conditional loop== does"
+  ],
+  "sources": [
+   "PCX",
+   "PC 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Many loops are controlled by a Boolean flag, e.g. `valid = False` followed by `while not valid:`. Explain how such a loop works.",
+  "answer": [
+   "The ==flag== is a ==Boolean variable== set to False ==before== the loop, so the loop ==runs at least once==",
+   "The condition `not valid` is checked at the ==start of each iteration==",
+   "Inside the loop, the flag is set to ==True== when the stopping condition is met (e.g. valid input entered, or no swaps made), so the loop ==ends== at the next check"
+  ],
+  "sources": [
+   "PF 13",
+   "SORT 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term function, in programming.",
+  "answer": [
+   "A ==function== is a ==named, reusable block of code== that performs a ==specific task==",
+   "It can take ==parameters== (inputs) and ==return== a value to the code that ==called== it"
+  ],
+  "sources": [
+   "PC 5",
+   "REC 3-4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.4",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term parameter.",
+  "answer": [
+   "A ==parameter== is a ==variable in the function definition== that receives a value (==argument==) passed in when the function is ==called==, e.g. `p` in `def fun1(p):`"
+  ],
+  "sources": [
+   "PC 5",
+   "REC 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term modularization.",
+  "answer": [
+   "==Modularization== is the process of ==separating== the lines of code that perform a ==task==...",
+   "...into ==different functions or modules== (self-contained parts of the program)"
+  ],
+  "sources": [
+   "PC 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.4",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term return value.",
+  "answer": [
+   "The ==return value== is the value a function ==sends back to the code that called it== (with `return`), where it can be ==stored== in a variable or used in an expression"
+  ],
+  "sources": [
+   "PC 5",
+   "REC 4-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.4",
+  "command": "List",
+  "marks": 3,
+  "question": "A team of four high-school students is writing a counting program for younger students, and each student writes several sub-programs. List three advantages of using sub-programs in this situation.",
+  "answer": [
+   "The (difficult) program is ==divided into several easier parts==",
+   "Each sub-program can be ==written / tested / debugged independently==",
+   "Different students can write different sub-programs ==at the same time== (concurrently), ==speeding up development==",
+   "Each sub-program can be ==used many times== in this program and ==reused== in other programs (==no duplication== of code)",
+   "==Maintenance== / modification is easier because only the relevant sub-program needs to be changed",
+   "The program is ==better organised== / easier to understand, and sub-programs ==hide implementation details=="
+  ],
+  "answer_note": "Award [1] per advantage, up to [3].",
+  "sources": [
+   "B2MS",
+   "B2QP"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.4",
+  "command": "Identify",
+  "marks": 5,
+  "question": "Identify the line number that contains each of the following features of a function: (a) the function name; (b) the parameter; (c) the return expression; (d) the function call; (e) the actual parameter expression (argument).",
+  "context": "```text\n1  def fun1(p):\n2      p = p + 1\n3      return p\n4  a = 1\n5  b = fun1(a)\n6  print(\"argument a =\", a)\n7  print(\"return value b =\", b)\n```",
+  "answer": [
+   "(a) line ==1== (`fun1` in `def fun1(p):`)",
+   "(b) line ==1== (`p`)",
+   "(c) line ==3== (`return p`)",
+   "(d) line ==5== (`fun1(a)`)",
+   "(e) line ==5== (`a`, the value passed in)"
+  ],
+  "sources": [
+   "REC 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.4",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by a library of functions and why programmers use one.",
+  "answer": [
+   "A ==library== is a collection of ==pre-written, tested functions/modules== that can be ==imported== into a program (e.g. Python's `random` or `math` modules)",
+   "Using it ==saves time and effort== (==code reuse==) because the programmer does not have to write and test that code again"
+  ],
+  "answer_note": "Not on the slides: the explanation and examples (REC 3 lists \"the library\" under code reuse).",
+  "sources": [
+   "REC 3",
+   "PC 7"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.3.4",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe four benefits of modularizing a program into functions and modules.",
+  "answer": [
+   "==Easier to read==: separating code into functions lets programmers see immediately ==where== the code is used and ==how== it functions",
+   "==Easier to test==: functions and modules can be ==tested independently== of the whole program, even ==before the whole program is complete==",
+   "==Easier to reuse==: functions and modules can be ==imported into other programs==, saving time and effort",
+   "==Easier to update==: all the code for a task is ==contained within one function==, so changes only need to be made there"
+  ],
+  "sources": [
+   "PC 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.4",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between the three functions shown below.",
+  "context": "```python\ndef greet():\n    print(\"Hello\")\n\ndef greetByName(name):\n    print(\"Hello\", name)\n\ndef greetByName2(name):\n    return \"Hello \" + name\n```",
+  "answer": [
+   "`greet` has ==no parameters== and ==no return== value – it always prints the same message",
+   "`greetByName` has a ==parameter== (name) but ==no return== – it prints a message that ==depends on its input==",
+   "`greetByName2` has a ==parameter and a return== value – it ==sends the string back== to the caller instead of printing it"
+  ],
+  "answer_note": "On the slide the third function is also called greetByName (and has no space after \"Hello\"); it is renamed here so all three can exist together.",
+  "sources": [
+   "REC 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.4",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between returning a value from a function and printing it inside the function.",
+  "answer": [
+   "==return== sends the value ==back to the caller==, where it can be ==stored== in a variable or ==used== in further processing...",
+   "...whereas ==print()== only ==displays== the value on the screen; the caller ==cannot use== it (the function returns None)"
+  ],
+  "answer_note": "The teacher's advice: always use return and avoid print inside functions.",
+  "sources": [
+   "REC 4-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.4",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between a parameter and an argument.",
+  "answer": [
+   "A ==parameter== is the ==variable named in the function definition== (e.g. `p` in `def fun1(p):`)...",
+   "...whereas an ==argument== (actual parameter) is the ==value passed in when the function is called== (e.g. `a` in `fun1(a)`)"
+  ],
+  "sources": [
+   "REC 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.4",
+  "command": "Trace",
+  "marks": 4,
+  "question": "Trace the call `total_area([[3, 4], [2, 5], [1, 1]])` in the code below, showing each call to `area` and the value of `total`, and state the full output.",
+  "context": "```python\ndef area(length, width):\n    return length * width\n\ndef total_area(rooms):\n    total = 0\n    for r in rooms:\n        total = total + area(r[0], r[1])\n    return total\n\nprint(area(3, 4))\nprint(total_area([[3, 4], [2, 5], [1, 1]]))\n```",
+  "answer": [
+   "| r | area(r[0], r[1]) returns | total |\n|---|---|---|\n| – | – | 0 |\n| [3, 4] | 12 | 12 |\n| [2, 5] | 10 | 22 |\n| [1, 1] | 1 | 23 |",
+   "The ==same function== `area` is ==called (reused)== with ==different arguments== each time, and its ==return value== is added to the ==local variable== total",
+   "`total_area` ==returns== 23 after the loop",
+   "Output: `12` (from `print(area(3, 4))`) then `23`"
+  ],
+  "sources": [
+   "PC 5",
+   "PC 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.4",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce the output of the function `fun1` code shown below, and state whether the variable `a` changes.",
+  "context": "```python\ndef fun1(p):\n    p = p + 1\n    return p\na = 1\nb = fun1(a)\nprint(\"argument a =\", a)\nprint(\"return value b =\", b)\n```",
+  "answer": [
+   "`argument a = 1`",
+   "`return value b = 2`: the function adds 1 to its ==parameter== and ==returns== it, and the result is ==stored in b==",
+   "`a` does ==not change==: the parameter `p` is a ==local variable== that receives the ==value== of a; reassigning p (`p = p + 1`) only changes p, not the ==argument== a"
+  ],
+  "sources": [
+   "REC 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.4",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "A temperature converter uses the following functions. Deduce the output.",
+  "context": "```python\ndef c_to_f(c):\n    return c * 9 / 5 + 32\n\ndef f_to_c(f):\n    return (f - 32) * 5 / 9\n\nprint(c_to_f(100))\nprint(c_to_f(-40))\nprint(f_to_c(50))\n```",
+  "answer": [
+   "`212.0`: 100 × 9 / 5 + 32",
+   "`-40.0`: −40 × 9 / 5 + 32 = −72 + 32",
+   "`10.0`: (50 − 32) × 5 / 9 = 18 × 5 / 9; each call passes a ==different argument== to the ==same function==, which ==returns== a ==float== (because `/` is used)"
+  ],
+  "sources": [
+   "PCX",
+   "PC 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.4",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "A function-based calculator is shown below. Deduce the output.",
+  "context": "```python\ndef divide(a, b):\n    if b == 0:\n        return \"Error: division by zero\"\n    return a / b\n\ndef calculate(a, op, b):\n    if op == \"+\":\n        return a + b\n    elif op == \"-\":\n        return a - b\n    elif op == \"*\":\n        return a * b\n    elif op == \"/\":\n        return divide(a, b)\n    else:\n        return \"Error: invalid operator\"\n\nprint(calculate(6, \"*\", 7))\nprint(calculate(9, \"/\", 0))\nprint(calculate(9, \"/\", 2))\nprint(calculate(2, \"%\", 3))\n```",
+  "answer": [
+   "`42`",
+   "`Error: division by zero`: `calculate` ==calls== the function `divide`, which checks for b = 0 before dividing",
+   "`4.5`",
+   "`Error: invalid operator`: \"%\" matches none of the conditions, so the ==else== branch ==returns== the error message"
+  ],
+  "sources": [
+   "PCX",
+   "PC 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.4",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the output of the following code, in which a function reads a global variable.",
+  "context": "```python\nrate = 0.1\n\ndef tax(amount):\n    return amount * rate\n\nprint(tax(200))\nrate = 0.2\nprint(tax(200))\n```",
+  "answer": [
+   "`20.0` then `40.0`",
+   "The function ==reads the global variable== `rate` each time it is called, so the ==same call== gives a different result after the global value is changed"
+  ],
+  "sources": [
+   "PC 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why it would be better to pass `rate` to the function `tax` as a parameter instead of using a global variable.",
+  "context": "```python\nrate = 0.1\n\ndef tax(amount):\n    return amount * rate\n\nprint(tax(200))\nrate = 0.2\nprint(tax(200))\n```",
+  "answer": [
+   "The function's result would then depend ==only on its inputs==, so it always gives the ==same output for the same arguments== (predictable)",
+   "It is ==easier to test== (independently) and to ==reuse== in another program that has no global `rate`",
+   "Other parts of the program could ==change a global variable unexpectedly==, causing errors that are ==hard to trace=="
+  ],
+  "answer_note": "Not on the slides: these reasons.",
+  "sources": [
+   "PC 6",
+   "PC 7"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.3.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain the principle of scope as it applies to variables used inside functions.",
+  "answer": [
+   "Variables (and parameters) created ==inside a function== are ==local==: their ==scope== is restricted to that function, so they can only be used there",
+   "A ==global variable== has a scope covering the ==whole program==, so any function can use it",
+   "Because local variables are separate from the rest of the program, ==functions do not interfere== with each other, and the ==same names== can be used in different functions"
+  ],
+  "answer_note": "Not on the slides: the last point.",
+  "sources": [
+   "PC 6"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.3.4",
+  "command": "Explain",
+  "marks": 4,
+  "question": "The four students in a team are each writing different sub-programs for the same program. Explain how modularization helps the team.",
+  "answer": [
+   "The program is ==divided into sub-programs==, so each student can work on ==different parts at the same time==, speeding up development",
+   "Each sub-program can be ==tested and debugged independently== before the whole program is complete, so errors are found earlier and more easily",
+   "Sub-programs ==hide implementation details==: students only need to know what each one takes (parameters) and returns, not how it works",
+   "Sub-programs can be ==reused== and are ==easier to update==, because a change only affects one sub-program"
+  ],
+  "sources": [
+   "B2MS",
+   "PC 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how functions support top-down development of a program.",
+  "answer": [
+   "In ==top-down development== the problem is ==decomposed== into ==smaller sub-problems==, which may be broken down further",
+   "Each sub-problem is ==implemented as a function==, so the code is ==organised in parts== that match the design",
+   "The main program then ==calls== these functions in sequence; each can be ==developed and tested separately=="
+  ],
+  "answer_note": "Not on the slides: the explanation (REC 3 lists \"top-down development\" as a reason for functions).",
+  "sources": [
+   "REC 3",
+   "PC 7"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "B2.3.4",
+  "command": "Suggest",
+  "marks": 4,
+  "question": "A vending machine program takes the snack chosen (A, B, C or D) and the coins inserted, and outputs \"No change\" or the coins needed as change. Suggest how this program could be modularized into functions, stating the purpose of each.",
+  "answer": [
+   "`get_choice()` – ==inputs and validates== the snack choice (A–D) and returns it",
+   "`get_price(snack)` – takes the snack as a ==parameter== and ==returns== its price",
+   "`insert_coins(price)` – repeatedly inputs coins (100, 50, 20, 10) until the total ==reaches the price==, and returns the total paid",
+   "`give_change(paid, price)` – calculates the change and outputs \"No change\" or the ==number of each coin== needed"
+  ],
+  "answer_note": "Accept other sensible functions with a clear purpose; award [1] per function.",
+  "sources": [
+   "PYX",
+   "PC 5",
+   "PC 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "B2.3.4",
+  "command": "Discuss",
+  "marks": 6,
+  "question": "Discuss the use of global variables in a large program written by a team.",
+  "answer": [
+   "For: a global variable can be ==used by any part of the program==, so data needed everywhere (e.g. settings, ==constants==) is easy to share",
+   "For: it avoids passing the same value as a ==parameter== to many functions",
+   "Against: any function can ==change== a global variable, so errors caused by ==unexpected changes== are ==hard to trace and debug==",
+   "Against: functions that depend on globals are ==not self-contained==, so they are harder to ==test independently== and to ==reuse== in other programs",
+   "Against: in a team, programmers may accidentally use the ==same global name== for different things (==naming conflicts==), and globals use memory for the whole run",
+   "Conclusion: use ==local variables and parameters== by default and keep globals for ==values that never change== (constants), as this keeps modules ==independent and maintainable=="
+  ],
+  "answer_note": "Not on the slides: most of these arguments (the slides define scope and list modularization benefits). Award up to [6] for a balanced discussion with a conclusion.",
+  "sources": [
+   "PC 6",
+   "PC 7"
+  ],
+  "beyond_slides": true
+ }
+]

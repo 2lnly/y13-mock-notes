@@ -1,0 +1,477 @@
+[
+{
+"code": "A1.1.1",
+"text": "Describe the functions and interactions of the main CPU components.",
+"hl": false
+},
+{
+"code": "A1.1.2",
+"text": "Describe the role of a GPU.",
+"hl": false
+},
+{
+"code": "A1.1.3",
+"text": "Explain the differences between the CPU and the GPU.",
+"hl": true
+},
+{
+"code": "A1.1.4",
+"text": "Explain the purposes of different types of primary memory.",
+"hl": false
+},
+{
+"code": "A1.1.5",
+"text": "Describe the fetch, decode and execute cycle.",
+"hl": false
+},
+{
+"code": "A1.1.6",
+"text": "Describe the process of pipelining in multi-core architectures.",
+"hl": true
+},
+{
+"code": "A1.1.7",
+"text": "Describe internal and external types of secondary memory storage.",
+"hl": false
+},
+{
+"code": "A1.1.8",
+"text": "Describe the concept of compression.",
+"hl": false
+},
+{
+"code": "A1.1.9",
+"text": "Describe the different types of services in cloud computing.",
+"hl": false
+},
+{
+"code": "A1.2.1",
+"text": "Describe the principal methods of representing data.",
+"hl": false
+},
+{
+"code": "A1.2.2",
+"text": "Explain how binary is used to store data.",
+"hl": false
+},
+{
+"code": "A1.2.3",
+"text": "Describe the purpose and use of logic gates.",
+"hl": false
+},
+{
+"code": "A1.2.4",
+"text": "Construct and analyse truth tables.",
+"hl": false
+},
+{
+"code": "A1.2.5",
+"text": "Construct logic diagrams.",
+"hl": false
+},
+{
+"code": "A1.3.1",
+"text": "Describe the role of operating systems.",
+"hl": false
+},
+{
+"code": "A1.3.2",
+"text": "Describe the functions of an operating system.",
+"hl": false
+},
+{
+"code": "A1.3.3",
+"text": "Compare different approaches to scheduling.",
+"hl": false
+},
+{
+"code": "A1.3.4",
+"text": "Evaluate the use of polling and interrupt handling.",
+"hl": false
+},
+{
+"code": "A1.3.5",
+"text": "Explain the role of the operating system in managing multitasking and resource allocation.",
+"hl": true
+},
+{
+"code": "A1.3.6",
+"text": "Describe the use of the control system components.",
+"hl": true
+},
+{
+"code": "A1.3.7",
+"text": "Explain the use of control systems in a range of real-world applications.",
+"hl": true
+},
+{
+"code": "A1.4.1",
+"text": "Evaluate the translation processes of interpreters and compilers.",
+"hl": true
+},
+{
+"code": "A2.1.1",
+"text": "Describe the purpose and characteristics of networks.",
+"hl": false
+},
+{
+"code": "A2.1.2",
+"text": "Describe the purpose, benefits and limitations of modern digital infrastructures.",
+"hl": false
+},
+{
+"code": "A2.1.3",
+"text": "Describe the function of network devices.",
+"hl": false
+},
+{
+"code": "A2.1.4",
+"text": "Describe the network protocols used for transport and application.",
+"hl": false
+},
+{
+"code": "A2.1.5",
+"text": "Describe the function of the TCP/IP model.",
+"hl": true
+},
+{
+"code": "A2.2.1",
+"text": "Describe the functions and practical applications of network topologies.",
+"hl": false
+},
+{
+"code": "A2.2.2",
+"text": "Describe the function of servers.",
+"hl": true
+},
+{
+"code": "A2.2.3",
+"text": "Compare and contrast networking models.",
+"hl": false
+},
+{
+"code": "A2.2.4",
+"text": "Explain the concepts and applications of network segmentation.",
+"hl": false
+},
+{
+"code": "A2.3.1",
+"text": "Describe different types of IP addressing.",
+"hl": false
+},
+{
+"code": "A2.3.2",
+"text": "Compare types of media for data transmission.",
+"hl": false
+},
+{
+"code": "A2.3.3",
+"text": "Explain how packet switching is used to send data across a network.",
+"hl": false
+},
+{
+"code": "A2.3.4",
+"text": "Explain how static routing and dynamic routing move data across local area networks.",
+"hl": true
+},
+{
+"code": "A2.4.1",
+"text": "Discuss the effectiveness of firewalls at protecting a network.",
+"hl": false
+},
+{
+"code": "A2.4.2",
+"text": "Describe common network vulnerabilities.",
+"hl": true
+},
+{
+"code": "A2.4.3",
+"text": "Describe common network countermeasures.",
+"hl": true
+},
+{
+"code": "A2.4.4",
+"text": "Describe the process of encryption and digital certificates.",
+"hl": false
+},
+{
+"code": "A3.1.1",
+"text": "Explain the features, benefits and limitations of a relational database.",
+"hl": false
+},
+{
+"code": "A3.2.1",
+"text": "Describe database schemas.",
+"hl": false
+},
+{
+"code": "A3.2.2",
+"text": "Construct ERDs.",
+"hl": false
+},
+{
+"code": "A3.2.3",
+"text": "Outline the different data types used in relational databases.",
+"hl": false
+},
+{
+"code": "A3.2.4",
+"text": "Construct tables for relational databases.",
+"hl": false
+},
+{
+"code": "A3.2.5",
+"text": "Explain the difference between normal forms.",
+"hl": false
+},
+{
+"code": "A3.2.6",
+"text": "Construct a database normalized to 3NF for a range of real-world scenarios.",
+"hl": false
+},
+{
+"code": "A3.2.7",
+"text": "Evaluate the need for denormalizing databases.",
+"hl": false
+},
+{
+"code": "A3.3.1",
+"text": "Outline the differences between data language types within SQL.",
+"hl": false
+},
+{
+"code": "A3.3.2",
+"text": "Construct queries between two tables in SQL.",
+"hl": false
+},
+{
+"code": "A3.3.3",
+"text": "Explain how SQL can be used to update data in a database.",
+"hl": false
+},
+{
+"code": "A3.3.4",
+"text": "Construct calculations within a database using SQL’s aggregate functions.",
+"hl": true
+},
+{
+"code": "A3.3.5",
+"text": "Describe different database views.",
+"hl": true
+},
+{
+"code": "A3.3.6",
+"text": "Describe how transactions maintain data integrity in a database.",
+"hl": true
+},
+{
+"code": "A3.4.1",
+"text": "Outline the different types of databases as approaches to storing data.",
+"hl": true
+},
+{
+"code": "A3.4.2",
+"text": "Explain the primary objectives of data warehouses in data management and business intelligence.",
+"hl": true
+},
+{
+"code": "A3.4.3",
+"text": "Explain the role of online analytical processing (OLAP) and data mining for business intelligence.",
+"hl": true
+},
+{
+"code": "A3.4.4",
+"text": "Describe the features of distributed databases.",
+"hl": true
+},
+{
+"code": "B1.1.1",
+"text": "Construct a problem specification.",
+"hl": false
+},
+{
+"code": "B1.1.2",
+"text": "Describe the fundamental concepts of computational thinking.",
+"hl": false
+},
+{
+"code": "B1.1.3",
+"text": "Explain how applying computational thinking to fundamental concepts is used to approach and solve problems in computer science.",
+"hl": false
+},
+{
+"code": "B1.1.4",
+"text": "Trace flowcharts for a range of programming algorithms.",
+"hl": false
+},
+{
+"code": "B2.1.1",
+"text": "Construct and trace programs using a range of global and local variables of various data types.",
+"hl": false
+},
+{
+"code": "B2.1.2",
+"text": "Construct programs that can extract and manipulate substrings.",
+"hl": false
+},
+{
+"code": "B2.1.3",
+"text": "Describe how programs use common exception handling techniques.",
+"hl": false
+},
+{
+"code": "B2.1.4",
+"text": "Construct and use common debugging techniques.",
+"hl": false
+},
+{
+"code": "B2.2.1",
+"text": "Compare static and dynamic data structures.",
+"hl": false
+},
+{
+"code": "B2.2.2",
+"text": "Construct programs that apply arrays and Lists.",
+"hl": false
+},
+{
+"code": "B2.2.3",
+"text": "Explain the concept of a stack as a “last in, first out” (LIFO) data structure.",
+"hl": false
+},
+{
+"code": "B2.2.4",
+"text": "Explain the concept of a queue as a “first in, first out” (FIFO) data structure.",
+"hl": false
+},
+{
+"code": "B2.3.1",
+"text": "Construct programs that implement the correct sequence of code instructions to meet program objectives.",
+"hl": false
+},
+{
+"code": "B2.3.2",
+"text": "Construct programs utilizing appropriate selection structures.",
+"hl": false
+},
+{
+"code": "B2.3.3",
+"text": "Construct programs that utilize looping structures to perform repeated actions.",
+"hl": false
+},
+{
+"code": "B2.3.4",
+"text": "Construct functions and modularization.",
+"hl": false
+},
+{
+"code": "B2.4.1",
+"text": "Describe the efficiency of specific algorithms by calculating their Big O notation to analyse their scalability.",
+"hl": false
+},
+{
+"code": "B2.4.2",
+"text": "Construct and trace algorithms to implement a linear search and a binary search for data retrieval.",
+"hl": false
+},
+{
+"code": "B2.4.3",
+"text": "Construct and trace algorithms to implement bubble sort and selection sort, evaluating their time and space complexities.",
+"hl": false
+},
+{
+"code": "B2.4.4",
+"text": "Explain the fundamental concept of recursion and its applications in programming.",
+"hl": true
+},
+{
+"code": "B2.4.5",
+"text": "Construct and trace recursive algorithms in a programming language.",
+"hl": true
+},
+{
+"code": "B2.5.1",
+"text": "Construct code to perform file-processing operations.",
+"hl": false
+},
+{
+"code": "B3.1.1",
+"text": "Evaluate the fundamentals of OOP.",
+"hl": false
+},
+{
+"code": "B3.1.2",
+"text": "Construct a design of classes, their methods and behaviour.",
+"hl": false
+},
+{
+"code": "B3.1.3",
+"text": "Distinguish between static and non-static variables and methods.",
+"hl": false
+},
+{
+"code": "B3.1.4",
+"text": "Construct code to define classes and instantiate objects.",
+"hl": false
+},
+{
+"code": "B3.1.5",
+"text": "Explain and apply the concepts of encapsulation and information hiding in OOP.",
+"hl": false
+},
+{
+"code": "B3.2.1",
+"text": "Explain and apply the concept of inheritance in OOP to promote code reusability.",
+"hl": true
+},
+{
+"code": "B3.2.2",
+"text": "Construct code to model polymorphism and its various forms, such as method overriding.",
+"hl": true
+},
+{
+"code": "B3.2.3",
+"text": "Explain the concept of abstraction in OOP.",
+"hl": true
+},
+{
+"code": "B3.2.4",
+"text": "Explain the role of composition and aggregation in class relationships.",
+"hl": true
+},
+{
+"code": "B3.2.5",
+"text": "Explain commonly used design patterns in OOP.",
+"hl": true
+},
+{
+"code": "B4.1.1",
+"text": "Explain the properties and purpose of ADTs in programming.",
+"hl": true
+},
+{
+"code": "B4.1.2",
+"text": "Evaluate linked lists.",
+"hl": true
+},
+{
+"code": "B4.1.3",
+"text": "Construct and apply linked lists: singly, doubly and circular.",
+"hl": true
+},
+{
+"code": "B4.1.4",
+"text": "Explain the structures and properties of BSTs.",
+"hl": true
+},
+{
+"code": "B4.1.5",
+"text": "Construct and apply sets as an ADT.",
+"hl": true
+},
+{
+"code": "B4.1.6",
+"text": "Explain the core principles of ADTs.",
+"hl": true
+}
+]

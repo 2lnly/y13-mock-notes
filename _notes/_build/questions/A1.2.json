@@ -1,0 +1,3484 @@
+[
+ {
+  "statement": "A1.2.1",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term nibble.",
+  "answer": [
+   "A group of ==4 bits== (==half a byte==); one ==nibble== is represented by ==one hexadecimal digit==."
+  ],
+  "sources": [
+   "IMG 11",
+   "DR 9-10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "State",
+  "marks": 3,
+  "question": "State the base of the denary, binary and hexadecimal number systems and the digits each one uses.",
+  "answer": [
+   "==Denary==: ==base 10==, ten digits ==0-9==.",
+   "==Binary==: ==base 2==, two digits ==0 and 1==.",
+   "==Hexadecimal==: ==base 16==, sixteen digits ==0-9 and A-F== (A = 10 ... F = 15)."
+  ],
+  "sources": [
+   "DR 3-4",
+   "DR 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "State",
+  "marks": 2,
+  "question": "State the denary value of each of the hexadecimal digits A, B, C, D, E and F.",
+  "answer": [
+   "==A = 10==, ==B = 11==, ==C = 12==.",
+   "==D = 13==, ==E = 14==, ==F = 15==."
+  ],
+  "answer_note": "Award [1] for any three correct, [2] for all six.",
+  "sources": [
+   "DR 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "State",
+  "marks": 2,
+  "question": "State how many different values can be represented with 8 bits, and the range of unsigned integers this gives.",
+  "answer": [
+   "==256== different values (==2^8==).",
+   "Range ==0 to 255==."
+  ],
+  "sources": [
+   "DR 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "State",
+  "marks": 2,
+  "question": "State how many different values can be represented with 16 bits, and the range of unsigned integers this gives.",
+  "answer": [
+   "==65,536== different values (==2^16==).",
+   "Range ==0 to 65,535==."
+  ],
+  "sources": [
+   "DR 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "State",
+  "marks": 2,
+  "question": "State the number of different values that can be stored in 4 bits and the range of unsigned integers this gives.",
+  "answer": [
+   "==16== values (==2^4==), from 0000 to 1111.",
+   "Range ==0 to 15==."
+  ],
+  "answer_note": "The slide says \"4 bits = 16 values (0000 -> 1111) = 0 to 16\", but 16 values run from 0 to 15 (1111 = 8+4+2+1 = 15).",
+  "sources": [
+   "DR 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "State",
+  "marks": 1,
+  "question": "State, in terms of n, the largest unsigned integer that can be stored in n bits.",
+  "answer": [
+   "==2^n - 1== (e.g. 8 bits: 2^8 - 1 = 255)."
+  ],
+  "sources": [
+   "A1REV",
+   "DR 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "State",
+  "marks": 2,
+  "question": "State the range of integers that can be represented using 8-bit two's complement.",
+  "answer": [
+   "==-128== (1000 0000) ...",
+   "... to ==+127== (0111 1111)."
+  ],
+  "answer_note": "Not written as a range on the slides; it follows from the -128 place value of the MSB on DR 16-17.",
+  "sources": [
+   "DR 16-19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "State",
+  "marks": 2,
+  "question": "State the range of integers that can be represented using 4-bit two's complement.",
+  "answer": [
+   "From ==-8== (1000) ...",
+   "... to ==+7== (0111)."
+  ],
+  "sources": [
+   "A1REV"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "State",
+  "marks": 2,
+  "question": "State the decimal equivalent of the binary number 1100101.",
+  "answer": [
+   "The ==place values== of the 1s are ==64, 32, 4 and 1==.",
+   "64 + 32 + 4 + 1 = ==101==."
+  ],
+  "answer_note": "A1REV mark scheme: [1] for identifying the place values 64, 32, 4 and 1; [1] for 101.",
+  "sources": [
+   "A1REV"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "State",
+  "marks": 2,
+  "question": "State the binary equivalent of the hexadecimal number 2F.",
+  "answer": [
+   "2 = ==0010== and F = ==1111==.",
+   "Combined: ==0010 1111== (00101111)."
+  ],
+  "answer_note": "A1REV mark scheme: [1] for identifying 2 = 0010 and F = 1111; [1] for combining into 00101111.",
+  "sources": [
+   "A1REV",
+   "DR 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Identify",
+  "marks": 2,
+  "question": "Identify which of these 8-bit two's complement numbers are negative: 0111 1111, 1000 0001, 0000 0000, 1111 1110. Give a reason.",
+  "answer": [
+   "==1000 0001== and ==1111 1110== are negative.",
+   "In two's complement any ==negative value starts with a 1== (the ==MSB== has a ==negative place value==), any positive value starts with a 0."
+  ],
+  "sources": [
+   "DR 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Identify",
+  "marks": 1,
+  "question": "Identify the place value of the most significant bit (MSB) in 8-bit two's complement.",
+  "answer": [
+   "==-128== (the MSB is a ==negative== value; the remaining bits are positive: 64, 32, 16, 8, 4, 2, 1)."
+  ],
+  "sources": [
+   "DR 16-17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how integers are represented in binary.",
+  "answer": [
+   "Integers are stored as ==fixed-width== binary numbers: a ==constant number of bits== per item.",
+   "Each bit is 0 or 1 and has a ==place value== that is a ==power of 2== (1, 2, 4, 8 ... 128 for 8 bits); the value is the sum of the place values that hold a 1."
+  ],
+  "sources": [
+   "ASCII 2",
+   "DR 4-6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline two advantages of two's complement for storing signed integers.",
+  "answer": [
+   "The ==number of different values== that can be represented ==stays the same== (256 for 8 bits, -128 to +127).",
+   "==All bits are used to store the value== (no separate sign bit), which makes ==computer arithmetic easy==."
+  ],
+  "sources": [
+   "DR 19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how integers are represented in hexadecimal.",
+  "answer": [
+   "Hexadecimal is ==base 16==: it uses ==16 digits== 0-9 and ==A-F== (A = 10 ... F = 15).",
+   "Each position has a ==place value== that is a ==power of 16==: 1, 16, 256, 4096.",
+   "Each hex digit represents exactly ==4 bits (one nibble)==, so a byte is written as ==two hex digits== (e.g. 1101 0111 = D7)."
+  ],
+  "sources": [
+   "DR 7",
+   "DR 9-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how to convert an 8-bit binary number into hexadecimal.",
+  "answer": [
+   "Split the 8 bits into ==two nibbles== (groups of ==4 bits==).",
+   "Convert each nibble to its ==hex digit== (0000 = 0 ... 1001 = 9, 1010 = A ... 1111 = F).",
+   "The ==1st nibble gives the 1st hex digit== and the ==2nd nibble the 2nd hex digit==, e.g. 1101 0111 -> D7."
+  ],
+  "sources": [
+   "DR 9-10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how to convert a two-digit hexadecimal number into denary.",
+  "answer": [
+   "Get the ==denary value of the most significant digit== (e.g. C = 12).",
+   "==Multiply it by 16== (its ==place value==): 12 x 16 = 192.",
+   "Get the denary value of the next digit (3) and ==add== the two values: 192 + 3 = ==195==."
+  ],
+  "sources": [
+   "DR 11-12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how to convert a denary number into hexadecimal using division.",
+  "answer": [
+   "==Divide== the denary number ==by 16== (e.g. 177 / 16 = 11 remainder 1).",
+   "Convert the ==quotient== into hex (11 = B) and the ==remainder== into hex (1 = 1).",
+   "Put them together: quotient digit first, then remainder digit: ==B1==."
+  ],
+  "sources": [
+   "DR 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how to convert a denary integer into 8-bit binary.",
+  "answer": [
+   "Write out the ==place values== 128, 64, 32, 16, 8, 4, 2, 1.",
+   "Working from the ==left==, put a ==1== under a place value if it ==fits into what is left== of the number and ==subtract== it; otherwise put a 0.",
+   "Continue until the remainder is ==0==; e.g. 99 = 64 + 32 + 2 + 1 = ==0110 0011==."
+  ],
+  "answer_note": "Not on the slides: DR 5-6 set the examples (123 and 99) but the method was shown in class, not written on the slide. The place-value method above is standard.",
+  "sources": [
+   "DR 5-6"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how to convert a hexadecimal number into binary.",
+  "answer": [
+   "Take each ==hex digit== separately.",
+   "Replace each digit with its ==4-bit binary== equivalent (==nibble==), e.g. 2 = 0010, F = 1111.",
+   "==Join the nibbles== in the same order: 2F = ==0010 1111==."
+  ],
+  "sources": [
+   "DR 9-10",
+   "A1REV"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how two's complement is used to represent signed integers in 8 bits.",
+  "answer": [
+   "The ==MSB== has a ==negative place value== (-128); the ==remaining bits are positive== (64 ... 1).",
+   "Any ==negative value starts with a 1==; any ==positive value starts with a 0==.",
+   "A negative number is the -128 plus the positive place values needed to reach the target, e.g. -37 = -128 + 64 + 16 + 8 + 2 + 1 = ==1101 1011==."
+  ],
+  "sources": [
+   "DR 16-17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the \"flip the bits\" method of finding the two's complement of a negative denary number.",
+  "answer": [
+   "Write the ==positive== value in binary (e.g. 37 = 0010 0101).",
+   "Move ==left from the LSB== (least significant bit) ==until you reach the first 1== and keep that 1 and the bits to its right.",
+   "==Flip (invert) all the bits after the first 1==: 0010 0101 -> ==1101 1011== = -37."
+  ],
+  "answer_note": "The equivalent method \"invert all the bits and add 1\" (A1REV mark scheme) is also accepted.",
+  "sources": [
+   "DR 18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between binary and hexadecimal representation of integers.",
+  "answer": [
+   "==Binary== is ==base 2== using only 0 and 1 (place values powers of 2), whereas ==hexadecimal== is ==base 16== using 0-9 and A-F (place values powers of 16).",
+   "Binary is what the ==computer stores and processes==, whereas hexadecimal is a ==shorter, human-readable== way of writing the same bits (==one hex digit = 4 bits==)."
+  ],
+  "sources": [
+   "DR 4",
+   "DR 7-10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the 8-bit binary equivalent of the denary number 123. Show your working.",
+  "answer": [
+   "Place values 128 64 32 16 8 4 2 1: 123 = 64 + 32 + 16 + 8 + 2 + 1.",
+   "| 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 0 | 1 | 1 | 1 | 1 | 0 | 1 | 1 |",
+   "123 = ==0111 1011==."
+  ],
+  "sources": [
+   "DR 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the 8-bit binary equivalent of the denary number 99. Show your working.",
+  "answer": [
+   "99 = 64 + 32 + 2 + 1.",
+   "| 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 0 | 1 | 1 | 0 | 0 | 0 | 1 | 1 |",
+   "99 = ==0110 0011==."
+  ],
+  "sources": [
+   "DR 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the 8-bit binary equivalent of the denary number 200. Show your working.",
+  "answer": [
+   "200 = 128 + 64 + 8.",
+   "| 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 1 | 1 | 0 | 0 | 1 | 0 | 0 | 0 |",
+   "200 = ==1100 1000==."
+  ],
+  "sources": [
+   "DR 5-6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the 16-bit binary equivalent of the denary number 500. Show your working.",
+  "answer": [
+   "500 = 256 + 128 + 64 + 32 + 16 + 4.",
+   "Place values 32768 ... 512, ==256==, 128, 64, 32, 16, 8, 4, 2, 1: put a 1 under ==256, 128, 64, 32, 16 and 4== and 0 everywhere else.",
+   "500 = ==0000 0001 1111 0100==."
+  ],
+  "sources": [
+   "DR 5-6",
+   "DR 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the denary equivalent of the binary number 1011 0110. Show your working.",
+  "answer": [
+   "| 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 1 | 0 | 1 | 1 | 0 | 1 | 1 | 0 |",
+   "128 + 32 + 16 + 4 + 2 = ==182==."
+  ],
+  "sources": [
+   "DR 4",
+   "DR 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the denary equivalent of the 16-bit binary number 0000 0011 1110 1000. Show your working.",
+  "answer": [
+   "The 1s are in the place values ==512, 256, 128, 64, 32 and 8==.",
+   "512 + 256 + 128 + 64 + 32 + 8 = ==1000==."
+  ],
+  "sources": [
+   "DR 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Calculate",
+  "marks": 1,
+  "question": "Calculate the denary value of the 8-bit binary number 1111 1111.",
+  "answer": [
+   "128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 = ==255== (the ==largest== unsigned 8-bit value, 2^8 - 1)."
+  ],
+  "sources": [
+   "DR 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the denary equivalent of the hexadecimal number C3. Show your working.",
+  "answer": [
+   "C = 12; ==12 x 16 = 192==.",
+   "3 = 3; 192 + 3 = ==195==."
+  ],
+  "sources": [
+   "DR 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the denary equivalent of the hexadecimal numbers 45 and B6. Show your working.",
+  "answer": [
+   "45: ==4 x 16 + 5 x 1== = 64 + 5 = ==69==.",
+   "B6: B = 11, ==11 x 16 + 6 x 1== = 176 + 6 = ==182==."
+  ],
+  "sources": [
+   "DR 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the denary equivalent of the hexadecimal number 4A3. Show your working.",
+  "answer": [
+   "Place values ==256, 16, 1==; A = 10.",
+   "4 x 256 + 10 x 16 + 3 x 1 = 1024 + 160 + 3 = ==1187==."
+  ],
+  "sources": [
+   "DR 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the hexadecimal equivalent of the denary number 177. Show your working.",
+  "answer": [
+   "177 / 16 = ==11 remainder 1==.",
+   "Quotient 11 = B, remainder 1 = 1, so 177 = ==B1== hex."
+  ],
+  "sources": [
+   "DR 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the hexadecimal equivalent of the denary number 250. Show your working.",
+  "answer": [
+   "250 / 16 = ==15 remainder 10==.",
+   "15 = F and 10 = A, so 250 = ==FA== hex."
+  ],
+  "sources": [
+   "DR 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Calculate",
+  "marks": 3,
+  "question": "Calculate the hexadecimal equivalent of the denary number 1000. Show your working.",
+  "answer": [
+   "1000 / 256 = ==3 remainder 232== (3 in the 256s column).",
+   "232 / 16 = ==14 remainder 8==; 14 = E.",
+   "1000 = ==3E8== hex (check: 3 x 256 + 14 x 16 + 8 = 768 + 224 + 8 = 1000)."
+  ],
+  "answer_note": "Alternative: 1000 = 0011 1110 1000 in binary, grouped into nibbles = 3E8. Award full marks for any valid method with working.",
+  "sources": [
+   "DR 11",
+   "DR 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the hexadecimal equivalent of the binary number 1101 0111. Show your working.",
+  "answer": [
+   "1st nibble ==1101 = D==; 2nd nibble ==0111 = 7==.",
+   "1101 0111 = ==D7==."
+  ],
+  "sources": [
+   "DR 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the hexadecimal and the denary values of the binary number 0011 1001.",
+  "answer": [
+   "0011 = 3 and 1001 = 9, so the hex value is ==39==.",
+   "In denary: 32 + 16 + 8 + 1 = ==57== (or 3 x 16 + 9 = 57)."
+  ],
+  "answer_note": "DR 10 writes \"0011 1001 = 39\": the 39 there is hexadecimal, not denary 39.",
+  "sources": [
+   "DR 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the hexadecimal equivalent of the 16-bit binary number 1010 1111 0011 1100. Show your working.",
+  "answer": [
+   "Split into nibbles: ==1010 = A==, ==1111 = F==, ==0011 = 3==, ==1100 = C==.",
+   "Result: ==AF3C==."
+  ],
+  "sources": [
+   "DR 9-10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the hexadecimal equivalent of the binary number 101101. Show your working.",
+  "answer": [
+   "==Pad with leading zeros== to a multiple of 4 bits: 0010 1101.",
+   "0010 = 2, 1101 = D, so 101101 = ==2D==."
+  ],
+  "answer_note": "Grouping must start from the right (LSB); grouping from the left (1011 01..) is a common error.",
+  "sources": [
+   "DR 9-10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the 8-bit binary equivalent of the hexadecimal number 7E.",
+  "answer": [
+   "7 = ==0111==, E (14) = ==1110==.",
+   "7E = ==0111 1110==."
+  ],
+  "sources": [
+   "DR 9-10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the 16-bit binary equivalent of the hexadecimal number 3A9F.",
+  "answer": [
+   "3 = 0011, ==A = 1010==, 9 = 1001, ==F = 1111==.",
+   "3A9F = ==0011 1010 1001 1111==."
+  ],
+  "sources": [
+   "DR 9-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the 8-bit two's complement representation of the denary number -37. Show your working.",
+  "answer": [
+   "Start with the MSB ==-128== and add positive place values to reach -37: -128 + 64 + 16 + 8 + 2 + 1 = -37.",
+   "-37 = ==1101 1011==."
+  ],
+  "answer_note": "Method 2 (DR 18): 37 = 0010 0101; keep bits up to and including the first 1 from the right, flip the rest: 1101 1011.",
+  "sources": [
+   "DR 17-18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the 8-bit two's complement representation of the denary number -100. Show your working.",
+  "answer": [
+   "+100 = 0110 0100; ==flip all bits after the first 1== (from the right): ==1001 1100==.",
+   "Check: ==-128== + 16 + 8 + 4 = -100."
+  ],
+  "sources": [
+   "DR 17-18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Calculate",
+  "marks": 1,
+  "question": "Calculate the 8-bit two's complement representation of -1.",
+  "answer": [
+   "==1111 1111== (-128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 = -1)."
+  ],
+  "sources": [
+   "DR 16-17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "The 8-bit binary number 1110 0110 is stored in two's complement. Calculate its denary value.",
+  "answer": [
+   "MSB is 1 so it is ==negative==: ==-128== + 64 + 32 + 4 + 2.",
+   "= ==-26==."
+  ],
+  "sources": [
+   "DR 16-17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "The 8-bit binary number 1011 0101 is stored in two's complement. Calculate its denary value.",
+  "answer": [
+   "==-128== + 32 + 16 + 4 + 1.",
+   "= ==-75==."
+  ],
+  "sources": [
+   "DR 16-17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Calculate",
+  "marks": 1,
+  "question": "Calculate the denary value of the two's complement number 0101 1010.",
+  "answer": [
+   "MSB is 0 so it is ==positive==: 64 + 16 + 8 + 2 = ==90==."
+  ],
+  "sources": [
+   "DR 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Calculate",
+  "marks": 1,
+  "question": "Calculate the minimum number of bits needed to store unsigned integers from 0 to 300.",
+  "answer": [
+   "8 bits only reach 255 (2^8 = 256 values), so ==9 bits== are needed (2^9 = 512 values, 0 to 511)."
+  ],
+  "sources": [
+   "DR 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Calculate",
+  "marks": 3,
+  "question": "A web page uses the HTML colour code #0040FF. Each pair of hex digits gives the amount of red, green and blue. Calculate the 24-bit binary value of the colour code and the denary amounts of red, green and blue.",
+  "answer": [
+   "Binary: 00 = ==0000 0000==, 40 = ==0100 0000==, FF = ==1111 1111== -> 000000000100000011111111.",
+   "Red = 00 = ==0==; green = 40 = 4 x 16 = ==64==.",
+   "Blue = FF = 15 x 16 + 15 = ==255== (a strong blue)."
+  ],
+  "sources": [
+   "DR 8",
+   "IMG 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Calculate",
+  "marks": 3,
+  "question": "A pixel has red = 255, green = 103 and blue = 204. Calculate the six-digit hexadecimal colour code for this pixel.",
+  "answer": [
+   "Red 255 = 15 x 16 + 15 = ==FF==.",
+   "Green 103 = 6 x 16 + 7 = ==67==; blue 204 = 12 x 16 + 12 = ==CC==.",
+   "Colour code ==#FF67CC== (binary 11111111 01100111 11001100)."
+  ],
+  "sources": [
+   "IMG 5",
+   "DR 8",
+   "DR 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "The bit pattern 1000 0000 is stored in a register. Deduce its denary value if it is interpreted (a) as an unsigned integer and (b) as an 8-bit two's complement integer.",
+  "answer": [
+   "(a) Unsigned: MSB = +128, so the value is ==128==.",
+   "(b) Two's complement: MSB = ==-128==, so the value is ==-128== (the smallest 8-bit two's complement value)."
+  ],
+  "answer_note": "The same bits mean different values depending on the encoding used to interpret them.",
+  "sources": [
+   "DR 15-17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "A designer sets a text colour of #FF0000. Deduce the colour and explain your answer using the hexadecimal values.",
+  "answer": [
+   "Red = ==FF = 255== (maximum), green = 00 = 0, blue = 00 = 0.",
+   "Only red is at full intensity, so the colour is ==pure red==."
+  ],
+  "sources": [
+   "DR 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why hexadecimal is often used instead of binary to write values such as HTML colour codes.",
+  "answer": [
+   "A hex code is ==much shorter== (#0040FF is 6 digits instead of 24 bits), so it is ==easier for humans to read and remember==.",
+   "Fewer digits means ==fewer errors== when typing or copying the value.",
+   "It ==converts directly to binary== because each ==hex digit = 4 bits==, so it is a convenient shorthand for the binary the computer stores."
+  ],
+  "answer_note": "The slide (DR 8) only asks \"Which is easier to understand?\" next to #0040FF and its 24-bit binary; the reasons are standard IB answers.",
+  "sources": [
+   "DR 8-10"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.2.1",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why increasing the number of bits used to store an integer increases the range of values that can be stored.",
+  "answer": [
+   "Each extra bit ==doubles the number of combinations== (n bits give ==2^n values==).",
+   "So more bits give a ==larger maximum value== (8 bits: 0-255; 16 bits: 0-65,535), because the ==number of bits determines the range== of values."
+  ],
+  "sources": [
+   "DR 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term pixel.",
+  "answer": [
+   "Short for ==picture element==: the ==smallest identifiable component== of a bitmap image (or display), defined by its ==position== in the bitmap matrix and its ==colour==."
+  ],
+  "sources": [
+   "IMG 3",
+   "IMG 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term bitmap image.",
+  "answer": [
+   "A digital image made of a ==grid (two-dimensional matrix) of pixels==, ...",
+   "... each pixel holding a ==specific colour value== (stored in binary)."
+  ],
+  "sources": [
+   "IMG 3",
+   "IMG 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term colour depth.",
+  "answer": [
+   "The ==number of bits== used to represent the ==colour of a single pixel== (also called bit depth).",
+   "It determines the ==range of colours== that can be represented (n bits give 2^n colours)."
+  ],
+  "sources": [
+   "IMG 4",
+   "IMG 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term image resolution.",
+  "answer": [
+   "The ==number of pixels== in an image, usually given as ==width x height== in pixels."
+  ],
+  "sources": [
+   "IMG 7",
+   "IMG 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term metadata in the context of a bitmap image file.",
+  "answer": [
+   "==Data about the data==: information describing the image file, ...",
+   "... such as its ==dimensions/resolution==, ==colour depth== (coding scheme), creation date, author or camera settings, stored in the file ==header==."
+  ],
+  "sources": [
+   "IMG 8",
+   "IMG 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term sampling in the context of digital audio.",
+  "answer": [
+   "Converting an ==analogue== audio signal into a ==digital== signal ...",
+   "... by ==measuring the amplitude== of the sound wave at ==regular intervals==; each measurement is stored as a ==binary number==."
+  ],
+  "sources": [
+   "IMG 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term sampling rate.",
+  "answer": [
+   "The ==number of samples taken per second== (when the amplitude is measured).",
+   "Measured in ==Hertz (Hz)==."
+  ],
+  "sources": [
+   "IMG 16",
+   "IMG 20"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term sampling resolution.",
+  "answer": [
+   "The ==number of bits== used to store each ==amplitude value== (sample)."
+  ],
+  "sources": [
+   "IMG 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term quantisation error.",
+  "answer": [
+   "The ==difference between the analogue signal== and the ==closest available digital value== ...",
+   "... at each ==sampling instant== (caused by the approximation made by the ADC)."
+  ],
+  "sources": [
+   "IMG 16-17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term frame rate.",
+  "answer": [
+   "The ==number of frames== (still images) ==displayed per second==."
+  ],
+  "sources": [
+   "VID 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "State",
+  "marks": 2,
+  "question": "State the number of bits in a nibble and in a byte.",
+  "answer": [
+   "A ==nibble== = ==4 bits==.",
+   "A ==byte== = ==8 bits==."
+  ],
+  "sources": [
+   "IMG 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "State",
+  "marks": 2,
+  "question": "State two standardised binary encoding schemes used to store characters and strings.",
+  "answer": [
+   "==ASCII==.",
+   "==Unicode== (e.g. UTF-8, UTF-16, UTF-32)."
+  ],
+  "sources": [
+   "ASCII 4-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "State",
+  "marks": 2,
+  "question": "Apart from unsigned and two's complement representation, state two other methods of encoding integers.",
+  "answer": [
+   "==Sign and magnitude==.",
+   "==One's complement==.",
+   "==Binary coded decimal (BCD)==.",
+   "==Excess-N==."
+  ],
+  "answer_note": "Any two. The slide notes these are not as efficient as two's complement.",
+  "sources": [
+   "ASCII 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "State",
+  "marks": 2,
+  "question": "State Nyquist's theorem.",
+  "answer": [
+   "Sampling must be done at a frequency ==at least twice== ...",
+   "... the ==highest frequency== in the sample."
+  ],
+  "sources": [
+   "IMG 20"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "State",
+  "marks": 3,
+  "question": "State three components that are stored together inside a video container format such as MP4.",
+  "answer": [
+   "==Frames== (visual data).",
+   "==Audio tracks==.",
+   "==Metadata==.",
+   "==Subtitles and closed captions==."
+  ],
+  "answer_note": "Any three. Container formats named on the slide: MP4, MKV, AVI.",
+  "sources": [
+   "VID 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the role of an analogue-to-digital converter (ADC) when recording sound.",
+  "answer": [
+   "It ==samples== the analogue signal from the microphone, measuring its ==amplitude== at regular intervals ...",
+   "... and ==converts== each measurement to a ==binary value== (an ==approximation== of the analogue value)."
+  ],
+  "sources": [
+   "IMG 15-16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline why it was important to develop standardised schemes for storing characters.",
+  "answer": [
+   "So that every computer uses the ==same binary code for the same character==, ...",
+   "... so text created on one device/program is ==displayed and read correctly== on another (==interoperability== / data exchange)."
+  ],
+  "answer_note": "The slide (ASCII 4) asks this question but does not give the answer; this is the standard answer.",
+  "sources": [
+   "ASCII 4"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how a frame of video is displayed and why the stored resolution matters.",
+  "answer": [
+   "Each frame is displayed ==line by line==; the resolution is the ==number of lines per frame== and the ==number of pixels per line==.",
+   "There must be ==compatibility between the resolution of the stored image and the resolution of the display screen==, otherwise the frame cannot be shown correctly (it must be scaled)."
+  ],
+  "answer_note": "\"It must be scaled\" is an illustration not on the slide.",
+  "sources": [
+   "VID 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how a bitmap image is stored in binary.",
+  "answer": [
+   "The image is a ==two-dimensional matrix (grid) of pixels==.",
+   "Each pixel's ==colour is stored as a binary number==; the number of bits per pixel is the ==colour depth==.",
+   "e.g. with 1 bit per pixel 1 = black, 0 = white; with ==24 bits== (TrueColor) ==8 bits each== store the amount of ==red, green and blue==.",
+   "The file also has a ==header (metadata)== that defines the ==resolution== and the ==coding scheme== for the pixel colours."
+  ],
+  "sources": [
+   "IMG 3-5",
+   "IMG 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how sound is converted into a form that can be stored on a computer.",
+  "answer": [
+   "Sound (analogue, a continuous signal) is captured by a ==microphone==, which converts the sound waves into an ==electrical signal==.",
+   "An ==analogue-to-digital converter (ADC)== ==samples== the ==amplitude== of the wave at ==regular intervals== (the sampling rate).",
+   "Each sample is ==approximated== to the nearest level and stored as a ==binary number== using a fixed number of bits (==sampling resolution==).",
+   "The sequence of binary samples is stored as the digital audio file."
+  ],
+  "answer_note": "IMG 15 says the microphone converts sound waves \"into a digital signal\"; strictly the microphone produces an analogue electrical signal, which the ADC (IMG 16) then converts to digital.",
+  "sources": [
+   "IMG 15-17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how a video is stored in binary.",
+  "answer": [
+   "A video is stored as a ==succession of still bitmap images (frames)==, each made of pixels stored in binary.",
+   "The ==frame rate== is the number of frames displayed per second; ==resolution== is lines per frame and pixels per line.",
+   "Frames, ==audio tracks==, ==metadata== and ==subtitles== are stored together in a ==container format== (e.g. MP4, MKV)."
+  ],
+  "sources": [
+   "VID 3-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe how a string such as \"Cat\" is stored in binary.",
+  "answer": [
+   "A string is stored as a ==sequence of characters==, ...",
+   "... each character stored as its ==binary code== from a standard ==encoding scheme== (ASCII/Unicode), e.g. C = 67 = 01000011, a = 97 = 01100001, t = 116 = 01110100."
+  ],
+  "answer_note": "Not on the slides: the ASCII code values (C = 67 etc.).",
+  "sources": [
+   "ASCII 4"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between ASCII and Unicode.",
+  "answer": [
+   "==ASCII== uses ==7 bits== to encode ==128 characters==, whereas ==Unicode== can represent characters from ==all writing systems==.",
+   "ASCII is ==fixed-length== (one byte per character), whereas Unicode uses ==variable-width== encodings (==UTF-8: 1 to 4 bytes== per character).",
+   "ASCII covers only English letters, digits, punctuation and control codes, whereas Unicode also covers other alphabets, symbols and emoji.",
+   "Unicode text takes ==more storage== per non-English character, whereas ASCII text is compact but limited."
+  ],
+  "answer_note": "The A1REV mark scheme gives the 7-bit/128 characters and UTF-8 1-4 bytes points; the other contrasts are standard knowledge, not on the slides.",
+  "sources": [
+   "A1REV",
+   "ASCII 4-5"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between the UTF-8, UTF-16 and UTF-32 encodings of Unicode.",
+  "answer": [
+   "==UTF-8== uses ==1 to 4 bytes== per character; the first 128 codes are the ==same as ASCII==, so English text uses 1 byte per character.",
+   "==UTF-16== uses ==2 or 4 bytes== per character.",
+   "==UTF-32== uses a ==fixed 4 bytes== per character, so it is simple to index but uses the most storage."
+  ],
+  "answer_note": "The slide sets this as a research task (ASCII 5). UTF-8 1-4 bytes is in the A1REV mark scheme; the rest is standard knowledge. UTF-8 is the preferred (most widely used) encoding because it is ASCII-compatible and space-efficient.",
+  "sources": [
+   "ASCII 5",
+   "A1REV"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between image resolution and screen resolution.",
+  "answer": [
+   "==Image resolution== is the ==number of pixels in an image==, ...",
+   "... whereas ==screen resolution== is ==how many pixels a screen can display==."
+  ],
+  "sources": [
+   "IMG 6-7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between sampling rate and sampling resolution.",
+  "answer": [
+   "==Sampling rate== is ==how often== the amplitude is measured (==samples per second==, Hz), ...",
+   "... whereas ==sampling resolution== is ==how many bits== are used to store ==each amplitude value==."
+  ],
+  "sources": [
+   "IMG 17",
+   "IMG 20"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between analogue and digital audio signals.",
+  "answer": [
+   "An ==analogue== signal is ==continuous== (variations of air pressure, any value at any time), ...",
+   "... whereas a ==digital== signal is a series of ==discrete samples stored as binary== numbers (limited set of values at regular intervals)."
+  ],
+  "sources": [
+   "IMG 15-16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between spatial redundancy and temporal redundancy in video compression.",
+  "answer": [
+   "==Spatial redundancy==: a sequence of pixels ==within a single frame== have the ==same value==, ...",
+   "... whereas ==temporal redundancy==: pixels in ==two frames== have the same value ==in the same location==, so only the ==differences between adjacent frames== need recording."
+  ],
+  "sources": [
+   "VID 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between unsigned integer representation and two's complement representation.",
+  "answer": [
+   "==Unsigned== uses ==all bits for the magnitude==, whereas ==two's complement== gives the ==MSB a negative value== (it acts as the sign).",
+   "Unsigned stores ==only non-negative== values, whereas two's complement stores ==both positive and negative== values.",
+   "For 8 bits unsigned ranges ==0 to 255==, whereas two's complement ranges ==-128 to +127== (the same number of values, 256)."
+  ],
+  "sources": [
+   "ASCII 2",
+   "DR 15-19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the number of different colours that can be represented with a colour depth of (a) 1 bit, (b) 8 bits and (c) 24 bits.",
+  "answer": [
+   "Number of colours = ==2^(colour depth)==.",
+   "(a) 2^1 = ==2== (e.g. black and white); (b) 2^8 = ==256==; (c) 2^24 = ==16,777,216==."
+  ],
+  "sources": [
+   "IMG 4-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Calculate",
+  "marks": 1,
+  "question": "An image uses 200 different colours. Calculate the minimum colour depth needed.",
+  "answer": [
+   "2^7 = 128 is too few and 2^8 = 256 is enough, so ==8 bits== per pixel."
+  ],
+  "sources": [
+   "IMG 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Calculate",
+  "marks": 3,
+  "question": "A bitmap is needed to fill a laptop screen with a resolution of 1366 x 768 pixels and a colour depth of 24 bits. Calculate the file size in bytes and in kilobytes, ignoring the header.",
+  "answer": [
+   "Bits = ==width x height x colour depth== = 1366 x 768 x 24 = ==25,178,112 bits==.",
+   "Bytes = 25,178,112 / ==8== = ==3,147,264 bytes==.",
+   "KB = 3,147,264 / ==1024== = ==3073.5 KB== (about ==3 MB==: 3073.5 / 1024)."
+  ],
+  "answer_note": "The slides (IMG 9-11) follow IB in using 1 KB = 1024 bytes and 1 MB = 1024 x 1024 bytes (strictly KiB/MiB).",
+  "sources": [
+   "IMG 9-10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Calculate",
+  "marks": 3,
+  "question": "Calculate the file size, in kilobytes, of an 800 x 600 pixel bitmap image with a colour depth of 8 bits. Ignore the header.",
+  "answer": [
+   "800 x 600 x 8 = ==3,840,000 bits==.",
+   "/ 8 = ==480,000 bytes==.",
+   "/ 1024 = ==468.75 KB==."
+  ],
+  "answer_note": "The slides (IMG 9-11) follow IB in using 1 KB = 1024 bytes and 1 MB = 1024 x 1024 bytes (strictly KiB/MiB).",
+  "sources": [
+   "IMG 9-10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Calculate",
+  "marks": 3,
+  "question": "A photograph is 1920 x 1080 pixels with 24-bit colour. Calculate its uncompressed file size in megabytes, ignoring the header.",
+  "answer": [
+   "1920 x 1080 x 24 = ==49,766,400 bits== = 49,766,400 / 8 = ==6,220,800 bytes==.",
+   "6,220,800 / 1024 = ==6075 KB==.",
+   "6075 / 1024 = approximately ==5.93 MB==."
+  ],
+  "answer_note": "The slides (IMG 9-11) follow IB in using 1 KB = 1024 bytes and 1 MB = 1024 x 1024 bytes (strictly KiB/MiB). Using 1 MB = 1,000,000 bytes gives 6.22 MB; accept either if the units are stated.",
+  "sources": [
+   "IMG 9-10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "A black-and-white icon is 100 x 100 pixels and uses 1 bit per pixel. Calculate its size in bytes.",
+  "answer": [
+   "100 x 100 x 1 = ==10,000 bits==.",
+   "10,000 / 8 = ==1250 bytes== (about 1.22 KB)."
+  ],
+  "sources": [
+   "IMG 4",
+   "IMG 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "An uncompressed bitmap image of 640 x 480 pixels has a file size of 900 KB (ignore the header). Calculate its colour depth.",
+  "answer": [
+   "Total bits = 900 x 1024 x 8 = ==7,372,800 bits==; number of pixels = 640 x 480 = ==307,200==.",
+   "Colour depth = 7,372,800 / 307,200 = ==24 bits per pixel==."
+  ],
+  "answer_note": "The slides (IMG 9-11) follow IB in using 1 KB = 1024 bytes and 1 MB = 1024 x 1024 bytes (strictly KiB/MiB).",
+  "sources": [
+   "IMG 9-10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Calculate",
+  "marks": 3,
+  "question": "A song is recorded in stereo (2 channels) for 60 seconds with a sampling rate of 44,100 Hz and a sampling resolution of 16 bits. Calculate the file size in megabytes.",
+  "answer": [
+   "File size = ==sampling rate x sampling resolution x channels x duration== = 44,100 x 16 x 2 x 60 = ==84,672,000 bits==.",
+   "/ 8 = ==10,584,000 bytes==.",
+   "/ 1024 / 1024 = approximately ==10.09 MB==."
+  ],
+  "answer_note": "Not on the slides: the slides define sampling rate and sampling resolution but do not give the file-size formula; it follows from them (samples per second x bits per sample x seconds x channels). The slides (IMG 9-11) follow IB in using 1 KB = 1024 bytes and 1 MB = 1024 x 1024 bytes (strictly KiB/MiB).",
+  "sources": [
+   "IMG 16-17",
+   "IMG 20",
+   "IMG 10"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Calculate",
+  "marks": 3,
+  "question": "A 3-minute mono voice recording uses a sampling rate of 8,000 Hz and a sampling resolution of 8 bits. Calculate its file size in kilobytes.",
+  "answer": [
+   "8,000 x 8 x 1 x ==180 s== = ==11,520,000 bits==.",
+   "/ 8 = ==1,440,000 bytes==.",
+   "/ 1024 = ==1406.25 KB== (about 1.37 MB)."
+  ],
+  "answer_note": "The file-size formula is not on the slides (see the stereo song question). The slides (IMG 9-11) follow IB in using 1 KB = 1024 bytes and 1 MB = 1024 x 1024 bytes (strictly KiB/MiB).",
+  "sources": [
+   "IMG 16-17",
+   "IMG 20"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the number of amplitude levels that can be represented with a sampling resolution of (a) 3 bits and (b) 16 bits.",
+  "answer": [
+   "(a) 2^3 = ==8 levels== (000 to 111).",
+   "(b) 2^16 = ==65,536 levels==."
+  ],
+  "sources": [
+   "IMG 17-18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "A sound contains frequencies up to 20 kHz. Using Nyquist's theorem, calculate the minimum sampling rate needed.",
+  "answer": [
+   "==At least twice the highest frequency==: 2 x 20 kHz.",
+   "= ==40 kHz== (40,000 samples per second)."
+  ],
+  "sources": [
+   "IMG 20"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "A sound wave is sampled 7 times using a sampling resolution of 3 bits. The amplitude levels measured are 0, 3, 4, 1, 4, 6, 3. State the binary values stored and calculate the total number of bits needed.",
+  "answer": [
+   "Binary values: ==000 011 100 001 100 110 011==.",
+   "7 samples x 3 bits = ==21 bits==."
+  ],
+  "sources": [
+   "IMG 18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Calculate",
+  "marks": 3,
+  "question": "Calculate the uncompressed size of 10 seconds of full HD video (1920 x 1080 pixels, 24-bit colour) at 30 frames per second. Ignore audio.",
+  "answer": [
+   "One frame = 1920 x 1080 x 24 bits = 1920 x 1080 x ==3 bytes== = ==6,220,800 bytes==.",
+   "Frames = ==30 fps x 10 s = 300 frames==; 6,220,800 x 300 = ==1,866,240,000 bytes==.",
+   "= approximately ==1.87 GB== (1.74 GB if 1 GB = 1024^3 bytes)."
+  ],
+  "answer_note": "The A1REV mark scheme quotes \"1.86 GB for 10 seconds of full HD video at 30 fps\" (1,866,240,000 bytes, truncated). The video file-size method (frame size x frame rate x time) is not written on the slides but follows from VID 4 (a video is a succession of bitmap frames).",
+  "sources": [
+   "VID 4-5",
+   "IMG 9",
+   "A1REV"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Calculate",
+  "marks": 3,
+  "question": "A 1-minute video clip is 1280 x 720 pixels, uses 24-bit colour and runs at 25 frames per second. Calculate its uncompressed size in gigabytes, ignoring audio.",
+  "answer": [
+   "One frame = 1280 x 720 x 3 bytes = ==2,764,800 bytes==.",
+   "Frames = 25 x 60 = ==1500==; total = 2,764,800 x 1500 = ==4,147,200,000 bytes==.",
+   "/ 1024^3 = approximately ==3.86 GB== (4.15 GB using 1 GB = 10^9 bytes)."
+  ],
+  "answer_note": "The video file-size method is not written on the slides (see the full HD question). The slides (IMG 9-11) follow IB in using 1 KB = 1024 bytes and 1 MB = 1024 x 1024 bytes (strictly KiB/MiB).",
+  "sources": [
+   "VID 4-5",
+   "IMG 9-11"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "A text message of 160 characters is stored using 7-bit ASCII. Calculate its size in bits, and its size in bytes if each character is stored in one byte.",
+  "answer": [
+   "7-bit: 160 x 7 = ==1120 bits==.",
+   "One byte per character: ==160 bytes== (1280 bits)."
+  ],
+  "sources": [
+   "A1REV",
+   "IMG 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "The same 160-character English message is stored in UTF-8 and in UTF-32. Calculate the storage needed for each.",
+  "answer": [
+   "==UTF-8==: English characters use ==1 byte== each, so ==160 bytes==.",
+   "==UTF-32==: ==4 bytes== per character, so ==640 bytes==."
+  ],
+  "answer_note": "UTF-32 = 4 bytes per character is not on the slides.",
+  "sources": [
+   "A1REV",
+   "ASCII 5"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "The ASCII code for \"A\" is 65. Deduce the 7-bit binary code for \"C\".",
+  "answer": [
+   "Letters are coded in ==sequence==, so \"C\" = 65 + 2 = ==67==.",
+   "67 = 64 + 2 + 1 = ==1000011==."
+  ],
+  "answer_note": "Not on the slides: that ASCII codes for letters are consecutive (A = 65, B = 66, C = 67 ...).",
+  "sources": [
+   "A1REV",
+   "DR 5-6"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Explain",
+  "marks": 6,
+  "question": "Explain how integers are represented in binary using both unsigned and two's complement encoding methods.",
+  "answer": [
+   "Integers are represented as ==fixed-width binary numbers== (a constant number of bits).",
+   "==Unsigned== representation uses ==all bits to represent the magnitude== of the number (non-negative values only).",
+   "The ==maximum unsigned value== for n bits is ==2^n - 1== (e.g. 255 for 8 bits).",
+   "==Two's complement== uses the ==most significant bit as the sign bit== (it has a negative place value).",
+   "A ==negative number== is formed by ==inverting the bits== of the positive value ==and adding one== (or flipping all bits after the first 1 from the right).",
+   "Example: a ==4-bit== two's complement number represents values from ==-8 to 7==; e.g. 8-bit -37 = 1101 1011."
+  ],
+  "answer_note": "A1REV mark scheme, [1] per point up to [6].",
+  "sources": [
+   "A1REV",
+   "ASCII 2",
+   "DR 15-19"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how characters and strings are encoded into binary using ASCII and Unicode.",
+  "answer": [
+   "==ASCII== uses ==7 bits== to encode ==128 unique characters== (e.g. A = 65 = 1000001).",
+   "==Unicode== can represent characters from ==all writing systems== using ==variable-width encodings==.",
+   "==UTF-8== encoding uses from ==one to four bytes per character==.",
+   "Example: \"A\" is 0100 0001 in both ASCII and UTF-8, whereas the Greek \"α\" needs two bytes in UTF-8 (11001110 10110001); a string is stored as the ==sequence== of its characters' codes."
+  ],
+  "answer_note": "A1REV mark scheme, [1] per point up to [4]. The example code values are not on the slides.",
+  "sources": [
+   "A1REV",
+   "ASCII 4-5"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why Unicode was needed in addition to ASCII.",
+  "answer": [
+   "ASCII uses ==7 bits==, so it can only encode ==128 characters== (English letters, digits, punctuation, control codes).",
+   "This is ==not enough== for the characters of ==other writing systems== (e.g. Chinese, Arabic, Greek) or symbols, so text in other languages could not be stored or exchanged in a standard way.",
+   "==Unicode== can represent characters from ==all writing systems== using ==variable-width encodings== (UTF-8 1-4 bytes), while UTF-8 stays ==compatible with ASCII==."
+  ],
+  "answer_note": "The 7-bit/128 characters and \"all writing systems\" points are from the A1REV mark scheme; the examples and ASCII compatibility are standard knowledge.",
+  "sources": [
+   "A1REV",
+   "ASCII 4-5"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain the impact of binary encoding on data storage and retrieval.",
+  "answer": [
+   "Everything is stored with a ==fixed number of bits==, so the ==number of bits determines the range/precision== of what can be stored (e.g. 8 bits = 256 values or colours).",
+   "Using ==more bits== (larger colour depth or sampling resolution) gives ==higher quality/accuracy== but ==larger file sizes==, needing more storage and longer transfer times.",
+   "Data must be ==retrieved using the same encoding scheme== it was stored with, because the same bits mean different things in different schemes (e.g. 1000 0000 = 128 unsigned but -128 in two's complement).",
+   "That is why files store ==metadata/headers== (resolution, coding scheme) and use ==standard encodings== (ASCII/Unicode) so data can be decoded correctly."
+  ],
+  "sources": [
+   "DR 15-17",
+   "IMG 4",
+   "IMG 8",
+   "IMG 17",
+   "ASCII 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how 24-bit colour depth allows a pixel to show about 16.7 million colours.",
+  "answer": [
+   "The 24 bits are split into ==8 bits for red==, ==8 for green== and ==8 for blue== (an amount of each colour).",
+   "Each 8-bit value gives ==256 levels== (0-255) of that colour, which are ==combined== to make other colours.",
+   "So there are ==2^24 = 16,777,216== possible colours (\"TrueColor\")."
+  ],
+  "sources": [
+   "IMG 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain the effect of increasing the colour depth of a bitmap image.",
+  "answer": [
+   "Each extra bit ==doubles the number of colours== available (2^n colours for n bits).",
+   "So colours can be represented ==more accurately==/with finer shades, giving ==higher image quality==.",
+   "But each pixel needs ==more bits==, so the ==file size increases== (file size = width x height x colour depth).",
+   "Larger files need ==more storage== and take ==longer to transmit/load==."
+  ],
+  "sources": [
+   "IMG 4-5",
+   "IMG 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain the effect of increasing the resolution of a bitmap image.",
+  "answer": [
+   "Higher resolution means ==more pixels== in the image, ...",
+   "... so ==finer detail== can be shown (sharper image, less pixelation).",
+   "But there is more pixel data to store, so the ==file size increases== (width x height x colour depth)."
+  ],
+  "sources": [
+   "IMG 7",
+   "IMG 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why the header of a bitmap file is needed.",
+  "answer": [
+   "The header (==metadata==) stores the ==resolution== of the image and the ==coding scheme for pixel colour== (colour depth), ...",
+   "... so the software ==knows how to interpret the binary pixel data== and rebuild the image correctly."
+  ],
+  "sources": [
+   "IMG 8",
+   "IMG 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how increasing the sampling rate affects a digital recording.",
+  "answer": [
+   "More ==samples are taken per second==, ...",
+   "... so the digital wave follows the original sound ==more closely== (more accurate reproduction / higher quality); with too low a rate the reconstructed wave loses detail.",
+   "But more samples must be stored, so the ==file size increases==."
+  ],
+  "sources": [
+   "IMG 20-21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how increasing the sampling resolution affects a digital recording.",
+  "answer": [
+   "More ==bits per sample== give ==more amplitude levels== (3 bits = 8 levels; 16 bits = 65,536 levels).",
+   "So each sample is ==closer to the real amplitude==, reducing ==quantisation error== (more accurate sound).",
+   "But each sample takes more bits, so the ==file size increases==."
+  ],
+  "sources": [
+   "IMG 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why video needs a frame rate of at least 25 frames per second and a screen refresh rate of at least 50 Hz.",
+  "answer": [
+   "At ==25 frames per second== the human eye ==cannot see that the motion is not continuous== (it looks smooth).",
+   "Unless the screen is refreshed ==at least 50 times per second==, the eye notices ==flicker==."
+  ],
+  "sources": [
+   "VID 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how temporal redundancy is used to reduce the file size of a video.",
+  "answer": [
+   "Adjacent frames are usually ==very similar==: many pixels have the ==same value in the same location== in two frames.",
+   "Instead of storing every frame in full, only the ==differences between adjacent frames== are recorded.",
+   "This removes ==duplicated data==, greatly reducing file size, which is important for ==video streaming==."
+  ],
+  "sources": [
+   "VID 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why spatial redundancy alone is unlikely to be an efficient video compression technique.",
+  "answer": [
+   "Spatial redundancy only removes repeated pixels ==within a single frame==, ...",
+   "... but ==one frame is usually very similar to the preceding one==, so far more data is saved by using ==temporal redundancy== (storing differences between frames)."
+  ],
+  "sources": [
+   "VID 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Explain",
+  "marks": 3,
+  "question": "A music streaming service offers a \"high quality\" option. Explain why this option uses more data than the normal option.",
+  "answer": [
+   "High quality uses a ==higher sampling rate== and/or ==higher sampling resolution== (more bits per sample), ...",
+   "... so the sound is ==closer to the original analogue wave== (less quantisation error), ...",
+   "... but more samples and more bits per sample mean ==more bits per second== of audio to transmit, so more data is used."
+  ],
+  "sources": [
+   "IMG 17",
+   "IMG 20-21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "A photographer needs to email a large number of 24-bit, 6000 x 4000 pixel photographs, but the email service limits attachment size. Suggest how the photographer could reduce the file sizes and the effect of each method.",
+  "answer": [
+   "==Reduce the resolution== (fewer pixels), which reduces file size but ==loses detail==.",
+   "==Reduce the colour depth== (fewer bits per pixel), which reduces file size but gives ==fewer colours== / less accurate shades.",
+   "==Compress== the images (e.g. lossy ==JPEG==), which gives much smaller files with minor quality loss acceptable for viewing."
+  ],
+  "sources": [
+   "IMG 4-9",
+   "SEC 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "A podcast of mainly speech is to be streamed to listeners with slow internet connections. Suggest suitable choices of sampling rate, sampling resolution and number of channels, justifying each.",
+  "answer": [
+   "A ==lower sampling rate== (e.g. 16 kHz instead of 44.1 kHz) is acceptable because speech contains mostly ==lower frequencies== (Nyquist: rate at least twice the highest frequency), reducing file size.",
+   "A ==sampling resolution== of about ==16 bits== gives reasonable accuracy; fewer bits would add noticeable ==quantisation error==.",
+   "==Mono (1 channel)== halves the file size compared with stereo, and stereo adds little for a single voice."
+  ],
+  "answer_note": "Not on the slides: the frequency range of speech. Accept any reasoned choices that link quality to file size.",
+  "sources": [
+   "IMG 17",
+   "IMG 20"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.2.2",
+  "command": "Discuss",
+  "marks": 4,
+  "question": "Discuss the advantages and limitations of using binary encoding for video data storage.",
+  "answer": [
+   "Video is represented in a ==structured way== as a ==sequence of still images (frames)== in binary.",
+   "==Colour encoding (e.g. RGB)== defines each pixel's colour in binary.",
+   "Binary encoding makes ==compression and transmission== possible (e.g. H.264, HEVC), using redundancy between frames.",
+   "Limitation: ==storage requirements== are very large uncompressed (e.g. about ==1.86 GB for 10 seconds of full HD video at 30 fps==).",
+   "Limitation: ==large file sizes== and the need for ==significant processing power== for encoding/decoding; conclusion: binary storage works only because compression reduces these costs."
+  ],
+  "answer_note": "A1REV mark scheme, [1] per point up to [4].",
+  "sources": [
+   "A1REV",
+   "VID 3-8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.3",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term logic gate.",
+  "answer": [
+   "An electronic component made of ==transistors== acting as ==electronic switches== ...",
+   "... that takes ==one or more binary inputs== and produces a ==binary output== based on the ==logical operation== it performs."
+  ],
+  "sources": [
+   "LG 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.3",
+  "command": "State",
+  "marks": 1,
+  "question": "State the three basic types of logic gate.",
+  "answer": [
+   "==AND==, ==OR== and ==NOT==."
+  ],
+  "sources": [
+   "LG 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.3",
+  "command": "State",
+  "marks": 2,
+  "question": "State what the inputs and output of a logic gate represent, and what component logic gates are made from.",
+  "answer": [
+   "Inputs and output are ==binary values== (0/1, OFF/ON, false/true).",
+   "Logic gates are made of ==transistors== acting as ==switches== that allow or block the flow of electrical current."
+  ],
+  "sources": [
+   "LG 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.3",
+  "command": "State",
+  "marks": 2,
+  "question": "State two equivalent Boolean expressions for the output X of a NAND gate with inputs A and B.",
+  "answer": [
+   "==X = NOT(A.B)== (A AND B, inverted).",
+   "==X = Ā + B̄== (NOT A OR NOT B)."
+  ],
+  "answer_note": "The second form is De Morgan's law (the name is not on the slides).",
+  "sources": [
+   "LG 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.3",
+  "command": "State",
+  "marks": 2,
+  "question": "State two equivalent Boolean expressions for the output X of a NOR gate with inputs A and B.",
+  "answer": [
+   "==X = NOT(A + B)== (A OR B, inverted).",
+   "==X = Ā.B̄== (NOT A AND NOT B)."
+  ],
+  "answer_note": "The second form is De Morgan's law (the name is not on the slides).",
+  "sources": [
+   "LG 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.3",
+  "command": "State",
+  "marks": 2,
+  "question": "State the Boolean expression for an XOR gate written using only AND, OR and NOT, and the equivalent expression for an XNOR gate.",
+  "answer": [
+   "XOR: ==X = Ā.B + A.B̄== (also written A ⊕ B).",
+   "XNOR: ==X = Ā.B̄ + A.B== (also written NOT(A ⊕ B))."
+  ],
+  "sources": [
+   "LG 5-6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.3",
+  "command": "Identify",
+  "marks": 4,
+  "question": "The truth table shows the outputs P, Q, R and S of four different two-input logic gates. Identify the gate that produces each output.",
+  "context": "| A | B | P | Q | R | S |\n| --- | --- | --- | --- | --- | --- |\n| 0 | 0 | 0 | 1 | 1 | 1 |\n| 0 | 1 | 1 | 0 | 1 | 0 |\n| 1 | 0 | 1 | 0 | 1 | 0 |\n| 1 | 1 | 0 | 0 | 0 | 1 |",
+  "answer": [
+   "==P = XOR== (1 when only one input is 1).",
+   "==Q = NOR== (1 only when all inputs are 0).",
+   "==R = NAND== (0 only when all inputs are 1).",
+   "==S = XNOR== (1 when both inputs are the same)."
+  ],
+  "sources": [
+   "LG 4-6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.3",
+  "command": "Identify",
+  "marks": 1,
+  "question": "A car's interior light must switch on if the driver's door is open or the passenger's door is open (or both). Identify the single logic gate needed.",
+  "answer": [
+   "An ==OR== gate (output ON when ==one or more inputs are ON==)."
+  ],
+  "sources": [
+   "LG 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.3",
+  "command": "Identify",
+  "marks": 1,
+  "question": "A factory press must only operate when the safety guard is closed and the start button is pressed. Identify the single logic gate needed.",
+  "answer": [
+   "An ==AND== gate (output ON only when ==all inputs are ON==)."
+  ],
+  "sources": [
+   "LG 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.3",
+  "command": "Identify",
+  "marks": 1,
+  "question": "A circuit compares two bits and must output 1 only when the bits are different. Identify the single logic gate needed.",
+  "answer": [
+   "An ==XOR== gate (output ON when ==only one== of the inputs is ON, i.e. the inputs differ)."
+  ],
+  "sources": [
+   "LG 5",
+   "A1REV"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.3",
+  "command": "Identify",
+  "marks": 1,
+  "question": "A digital comparator must output 1 only when two input bits are equal. Identify the single logic gate needed.",
+  "answer": [
+   "An ==XNOR== gate (output ON when ==both inputs are the same==)."
+  ],
+  "sources": [
+   "LG 6",
+   "A1REV"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.3",
+  "command": "Identify",
+  "marks": 1,
+  "question": "A warning light must come on only when neither of two sensors detects anything (both inputs are 0). Identify the single logic gate needed.",
+  "answer": [
+   "A ==NOR== gate (output ON only when ==all the inputs are OFF==)."
+  ],
+  "sources": [
+   "LG 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.3",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how logic gates are used to store data.",
+  "answer": [
+   "A simple circuit of logic gates called a ==flip-flop== can ==hold one bit== of data.",
+   "Many flip-flops combined form ==registers, RAM== and other storage devices."
+  ],
+  "sources": [
+   "LG 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.3",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how logic gates allow a CPU to perform arithmetic.",
+  "answer": [
+   "Logic gates are ==connected together into circuits== inside the CPU (the ==ALU==) ...",
+   "... that can ==add, subtract== and perform other operations on ==binary numbers== (e.g. an adder uses XOR for the sum bit and AND for the carry)."
+  ],
+  "answer_note": "Not on the slides: the adder example (XOR for sum, AND for carry). The rest is from LG 3.",
+  "sources": [
+   "LG 3"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.2.3",
+  "command": "Outline",
+  "marks": 3,
+  "question": "Outline three applications of logic gates in computer systems.",
+  "answer": [
+   "The ==ALU==: circuits of gates perform ==arithmetic== (adding binary numbers) and ==logical comparisons==.",
+   "==Memory==: ==flip-flops== built from gates store bits in ==registers and RAM==.",
+   "==Decision making / control==: gates combine conditions, e.g. a ==security/alarm system== or an automatic watering system that switches on only when several conditions are met.",
+   "==Error detection==: XOR gates are used in ==parity checks==."
+  ],
+  "answer_note": "Any three.",
+  "sources": [
+   "LG 3",
+   "LG 9",
+   "A1REV"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.3",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe the function of an AND gate.",
+  "answer": [
+   "The output is ==ON (1) only when all inputs are ON (1)==.",
+   "Boolean expression: ==X = A.B==.",
+   "| A | B | X |\n| --- | --- | --- |\n| 0 | 0 | 0 |\n| 0 | 1 | 0 |\n| 1 | 0 | 0 |\n| 1 | 1 | 1 |"
+  ],
+  "answer_note": "Award [1] for the function and [1] for a correct truth table or Boolean expression.",
+  "sources": [
+   "LG 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.3",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe the function of an OR gate.",
+  "answer": [
+   "The output is ==ON (1) when one or more inputs are ON (1)==.",
+   "Boolean expression: ==X = A + B==.",
+   "| A | B | X |\n| --- | --- | --- |\n| 0 | 0 | 0 |\n| 0 | 1 | 1 |\n| 1 | 0 | 1 |\n| 1 | 1 | 1 |"
+  ],
+  "answer_note": "Award [1] for the function and [1] for a correct truth table or Boolean expression.",
+  "sources": [
+   "LG 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.3",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe the function of a NOT gate.",
+  "answer": [
+   "It has ==one input==; the output is the ==inverse of the input== (0 -> 1, 1 -> 0).",
+   "Boolean expression: ==X = Ā== (NOT A).\n\n| A | X |\n| --- | --- |\n| 0 | 1 |\n| 1 | 0 |"
+  ],
+  "sources": [
+   "LG 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.3",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe the function of a NAND gate.",
+  "answer": [
+   "The output is ==OFF (0) only when all inputs are ON (1)== (an AND gate followed by NOT).",
+   "Boolean expression: ==X = NOT(A.B) = Ā + B̄==.",
+   "| A | B | X |\n| --- | --- | --- |\n| 0 | 0 | 1 |\n| 0 | 1 | 1 |\n| 1 | 0 | 1 |\n| 1 | 1 | 0 |"
+  ],
+  "answer_note": "Award [1] for the function and [1] for a correct truth table or Boolean expression.",
+  "sources": [
+   "LG 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.3",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe the function of a NOR gate.",
+  "answer": [
+   "The output is ==ON (1) only when all the inputs are OFF (0)== (an OR gate followed by NOT).",
+   "Boolean expression: ==X = NOT(A + B) = Ā.B̄==.",
+   "| A | B | X |\n| --- | --- | --- |\n| 0 | 0 | 1 |\n| 0 | 1 | 0 |\n| 1 | 0 | 0 |\n| 1 | 1 | 0 |"
+  ],
+  "answer_note": "Award [1] for the function and [1] for a correct truth table or Boolean expression.",
+  "sources": [
+   "LG 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.3",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe the function of an XOR gate.",
+  "answer": [
+   "The output is ==ON (1) when only one of the inputs is ON== (the inputs are different).",
+   "Boolean expression: ==X = A ⊕ B = Ā.B + A.B̄==.",
+   "| A | B | X |\n| --- | --- | --- |\n| 0 | 0 | 0 |\n| 0 | 1 | 1 |\n| 1 | 0 | 1 |\n| 1 | 1 | 0 |"
+  ],
+  "answer_note": "Award [1] for the function and [1] for a correct truth table or Boolean expression.",
+  "sources": [
+   "LG 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.3",
+  "command": "Describe",
+  "marks": 2,
+  "question": "Describe the function of an XNOR gate.",
+  "answer": [
+   "The output is ==ON (1) when both inputs are the same==.",
+   "Boolean expression: ==X = NOT(A ⊕ B) = Ā.B̄ + A.B==.",
+   "| A | B | X |\n| --- | --- | --- |\n| 0 | 0 | 1 |\n| 0 | 1 | 0 |\n| 1 | 0 | 0 |\n| 1 | 1 | 1 |"
+  ],
+  "answer_note": "Award [1] for the function and [1] for a correct truth table or Boolean expression.",
+  "sources": [
+   "LG 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.3",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the purpose of logic gates in a computer.",
+  "answer": [
+   "Logic gates are built from ==transistors== acting as ==electronic switches== that allow or block current.",
+   "Each takes ==binary inputs== and produces a ==binary output== according to its ==logical operation== (AND, OR, NOT ...).",
+   "Combined, they enable ==basic data processing== functions: decisions, arithmetic and storing data."
+  ],
+  "sources": [
+   "LG 2-3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.3",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the role of logic gates in binary computing.",
+  "answer": [
+   "==Data processing and decision making==: gates check if a condition is ==true or false== and decide which instruction to follow.",
+   "==Arithmetic operations==: inside the CPU (ALU) gates are connected into circuits that ==add, subtract== and perform other operations on binary numbers.",
+   "==Memory storage==: a ==flip-flop== circuit made of gates holds ==one bit==; many combined form ==registers and RAM==."
+  ],
+  "sources": [
+   "LG 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.3",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how XOR and XNOR gates function differently from basic AND and OR gates.",
+  "answer": [
+   "The ==XOR== gate outputs true ==only when the inputs differ==.",
+   "The ==XNOR== gate outputs true ==only when the inputs are the same==.",
+   "In contrast, ==AND== outputs true only when ==all inputs are true== and ==OR== when ==at least one== input is true, so XOR/XNOR test ==equality==, not just combinations of true inputs.",
+   "XOR is used in ==error detection and parity checks==; XNOR is used in ==digital comparator== circuits (e.g. checking data transmission integrity)."
+  ],
+  "answer_note": "A1REV mark scheme: [1] per point up to [4].",
+  "sources": [
+   "A1REV",
+   "LG 4-6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.3",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how the arrangement of transistors in logic gates determines their function.",
+  "answer": [
+   "==Transistors act as switches== in logic gates, allowing or blocking current.",
+   "Transistors are ==arranged in different ways== to create different types of gates (==AND, OR, NOT==).",
+   "The arrangement affects the gate's ==speed and efficiency==, and its ==power consumption and heat generation==; modern transistor technology has improved gate performance."
+  ],
+  "answer_note": "A1REV mark scheme: [1] per point up to [3].",
+  "sources": [
+   "A1REV",
+   "LG 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.3",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between an AND gate and a NAND gate.",
+  "answer": [
+   "An ==AND== gate outputs ==1 only when all inputs are 1==, whereas a ==NAND== gate outputs ==0 only when all inputs are 1==.",
+   "NAND is the ==inverse (NOT) of AND==: for every input combination its output is the opposite."
+  ],
+  "sources": [
+   "LG 4-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.3",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between an OR gate and an XOR gate.",
+  "answer": [
+   "Both output 1 when exactly one input is 1, but an ==OR== gate outputs ==1 when both inputs are 1==, ...",
+   "... whereas an ==XOR== gate outputs ==0 when both inputs are 1== (ON only when ==exactly one== input is ON)."
+  ],
+  "sources": [
+   "LG 4-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.3",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between a NOR gate and an XNOR gate.",
+  "answer": [
+   "A ==NOR== gate outputs 1 ==only when both inputs are 0==, ...",
+   "... whereas an ==XNOR== gate outputs 1 when the inputs are ==the same== (both 0 ==or both 1==)."
+  ],
+  "sources": [
+   "LG 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how an XOR gate can be used to detect an error in a transmitted bit.",
+  "answer": [
+   "An XOR gate outputs 1 ==only when its two inputs are different==.",
+   "The ==bit that was sent== and the ==bit that was received== (or a parity bit recalculated at each end) are fed into the XOR gate.",
+   "If the output is ==1== the bits differ, so an ==error== has occurred; if 0 the bits match."
+  ],
+  "answer_note": "The A1REV mark scheme names \"XOR in error detection and parity checks\"; the detail of how is standard knowledge.",
+  "sources": [
+   "LG 5",
+   "A1REV"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.2.3",
+  "command": "Evaluate",
+  "marks": 6,
+  "question": "Evaluate the role of AND, OR and NOT gates in creating complex decision-making circuits within a computer system.",
+  "answer": [
+   "The ==AND== gate outputs true ==only if all inputs are true==, so it checks that several conditions are all met.",
+   "The ==OR== gate outputs true if ==at least one input is true==, so it checks for any of several conditions.",
+   "The ==NOT== gate ==inverts the input==, so a condition can be negated.",
+   "These gates can be ==combined to process multiple conditions== (any Boolean function can be built from AND, OR and NOT).",
+   "Examples: ==security systems== (alarm if armed AND (door OR window) opened) or ==conditional logic== in programs and control systems (if/else decisions).",
+   "Limitation: complex decisions need ==many gates==, which adds ==cost, power use and delay==, so expressions must be ==simplified== (Boolean algebra / K-maps) and NAND/NOR gates are often used instead.",
+   "Conclusion: AND, OR and NOT are ==sufficient to build any decision-making circuit== and are the basis of computer logic, but efficient designs need ==simplification== to keep circuits small and fast."
+  ],
+  "answer_note": "A1REV mark scheme points 1-6 (gate functions, combining conditions, examples, conditional logic). The limitation in the final point is not on the slides; an Evaluate answer needs one.",
+  "sources": [
+   "A1REV",
+   "LG 2-4"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term truth table.",
+  "answer": [
+   "A table showing the ==output(s)== of a logic circuit or Boolean expression for ==every possible combination of inputs==."
+  ],
+  "answer_note": "The slides use truth tables throughout but do not define the term.",
+  "sources": [
+   "LG 7-9",
+   "LG 11"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "State",
+  "marks": 1,
+  "question": "State the order in which the column labels BC are written along the top of a three-variable Karnaugh map.",
+  "answer": [
+   "==00, 01, 11, 10== (==Gray code==: only one bit changes between neighbouring columns)."
+  ],
+  "sources": [
+   "LG 15-16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Identify",
+  "marks": 2,
+  "question": "A student simplifying a three-variable Karnaugh map draws one group around three adjacent 1s in a row. Identify the error and state how it should be corrected.",
+  "answer": [
+   "Groups must contain a ==power of 2== number of cells (1, 2, 4, 8), so a ==group of 3 is not allowed==.",
+   "Use ==two overlapping groups of 2== (or a group of 4 if possible) to cover the three 1s."
+  ],
+  "sources": [
+   "LG 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how a truth table is used to predict the output of a logic circuit.",
+  "answer": [
+   "List ==every combination of inputs== in binary order (000, 001 ... 111).",
+   "Work through the circuit ==gate by gate==, adding a column for each ==intermediate output==, until the ==final output== is found for each row."
+  ],
+  "sources": [
+   "LG 7-8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of Karnaugh maps.",
+  "answer": [
+   "Karnaugh maps were developed to ==simplify logic expressions/circuits== using simple steps (grouping 1s).",
+   "They ==eliminate the need to memorise all of the Boolean rules==."
+  ],
+  "sources": [
+   "LG 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the relationship between a truth table and a Boolean expression.",
+  "answer": [
+   "A truth table and a Boolean expression describe the ==same logic==: the expression gives the output for each input row.",
+   "Each row with ==output 1== gives a ==product (AND) term== of the inputs, with a ==NOT on any input that is 0== (e.g. row 011 -> Ā.B.C).",
+   "These terms are ==ORed together (sum of products)== to give the expression, e.g. A.B.C + Ā.B.C + A.B̄.C + A.B.C̄; two expressions are ==equivalent if their truth tables are identical==."
+  ],
+  "sources": [
+   "LG 16",
+   "LG 18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the rules for grouping cells in a Karnaugh map.",
+  "answer": [
+   "Only cells containing a ==1== are taken into account.",
+   "Groups must be ==rectangles or squares== containing a ==power of 2== number of cells (1, 2, 4, 8).",
+   "Groups should be ==as large as possible== and ==may overlap==; a single 1 can be a group on its own if it cannot be combined.",
+   "The final expression only includes the variables that ==remain constant within each group== (stay 1 or 0 throughout)."
+  ],
+  "sources": [
+   "LG 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "Calculate the number of rows (excluding the header) needed in a truth table for a circuit with (a) 3 inputs and (b) 4 inputs.",
+  "answer": [
+   "Rows = ==2^n== for n inputs.",
+   "(a) 2^3 = ==8 rows==; (b) 2^4 = ==16 rows==."
+  ],
+  "answer_note": "The 2^n rule is not stated on the slides (they show 2- and 3-input tables).",
+  "sources": [
+   "LG 7",
+   "LG 9"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Construct the truth table for the logic circuit described, and state the logical expression for S.",
+  "context": "Input P goes into a NOT gate. Inputs Q and R go into a NOR gate. The outputs of the NOT gate and the NOR gate go into an OR gate. The output of the OR gate and input R go into an AND gate, whose output is S.",
+  "answer": [
+   "| P | Q | R | NOT P | Q NOR R | NOT P OR (Q NOR R) | S |\n| --- | --- | --- | --- | --- | --- | --- |\n| 0 | 0 | 0 | 1 | 1 | 1 | 0 |\n| 0 | 0 | 1 | 1 | 0 | 1 | 1 |\n| 0 | 1 | 0 | 1 | 0 | 1 | 0 |\n| 0 | 1 | 1 | 1 | 0 | 1 | 1 |\n| 1 | 0 | 0 | 0 | 1 | 1 | 0 |\n| 1 | 0 | 1 | 0 | 0 | 0 | 0 |\n| 1 | 1 | 0 | 0 | 0 | 0 | 0 |\n| 1 | 1 | 1 | 0 | 0 | 0 | 0 |",
+   "==S = (NOT P OR (Q NOR R)) AND R==.",
+   "S = 1 only for P = 0, R = 1 (rows 001 and 011)."
+  ],
+  "answer_note": "Award [1] for every two correct rows (8 rows).",
+  "sources": [
+   "LG 7-8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Construct a truth table for the logic expression (A NAND B) NOR C.",
+  "answer": [
+   "| A | B | C | A NAND B | (A NAND B) NOR C |\n| --- | --- | --- | --- | --- |\n| 0 | 0 | 0 | 1 | 0 |\n| 0 | 0 | 1 | 1 | 0 |\n| 0 | 1 | 0 | 1 | 0 |\n| 0 | 1 | 1 | 1 | 0 |\n| 1 | 0 | 0 | 1 | 0 |\n| 1 | 0 | 1 | 1 | 0 |\n| 1 | 1 | 0 | 0 | 1 |\n| 1 | 1 | 1 | 0 | 0 |",
+   "Output is ==1 only when A = 1, B = 1 and C = 0==."
+  ],
+  "answer_note": "A1REV mark scheme: award [1] for every two correct rows.",
+  "sources": [
+   "A1REV",
+   "LG 5-6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Construct",
+  "marks": 4,
+  "question": "An automatic watering system for plants only activates when it is daytime and either the soil moisture is low or the temperature is high. Construct a truth table for the system.",
+  "answer": [
+   "Three inputs: ==Daytime (A)==, ==Soil moisture low (B)==, ==Temperature high (C)==; output X.",
+   "| A | B | C | B OR C | X |\n| --- | --- | --- | --- | --- |\n| 0 | 0 | 0 | 0 | 0 |\n| 0 | 0 | 1 | 1 | 0 |\n| 0 | 1 | 0 | 1 | 0 |\n| 0 | 1 | 1 | 1 | 0 |\n| 1 | 0 | 0 | 0 | 0 |\n| 1 | 0 | 1 | 1 | 1 |\n| 1 | 1 | 0 | 1 | 1 |\n| 1 | 1 | 1 | 1 | 1 |",
+   "The output is ON when ==A AND (B OR C)==."
+  ],
+  "answer_note": "Award [1] for every two correct rows (8 rows).",
+  "sources": [
+   "LG 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Construct a truth table for X = (A AND B) OR (NOT A AND C).",
+  "answer": [
+   "| A | B | C | A AND B | NOT A AND C | X |\n| --- | --- | --- | --- | --- | --- |\n| 0 | 0 | 0 | 0 | 0 | 0 |\n| 0 | 0 | 1 | 0 | 1 | 1 |\n| 0 | 1 | 0 | 0 | 0 | 0 |\n| 0 | 1 | 1 | 0 | 1 | 1 |\n| 1 | 0 | 0 | 0 | 0 | 0 |\n| 1 | 0 | 1 | 0 | 0 | 0 |\n| 1 | 1 | 0 | 1 | 0 | 1 |\n| 1 | 1 | 1 | 1 | 0 | 1 |",
+   "When ==A = 1 the output follows B==; when ==A = 0 the output follows C==."
+  ],
+  "answer_note": "Award [1] for every two correct rows (8 rows).",
+  "sources": [
+   "LG 4",
+   "LG 7-8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Construct a truth table for X = (A XOR B) AND C.",
+  "answer": [
+   "| A | B | C | A XOR B | X |\n| --- | --- | --- | --- | --- |\n| 0 | 0 | 0 | 0 | 0 |\n| 0 | 0 | 1 | 0 | 0 |\n| 0 | 1 | 0 | 1 | 0 |\n| 0 | 1 | 1 | 1 | 1 |\n| 1 | 0 | 0 | 1 | 0 |\n| 1 | 0 | 1 | 1 | 1 |\n| 1 | 1 | 0 | 0 | 0 |\n| 1 | 1 | 1 | 0 | 0 |",
+   "X = 1 only when ==C = 1 and A and B are different==."
+  ],
+  "answer_note": "Award [1] for every two correct rows (8 rows).",
+  "sources": [
+   "LG 5",
+   "LG 7-8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Construct a truth table for X = (A NOR B) OR (A AND C).",
+  "answer": [
+   "| A | B | C | A NOR B | A AND C | X |\n| --- | --- | --- | --- | --- | --- |\n| 0 | 0 | 0 | 1 | 0 | 1 |\n| 0 | 0 | 1 | 1 | 0 | 1 |\n| 0 | 1 | 0 | 0 | 0 | 0 |\n| 0 | 1 | 1 | 0 | 0 | 0 |\n| 1 | 0 | 0 | 0 | 0 | 0 |\n| 1 | 0 | 1 | 0 | 1 | 1 |\n| 1 | 1 | 0 | 0 | 0 | 0 |\n| 1 | 1 | 1 | 0 | 1 | 1 |",
+   "X = 1 for rows ==000, 001, 101 and 111==."
+  ],
+  "answer_note": "Award [1] for every two correct rows (8 rows).",
+  "sources": [
+   "LG 4",
+   "LG 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Construct a truth table for X = (A XNOR B) OR NOT C.",
+  "answer": [
+   "| A | B | C | A XNOR B | NOT C | X |\n| --- | --- | --- | --- | --- | --- |\n| 0 | 0 | 0 | 1 | 1 | 1 |\n| 0 | 0 | 1 | 1 | 0 | 1 |\n| 0 | 1 | 0 | 0 | 1 | 1 |\n| 0 | 1 | 1 | 0 | 0 | 0 |\n| 1 | 0 | 0 | 0 | 1 | 1 |\n| 1 | 0 | 1 | 0 | 0 | 0 |\n| 1 | 1 | 0 | 1 | 1 | 1 |\n| 1 | 1 | 1 | 1 | 0 | 1 |",
+   "X = 0 only when ==C = 1 and A and B are different== (rows 011 and 101)."
+  ],
+  "answer_note": "Award [1] for every two correct rows (8 rows).",
+  "sources": [
+   "LG 4",
+   "LG 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Construct",
+  "marks": 5,
+  "question": "A security light (L) switches on when it is dark (D) and motion is detected (M), or whenever the manual override switch (S) is on. Construct a truth table for the system and state the Boolean expression for L.",
+  "answer": [
+   "| D | M | S | D AND M | L |\n| --- | --- | --- | --- | --- |\n| 0 | 0 | 0 | 0 | 0 |\n| 0 | 0 | 1 | 0 | 1 |\n| 0 | 1 | 0 | 0 | 0 |\n| 0 | 1 | 1 | 0 | 1 |\n| 1 | 0 | 0 | 0 | 0 |\n| 1 | 0 | 1 | 0 | 1 |\n| 1 | 1 | 0 | 1 | 1 |\n| 1 | 1 | 1 | 1 | 1 |",
+   "==L = (D AND M) OR S== (L = D.M + S)."
+  ],
+  "answer_note": "Award [1] for every two correct rows (8 rows). [1] for the expression.",
+  "sources": [
+   "LG 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Construct",
+  "marks": 5,
+  "question": "A greenhouse window (W) opens when the temperature is high (T) or the humidity is high (H), but never when it is raining (R). Construct a truth table and state the Boolean expression for W.",
+  "answer": [
+   "| T | H | R | T OR H | W |\n| --- | --- | --- | --- | --- |\n| 0 | 0 | 0 | 0 | 0 |\n| 0 | 0 | 1 | 0 | 0 |\n| 0 | 1 | 0 | 1 | 1 |\n| 0 | 1 | 1 | 1 | 0 |\n| 1 | 0 | 0 | 1 | 1 |\n| 1 | 0 | 1 | 1 | 0 |\n| 1 | 1 | 0 | 1 | 1 |\n| 1 | 1 | 1 | 1 | 0 |",
+   "==W = (T OR H) AND NOT R== (W = (T + H).R̄)."
+  ],
+  "answer_note": "Award [1] for every two correct rows (8 rows). [1] for the expression.",
+  "sources": [
+   "LG 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Construct",
+  "marks": 5,
+  "question": "A factory machine (M) runs only when the power is on (P), the safety guard is closed (G) and the emergency stop (E) has not been pressed. Construct a truth table and state the Boolean expression for M.",
+  "answer": [
+   "| P | G | E | M |\n| --- | --- | --- | --- |\n| 0 | 0 | 0 | 0 |\n| 0 | 0 | 1 | 0 |\n| 0 | 1 | 0 | 0 |\n| 0 | 1 | 1 | 0 |\n| 1 | 0 | 0 | 0 |\n| 1 | 0 | 1 | 0 |\n| 1 | 1 | 0 | 1 |\n| 1 | 1 | 1 | 0 |",
+   "==M = P AND G AND NOT E== (M = P.G.Ē); only row ==110== gives M = 1."
+  ],
+  "answer_note": "Award [1] for every two correct rows (8 rows). [1] for the expression.",
+  "sources": [
+   "LG 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Construct",
+  "marks": 5,
+  "question": "A car's warning light (W) comes on when the engine is running (E) and either the seatbelt is not fastened (S = 0 means not fastened) or a door is open (D). Construct a truth table and state the Boolean expression for W.",
+  "answer": [
+   "| E | S | D | NOT S | NOT S OR D | W |\n| --- | --- | --- | --- | --- | --- |\n| 0 | 0 | 0 | 1 | 1 | 0 |\n| 0 | 0 | 1 | 1 | 1 | 0 |\n| 0 | 1 | 0 | 0 | 0 | 0 |\n| 0 | 1 | 1 | 0 | 1 | 0 |\n| 1 | 0 | 0 | 1 | 1 | 1 |\n| 1 | 0 | 1 | 1 | 1 | 1 |\n| 1 | 1 | 0 | 0 | 0 | 0 |\n| 1 | 1 | 1 | 0 | 1 | 1 |",
+   "==W = E AND (NOT S OR D)== (W = E.(S̄ + D))."
+  ],
+  "answer_note": "Award [1] for every two correct rows (8 rows). [1] for the expression.",
+  "sources": [
+   "LG 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Construct",
+  "marks": 5,
+  "question": "Three judges (A, B, C) each press a button (1 = pass) and a contestant goes through (X = 1) if a majority of the judges press their buttons. Construct the truth table and deduce a Boolean expression for X.",
+  "answer": [
+   "| A | B | C | X |\n| --- | --- | --- | --- |\n| 0 | 0 | 0 | 0 |\n| 0 | 0 | 1 | 0 |\n| 0 | 1 | 0 | 0 |\n| 0 | 1 | 1 | 1 |\n| 1 | 0 | 0 | 0 |\n| 1 | 0 | 1 | 1 |\n| 1 | 1 | 0 | 1 |\n| 1 | 1 | 1 | 1 |",
+   "X = 1 when ==at least two== inputs are 1: rows 011, 101, 110, 111.",
+   "==X = A.B + B.C + A.C== (simplified from the sum of products A.B.C + Ā.B.C + A.B̄.C + A.B.C̄)."
+  ],
+  "answer_note": "Award [1] for every two correct rows (8 rows). [1] for a correct expression (sum of products or simplified).",
+  "sources": [
+   "LG 9",
+   "LG 17-18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Construct",
+  "marks": 3,
+  "question": "Construct a truth table to show that NOT(A AND B) is equivalent to NOT A OR NOT B.",
+  "answer": [
+   "| A | B | A AND B | NOT(A AND B) | NOT A | NOT B | NOT A OR NOT B |\n| --- | --- | --- | --- | --- | --- | --- |\n| 0 | 0 | 0 | 1 | 1 | 1 | 1 |\n| 0 | 1 | 0 | 1 | 1 | 0 | 1 |\n| 1 | 0 | 0 | 1 | 0 | 1 | 1 |\n| 1 | 1 | 1 | 0 | 0 | 0 | 0 |",
+   "The ==NOT(A AND B)== and ==NOT A OR NOT B== columns are ==identical for every row==, ...",
+   "... so the expressions are ==equivalent== (this is the NAND gate: X = NOT(A.B) = Ā + B̄)."
+  ],
+  "answer_note": "The rule is De Morgan's law; the name is not on the slides.",
+  "sources": [
+   "LG 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Construct",
+  "marks": 3,
+  "question": "Construct a truth table for X = A.B + A.B̄ and hence deduce a simpler expression for X.",
+  "answer": [
+   "| A | B | A.B | A.B̄ | X |\n| --- | --- | --- | --- | --- |\n| 0 | 0 | 0 | 0 | 0 |\n| 0 | 1 | 0 | 0 | 0 |\n| 1 | 0 | 0 | 1 | 1 |\n| 1 | 1 | 1 | 0 | 1 |",
+   "The X column is ==identical to the A column==, ...",
+   "... so ==X = A== (B has no effect)."
+  ],
+  "sources": [
+   "LG 7-8",
+   "LG 21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Construct",
+  "marks": 3,
+  "question": "Construct a Karnaugh map for the two-input truth table shown (X = 0, 1, 1, 1) and use it to simplify the expression for X.",
+  "context": "| A | B | X |\n| --- | --- | --- |\n| 0 | 0 | 0 |\n| 0 | 1 | 1 |\n| 1 | 0 | 1 |\n| 1 | 1 | 1 |",
+  "answer": [
+   "|  | NOT B | B |\n| --- | --- | --- |\n| NOT A | 0 | 1 |\n| A | 1 | 1 |",
+   "Groups: the row A (==A==) and the column B (==B==), overlapping in cell AB.",
+   "Solution: ==X = A + B==."
+  ],
+  "sources": [
+   "LG 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Construct",
+  "marks": 3,
+  "question": "Construct a Karnaugh map for the two-input truth table shown (X = 1, 1, 1, 0) and use it to simplify the expression for X.",
+  "context": "| A | B | X |\n| --- | --- | --- |\n| 0 | 0 | 1 |\n| 0 | 1 | 1 |\n| 1 | 0 | 1 |\n| 1 | 1 | 0 |",
+  "answer": [
+   "|  | NOT B | B |\n| --- | --- | --- |\n| NOT A | 1 | 1 |\n| A | 1 | 0 |",
+   "Groups: the ==NOT A row== (Ā) and the ==NOT B column== (B̄).",
+   "Solution: ==X = Ā + B̄== (NOT A OR NOT B, a NAND gate)."
+  ],
+  "sources": [
+   "LG 13-14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Construct a Karnaugh map for the three-input truth table shown (X = 1 for ABC = 000, 010, 011, 110, 111) and use it to find a simplified expression for X.",
+  "context": "| A | B | C | X |\n| --- | --- | --- | --- |\n| 0 | 0 | 0 | 1 |\n| 0 | 0 | 1 | 0 |\n| 0 | 1 | 0 | 1 |\n| 0 | 1 | 1 | 1 |\n| 1 | 0 | 0 | 0 |\n| 1 | 0 | 1 | 0 |\n| 1 | 1 | 0 | 1 |\n| 1 | 1 | 1 | 1 |",
+  "answer": [
+   "| A \\ BC | 00 | 01 | 11 | 10 |\n| --- | --- | --- | --- | --- |\n| 0 | 1 | 0 | 1 | 1 |\n| 1 | 0 | 0 | 1 | 1 |",
+   "Group of ==four== (the BC = 11 and 10 columns, both rows): B is constant -> ==B==.",
+   "Group of ==two== wrapping around the edges (A = 0, BC = 00 and 10): A = 0 and C = 0 are constant -> ==Ā.C̄==.",
+   "Solution: ==X = Ā.C̄ + B==."
+  ],
+  "sources": [
+   "LG 16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Construct a Karnaugh map for the three-input truth table shown (X = 1 for ABC = 011, 101, 110, 111) and use it to find a simplified Boolean expression for X.",
+  "context": "| A | B | C | X |\n| --- | --- | --- | --- |\n| 0 | 0 | 0 | 0 |\n| 0 | 0 | 1 | 0 |\n| 0 | 1 | 0 | 0 |\n| 0 | 1 | 1 | 1 |\n| 1 | 0 | 0 | 0 |\n| 1 | 0 | 1 | 1 |\n| 1 | 1 | 0 | 1 |\n| 1 | 1 | 1 | 1 |",
+  "answer": [
+   "| A \\ BC | 00 | 01 | 11 | 10 |\n| --- | --- | --- | --- | --- |\n| 0 | 0 | 0 | 1 | 0 |\n| 1 | 0 | 1 | 1 | 1 |",
+   "Group (A = 0 and 1, BC = 11): ==B.C==.",
+   "Group (A = 1, BC = 11 and 10): ==A.B==; group (A = 1, BC = 01 and 11): ==A.C==.",
+   "Solution: ==X = B.C + A.B + A.C==."
+  ],
+  "sources": [
+   "LG 17-18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Construct",
+  "marks": 3,
+  "question": "Construct a Karnaugh map for the three-input truth table shown (X = 1 for ABC = 001, 011, 101, 111) and use it to simplify the expression for X.",
+  "context": "| A | B | C | X |\n| --- | --- | --- | --- |\n| 0 | 0 | 0 | 0 |\n| 0 | 0 | 1 | 1 |\n| 0 | 1 | 0 | 0 |\n| 0 | 1 | 1 | 1 |\n| 1 | 0 | 0 | 0 |\n| 1 | 0 | 1 | 1 |\n| 1 | 1 | 0 | 0 |\n| 1 | 1 | 1 | 1 |",
+  "answer": [
+   "| A \\ BC | 00 | 01 | 11 | 10 |\n| --- | --- | --- | --- | --- |\n| 0 | 0 | 1 | 1 | 0 |\n| 1 | 0 | 1 | 1 | 0 |",
+   "All four 1s are in the BC = 01 and 11 columns, where ==C = 1== (A and B change).",
+   "Solution: ==X = C==."
+  ],
+  "sources": [
+   "LG 15-16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Construct a Karnaugh map for the three-input truth table shown (X = 0 only for ABC = 011 and 111) and use it to find a simplified expression for X.",
+  "context": "| A | B | C | X |\n| --- | --- | --- | --- |\n| 0 | 0 | 0 | 1 |\n| 0 | 0 | 1 | 1 |\n| 0 | 1 | 0 | 1 |\n| 0 | 1 | 1 | 0 |\n| 1 | 0 | 0 | 1 |\n| 1 | 0 | 1 | 1 |\n| 1 | 1 | 0 | 1 |\n| 1 | 1 | 1 | 0 |",
+  "answer": [
+   "| A \\ BC | 00 | 01 | 11 | 10 |\n| --- | --- | --- | --- | --- |\n| 0 | 1 | 1 | 0 | 1 |\n| 1 | 1 | 1 | 0 | 1 |",
+   "Group of four in columns BC = 00 and 01 (B = 0): ==B̄==.",
+   "Group of four ==wrapping around== columns BC = 00 and 10 (C = 0): ==C̄==.",
+   "Solution: ==X = B̄ + C̄== (= NOT(B AND C))."
+  ],
+  "sources": [
+   "LG 15-16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Construct",
+  "marks": 3,
+  "question": "Construct a Karnaugh map for the three-input truth table shown (X = 1 for ABC = 000, 010, 100, 110) and use it to simplify the expression for X.",
+  "context": "| A | B | C | X |\n| --- | --- | --- | --- |\n| 0 | 0 | 0 | 1 |\n| 0 | 0 | 1 | 0 |\n| 0 | 1 | 0 | 1 |\n| 0 | 1 | 1 | 0 |\n| 1 | 0 | 0 | 1 |\n| 1 | 0 | 1 | 0 |\n| 1 | 1 | 0 | 1 |\n| 1 | 1 | 1 | 0 |",
+  "answer": [
+   "| A \\ BC | 00 | 01 | 11 | 10 |\n| --- | --- | --- | --- | --- |\n| 0 | 1 | 0 | 0 | 1 |\n| 1 | 1 | 0 | 0 | 1 |",
+   "The four 1s are in columns BC = 00 and 10, which are ==adjacent because the map wraps around==; only ==C = 0== stays constant.",
+   "Solution: ==X = C̄== (NOT C)."
+  ],
+  "sources": [
+   "LG 15-16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Construct a Karnaugh map for the three-input truth table shown (X = 1 for ABC = 001, 101, 110, 111) and use it to find a simplified expression for X.",
+  "context": "| A | B | C | X |\n| --- | --- | --- | --- |\n| 0 | 0 | 0 | 0 |\n| 0 | 0 | 1 | 1 |\n| 0 | 1 | 0 | 0 |\n| 0 | 1 | 1 | 0 |\n| 1 | 0 | 0 | 0 |\n| 1 | 0 | 1 | 1 |\n| 1 | 1 | 0 | 1 |\n| 1 | 1 | 1 | 1 |",
+  "answer": [
+   "| A \\ BC | 00 | 01 | 11 | 10 |\n| --- | --- | --- | --- | --- |\n| 0 | 0 | 1 | 0 | 0 |\n| 1 | 0 | 1 | 1 | 1 |",
+   "Group (A = 0 and 1, BC = 01): B = 0, C = 1 -> ==B̄.C==.",
+   "Group (A = 1, BC = 11 and 10): A = 1, B = 1 -> ==A.B==.",
+   "Solution: ==X = B̄.C + A.B== (a group A.C would also be valid but is ==redundant==)."
+  ],
+  "sources": [
+   "LG 15-16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Using the watering system truth table (A = daytime, B = soil moisture low, C = temperature high), construct a Karnaugh map and deduce a simplified expression.",
+  "context": "| A | B | C | B OR C | X |\n| --- | --- | --- | --- | --- |\n| 0 | 0 | 0 | 0 | 0 |\n| 0 | 0 | 1 | 1 | 0 |\n| 0 | 1 | 0 | 1 | 0 |\n| 0 | 1 | 1 | 1 | 0 |\n| 1 | 0 | 0 | 0 | 0 |\n| 1 | 0 | 1 | 1 | 1 |\n| 1 | 1 | 0 | 1 | 1 |\n| 1 | 1 | 1 | 1 | 1 |",
+  "answer": [
+   "| A \\ BC | 00 | 01 | 11 | 10 |\n| --- | --- | --- | --- | --- |\n| 0 | 0 | 0 | 0 | 0 |\n| 1 | 0 | 1 | 1 | 1 |",
+   "Group (A = 1, BC = 01 and 11): ==A.C==; group (A = 1, BC = 11 and 10): ==A.B==.",
+   "==X = A.B + A.C== (which equals A.(B + C), as on the slide)."
+  ],
+  "sources": [
+   "LG 9",
+   "LG 15-16"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Construct a four-variable Karnaugh map for the function X with 1s for the input combinations ABCD = 0000, 0010, 1000 and 1010, and use it to simplify X.",
+  "answer": [
+   "| AB \\ CD | 00 | 01 | 11 | 10 |\n| --- | --- | --- | --- | --- |\n| 00 | 1 | 0 | 0 | 1 |\n| 01 | 0 | 0 | 0 | 0 |\n| 11 | 0 | 0 | 0 | 0 |\n| 10 | 1 | 0 | 0 | 1 |",
+   "The 1s are in the ==four corners==, which are ==adjacent== because the map ==wraps around== top-bottom and left-right.",
+   "In the group B = 0 and D = 0 stay constant.",
+   "Solution: ==X = B̄.D̄==."
+  ],
+  "answer_note": "The slides show 2- and 3-variable K-maps only; 4-variable maps use the same rules (LG 15).",
+  "sources": [
+   "LG 15"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Construct",
+  "marks": 3,
+  "question": "Construct a four-variable Karnaugh map for the function X with 1s for ABCD = 0101, 0111, 1101 and 1111, and use it to simplify X.",
+  "answer": [
+   "| AB \\ CD | 00 | 01 | 11 | 10 |\n| --- | --- | --- | --- | --- |\n| 00 | 0 | 0 | 0 | 0 |\n| 01 | 0 | 1 | 1 | 0 |\n| 11 | 0 | 1 | 1 | 0 |\n| 10 | 0 | 0 | 0 | 0 |",
+   "The four 1s form a ==square== in rows AB = 01, 11 and columns CD = 01, 11.",
+   "B = 1 and D = 1 stay constant: ==X = B.D==."
+  ],
+  "answer_note": "4-variable K-maps are not on the slides; same rules (LG 15).",
+  "sources": [
+   "LG 15"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Construct a four-variable Karnaugh map for the truth table shown (X = 1 for ABCD = 0000 to 0111, 1000 and 1010) and use it to find a simplified expression for X.",
+  "context": "| A | B | C | D | X |\n| --- | --- | --- | --- | --- |\n| 0 | 0 | 0 | 0 | 1 |\n| 0 | 0 | 0 | 1 | 1 |\n| 0 | 0 | 1 | 0 | 1 |\n| 0 | 0 | 1 | 1 | 1 |\n| 0 | 1 | 0 | 0 | 1 |\n| 0 | 1 | 0 | 1 | 1 |\n| 0 | 1 | 1 | 0 | 1 |\n| 0 | 1 | 1 | 1 | 1 |\n| 1 | 0 | 0 | 0 | 1 |\n| 1 | 0 | 0 | 1 | 0 |\n| 1 | 0 | 1 | 0 | 1 |\n| 1 | 0 | 1 | 1 | 0 |\n| 1 | 1 | 0 | 0 | 0 |\n| 1 | 1 | 0 | 1 | 0 |\n| 1 | 1 | 1 | 0 | 0 |\n| 1 | 1 | 1 | 1 | 0 |",
+  "answer": [
+   "| AB \\ CD | 00 | 01 | 11 | 10 |\n| --- | --- | --- | --- | --- |\n| 00 | 1 | 1 | 1 | 1 |\n| 01 | 1 | 1 | 1 | 1 |\n| 11 | 0 | 0 | 0 | 0 |\n| 10 | 1 | 0 | 0 | 1 |",
+   "Group of ==eight== (rows AB = 00 and 01, all columns): A = 0 -> ==Ā==.",
+   "Group of ==four corners== (AB = 00, 10 and CD = 00, 10): ==B̄.D̄==.",
+   "Solution: ==X = Ā + B̄.D̄==."
+  ],
+  "answer_note": "4-variable K-maps are not on the slides; same rules (LG 15).",
+  "sources": [
+   "LG 15"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Construct a four-variable Karnaugh map for X, which is 1 for ABCD = 0000, 0100, 1100, 1000, 0011, 0111, 1111 and 1011, and simplify the expression.",
+  "answer": [
+   "| AB \\ CD | 00 | 01 | 11 | 10 |\n| --- | --- | --- | --- | --- |\n| 00 | 1 | 0 | 1 | 0 |\n| 01 | 1 | 0 | 1 | 0 |\n| 11 | 1 | 0 | 1 | 0 |\n| 10 | 1 | 0 | 1 | 0 |",
+   "Group of four in column CD = 00: ==C̄.D̄==.",
+   "Group of four in column CD = 11: ==C.D==.",
+   "Solution: ==X = C̄.D̄ + C.D== (= C XNOR D; A and B have no effect)."
+  ],
+  "answer_note": "4-variable K-maps are not on the slides; same rules (LG 15).",
+  "sources": [
+   "LG 15",
+   "LG 6"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Construct a four-variable Karnaugh map for X, which is 1 for ABCD = 0000, 0001, 0100, 0101, 1101 and 1111, and simplify the expression.",
+  "answer": [
+   "| AB \\ CD | 00 | 01 | 11 | 10 |\n| --- | --- | --- | --- | --- |\n| 00 | 1 | 1 | 0 | 0 |\n| 01 | 1 | 1 | 0 | 0 |\n| 11 | 0 | 1 | 1 | 0 |\n| 10 | 0 | 0 | 0 | 0 |",
+   "Group of four (rows AB = 00, 01; columns CD = 00, 01): ==Ā.C̄==.",
+   "Group of two (row AB = 11; columns CD = 01, 11): ==A.B.D==.",
+   "Solution: ==X = Ā.C̄ + A.B.D==."
+  ],
+  "answer_note": "4-variable K-maps are not on the slides; same rules (LG 15). Grouping 1101 with 0101 (B.C̄.D) instead of with 1111 leaves 1111 needing its own group, so it is not the simplest.",
+  "sources": [
+   "LG 15"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "The truth table shows a three-input function. Deduce the Boolean expression for X in sum-of-products form.",
+  "context": "| A | B | C | X |\n| --- | --- | --- | --- |\n| 0 | 0 | 0 | 0 |\n| 0 | 0 | 1 | 0 |\n| 0 | 1 | 0 | 0 |\n| 0 | 1 | 1 | 1 |\n| 1 | 0 | 0 | 0 |\n| 1 | 0 | 1 | 1 |\n| 1 | 1 | 0 | 1 |\n| 1 | 1 | 1 | 1 |",
+  "answer": [
+   "Rows with X = 1: ==011, 101, 110, 111==.",
+   "Each row becomes an AND term (NOT on inputs that are 0): Ā.B.C, A.B̄.C, A.B.C̄, A.B.C.",
+   "==X = A.B.C + Ā.B.C + A.B̄.C + A.B.C̄== (terms ORed together)."
+  ],
+  "sources": [
+   "LG 17-18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce the output of X = (A NAND B) XOR (B NOR C) when A = 1, B = 1 and C = 0.",
+  "answer": [
+   "A NAND B = NAND(1, 1) = ==0==; B NOR C = NOR(1, 0) = ==0==.",
+   "0 XOR 0 = ==0==, so ==X = 0==."
+  ],
+  "sources": [
+   "LG 4-6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Using its truth table, deduce a simpler expression equivalent to S = (NOT P OR (Q NOR R)) AND R.",
+  "answer": [
+   "From the truth table, S = 1 only in rows ==001 and 011==, i.e. when ==P = 0 and R = 1== (Q has no effect).",
+   "==S = NOT P AND R== (S = P̄.R)."
+  ],
+  "sources": [
+   "LG 7-8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how a truth table derived from a logic diagram can help to simplify the logical expression of the circuit.",
+  "answer": [
+   "The truth table shows the ==output for every input combination== of the circuit.",
+   "Looking at which rows give 1 may reveal a ==simpler pattern== (e.g. the output only depends on some inputs), or the rows can be put into a ==Karnaugh map==.",
+   "A simpler expression is ==equivalent== if it gives an ==identical truth table==, so the circuit can be built with ==fewer gates==."
+  ],
+  "sources": [
+   "LG 7-8",
+   "LG 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why the rows and columns of a Karnaugh map are labelled in Gray code order rather than normal binary order.",
+  "answer": [
+   "In Gray code (00, 01, 11, 10) ==only one bit changes== between ==neighbouring== cells.",
+   "So when two adjacent 1s are grouped, the variable that ==changes== within the group can be ==eliminated== (it does not affect the output).",
+   "This also means the ==edges wrap around== (column 10 is adjacent to column 00), so groups may wrap from one side to the other."
+  ],
+  "answer_note": "The slide gives the Gray code order and \"only variables that remain constant within a group\" are kept; the reasoning about adjacency and wrap-around is standard knowledge.",
+  "sources": [
+   "LG 15"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain the steps used to simplify a Boolean expression with a Karnaugh map.",
+  "answer": [
+   "==Fill the K-map== from the truth table: put each output in the cell where its row and column inputs intersect.",
+   "==Group the 1s== in rectangles of 1, 2, 4 or 8 cells, as ==large as possible==, overlapping if needed.",
+   "For each group write an AND term using only the variables that ==remain constant== in the group, then ==OR the terms together==."
+  ],
+  "sources": [
+   "LG 10-12",
+   "LG 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.4",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why a group of four 1s in a Karnaugh map gives a simpler term than a group of two.",
+  "answer": [
+   "Each time a group ==doubles in size==, ==one more variable changes== within it and is ==eliminated==.",
+   "So in a 3-variable map a group of two gives a term with two variables, but a group of four gives a term with ==only one variable== (fewer gates)."
+  ],
+  "answer_note": "The slides give \"groups should be as large as possible\"; the reason is standard knowledge.",
+  "sources": [
+   "LG 15-16"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "State",
+  "marks": 1,
+  "question": "State what a small circle (bubble) drawn at the output of a logic gate symbol represents.",
+  "answer": [
+   "==Inversion (NOT)==: the output of the basic gate is ==inverted== (e.g. AND + bubble = ==NAND==)."
+  ],
+  "sources": [
+   "LG 4-6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "State",
+  "marks": 2,
+  "question": "State the absorption law of Boolean algebra in its AND form and its OR form.",
+  "answer": [
+   "AND form: ==A.(A + B) = A==.",
+   "OR form: ==A + A.B = A==."
+  ],
+  "sources": [
+   "LG 21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "State",
+  "marks": 2,
+  "question": "State the distributive law of Boolean algebra in its AND form and its OR form, as given in the Boolean algebra rules.",
+  "answer": [
+   "==A + B.C = (A + B).(A + C)==.",
+   "==A.(B + C) = A.B + A.C==."
+  ],
+  "sources": [
+   "LG 21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "State",
+  "marks": 3,
+  "question": "State the simplified result of each of: A.1, A + 0, A.0, A + 1, A.A and A + Ā.",
+  "answer": [
+   "==A.1 = A== and ==A + 0 = A== (identity law).",
+   "==A.0 = 0== and ==A + 1 = 1== (null/dominance law).",
+   "==A.A = A== (idempotence law) and ==A + Ā = 1== (inverse law)."
+  ],
+  "sources": [
+   "LG 21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "Identify",
+  "marks": 4,
+  "question": "Identify the logic gate represented by each standard symbol described: (a) a triangle with a small circle at its point; (b) a D-shape (flat input side, rounded output side) with a small circle at the output; (c) a curved shield shape with an extra curved line across the inputs; (d) a curved shield shape with a small circle at the output.",
+  "answer": [
+   "(a) ==NOT==.",
+   "(b) ==NAND==.",
+   "(c) ==XOR==.",
+   "(d) ==NOR==."
+  ],
+  "sources": [
+   "LG 4-6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "Identify",
+  "marks": 4,
+  "question": "Identify the Boolean algebra law shown in each statement: (a) A + A.B = A; (b) A.Ā = 0; (c) A + 1 = 1; (d) A.(B + C) = A.B + A.C.",
+  "answer": [
+   "(a) ==Absorption== law.",
+   "(b) ==Inverse== law.",
+   "(c) ==Null (dominance)== law.",
+   "(d) ==Distributive== law."
+  ],
+  "sources": [
+   "LG 21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how a logic diagram shows the way inputs are processed to produce an output.",
+  "answer": [
+   "==Inputs== (e.g. A, B, C) enter on one side and ==lines (wires)== carry each binary signal into the ==gate symbols==.",
+   "The ==output of one gate becomes an input of the next==, until the ==final output== (e.g. X) is produced, so the diagram shows how the gates are ==connected and interact==."
+  ],
+  "sources": [
+   "LG 7",
+   "LG 20"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how the standard symbols for NAND, NOR and XNOR gates are related to the symbols for AND, OR and XOR gates.",
+  "answer": [
+   "Each uses the ==same shape== as its basic gate: NAND = ==AND shape==, NOR = ==OR shape==, XNOR = ==XOR shape==.",
+   "A ==small circle (bubble)== is added ==at the output==.",
+   "The bubble shows the output is ==inverted (NOT)==, so each gives the opposite output of its basic gate."
+  ],
+  "sources": [
+   "LG 4-6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how combinations of logic gates can perform more complex logical operations, using the XOR function as an example.",
+  "answer": [
+   "Simple gates can be ==connected together==, with the outputs of some gates feeding the inputs of others.",
+   "XOR can be written as ==X = Ā.B + A.B̄==, so it can be built from ==two NOT gates, two AND gates and one OR gate==.",
+   "In the same way, any logical function (e.g. an ==adder== in the ALU or a control system decision) can be built from combinations of gates."
+  ],
+  "sources": [
+   "LG 3",
+   "LG 5",
+   "LG 20"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between the standard symbols for an OR gate and an XOR gate.",
+  "answer": [
+   "Both have the curved shield shape, but the ==XOR== symbol has an ==extra curved line across the input side==, ...",
+   "... whereas the ==OR== symbol has ==only one== curved input side."
+  ],
+  "sources": [
+   "LG 4-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "Construct",
+  "marks": 3,
+  "question": "Construct a logic diagram for X = (A AND B) OR NOT C. Describe the gates and connections.",
+  "answer": [
+   "An ==AND gate== with inputs ==A and B==.",
+   "A ==NOT gate== with input ==C==.",
+   "An ==OR gate== whose two inputs are the ==outputs of the AND gate and the NOT gate==; its output is ==X==."
+  ],
+  "sources": [
+   "LG 4",
+   "LG 20"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Construct a logic diagram for S = (NOT P OR (Q NOR R)) AND R. Describe the gates and connections.",
+  "answer": [
+   "A ==NOT gate== with input ==P==.",
+   "A ==NOR gate== with inputs ==Q and R==.",
+   "An ==OR gate== taking the outputs of the ==NOT gate and the NOR gate==.",
+   "An ==AND gate== taking the ==OR gate output and input R== (R branches to both the NOR and AND gates); its output is ==S==."
+  ],
+  "sources": [
+   "LG 7-8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "Construct",
+  "marks": 2,
+  "question": "Construct a logic diagram for the automatic watering system X = A AND (B OR C), where A = daytime, B = soil moisture low and C = temperature high.",
+  "answer": [
+   "An ==OR gate== with inputs ==B and C==.",
+   "An ==AND gate== with inputs ==A and the OR gate output==; its output is ==X==."
+  ],
+  "sources": [
+   "LG 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "Construct",
+  "marks": 2,
+  "question": "Construct a logic diagram for X = (A NAND B) NOR C.",
+  "answer": [
+   "A ==NAND gate== (AND shape with an output bubble) with inputs ==A and B==.",
+   "A ==NOR gate== (OR shape with an output bubble) whose inputs are the ==NAND output and C==; its output is ==X==."
+  ],
+  "sources": [
+   "A1REV",
+   "LG 5-6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Construct a logic diagram for the XOR function using only AND, OR and NOT gates.",
+  "answer": [
+   "Use X = ==Ā.B + A.B̄==.",
+   "A ==NOT gate on A== and a ==NOT gate on B==.",
+   "One ==AND gate== with inputs ==NOT A and B==; a second ==AND gate== with inputs ==A and NOT B==.",
+   "An ==OR gate== combining the two AND outputs gives ==X== (5 gates in total)."
+  ],
+  "sources": [
+   "LG 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Construct a logic diagram for the XNOR function using only AND, OR and NOT gates.",
+  "answer": [
+   "Use X = ==Ā.B̄ + A.B==.",
+   "A ==NOT gate on A== and a ==NOT gate on B==; one ==AND gate== with inputs ==NOT A and NOT B==.",
+   "A second ==AND gate== with inputs ==A and B==.",
+   "An ==OR gate== combining the two AND outputs gives ==X==."
+  ],
+  "sources": [
+   "LG 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Construct a logic diagram for the majority function X = A.B + B.C + A.C.",
+  "answer": [
+   "Three ==AND gates==: one with inputs ==A and B==, one with ==B and C==, one with ==A and C== (each input branches to two gates).",
+   "An ==OR gate== combining the outputs of the first two AND gates.",
+   "A second ==OR gate== combining that output with the third AND output (or one ==three-input OR gate==).",
+   "The final OR output is ==X==, which is 1 when ==at least two inputs are 1==."
+  ],
+  "sources": [
+   "LG 17-18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Construct a logic diagram, and state the Boolean expression, for a home alarm (X) that sounds if the system is armed (A) and either a window sensor (W) or a door sensor (D) is triggered, or at any time if the panic button (P) is pressed.",
+  "answer": [
+   "Expression: ==X = A.(W + D) + P==.",
+   "An ==OR gate== with inputs ==W and D==.",
+   "An ==AND gate== with inputs ==A and the W/D OR output==.",
+   "A second ==OR gate== with inputs ==the AND output and P==, giving ==X==."
+  ],
+  "sources": [
+   "LG 9",
+   "LG 20"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Construct a logic diagram, and state the Boolean expression, for a bank vault door (V) that opens only when the manager key (M) is turned and either both the time lock is released (T) and the cashier key (K) is turned, or the emergency code (E) is entered.",
+  "answer": [
+   "Expression: ==V = M.(T.K + E)==.",
+   "An ==AND gate== with inputs ==T and K==.",
+   "An ==OR gate== with inputs ==the T.K output and E==.",
+   "An ==AND gate== with inputs ==M and the OR output==, giving ==V==."
+  ],
+  "sources": [
+   "LG 9",
+   "LG 20"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "Construct",
+  "marks": 4,
+  "question": "A half adder adds two bits A and B, giving a Sum bit and a Carry bit. Construct the truth table and logic diagram for a half adder.",
+  "answer": [
+   "| A | B | Sum (A XOR B) | Carry (A AND B) |\n| --- | --- | --- | --- |\n| 0 | 0 | 0 | 0 |\n| 0 | 1 | 1 | 0 |\n| 1 | 0 | 1 | 0 |\n| 1 | 1 | 0 | 1 |",
+   "==Sum = A XOR B== (1 when exactly one input is 1).",
+   "==Carry = A AND B== (1 only when both are 1: 1 + 1 = 10 in binary).",
+   "Diagram: inputs A and B both go to an ==XOR gate== (output Sum) and to an ==AND gate== (output Carry)."
+  ],
+  "answer_note": "Not on the slides: the half adder. LG 3 only says gates are combined into circuits that add binary numbers.",
+  "sources": [
+   "LG 3",
+   "LG 4-5"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "Construct",
+  "marks": 2,
+  "question": "Construct the NAND and NOR functions using only AND, OR and NOT gates.",
+  "answer": [
+   "NAND: an ==AND gate== followed by a ==NOT gate== on its output (X = NOT(A.B)).",
+   "NOR: an ==OR gate== followed by a ==NOT gate== on its output (X = NOT(A + B))."
+  ],
+  "sources": [
+   "LG 5-6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Inputs A and B go into a NOR gate. Inputs B and C go into an AND gate. The outputs of these two gates go into an XOR gate, whose output is X. Deduce the Boolean expression for X and the value of X when A = 0, B = 0 and C = 1.",
+  "answer": [
+   "==X = (A NOR B) XOR (B AND C)==.",
+   "A NOR B = NOR(0, 0) = ==1==; B AND C = AND(0, 1) = ==0==.",
+   "1 XOR 0 = ==1==, so ==X = 1==."
+  ],
+  "sources": [
+   "LG 4-6",
+   "LG 20"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Input A goes into a NOT gate. The NOT output and input B go into a NAND gate. The NAND output and input C go into an OR gate, whose output is X. Deduce the Boolean expression for X and simplify it.",
+  "answer": [
+   "==X = NOT(Ā.B) + C==.",
+   "A NAND is equivalent to NOT-ing each input and ORing: NOT(Ā.B) = ==A + B̄== (as for the NAND gate, NOT(A.B) = Ā + B̄).",
+   "So ==X = A + B̄ + C==."
+  ],
+  "answer_note": "The second step uses De Morgan's law (shown on LG 5 as the second NAND expression, not named on the slides).",
+  "sources": [
+   "LG 5",
+   "LG 21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce a simplification of the Boolean expression: A AND A AND B.",
+  "answer": [
+   "==A AND B==.",
+   "Because [according to the ==idempotent law==] an element ==AND itself is equal to itself== (A.A = A)."
+  ],
+  "answer_note": "A1REV mark scheme: [1] for A AND B; [1] for the idempotent-law explanation.",
+  "sources": [
+   "A1REV",
+   "LG 21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "Deduce a simplified form of Q = Ā.B + Ā.B.C + Ā.B̄.C̄ + A.B̄.C̄ using Boolean algebra, naming the law used at each step.",
+  "answer": [
+   "==Distributive law==: factor out common terms: Q = Ā.B.(1 + C) + B̄.C̄.(Ā + A).",
+   "==Null law==: 1 + C = 1; ==Inverse law==: Ā + A = 1, so Q = Ā.B.1 + B̄.C̄.1.",
+   "==Identity law==: X.1 = X.",
+   "Final answer: ==Q = Ā.B + B̄.C̄==."
+  ],
+  "sources": [
+   "LG 21-22"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce a simplified form of X = Ā.B.C + A.B.C using Boolean algebra, naming the laws used.",
+  "answer": [
+   "==Distributive law==: X = B.C.(Ā + A).",
+   "==Inverse law==: Ā + A = 1, so X = B.C.1.",
+   "==Identity law==: ==X = B.C==."
+  ],
+  "sources": [
+   "LG 21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce a simplified form of X = A + Ā.B using Boolean algebra, naming the laws used.",
+  "answer": [
+   "==Distributive law== (A + B.C = (A + B).(A + C)): X = (A + Ā).(A + B).",
+   "==Inverse law==: A + Ā = 1, so X = 1.(A + B).",
+   "==Identity law==: ==X = A + B==."
+  ],
+  "sources": [
+   "LG 21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "Deduce a simplified form of X = (A + B).(A + C) using Boolean algebra, naming the law used.",
+  "answer": [
+   "==Distributive law== (AND form on the slide: A + B.C = (A + B).(A + C)), read right to left.",
+   "==X = A + B.C==."
+  ],
+  "sources": [
+   "LG 21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce a simplified form of X = A.B + A.B.C + B using Boolean algebra, naming the laws used.",
+  "answer": [
+   "==Absorption law== (X + X.Y = X, with X = A.B and Y = C): A.B + A.B.C = A.B.",
+   "So X = A.B + B = B + B.A; ==absorption law== again (with X = B): B + B.A = B.",
+   "==X = B==."
+  ],
+  "sources": [
+   "LG 21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "Deduce a simplified form of X = A.B.C + A.B.C̄ + A.B̄ using Boolean algebra, naming the laws used.",
+  "answer": [
+   "==Distributive law==: A.B.C + A.B.C̄ = A.B.(C + C̄).",
+   "==Inverse law==: C + C̄ = 1, and ==identity==: A.B.1 = A.B, so X = A.B + A.B̄.",
+   "==Distributive law==: X = A.(B + B̄) = A.1 (==inverse law==).",
+   "==Identity law==: ==X = A==."
+  ],
+  "sources": [
+   "LG 21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "Deduce",
+  "marks": 3,
+  "question": "Deduce a simplified form of X = (A + Ā).B + A.B̄.0 using Boolean algebra, naming the laws used.",
+  "answer": [
+   "==Inverse law==: A + Ā = 1, so the first term is 1.B = B (==identity law==).",
+   "==Null law==: A.B̄.0 = 0.",
+   "Identity law: B + 0 = B, so ==X = B==."
+  ],
+  "sources": [
+   "LG 21"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "Explain",
+  "marks": 4,
+  "question": "The circuit for Q = Ā.B + Ā.B.C + Ā.B̄.C̄ + A.B̄.C̄ simplifies to Q = Ā.B + B̄.C̄. Explain the benefits of building the simplified circuit instead of the original.",
+  "answer": [
+   "The simplified expression has ==fewer terms and fewer inputs per term==, so it needs ==fewer logic gates== (3 NOT, 2 AND and 1 OR gate instead of 3 NOT, 4 AND and an OR with four inputs).",
+   "Fewer gates means a ==cheaper== circuit with fewer transistors.",
+   "It uses ==less power== and generates ==less heat==.",
+   "Signals pass through ==fewer gates==, so the output is produced ==faster==; both circuits give the ==same truth table==."
+  ],
+  "answer_note": "Not on the slides: the cost/power/speed benefits (A1REV mentions power consumption and heat generation of gate designs). Gate counts assume a separate NOT gate per inverted input.",
+  "sources": [
+   "LG 21-22",
+   "A1REV"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why NAND gates are described as universal gates, giving an example.",
+  "answer": [
+   "==Any logic function== (AND, OR, NOT ...) can be built ==using only NAND gates==.",
+   "e.g. ==NOT A = A NAND A== (both inputs joined); ==A AND B = (A NAND B) NAND (A NAND B)== (a NAND followed by a NAND used as NOT).",
+   "==A OR B = (A NAND A) NAND (B NAND B)==, so manufacturers can build whole circuits from ==one type of gate==, simplifying production."
+  ],
+  "answer_note": "Not on the slides: universal gates. All three equivalences were checked with truth tables.",
+  "sources": [
+   "LG 5"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.2.5",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how a truth table can be used to check that a simplified logic diagram does the same job as the original.",
+  "answer": [
+   "Construct a truth table listing ==every combination of inputs==.",
+   "Work out the output of ==both circuits== for every row (adding intermediate columns for each gate).",
+   "If the two output columns are ==identical in every row==, the circuits are ==equivalent==, so the simplified one can replace the original."
+  ],
+  "sources": [
+   "LG 7-8",
+   "LG 21-22"
+  ],
+  "beyond_slides": false
+ }
+]

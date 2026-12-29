@@ -1,0 +1,3512 @@
+[
+ {
+  "statement": "A1.1.1",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term arithmetic logic unit (ALU).",
+  "answer": [
+   "The part of the CPU that performs ==arithmetic operations== (e.g. addition, subtraction, multiplication, division)",
+   "and ==logical operations== (e.g. AND, OR, NOT, ==comparisons==) on data from ==registers== or memory, producing results for storage or further processing"
+  ],
+  "sources": [
+   "CPU 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.1",
+  "command": "Label",
+  "marks": 5,
+  "question": "The simplified diagram of a CPU connected to main memory has ten labels missing (A to G and X to Z). Label the diagram.",
+  "context": "```\n+----------------------------- CPU -----------------------------+\n|                                                               |\n|  [ A ] ---------> [ B ] ------------------ X (one-way) -------|----> Main memory\n|                                                               |\n|  [ C ] <--------- [ D ] <----------------- Y (two-way) -------|<---> Main memory\n|    |                ^                                         |\n|    v                |                                         |\n|  [ E ] ------ control signals to all parts ---- Z ------------|<---> Main memory\n|                     |                                         |\n|  [ F ] <-------> [ G ]                                        |\n+---------------------------------------------------------------+\n```\nA sends the address of the next instruction to B. D passes a fetched instruction to C, which is decoded by E. F performs calculations and keeps its results in G.",
+  "answer": [
+   "A = ==Program counter (PC)==",
+   "B = ==Memory address register (MAR)==",
+   "C = ==Instruction register (IR)==",
+   "D = ==Memory data register (MDR)==",
+   "E = ==Control unit (CU)==",
+   "F = ==Arithmetic logic unit (ALU)==",
+   "G = ==Accumulator (AC)==",
+   "X = ==Address bus==",
+   "Y = ==Data bus==",
+   "Z = ==Control bus=="
+  ],
+  "answer_note": "Award [1] for every two correct labels, up to [5].",
+  "sources": [
+   "MEM 6",
+   "CPU 13-14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.1",
+  "command": "List",
+  "marks": 3,
+  "question": "List the three buses that connect the CPU to main memory.",
+  "answer": [
+   "==Address bus==",
+   "==Data bus==",
+   "==Control bus=="
+  ],
+  "sources": [
+   "CPU 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.1",
+  "command": "List",
+  "marks": 3,
+  "question": "List three types of processor.",
+  "answer": [
+   "==Single-core processor==",
+   "==Multi-core processor==",
+   "==Co-processor== (e.g. GPU, FPU)"
+  ],
+  "sources": [
+   "CPU 8-9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.1",
+  "command": "State",
+  "marks": 2,
+  "question": "State two components found within the CPU.",
+  "answer": [
+   "==Control unit== (CU)",
+   "==Arithmetic logic unit== (ALU)",
+   "==Registers== (e.g. PC, MAR, MDR, IR, AC) / ==buses== linking them (accept as alternatives)"
+  ],
+  "answer_note": "Award [1] each, up to [2]. Mark scheme: do not award a mark for only the abbreviation \"CU\" or \"ALU\"; write the name out in full.",
+  "sources": [
+   "A1REV",
+   "CPU 5, 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.1",
+  "command": "State",
+  "marks": 1,
+  "question": "State which register holds the instruction that is currently being executed.",
+  "answer": [
+   "The ==instruction register (IR)=="
+  ],
+  "sources": [
+   "CPU 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.1",
+  "command": "State",
+  "marks": 1,
+  "question": "State which register stores the intermediate results of ALU operations.",
+  "answer": [
+   "The ==accumulator (AC)=="
+  ],
+  "sources": [
+   "CPU 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.1",
+  "command": "State",
+  "marks": 2,
+  "question": "State two examples of signals carried by the control bus.",
+  "answer": [
+   "==Read/write commands== (signals)",
+   "==Clock signals==",
+   "==Interrupts=="
+  ],
+  "answer_note": "Award [1] each, up to [2].",
+  "sources": [
+   "CPU 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.1",
+  "command": "State",
+  "marks": 2,
+  "question": "State two examples of co-processors.",
+  "answer": [
+   "==GPU== (graphics processing unit)",
+   "==FPU== (floating-point unit)",
+   "==TPU=="
+  ],
+  "answer_note": "Award [1] each, up to [2].",
+  "sources": [
+   "CPU 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.1",
+  "command": "Identify",
+  "marks": 3,
+  "question": "Identify the register that holds the address of the memory location being accessed during a fetch operation, and outline its role.",
+  "answer": [
+   "The ==memory address register (MAR)==",
+   "It holds the ==address of the memory location== that is to be ==read from or written to==",
+   "During the fetch stage the address is copied into it from the ==program counter (PC)== and sent to memory along the ==address bus=="
+  ],
+  "sources": [
+   "CPUQ",
+   "CPU 6, 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.1",
+  "command": "Identify",
+  "marks": 1,
+  "question": "Identify the bus that is unidirectional.",
+  "answer": [
+   "The ==address bus== (it only carries addresses ==from the CPU to memory/I/O==)"
+  ],
+  "sources": [
+   "CPU 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.1",
+  "command": "Identify",
+  "marks": 1,
+  "question": "Identify the bus that is responsible for transmitting control signals from the control unit to coordinate CPU operations.",
+  "answer": [
+   "The ==control bus=="
+  ],
+  "sources": [
+   "CPUQ",
+   "CPU 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.1",
+  "command": "Identify",
+  "marks": 2,
+  "question": "Identify the purpose of the LMC program shown (the program from the class LMC task).",
+  "context": "```\n     INP\n     STA numTwo\n     INP\n     STA power\n     SUB one\n     STA power\nloop LDA power\n     BRZ end\n     SUB one\n     STA power\n     LDA numTwo\n     ADD numTwo\n     STA numTwo\n     BRP loop\nend  LDA numTwo\n     OUT\n     SUB numTwo\n     STA numTwo\n     HLT\nnumTwo DAT\npower  DAT\none    DAT 1\n```",
+  "answer": [
+   "It ==doubles the first input== (numTwo) a number of times equal to ==the second input minus 1==, i.e. it outputs ==first input × 2^(second input − 1)==",
+   "So with ==2 as the first input== it calculates ==2 to the power of the second input== (e.g. inputs 2 and 3 output 8); it then resets numTwo to 0"
+  ],
+  "answer_note": "Checked in an LMC simulator: inputs (2,3) → 8, (2,4) → 16, (3,3) → 12, (5,2) → 10. Not on the slides: the LMC instruction meanings.",
+  "sources": [
+   "CPU 12"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.1.1",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the role of the accumulator (AC).",
+  "answer": [
+   "It stores the ==intermediate results== of ==ALU operations==",
+   "It is used for ==temporary data storage==, e.g. holding a value the next instruction will use or a result before it is written to memory"
+  ],
+  "sources": [
+   "CPU 6, 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.1",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the function of the control unit (CU).",
+  "answer": [
+   "It ==directs the operations== of the CPU by ==decoding instructions== fetched from memory",
+   "It ==coordinates the flow of data== between the ALU, registers and memory",
+   "It does this by sending ==control signals== (e.g. along the ==control bus==)",
+   "It ==manages the fetch-decode-execute cycle==",
+   "It ensures each instruction is ==executed properly== / in the correct order"
+  ],
+  "answer_note": "Award [1] per point, up to [4].",
+  "sources": [
+   "CPU 5, 7, 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the role of the program counter (PC).",
+  "answer": [
+   "The PC stores the ==memory address== of the ==next instruction== to be fetched",
+   "At the start of the fetch stage its value is ==copied to the MAR==",
+   "It is ==incremented after each fetch== so that it points to the following instruction in the sequence"
+  ],
+  "sources": [
+   "CPU 6, 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how buses support the operation of the CPU within a computer system.",
+  "answer": [
+   "The ==control bus== carries ==control signals== (e.g. read/write, clock, interrupts) that coordinate the CPU components",
+   "The ==data bus== moves the ==actual data== (and instructions) between the CPU and ==main memory/RAM==",
+   "The ==address bus== specifies the ==memory location== that data is retrieved from or stored to",
+   "Together the buses ==transfer data, control signals and addresses== efficiently between components, so the CPU can carry out the FDE cycle"
+  ],
+  "answer_note": "Award [1] per point, up to [3]. Mark scheme: for the data bus do not award the mark if the answer only says \"memory\"; it must say main/primary memory or RAM.",
+  "sources": [
+   "A1REV",
+   "CPU 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.1",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the role of a co-processor in a computer system.",
+  "answer": [
+   "A co-processor is a ==specialised processor== that works ==alongside the main CPU==",
+   "It handles ==specific tasks==, such as ==floating-point calculations== (FPU) or ==graphics== (GPU)",
+   "It ==offloads work from the CPU==, which improves the ==efficiency== of the system"
+  ],
+  "sources": [
+   "CPU 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.1",
+  "command": "Distinguish",
+  "marks": 6,
+  "question": "Distinguish between the instruction register (IR) and the program counter (PC) in terms of their roles within the CPU.",
+  "answer": [
+   "The ==IR== holds the ==current instruction== that the CPU is executing",
+   "It is a ==temporary holding area== for the instruction ==before it is decoded and executed==",
+   "The ==PC== stores the ==memory address of the next instruction== to be executed",
+   "It is ==automatically incremented== after each fetch to point to the next instruction in the program's sequence",
+   "The IR is involved with the ==current instruction== being processed (holding it ready for decoding and execution), whereas",
+   "the PC is concerned with the ==sequencing== of instructions, holding the ==address== (not the instruction itself) of the next one to be fetched"
+  ],
+  "answer_note": "Award up to [2] for the role of the IR, up to [2] for the role of the PC, and up to [2] for clearly distinguishing the two (current instruction vs address of the next instruction).",
+  "sources": [
+   "A1REV",
+   "CPU 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.1",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between the memory address register (MAR) and the memory data register (MDR).",
+  "answer": [
+   "The ==MAR== holds the ==address== of the memory location to be accessed, whereas the ==MDR== holds the ==data or instruction== being transferred to or from that location",
+   "The MAR ==specifies where== to read from or write to, whereas the MDR ==acts as a buffer== for what is read or written",
+   "The MAR is connected to memory by the ==address bus==, whereas the MDR is connected by the ==data bus==",
+   "In the fetch stage the MAR receives its value from the ==PC==, whereas the MDR passes the fetched instruction on to the ==IR=="
+  ],
+  "sources": [
+   "CPU 6, 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.1",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between the address bus and the data bus.",
+  "answer": [
+   "The address bus carries ==memory addresses==, whereas the data bus carries the ==actual data== (and instructions)",
+   "The address bus is ==unidirectional== (CPU to memory/I/O only), whereas the data bus is ==bidirectional== (to and from the CPU)",
+   "The address bus determines ==where== data is read from or written to, whereas the data bus transfers ==what== is read or written",
+   "The address bus links the ==MAR== to memory, whereas the data bus transfers data to and from the ==MDR=="
+  ],
+  "sources": [
+   "CPU 7, 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.1",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between a single-core processor and a multi-core processor.",
+  "answer": [
+   "A single-core processor contains ==one processing unit (core)==, whereas a multi-core processor ==integrates multiple cores on a single chip==",
+   "A single-core processor executes ==one instruction stream at a time==, whereas a multi-core processor enables ==parallel task execution==",
+   "A single-core processor is ==limited by sequential processing==, whereas a multi-core processor ==improves performance for multitasking== and complex applications",
+   "A single-core processor is suitable for ==basic tasks==, whereas a multi-core processor suits demanding work (e.g. Intel Core i7 with 4-8 cores)"
+  ],
+  "sources": [
+   "CPU 8",
+   "CPUQ"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.1",
+  "command": "Trace",
+  "marks": 4,
+  "question": "The Little Man Computer (LMC) program below was used in class. Trace the program for the inputs 3 then 3, recording the values of the accumulator (ACC), numTwo, power and any output.",
+  "context": "```\n     INP\n     STA numTwo\n     INP\n     STA power\n     SUB one\n     STA power\nloop LDA power\n     BRZ end\n     SUB one\n     STA power\n     LDA numTwo\n     ADD numTwo\n     STA numTwo\n     BRP loop\nend  LDA numTwo\n     OUT\n     SUB numTwo\n     STA numTwo\n     HLT\nnumTwo DAT\npower  DAT\none    DAT 1\n```\nKey: INP = input into ACC; OUT = output ACC; LDA x = load x into ACC; STA x = store ACC in x; ADD x / SUB x = add/subtract x to/from ACC; BRZ = branch if ACC is zero; BRP = branch if ACC is zero or positive; HLT = stop; DAT = a memory location for data.",
+  "answer": [
+   "| Instruction | ACC | numTwo | power | Output |\n|---|---|---|---|---|\n| INP (3), STA numTwo | 3 | 3 | 0 | |\n| INP (3), STA power | 3 | 3 | 3 | |\n| SUB one, STA power | 2 | 3 | 2 | |\n| loop: LDA power, BRZ (not 0) | 2 | 3 | 2 | |\n| SUB one, STA power | 1 | 3 | 1 | |\n| LDA numTwo, ADD numTwo, STA numTwo, BRP loop | 6 | 6 | 1 | |\n| loop: LDA power, BRZ (not 0), SUB one, STA power | 0 | 6 | 0 | |\n| LDA numTwo, ADD numTwo, STA numTwo, BRP loop | 12 | 12 | 0 | |\n| loop: LDA power, BRZ (0, so branch to end) | 0 | 12 | 0 | |\n| end: LDA numTwo, OUT | 12 | 12 | 0 | ==12== |\n| SUB numTwo, STA numTwo, HLT | 0 | 0 | 0 | |",
+   "power is first reduced to ==2==, so the loop ==doubles numTwo twice== (3 → 6 → 12)",
+   "The loop ends when ==power = 0== (BRZ branches to end)",
+   "The program ==outputs 12==, then resets numTwo to 0 and halts"
+  ],
+  "answer_note": "Award [1] for the correct power values (3, 2, 1, 0), [1] for numTwo doubling 3, 6, 12, [1] for the loop ending when power is 0, [1] for the output 12. Checked by running the program in an LMC simulator. Not on the slides: the meaning of each LMC instruction (the class used the online LMC, peterhigginson.co.uk/lmc).",
+  "sources": [
+   "CPU 11-12"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.1.1",
+  "command": "Construct",
+  "marks": 6,
+  "question": "Construct an annotated diagram to show the relationship between the control unit, the ALU, the registers PC, MAR, MDR, IR and AC, main memory and the three buses. (Describe what your diagram shows.)",
+  "answer": [
+   "==CU, ALU and the registers== are drawn ==inside the CPU==; ==main memory (RAM)== is drawn outside it",
+   "An arrow from the ==PC to the MAR== (address of the next instruction)",
+   "The ==MAR== connected to memory by the ==address bus==, shown as a ==one-way arrow== from the CPU to memory",
+   "The ==MDR== connected to memory by the ==data bus==, shown as a ==two-way arrow==",
+   "Arrows from the ==MDR to the IR== and from the ==IR to the CU== (the fetched instruction is decoded by the CU)",
+   "The ==ALU linked to the AC== (two-way), as the ALU takes values from and stores results in the accumulator; the AC linked to the MDR to load/store data",
+   "==Control signals== from the CU to all components, and the ==control bus== between the CU and memory"
+  ],
+  "answer_note": "Award [1] per correctly placed and labelled component or connection, up to [6]. The class diagram (MEM 6) draws the control bus with a two-way arrow; slide CPU 7 describes it as carrying signals from the CU.",
+  "sources": [
+   "CPU 13-14",
+   "MEM 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain the primary advantage of using a co-processor, such as a GPU, in a computer system.",
+  "answer": [
+   "The co-processor ==offloads specialised work== (e.g. graphics or floating-point calculations) ==from the main CPU==",
+   "so the CPU is ==free to carry out other tasks== (general-purpose work such as running the OS) at the same time",
+   "and the co-processor is ==designed for that specific task== (e.g. a GPU's many cores for parallel work), so the task is done faster and the overall system ==efficiency/performance improves=="
+  ],
+  "sources": [
+   "CPUQ",
+   "CPU 9",
+   "GPU 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.1",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why the address bus is unidirectional but the data bus is bidirectional.",
+  "answer": [
+   "Addresses are only ever ==sent from the CPU== (from the MAR) to memory or I/O to say ==where== data will be read from or written to, so the address bus only needs ==one direction==",
+   "Data must be ==read from memory into the CPU== (e.g. fetching an instruction or loading a value into the MDR)",
+   "and ==written from the CPU to memory== (e.g. storing a result from the MDR), so the data bus must carry data ==in both directions=="
+  ],
+  "sources": [
+   "CPU 7, 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.1",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why the memory data register (MDR) is described as a buffer.",
+  "answer": [
+   "Data read from memory is ==held temporarily in the MDR== before being copied to another register (e.g. the IR or AC), and data to be written ==waits in the MDR== until memory stores it",
+   "so the fast CPU and the ==slower main memory== do not have to transfer data at exactly the same moment; the MDR ==smooths the transfer== between them"
+  ],
+  "answer_note": "Not on the slides: the reason it is called a buffer (slide CPU 6 only says the MDR \"acts as a buffer\" for data being transferred to/from memory).",
+  "sources": [
+   "CPU 6"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.1.1",
+  "command": "Explain",
+  "marks": 6,
+  "question": "Consider an instruction that adds a number stored in memory to the value in the accumulator. Explain how the ALU, the accumulator (AC) and the control unit (CU) interact during the execution of this instruction.",
+  "answer": [
+   "The ==CU decodes== the instruction in the IR and identifies the operation (==ADD==) and the ==operand== (the memory address of the number)",
+   "The CU sends ==control signals== so the operand's address goes to the ==MAR== and the number is read into the ==MDR== via the ==data bus==",
+   "The CU signals the ==ALU== to perform ==addition== (selects the ALU function)",
+   "The ALU ==adds the value in the AC== to the value from the MDR",
+   "The ==result is stored back in the AC== as an intermediate result",
+   "If the result must be saved, the CU directs it from the AC to the ==MDR== and writes it to memory at the address in the ==MAR== (store phase); the CU's control/clock signals ==coordinate the timing== of each step"
+  ],
+  "answer_note": "Award [1] per point, up to [6].",
+  "sources": [
+   "CPUQ",
+   "CPU 5-7, 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.1",
+  "command": "Explain",
+  "marks": 6,
+  "question": "A software developer is choosing between a single-core processor and a multi-core processor for a server that needs to run many tasks simultaneously. Explain why a multi-core processor would be more efficient for this application.",
+  "answer": [
+   "A multi-core processor has ==multiple cores on a single chip==, each able to carry out its ==own fetch-decode-execute cycle==",
+   "so several of the server's tasks (e.g. different client requests) can be ==executed in parallel==, one per core",
+   "This increases ==throughput==: more requests are completed in the same time, so ==response times stay low== under heavy load",
+   "A single-core processor can only execute ==one instruction stream at a time==",
+   "so it must ==switch between tasks== (they take turns), which means tasks ==wait== and the server slows down as the number of tasks grows",
+   "It is ==limited by sequential processing== and suited only to basic tasks, so it would become a ==bottleneck== for a busy server"
+  ],
+  "answer_note": "Award up to [3] for the multi-core advantages and up to [3] for the single-core limitations.",
+  "sources": [
+   "CPUQ",
+   "CPU 8",
+   "MEM 13-14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.1",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "A school library is buying computers that will only be used for web browsing and word processing. Suggest whether a single-core or a multi-core processor is needed, giving reasons.",
+  "answer": [
+   "A ==single-core== processor would be ==sufficient==, as it is ==suitable for basic tasks== such as browsing and word processing",
+   "these tasks are ==light and mostly sequential==, so extra cores would be ==idle== most of the time",
+   "However, a ==multi-core== processor would help if students run ==several applications at once== (e.g. many browser tabs plus background OS tasks), because it allows ==parallel task execution / better multitasking=="
+  ],
+  "answer_note": "Award [1] for a choice and up to [2] for reasons linked to the scenario. Either choice is acceptable if justified.",
+  "sources": [
+   "CPU 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.2",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term graphics processing unit (GPU).",
+  "answer": [
+   "A ==specialised electronic circuit / processor==",
+   "designed to ==accelerate the rendering of images, videos and animations== by performing ==rapid mathematical calculations== (in parallel)"
+  ],
+  "sources": [
+   "GPU 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.2",
+  "command": "List",
+  "marks": 3,
+  "question": "List three real-world applications of GPUs.",
+  "answer": [
+   "==Graphics rendering== (e.g. video games)",
+   "==Video processing== (encoding/decoding, streaming, editing)",
+   "==AI / machine learning== (e.g. training deep learning models)",
+   "==Simulations== (e.g. scientific simulations)",
+   "==Blockchain and cryptocurrency mining=="
+  ],
+  "answer_note": "Award [1] each, up to [3].",
+  "sources": [
+   "GPU 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.2",
+  "command": "Identify",
+  "marks": 1,
+  "question": "Identify the primary function of a graphics processing unit (GPU).",
+  "context": "A) To manage operating system processes and file storage\nB) To perform parallel processing of large amounts of data simultaneously\nC) To control network connectivity and internet protocols\nD) To provide the main instruction processing for the CPU",
+  "answer": [
+   "B: To perform ==parallel processing== of ==large amounts of data simultaneously=="
+  ],
+  "sources": [
+   "GPUQ",
+   "GPU 3-4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by parallel processing in a GPU.",
+  "answer": [
+   "The GPU's ==thousands of small cores== each perform ==simple calculations at the same time==",
+   "so ==large datasets are handled concurrently==, e.g. ==many pixels== or the elements of a ==matrix operation== are processed in parallel instead of one after another"
+  ],
+  "sources": [
+   "GPU 3-4, 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by the high throughput of a GPU.",
+  "answer": [
+   "The GPU is optimised for ==massive data processing==: a ==large amount of data is processed per unit of time==, delivering fast results for tasks such as ==real-time graphics rendering== or scientific simulations",
+   "It uses ==high-bandwidth memory== (e.g. ==GDDR6==) so that ==large data transfers== are handled efficiently"
+  ],
+  "sources": [
+   "GPU 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by SIMD (single instruction, multiple data) in a GPU.",
+  "answer": [
+   "The GPU's many cores ==execute the same instruction==",
+   "on ==different data items simultaneously== (e.g. applying the same lighting calculation to thousands of pixels at once)"
+  ],
+  "sources": [
+   "GPUQ",
+   "A1REV"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.2",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline why a GPU is described as a co-processor.",
+  "answer": [
+   "It is a ==specialised processor== that works ==alongside the CPU== rather than replacing it",
+   "It ==offloads parallel tasks from the CPU== (e.g. rendering graphics, matrix computations), improving the efficiency of the system"
+  ],
+  "sources": [
+   "CPU 9",
+   "GPU 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.2",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the architecture that allows a GPU to handle complex computations.",
+  "answer": [
+   "A GPU contains ==thousands of smaller cores== (e.g. Nvidia RTX 4090 with 16,384 CUDA cores), unlike a CPU's few general-purpose cores",
+   "The cores are optimised for ==parallel processing==: they can execute the ==same instruction on different data== at the same time (==SIMD==)",
+   "It has dedicated ==video RAM (VRAM)==, high-speed memory that stores large datasets (e.g. textures, training data) close to the cores, ==reducing bottlenecks==",
+   "It uses ==high-bandwidth memory== (e.g. GDDR6) to move large amounts of data efficiently",
+   "This gives ==high throughput==, making it ideal for ==data-intensive==, repetitive computations"
+  ],
+  "answer_note": "Award [1] per point, up to [4].",
+  "sources": [
+   "GPU 3-4",
+   "GPUQ"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how GPUs are used in video processing.",
+  "answer": [
+   "GPUs ==decode and encode== video files",
+   "which allows ==streaming, playback and editing== of video",
+   "They are used for ==high-resolution video== (4K-8K), where the large number of pixels per frame can be processed ==in parallel=="
+  ],
+  "sources": [
+   "GPU 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how GPUs are used in artificial intelligence and machine learning.",
+  "answer": [
+   "GPUs work ==in parallel==, performing ==many simple calculations at the same time==",
+   "AI performs ==matrix/vector multiplications== in a similar way to how ==geometry is calculated for graphics==",
+   "so GPUs are most applicable to (training) ==deep learning models==; training data can be held in ==VRAM== for rapid access"
+  ],
+  "sources": [
+   "GPU 4, 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.2",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how GPUs are used in blockchain and cryptocurrency mining.",
+  "answer": [
+   "GPUs support the ==proof of work== system used by blockchains",
+   "GPUs are ==significantly better than a CPU at solving cryptographic algorithms== (many attempts can be computed in parallel)",
+   "More recently there has been a ==shift towards ASICs== (application-specific integrated circuits): purpose-built cards for cryptocurrency mining"
+  ],
+  "sources": [
+   "GPU 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.2",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain the purpose of VRAM (video RAM) in a GPU and how it differs from system RAM.",
+  "answer": [
+   "VRAM is ==dedicated high-speed memory== on the GPU that stores ==large datasets== such as ==textures== for graphics or ==training data== for machine learning",
+   "It ensures ==rapid access== to data for the GPU's cores, ==reducing bottlenecks== during complex computations",
+   "VRAM is ==high-bandwidth== (e.g. GDDR6): optimised for ==large data transfers / throughput==, with higher latency",
+   "System RAM is the ==main memory used by the CPU== (for the OS and running programs), accessed through the CPU's ==low-latency cache== (L1-L3)",
+   "Data is ==copied from system RAM to VRAM== over the system bus (e.g. ==PCIe==) before the GPU processes it, and results are sent back"
+  ],
+  "answer_note": "Award [1] per point, up to [4]. At least one point must describe a difference from system RAM.",
+  "sources": [
+   "GPUQ",
+   "GPU 4, 14-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.2",
+  "command": "Explain",
+  "marks": 4,
+  "question": "A games developer is creating a 3D video game. Explain the role of the GPU in rendering the game in real time.",
+  "answer": [
+   "The GPU has a ==highly parallel structure==: ==thousands of small, efficient cores== performing simple equations",
+   "so the colours of ==many pixels== in each frame can be calculated ==at the same time==",
+   "It uses ==shaders and textures== for 3D rendering, applying ==effects, lighting and detail==",
+   "It performs the ==matrix and vector multiplications== needed to calculate the geometry of the 3D scene",
+   "==VRAM== stores the game's textures for rapid access, and ==high throughput== allows frames to be produced fast enough for ==real-time== gameplay"
+  ],
+  "answer_note": "Award [1] per point, up to [4].",
+  "sources": [
+   "GPU 4, 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.2",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain why a GPU would be a better choice than a CPU for this task, and which GPU characteristics make it suitable.",
+  "context": "A software engineer needs to choose between a CPU and a GPU for processing a dataset of 1 million images for an AI model. The images need to be processed independently, with minimal dependencies between operations.",
+  "answer": [
+   "Because the images are ==independent==, the task is ==highly parallelisable==: many images (or pixels) can be processed ==at the same time==",
+   "A GPU has ==thousands of cores== (vs a CPU's few cores), so it can run ==thousands of threads simultaneously==",
+   "Processing an image for AI involves ==matrix/vector multiplications== applied repeatedly with the ==same instruction on different data (SIMD)==",
+   "==VRAM== with ==high bandwidth== holds large batches of images/training data for rapid access, giving ==high throughput==",
+   "A CPU is optimised for ==sequential== tasks, so it would process the images far more slowly"
+  ],
+  "answer_note": "Award [1] per point, up to [4].",
+  "sources": [
+   "GPUQ",
+   "GPU 4, 8, 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.2",
+  "command": "Explain",
+  "marks": 4,
+  "question": "A video streaming service needs to encode user-uploaded videos into multiple formats (4K, 1080p, 720p, 480p) in real time. Explain why this is an ideal use case for GPU acceleration, identifying the GPU features that would be beneficial.",
+  "answer": [
+   "Video encoding is a ==repetitive, data-intensive== task: the same operations are applied to ==every pixel of every frame==",
+   "so it can be split into many small ==parallel== operations, handled by the GPU's ==thousands of cores== at once",
+   "GPUs are designed for ==decoding and encoding== video, including ==high-resolution (4K-8K)== video",
+   "==High-bandwidth VRAM== holds the large frames, and the GPU's ==high throughput== allows several versions to be produced fast enough for ==real time==",
+   "Encoding on the GPU ==offloads== the work from the CPU, which can keep handling uploads, requests and coordination"
+  ],
+  "answer_note": "Award [1] per point, up to [4].",
+  "sources": [
+   "GPUQ",
+   "GPU 4, 7, 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.2",
+  "command": "Explain",
+  "marks": 4,
+  "question": "A research team runs a weather simulation in which the atmosphere is divided into millions of grid cells, and each cell is updated using the same equations at every time step. Explain why a GPU would speed up this simulation.",
+  "answer": [
+   "The ==same calculation== is applied to ==millions of independent cells==, so the work is ==parallelisable== (SIMD)",
+   "The GPU's ==thousands of cores== can update ==many cells simultaneously==, instead of a CPU's few cores updating them largely one after another",
+   "GPUs are optimised for ==massive data processing / high throughput==, delivering fast results for ==scientific simulations==",
+   "The large dataset can be held in ==high-bandwidth VRAM==, reducing bottlenecks when moving data to the cores"
+  ],
+  "sources": [
+   "GPU 4-5, 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.2",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why cryptocurrency mining has recently shifted from GPUs towards ASICs.",
+  "answer": [
+   "An ==ASIC (application-specific integrated circuit)== is ==purpose-built== for cryptocurrency mining (one specific algorithm)",
+   "so it can solve that algorithm ==faster and with less power== than a general-purpose GPU, making mining cheaper/more profitable"
+  ],
+  "answer_note": "Not on the slides: the reason for the shift (GPU 9 only states that miners are shifting to purpose-built ASIC cards).",
+  "sources": [
+   "GPU 9"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.1.3",
+  "command": "State",
+  "marks": 1,
+  "question": "State the name of the bus commonly used to transfer data between the CPU and the GPU.",
+  "answer": [
+   "==PCIe== (a system bus)"
+  ],
+  "sources": [
+   "GPU 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.3",
+  "command": "State",
+  "marks": 2,
+  "question": "State two APIs that a CPU can use to issue instructions to a GPU.",
+  "answer": [
+   "==CUDA==",
+   "==OpenCL=="
+  ],
+  "sources": [
+   "GPU 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.3",
+  "command": "Identify",
+  "marks": 1,
+  "question": "Identify how a GPU's parallel processing architecture differs from a CPU's sequential architecture.",
+  "context": "A) GPUs use fewer cores but operate at faster clock speeds\nB) GPUs have many cores that can execute the same instruction on different data simultaneously (SIMD)\nC) GPUs are designed exclusively for mathematical calculations\nD) GPUs eliminate the need for a CPU entirely in a computer",
+  "answer": [
+   "B: GPUs have ==many cores== that can execute the ==same instruction on different data simultaneously (SIMD)=="
+  ],
+  "sources": [
+   "GPUQ"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.3",
+  "command": "Identify",
+  "marks": 1,
+  "question": "Identify a key limitation of GPUs compared to CPUs.",
+  "context": "A) GPUs cannot perform general-purpose computing tasks\nB) GPUs have lower memory bandwidth and slower clock speeds\nC) GPUs are optimized for highly parallel tasks and less efficient at sequential operations\nD) GPUs require significantly more electrical power than CPUs in all situations",
+  "answer": [
+   "C: GPUs are ==optimised for highly parallel tasks== and ==less efficient at sequential operations=="
+  ],
+  "sources": [
+   "GPUQ",
+   "GPU 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.3",
+  "command": "Identify",
+  "marks": 1,
+  "question": "In a computing system combining a CPU and a GPU, identify which type of task should primarily remain on the CPU.",
+  "context": "A) Matrix multiplication for machine learning models\nB) Rendering textures and lighting calculations in 3D graphics\nC) Control flow decisions, managing I/O operations, and coordinating workflows\nD) Applying filters to large batches of images",
+  "answer": [
+   "C: ==Control flow decisions==, ==managing I/O operations== and ==coordinating workflows=="
+  ],
+  "sources": [
+   "GPUQ",
+   "GPU 13, 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.3",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the primary difference between GPU and CPU architectures.",
+  "answer": [
+   "GPUs have ==thousands of / many smaller cores== designed for ==parallel processing==",
+   "CPUs have ==fewer cores== that are optimised for ==sequential, serial processing==",
+   "The GPU's architecture is ideal for tasks that can be ==divided into many smaller operations== carried out ==simultaneously==",
+   "The CPU's fewer, ==more powerful cores== are better suited to ==general-purpose computing== tasks",
+   "GPUs are better at ==graphics rendering== or the complex computations in ==machine learning==; CPUs are better at running ==operating systems, web browsers and office applications==",
+   "The sequential processing of CPUs ensures efficient execution of tasks that ==cannot be parallelised=="
+  ],
+  "answer_note": "Award [1] per valid point, up to [3].",
+  "sources": [
+   "A1REV",
+   "GPU 12-14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.3",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how tasks are divided between the CPU and the GPU when they work together.",
+  "answer": [
+   "The ==CPU manages overall system operations==, ==task scheduling== and ==sequential logic== (e.g. running the OS, handling user inputs)",
+   "The ==GPU takes (offloads) the parallel tasks== from the CPU",
+   "such as ==rendering graphics==, ==matrix computations== or ==AI model training=="
+  ],
+  "sources": [
+   "GPU 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.3",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how data is shared between the CPU and the GPU.",
+  "answer": [
+   "The ==CPU prepares the data== for GPU processing",
+   "Data is ==transferred between the CPU and GPU via system buses== (e.g. ==PCIe==)",
+   "The GPU stores the data in its ==VRAM== for fast access during parallel computations, and ==results are sent back== to the CPU or memory"
+  ],
+  "sources": [
+   "GPU 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.3",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between the design philosophies of a CPU and a GPU.",
+  "answer": [
+   "A CPU is a ==general-purpose== processor, whereas a GPU is ==specialised== for ==parallel processing==",
+   "A CPU is optimised for ==sequential task execution== and ==complex control logic==, whereas a GPU focuses on ==high-throughput computations for repetitive tasks==",
+   "A CPU is designed for ==low-latency== operations, whereas a GPU is built for ==data-intensive== applications needing ==simultaneous processing of large datasets==",
+   "A CPU handles ==diverse tasks== such as OS management and application logic, whereas a GPU handles the same operation on many data items"
+  ],
+  "sources": [
+   "GPU 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.3",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between the usage scenarios of a CPU and a GPU.",
+  "answer": [
+   "A CPU is ideal for tasks requiring ==sequential processing==, whereas a GPU suits ==parallelisable tasks==",
+   "A CPU is used for ==running operating systems== and ==single-threaded applications==, whereas a GPU is used for ==3D rendering== and ==machine learning training==",
+   "A CPU ==manages I/O operations== (e.g. ==database queries, file management==), whereas a GPU is used for ==scientific simulations==",
+   "and ==video encoding/decoding=="
+  ],
+  "answer_note": "Each mark needs a CPU scenario contrasted with a GPU scenario. Award [1] per pair, up to [4].",
+  "sources": [
+   "GPU 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.3",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between the memory access of a CPU and that of a GPU.",
+  "answer": [
+   "A CPU uses ==fast cache (L1, L2, L3)== with ==low latency== for quick access to frequently used data, whereas a GPU relies on ==high-bandwidth VRAM== (e.g. GDDR6)",
+   "A CPU's memory is optimised for ==low latency==, whereas a GPU's memory has ==higher latency but greater throughput==",
+   "A CPU interacts with ==system RAM==, whereas a GPU stores its data in ==dedicated VRAM== for ==large data transfers==",
+   "A CPU's memory suits ==small, frequent accesses for sequential logic==, whereas a GPU's suits ==moving large blocks of data for parallel tasks=="
+  ],
+  "sources": [
+   "GPU 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.3",
+  "command": "Explain",
+  "marks": 6,
+  "question": "Explain how the core architectures of CPUs and GPUs are optimised for their respective tasks.",
+  "answer": [
+   "CPUs are designed with ==fewer, more versatile cores== optimised for ==sequential processing== tasks (e.g. 4-16 cores, high clock speeds)",
+   "CPU cores use techniques such as ==pipelining== and ==out-of-order execution== to enhance performance in sequential task execution",
+   "GPUs consist of ==thousands of smaller cores== designed for ==parallel processing== (e.g. Nvidia RTX 4080 with 9728 CUDA cores)",
+   "The ==SIMD architecture== within GPUs allows operations to be performed on ==multiple data points simultaneously==",
+   "The parallel architecture of GPUs makes them suitable for ==graphics rendering== and ==large-scale calculations==",
+   "So CPUs are ==general-purpose==, while GPUs are ==specialised for tasks that can be parallelised=="
+  ],
+  "answer_note": "Award [1] per point, up to [6].",
+  "sources": [
+   "A1REV",
+   "GPU 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.3",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain the differences between a CPU and a GPU in terms of processing power.",
+  "answer": [
+   "A CPU has ==high single-threaded performance==, because its few powerful cores run at ==high clock speeds== with ==complex logic==",
+   "so it is faster for tasks needing ==sequential logic or branching== (each step depends on the previous one)",
+   "A GPU has ==superior parallel processing power==, because its thousands of simpler cores can execute ==thousands of threads simultaneously==",
+   "so it is faster for ==data-heavy== tasks that can be split up, but each individual core is weaker than a CPU core"
+  ],
+  "sources": [
+   "GPU 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.3",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain the differences between a CPU and a GPU in terms of power efficiency.",
+  "answer": [
+   "A CPU has ==higher power consumption per core==, because of its ==complex logic== and ==higher clock speeds==",
+   "but it is ==optimised for efficiency in general tasks==",
+   "A GPU ==consumes more power overall== because it has ==many cores==",
+   "but it is ==efficient for parallel workloads== (more work done per unit of energy), and ==less efficient for sequential tasks==, where most cores sit idle"
+  ],
+  "sources": [
+   "GPU 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.3",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how the CPU coordinates the execution of tasks on the GPU.",
+  "answer": [
+   "The ==CPU issues instructions to the GPU== through ==APIs== such as ==CUDA== or ==OpenCL==",
+   "so the CPU decides ==when and how== the GPU processes each task",
+   "==Synchronisation== ensures the GPU ==completes its parallel tasks before the CPU proceeds== with operations that depend on the results",
+   "This is needed because otherwise the CPU could use ==incomplete or out-of-date results=="
+  ],
+  "sources": [
+   "GPU 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.3",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why a CPU is more suitable than a GPU for running an operating system.",
+  "answer": [
+   "Operating system tasks are ==diverse and largely sequential==, with ==complex control logic and branching== (e.g. scheduling, handling user input and I/O)",
+   "A CPU's few, powerful cores give ==high single-threaded performance== and ==low latency==, so these tasks are handled quickly",
+   "A GPU's thousands of simple cores are designed for ==repetitive parallel work== and are ==less efficient at sequential operations=="
+  ],
+  "sources": [
+   "GPU 12-14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.3",
+  "command": "Explain",
+  "marks": 6,
+  "question": "A self-driving car uses cameras to detect pedestrians with a neural network, then decides whether to brake. Explain how the CPU and the GPU would work together in this system.",
+  "answer": [
+   "==Task division==: the ==GPU== runs the neural network on the camera images, because this involves ==matrix/vector multiplications== on many pixels that can be done ==in parallel==",
+   "the ==CPU== handles the ==sequential logic==: running the OS, reading other sensors / ==handling inputs==, and making the ==decision to brake==",
+   "==Data sharing==: the CPU ==prepares the camera data== and transfers it to the GPU over the system bus (e.g. ==PCIe==)",
+   "the GPU stores the frames in ==VRAM== for fast access and ==sends the detection results back== to the CPU",
+   "==Coordinating execution==: the CPU issues work to the GPU through an ==API== (e.g. CUDA)",
+   "==Synchronisation== makes the CPU wait until the GPU has ==finished detecting pedestrians before deciding== whether to brake (a dependent operation)"
+  ],
+  "answer_note": "Award [1] per point applied to the car, up to [6].",
+  "sources": [
+   "GPU 8, 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.3",
+  "command": "Explain",
+  "marks": 4,
+  "question": "While a video game is running, both the CPU and the GPU are busy. Explain how the work of running the game is divided between them.",
+  "answer": [
+   "The ==CPU== runs the ==game logic and OS tasks==: ==handling user inputs==, the rules of the game and ==scheduling== — tasks with ==sequential logic and branching==",
+   "The ==GPU== ==renders the graphics==: shaders, textures, lighting and the ==matrix/vector calculations== for every pixel of each frame, ==in parallel==",
+   "The CPU ==prepares scene data== and sends it to the GPU (via PCIe), where it is held in ==VRAM==",
+   "The CPU issues drawing instructions via an ==API== and ==synchronises== with the GPU so each frame is complete before it is displayed"
+  ],
+  "answer_note": "Award [1] per point, up to [4].",
+  "sources": [
+   "GPU 6, 13, 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.3",
+  "command": "Suggest",
+  "marks": 4,
+  "question": "Suggest which processor, a faster CPU or a powerful GPU, each of the two projects should invest in, with a reason for each.",
+  "context": "A university research group can afford either a faster CPU or a powerful GPU for each of two projects:\n(a) a climate simulation applying the same equations to millions of data points;\n(b) a database server handling many complex queries and file operations.",
+  "answer": [
+   "(a) ==GPU==",
+   "because the simulation is ==parallelisable== (same calculation on large datasets), suiting the GPU's ==thousands of cores== and ==high throughput==",
+   "(b) ==CPU==",
+   "because database queries and file management are ==I/O-heavy, sequential tasks with branching==, which need the CPU's ==high single-threaded performance== and ==low-latency cache=="
+  ],
+  "sources": [
+   "GPU 13-14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.3",
+  "command": "Discuss",
+  "marks": 4,
+  "question": "Discuss how the different memory access designs of CPUs and GPUs affect their performance.",
+  "answer": [
+   "CPUs use a ==hierarchical cache system== (L1, L2, L3, then main memory/RAM)",
+   "This hierarchy ==minimises latency== in memory access, which speeds up sequential tasks",
+   "GPUs use ==high-bandwidth memory== (VRAM) optimised for ==throughput rather than latency==",
+   "CPUs support ==complex memory management== techniques such as ==virtual memory==",
+   "The GPU's memory architecture allows ==efficient processing of large datasets==, though with ==less sophisticated memory management== than CPUs",
+   "Conclusion: the CPU's design gives the ==best performance for latency-sensitive, sequential work==, the GPU's for ==large parallel workloads==, which is why they are used ==together=="
+  ],
+  "answer_note": "Award [1] per point, up to [4]. The conclusion point is an extra acceptable point not in the original mark scheme.",
+  "sources": [
+   "A1REV",
+   "GPU 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.4",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the terms \"cache hit\" and \"cache miss\".",
+  "answer": [
+   "A ==cache hit== is when the CPU ==finds the requested data/instruction in the cache== memory, enabling fast access",
+   "A ==cache miss== is when the requested data is ==not in the cache==, so it must be fetched from ==slower memory== such as RAM (or secondary storage)"
+  ],
+  "sources": [
+   "A1REV",
+   "MEM 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.4",
+  "command": "List",
+  "marks": 2,
+  "question": "List the four types of primary memory.",
+  "answer": [
+   "==RAM== (random-access memory)",
+   "==ROM== (read-only memory)",
+   "==Cache== (L1, L2, L3)",
+   "==Registers=="
+  ],
+  "answer_note": "Award [1] for two correct, [2] for all four.",
+  "sources": [
+   "MEM 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.4",
+  "command": "State",
+  "marks": 3,
+  "question": "State the three types of cache miss.",
+  "answer": [
+   "==Compulsory== miss (the ==first access== to the data)",
+   "==Capacity== miss (the ==cache is full==)",
+   "==Conflict== miss (data was ==evicted due to mapping==)"
+  ],
+  "sources": [
+   "MEM 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.4",
+  "command": "State",
+  "marks": 2,
+  "question": "State the two sections that a core's L1 cache is typically split into.",
+  "answer": [
+   "==L1i==, which stores ==instructions==",
+   "==L1d==, which stores ==data=="
+  ],
+  "sources": [
+   "MEM 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.4",
+  "command": "State",
+  "marks": 1,
+  "question": "State the order in which the CPU looks for data in memory, from fastest to slowest.",
+  "answer": [
+   "==Registers → L1 → L2 → L3 → RAM=="
+  ],
+  "sources": [
+   "MEM 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.4",
+  "command": "Identify",
+  "marks": 1,
+  "question": "Identify the level of cache that is usually shared between all the cores of a multi-core CPU.",
+  "answer": [
+   "==L3 cache== (L1 and L2 are usually exclusive to a single core)"
+  ],
+  "sources": [
+   "MEM 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.4",
+  "command": "Identify",
+  "marks": 3,
+  "question": "Identify the type of cache miss in each situation: (a) a program is run for the first time and its data has never been loaded; (b) a program processes a dataset larger than the cache, so data it used earlier has been removed; (c) two frequently used items map to the same cache location and keep evicting each other.",
+  "answer": [
+   "(a) ==Compulsory== miss",
+   "(b) ==Capacity== miss",
+   "(c) ==Conflict== miss"
+  ],
+  "sources": [
+   "MEM 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.4",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of registers.",
+  "answer": [
+   "Registers are the ==smallest and fastest memory==, located ==inside the CPU==",
+   "they hold the ==immediate data and instructions== currently being processed (e.g. the PC, IR and AC)"
+  ],
+  "sources": [
+   "MEM 2, 4",
+   "CPU 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.4",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of RAM.",
+  "answer": [
+   "RAM stores the ==data, programs and processes currently in use==",
+   "It has a ==larger capacity== than cache, so the CPU accesses RAM for ==larger datasets== (it is slower than cache)"
+  ],
+  "answer_note": "Mark scheme: do not accept just \"stores programs/applications\". Not on the slides: RAM is volatile (its contents are lost when the power is off).",
+  "sources": [
+   "A1REV",
+   "MEM 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.4",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the purpose of ROM.",
+  "answer": [
+   "ROM stores the ==essential instructions and data needed to start up (boot)== the computer, e.g. the firmware/BIOS",
+   "It is ==non-volatile== and ==read-only==, so these instructions are ==kept when the power is off== and cannot be accidentally changed"
+  ],
+  "answer_note": "Not on the slides: the slides only list ROM as a type of primary memory; the start-up role is from the A1REV mark scheme, and non-volatile / BIOS are standard IB knowledge.",
+  "sources": [
+   "A1REV"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.1.4",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by prefetching.",
+  "answer": [
+   "Loading data or instructions ==into the cache before the CPU requests them==, by ==predicting what will be needed next== (e.g. the next instructions in sequence)",
+   "so that more requests are ==cache hits== and fewer are ==cache misses=="
+  ],
+  "answer_note": "Not on the slides: what prefetching is (MEM 4 lists it as an optimisation technique; the A1REV mark scheme says prefetching minimises cache misses).",
+  "sources": [
+   "MEM 4",
+   "A1REV"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.1.4",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe L1 cache.",
+  "answer": [
+   "It is located ==directly on the CPU==, making it the ==fastest== type of cache",
+   "It is the ==smallest==, often only a few kilobytes (==32 KB to 128 KB per core==)",
+   "Each core usually has ==its own L1 cache==, typically split into ==L1i== (instructions) and ==L1d== (data)"
+  ],
+  "sources": [
+   "MEM 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.4",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the memory hierarchy used by the CPU.",
+  "answer": [
+   "The order is ==registers → L1 → L2 → L3 → RAM==, organised by ==speed, size and proximity== to the CPU",
+   "The CPU accesses ==registers for immediate data==, ==cache for frequently used data== and ==RAM for larger datasets==",
+   "Instructions and data ==move from RAM to cache to registers== for processing, reducing access time",
+   "The hierarchy ==minimises latency== and maximises performance by ==prioritising faster memory for critical tasks=="
+  ],
+  "sources": [
+   "MEM 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.4",
+  "command": "Distinguish",
+  "marks": 6,
+  "question": "Distinguish between L1, L2 and L3 cache in terms of location, size, speed and sharing.",
+  "answer": [
+   "Location: ==L1 is directly on the CPU (core)==, L2 is ==on the CPU or very close to it==, whereas ==L3 is the furthest== from the CPU chip",
+   "Size: L1 is the ==smallest== (32-128 KB per core), L2 is ==larger== (256 KB-2 MB per core), whereas L3 is the ==largest== (2-64 MB)",
+   "Speed: L1 is the ==fastest==, L2 is ==slower than L1 but faster than L3==, whereas L3 is the ==slowest== of the three",
+   "but L3 is still ==significantly faster than RAM==",
+   "Sharing: L1 and L2 are usually ==exclusive to a single core==, whereas L3 may be ==shared across all cores==",
+   "L1 is split into ==L1i and L1d==, whereas L2 and L3 are not described as split"
+  ],
+  "answer_note": "Award [1] per valid contrast, up to [6].",
+  "sources": [
+   "MEM 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.4",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between RAM and cache memory in terms of access times and capacity.",
+  "answer": [
+   "Cache memory has ==lower (faster) access times== than RAM",
+   "Cache memory is ==smaller in capacity== than RAM",
+   "Cache's ==lower latency== improves performance because frequently used data reaches the CPU faster",
+   "RAM's ==larger capacity== lets it store ==more extensive data and the processes currently in use=="
+  ],
+  "answer_note": "The revision sheet words this as \"Compare...\"; under the 2027 command terms, differences are asked with Distinguish. Mark scheme: do not accept \"stores program or application\" for RAM.",
+  "sources": [
+   "A1REV",
+   "MEM 3-4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.4",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between RAM and ROM.",
+  "answer": [
+   "RAM is ==volatile== (contents lost when the power is off), whereas ROM is ==non-volatile== (contents kept)",
+   "RAM can be ==read from and written to==, whereas ROM is ==read-only== (cannot normally be changed)",
+   "RAM stores the ==programs and data currently in use==, whereas ROM stores the ==start-up (boot) instructions== / firmware",
+   "RAM has a ==large capacity== (gigabytes), whereas ROM is ==small=="
+  ],
+  "answer_note": "Not on the slides: the slides only list RAM and ROM; these contrasts are standard IB knowledge (ROM's start-up role is in the A1REV mark scheme).",
+  "sources": [
+   "MEM 2",
+   "A1REV"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.1.4",
+  "command": "Compare",
+  "marks": 3,
+  "question": "Compare cache memory and registers.",
+  "answer": [
+   "Both are ==primary memory== used directly by the CPU",
+   "Both are located ==on or very close to the CPU==",
+   "Both are ==faster than RAM==, reducing the time the CPU waits for data",
+   "Both are ==small in capacity== (registers and L1 are the smallest levels of the hierarchy)",
+   "Both hold the ==data and instructions the CPU needs immediately or frequently=="
+  ],
+  "answer_note": "Similarities only. Award [1] per similarity, up to [3].",
+  "sources": [
+   "MEM 2-4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain the purpose of cache memory.",
+  "answer": [
+   "Cache stores ==frequently used data and instructions== close to the CPU",
+   "because it is ==much faster than RAM==, the CPU can access this data with ==lower latency==",
+   "so it ==reduces the need to fetch data from slower RAM==, and the CPU spends less time waiting, which ==speeds up processing=="
+  ],
+  "sources": [
+   "MEM 3-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.4",
+  "command": "Explain",
+  "marks": 6,
+  "question": "Explain how the CPU interacts with different types of memory to optimise performance.",
+  "answer": [
+   "The CPU interacts ==directly with registers== for ==immediate data== requirements",
+   "It uses a ==hierarchy of cache memory== (L1, L2, L3) to ==reduce data access time== for frequently used data",
+   "It interacts with ==main memory (RAM)== through the ==memory controller== for larger datasets",
+   "==Virtual memory== extends the available memory space using the ==hard drive or SSD== when RAM is full",
+   "==Prefetching== and ==cache replacement policies== ==minimise cache misses==",
+   "==ROM== stores the essential instructions and data for ==start-up== and is used during ==boot-up=="
+  ],
+  "answer_note": "Award [1] per point, up to [6].",
+  "sources": [
+   "A1REV",
+   "MEM 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.4",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain the relevance of cache hits and cache misses to the performance of a computer.",
+  "answer": [
+   "On a ==cache hit== the data is found in cache, so the CPU gets it ==quickly==, ==reducing latency== compared with fetching from RAM",
+   "On a ==cache miss== the data must be fetched from ==slower RAM or secondary storage==, so the CPU has to ==wait==",
+   "Therefore the ==more hits (fewer misses)==, the faster programs run",
+   "Misses can be ==compulsory, capacity or conflict== misses; techniques such as ==prefetching== and a ==larger cache== reduce them"
+  ],
+  "sources": [
+   "MEM 3-5",
+   "A1REV"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.4",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why L2 cache is slower than L1 cache but still improves performance.",
+  "answer": [
+   "L2 is ==further from the core== than L1 (on the CPU or very close to it) and ==larger== (256 KB-2 MB per core), so it takes ==longer to access==",
+   "However, it is still ==significantly faster than RAM==",
+   "so it holds data that does not fit in L1 and ==reduces the need to fetch data from the slower RAM=="
+  ],
+  "sources": [
+   "MEM 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.4",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain why computer memory is organised as a hierarchy rather than using only the fastest type of memory.",
+  "answer": [
+   "The fastest memory (registers, L1) is ==very small==, while larger memory (L3, RAM) is ==slower==; fast memory is also ==expensive per byte==",
+   "so it is not practical to hold all programs and data in the fastest memory",
+   "Placing the ==most frequently/immediately needed data in the fastest memory closest to the CPU== means most accesses are fast",
+   "while ==RAM holds the larger datasets==; data moves ==RAM → cache → registers== as needed, so the hierarchy ==minimises latency== at a reasonable cost"
+  ],
+  "answer_note": "Not on the slides: the cost per byte of fast memory.",
+  "sources": [
+   "MEM 3-4"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.1.4",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Program P adds up the values in a small array 1000 times. Program Q reads each value in a very large file once. Explain why program P is likely to have a higher cache hit rate than program Q.",
+  "answer": [
+   "P ==reuses the same small set of data== many times, and the array ==fits in the cache==",
+   "After the first accesses (==compulsory misses==), the array stays in cache, so almost all later accesses are ==cache hits==",
+   "Q's data is ==larger than the cache==, so data is evicted and ==capacity misses== occur",
+   "and Q uses each value only ==once==, so it gains little from data already being in cache; most of its accesses must go to ==slower RAM/secondary storage=="
+  ],
+  "sources": [
+   "MEM 3-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.4",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "A gamer can choose between two CPUs that are identical except that one has 8 MB of L3 cache and the other has 32 MB. Suggest which CPU they should choose, with reasons.",
+  "answer": [
+   "The CPU with ==32 MB of L3 cache==",
+   "A larger cache can keep ==more of the game's frequently used data close to the CPU==, so there are ==fewer capacity misses / more cache hits==",
+   "so the CPU makes ==fewer slow accesses to RAM==, reducing latency and making the game ==run faster/more smoothly== (L3 is shared, so all cores benefit)"
+  ],
+  "sources": [
+   "MEM 3-5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.5",
+  "command": "List",
+  "marks": 2,
+  "question": "List, in order, the three main stages of the CPU's instruction cycle.",
+  "answer": [
+   "==Fetch==",
+   "==Decode==",
+   "==Execute=="
+  ],
+  "answer_note": "Award [2] for all three in the correct order, [1] for all three in the wrong order. An optional store phase may follow execute.",
+  "sources": [
+   "CPU 13",
+   "MEM 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.5",
+  "command": "Identify",
+  "marks": 1,
+  "question": "Identify the register that is incremented during the fetch stage.",
+  "answer": [
+   "The ==program counter (PC)== (incremented after each fetch so it points to the next instruction)"
+  ],
+  "sources": [
+   "CPU 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.5",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the optional store phase that may follow the execute phase.",
+  "answer": [
+   "It ==writes the result== of a calculation ==to memory==",
+   "using the ==MAR== (to hold the address where the result goes) and the ==MDR== (to hold the result being written)"
+  ],
+  "sources": [
+   "CPU 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.5",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the fetch phase of the fetch-decode-execute cycle.",
+  "answer": [
+   "The CPU retrieves a ==(machine language) instruction from memory==",
+   "The ==address of the instruction== (from the ==PC==) is stored in the ==memory address register (MAR)==",
+   "The ==address bus== carries this address to memory, specifying the instruction's location",
+   "The instruction comes back via the data bus to the MDR and is ==transferred to the instruction register (IR)=="
+  ],
+  "answer_note": "Award [1] per point, up to [3].",
+  "sources": [
+   "A1REV",
+   "CPU 13",
+   "MEM 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.5",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how the decode phase of the fetch-decode-execute cycle works.",
+  "answer": [
+   "The ==control unit (CU)== interprets the instruction held in the IR",
+   "It identifies the ==opcode== (the operation) and the ==operands== (and addressing mode) — breaking the instruction into executable parts",
+   "It checks the ==validity== of the instruction and calculates the ==effective address== of any operand",
+   "It ==prepares control signals== for execution (e.g. selecting registers or ALU functions), sent via the ==control bus=="
+  ],
+  "answer_note": "Award [1] per point, up to [3].",
+  "sources": [
+   "A1REV",
+   "CPU 13",
+   "MEM 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.5",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the execute phase of the fetch-decode-execute cycle.",
+  "answer": [
+   "The ==ALU== (or other CPU components) ==performs the instruction's operation==",
+   "e.g. an ==arithmetic==, ==logical== or ==data transfer== operation, processing data from registers such as the ==accumulator (AC)==",
+   "The ==results are stored== back in ==registers== or in ==memory via the MDR== as needed"
+  ],
+  "sources": [
+   "CPU 13",
+   "MEM 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.5",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe how the address bus, data bus and control bus are each used during the fetch stage.",
+  "answer": [
+   "==Address bus==: carries the ==address of the instruction== from the ==MAR== to memory",
+   "==Control bus==: carries the ==read signal== (and clock signals) from the CU, telling memory to send the contents of that address",
+   "==Data bus==: carries the ==instruction from memory to the MDR== in the CPU"
+  ],
+  "sources": [
+   "CPU 7, 13",
+   "MEM 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.5",
+  "command": "Describe",
+  "marks": 6,
+  "question": "Describe the fetch, decode and execute cycle for an instruction that loads the value stored at memory address 25 into the accumulator.",
+  "answer": [
+   "Fetch: the ==address in the PC is copied to the MAR== and sent along the ==address bus== to memory, with a ==read signal on the control bus==",
+   "The instruction is sent along the ==data bus== to the ==MDR== and then copied to the ==IR==",
+   "The ==PC is incremented== to point to the next instruction",
+   "Decode: the ==CU interprets the instruction== in the IR, identifying the operation (==load==) and the operand (==address 25==), and prepares the control signals",
+   "Execute: ==25 is placed in the MAR== and sent along the address bus; the ==value stored at address 25== is returned along the data bus to the ==MDR==",
+   "The value is ==copied from the MDR into the accumulator=="
+  ],
+  "answer_note": "Award [1] per point, up to [6].",
+  "sources": [
+   "CPU 6-7, 13",
+   "MEM 6-7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.5",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how the CPU interacts with memory when it executes an instruction that stores the value in the accumulator at memory address 40.",
+  "answer": [
+   "After the instruction has been fetched and decoded, the ==address 40 is placed in the MAR== and sent along the ==address bus==",
+   "The ==value in the accumulator is copied to the MDR==",
+   "The CU sends a ==write signal along the control bus==",
+   "The value travels from the MDR along the ==data bus== and is ==written to memory location 40=="
+  ],
+  "answer_note": "This is the optional store phase on CPU 13 (\"write the result of calculations to memory using the MAR and MDR\").",
+  "sources": [
+   "CPU 7, 13",
+   "MEM 6-7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.5",
+  "command": "Trace",
+  "marks": 4,
+  "question": "A CPU needs to execute the instruction stored at memory address 0x2A. Trace the complete fetch phase of this operation by: (1) identifying which register is set to 0x2A; (2) naming the bus used to transmit this address to memory; (3) identifying which register receives the instruction from memory; (4) naming the bus used to transfer the instruction back to the CPU.",
+  "answer": [
+   "(1) The ==MAR== is set to 0x2A (copied from the ==PC==)",
+   "(2) The ==address bus==",
+   "(3) The ==MDR== receives the instruction (it is then copied to the ==IR==)",
+   "(4) The ==data bus=="
+  ],
+  "sources": [
+   "CPUQ",
+   "CPU 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.5",
+  "command": "Construct",
+  "marks": 3,
+  "question": "The steps of the fetch stage are given in the wrong order. Construct the correct sequence of the steps A-E.",
+  "context": "A. The instruction is copied from the MDR to the IR.\nB. The address in the PC is copied to the MAR.\nC. The instruction at that address is sent along the data bus to the MDR.\nD. The PC is incremented.\nE. The address is sent along the address bus to memory, and a read signal is sent along the control bus.",
+  "answer": [
+   "==B==: the address in the PC is copied to the MAR",
+   "==E==: the address is sent along the address bus, with a read signal on the control bus",
+   "==C==: the instruction at that address is sent along the data bus to the MDR",
+   "==A==: the instruction is copied from the MDR to the IR",
+   "==D==: the PC is incremented"
+  ],
+  "answer_note": "Correct order: B, E, C, A, D. Award [3] for all correct, [2] for one step out of place, [1] for two. Accept D at any point after B (many CPUs increment the PC while waiting for memory).",
+  "sources": [
+   "CPU 6, 13",
+   "MEM 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.5",
+  "command": "Deduce",
+  "marks": 6,
+  "question": "Part of main memory is shown. The program counter (PC) contains 0001. (a) Deduce the contents of the MAR, MDR, IR and PC at the end of the next fetch stage. (b) Deduce the contents of the same registers at the end of the fetch stage after that (ignore the effect of executing the first instruction).",
+  "context": "| Address | Contents |\n|---|---|\n| 0000 | 1001 0011 |\n| 0001 | 1010 1111 |\n| 0010 | 0001 0011 |\n| 0011 | 1110 0110 |",
+  "answer": [
+   "(a) MAR = ==0001== (copied from the PC)",
+   "MDR = ==1010 1111== (the contents of address 0001, via the data bus)",
+   "IR = ==1010 1111== (copied from the MDR); PC = ==0010== (incremented)",
+   "(b) MAR = ==0010==",
+   "MDR = ==0001 0011==",
+   "IR = ==0001 0011==; PC = ==0011=="
+  ],
+  "answer_note": "Award [1] per point, up to [6]. Memory contents are taken from the class FDE diagram (MEM 6).",
+  "sources": [
+   "MEM 6",
+   "CPU 6, 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.5",
+  "command": "Explain",
+  "marks": 3,
+  "question": "The program counter (PC) holds the value 0x15. After the current instruction is fetched, explain: (1) what happens to the PC value; (2) which bus carries the PC value during the next fetch cycle; (3) why the PC must increment after each fetch.",
+  "answer": [
+   "(1) The PC is ==incremented== to ==0x16== (the address of the next instruction)",
+   "(2) The value is copied to the MAR and carried to memory by the ==address bus==",
+   "(3) So that it ==points to the next instruction in the sequence==; otherwise the ==same instruction would be fetched again== and the program would not progress"
+  ],
+  "answer_note": "Assumes each instruction occupies one memory address, as in the class examples.",
+  "sources": [
+   "CPUQ",
+   "CPU 6, 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.5",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why an instruction must be decoded before it can be executed.",
+  "answer": [
+   "The instruction in the IR is ==machine code (binary)==, which does not by itself tell the components what to do",
+   "The ==CU must identify the operation (opcode) and the required operands== (e.g. which address or register)",
+   "so that it can ==prepare the correct control signals==, selecting the right ==registers or ALU function== for the execute stage"
+  ],
+  "sources": [
+   "MEM 7",
+   "CPU 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.5",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why the control bus is needed during the fetch-decode-execute cycle.",
+  "answer": [
+   "The CU uses the control bus to send ==read/write commands==, telling memory whether to ==send data to the CPU or store data from it==",
+   "It carries ==clock signals==, so that every component ==acts at the right time and in the right order==",
+   "It also carries signals such as ==interrupts==; without it the address and data buses could not be ==coordinated== and data could be corrupted or lost"
+  ],
+  "sources": [
+   "CPU 5, 7, 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.6",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term pipelining.",
+  "answer": [
+   "==Dividing instruction processing into stages== (e.g. fetch, decode, execute)",
+   "so that ==multiple instructions are processed simultaneously==, each at a ==different stage== (each stage operates concurrently)"
+  ],
+  "sources": [
+   "MEM 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.6",
+  "command": "List",
+  "marks": 2,
+  "question": "List the five stages into which the fetch-decode-execute cycle can be broken down for pipelining.",
+  "answer": [
+   "==Fetch==",
+   "==Decode==",
+   "==Execute==",
+   "==Memory access==",
+   "==Write back=="
+  ],
+  "answer_note": "Award [2] for all five in order, [1] for at least three correct.",
+  "sources": [
+   "MEM 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.6",
+  "command": "State",
+  "marks": 2,
+  "question": "State two resources that the cores of a multi-core processor share.",
+  "answer": [
+   "==L3 cache==",
+   "==Memory controllers== (and main memory)"
+  ],
+  "sources": [
+   "MEM 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.6",
+  "command": "State",
+  "marks": 2,
+  "question": "State two types of pipeline hazard.",
+  "answer": [
+   "==Data dependencies==",
+   "==Branch mispredictions=="
+  ],
+  "sources": [
+   "MEM 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.6",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what happens in the memory access stage of a five-stage pipeline.",
+  "answer": [
+   "Instructions that need main memory ==read data from or write data to memory== in this stage (e.g. a load or store)",
+   "Instructions that do not need memory simply ==pass through==, so the stage keeps the pipeline moving one step per clock cycle"
+  ],
+  "answer_note": "Not on the slides: what the memory access stage does (MEM 9 only names it).",
+  "sources": [
+   "MEM 9"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.1.6",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the write-back stage of a pipeline.",
+  "answer": [
+   "It is the ==final stage==, where the ==results of the execute stage== are ==written to registers or memory==",
+   "It ensures data (e.g. ==ALU results or loaded memory values==) is ==stored for use by subsequent instructions==",
+   "It lets the CPU ==complete the instruction and free resources== for the next instruction in the pipeline"
+  ],
+  "sources": [
+   "MEM 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.6",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how the cores in a multi-core processor work independently and in parallel.",
+  "answer": [
+   "Each core ==operates its own pipeline==, ==processing a separate instruction stream== concurrently",
+   "Cores handle ==distinct tasks or threads== (e.g. one core runs a game's graphics, another its AI), improving overall performance",
+   "Multi-core architectures allow ==simultaneous execution of multiple pipelines==, leveraging parallelism for ==multitasking or multi-threaded applications==",
+   "Cores ==share resources== such as the ==L3 cache or memory controllers==, but ==operate independently for their own fetch-decode-execute cycles=="
+  ],
+  "sources": [
+   "MEM 13-14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.6",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the challenges of pipelining in multi-core processors and how they are reduced.",
+  "answer": [
+   "==Pipeline hazards==, such as ==data dependencies== (an instruction needs a result that is not ready yet)",
+   "and ==branch mispredictions== (the wrong instructions were started after a branch)",
+   "==Resource contention== between cores competing for shared resources (e.g. L3 cache, memory)",
+   "These are mitigated by ==advanced scheduling== and ==cache management== (e.g. cache coherence)"
+  ],
+  "sources": [
+   "MEM 12, 15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.6",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between pipelining and the use of multiple cores.",
+  "answer": [
+   "Pipelining ==overlaps the stages of several instructions within a single core==, whereas multiple cores ==run separate instruction streams on different cores at the same time==",
+   "Pipelining ==increases instruction throughput== of one core, whereas multiple cores ==enable parallel task execution== (multitasking / multi-threading)",
+   "In pipelining the instructions are ==from the same stream== and at ==different stages==, whereas each core can be at ==any stage of its own, independent== FDE cycle",
+   "Pipelining's main problem is ==pipeline hazards== (data dependencies, branch mispredictions), whereas multiple cores also suffer ==resource contention== for shared L3 cache/memory"
+  ],
+  "sources": [
+   "MEM 8, 13-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.6",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "A processor has a five-stage pipeline (fetch, decode, execute, memory access, write back) and each stage takes one clock cycle. Calculate how many clock cycles it takes to complete four instructions (a) with pipelining and (b) without pipelining.",
+  "answer": [
+   "(a) With pipelining: the first instruction takes 5 cycles and each further instruction finishes one cycle later: 5 + (4 − 1) = ==8 clock cycles==",
+   "(b) Without pipelining: number of instructions × 5 = 4 × 5 = ==20 clock cycles=="
+  ],
+  "answer_note": "Matches the class example (MEM 11: four instructions take 8 cycles; hint: number of instructions × 5 without pipelining). General rule: pipelined cycles = stages + instructions − 1.",
+  "sources": [
+   "MEM 10-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.6",
+  "command": "Calculate",
+  "marks": 3,
+  "question": "A five-stage pipeline processes 10 instructions, each stage taking one clock cycle. Calculate the number of clock cycles needed with and without pipelining, and how many cycles pipelining saves.",
+  "answer": [
+   "With pipelining: 5 + (10 − 1) = ==14 clock cycles==",
+   "Without pipelining: 10 × 5 = ==50 clock cycles==",
+   "Saving: 50 − 14 = ==36 clock cycles=="
+  ],
+  "answer_note": "General rule (not stated on the slides, but follows from the class example): pipelined cycles = number of stages + number of instructions − 1.",
+  "sources": [
+   "MEM 10-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.6",
+  "command": "Calculate",
+  "marks": 3,
+  "question": "A simple processor has a three-stage pipeline (fetch, decode, execute), each stage taking one clock cycle. Calculate how many clock cycles are needed to complete 6 instructions with and without pipelining.",
+  "answer": [
+   "With pipelining: the first instruction takes 3 cycles, then one more instruction completes every cycle: 3 + (6 − 1) = ==8 clock cycles==",
+   "Without pipelining: 6 × 3 = ==18 clock cycles==",
+   "So pipelining saves ==10 clock cycles== (more than twice as fast)"
+  ],
+  "sources": [
+   "MEM 8, 10-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.6",
+  "command": "Construct",
+  "marks": 4,
+  "question": "Construct a table showing how three instructions, X, Y and Z, move through a five-stage pipeline (fetch, decode, execute, memory access, write back), and state the total number of clock cycles needed.",
+  "answer": [
+   "| Stage | 1 | 2 | 3 | 4 | 5 | 6 | 7 |\n|---|---|---|---|---|---|---|---|\n| Fetch | X | Y | Z | | | | |\n| Decode | | X | Y | Z | | | |\n| Execute | | | X | Y | Z | | |\n| Memory access | | | | X | Y | Z | |\n| Write back | | | | | X | Y | Z |",
+   "Each instruction ==enters the pipeline one clock cycle after the previous one== and moves ==down one stage per cycle==",
+   "Total = 5 + (3 − 1) = ==7 clock cycles== (compared with 15 without pipelining)"
+  ],
+  "answer_note": "Award [1] for the fetch row, [1] for each later stage shifted one cycle, [1] for the diagonal pattern being correct throughout, [1] for 7 cycles.",
+  "sources": [
+   "MEM 10-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.6",
+  "command": "Deduce",
+  "marks": 4,
+  "question": "The table shows four instructions, A to D, in a five-stage pipeline. (a) Deduce which stage each instruction is in during clock cycle 5. (b) Deduce the clock cycle in which instruction C is written back.",
+  "context": "| Stage | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |\n|---|---|---|---|---|---|---|---|---|\n| Fetch | A | B | C | D | | | | |\n| Decode | | A | B | C | D | | | |\n| Execute | | | A | B | C | D | | |\n| Memory access | | | | A | B | C | D | |\n| Write back | | | | | A | B | C | D |",
+  "answer": [
+   "(a) A: ==write back==; B: ==memory access==",
+   "C: ==execute==; D: ==decode== (no instruction is being fetched)",
+   "(b) Instruction C enters fetch in cycle 3, so it reaches write back 4 cycles later:",
+   "==clock cycle 7=="
+  ],
+  "sources": [
+   "MEM 10-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.6",
+  "command": "Explain",
+  "marks": 6,
+  "question": "Explain the roles of the fetch, decode, execute and write-back stages in pipelining within a multi-core processor.",
+  "answer": [
+   "==Fetch==: the ==next instruction is retrieved from memory== (using the PC) into the core",
+   "==Decode==: the ==opcode and operands are processed== — the CU works out what the instruction does",
+   "==Execute==: the ==ALU performs the operation== (arithmetic/logical)",
+   "==Write-back==: the ==results are stored back into registers or memory== for later instructions",
+   "Each core runs these stages ==independently in its own pipeline==, so several instructions per core are in progress at once",
+   "==Synchronisation== is needed when cores interact with ==shared memory== (e.g. cache coherence), so they see consistent data"
+  ],
+  "answer_note": "Award [1] per point, up to [6].",
+  "sources": [
+   "A1REV",
+   "MEM 7-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.6",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how pipelining improves the overall performance of a processor.",
+  "answer": [
+   "Without pipelining, each instruction must ==complete all stages before the next starts==, so most of the processor's units are ==idle== most of the time",
+   "With pipelining each stage has its own unit and ==operates concurrently==, so ==a new instruction can enter the pipeline every clock cycle==",
+   "This ==increases instruction throughput== (e.g. 4 instructions take 8 cycles instead of 20), even though each single instruction still takes 5 cycles"
+  ],
+  "sources": [
+   "MEM 8, 10-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.6",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how the write-back stage helps to reduce pipeline stalls.",
+  "answer": [
+   "Write-back ==stores each result in registers or memory as soon as the instruction completes==",
+   "so the result is ==available to subsequent instructions== that depend on it ==without delaying the following stages==",
+   "and it ==frees the resources== used by that instruction for the next instruction in the pipeline, so instructions do not have to ==wait (stall)=="
+  ],
+  "sources": [
+   "MEM 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.6",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why the write-back stage is important for data consistency in a multi-core system.",
+  "answer": [
+   "In a multi-core system ==several cores may hold copies of the same data== in their own caches",
+   "When one core ==writes back a changed value==, the other cores must not carry on using the ==old (stale) copy==",
+   "Write-back is therefore combined with ==cache coherence protocols==, which update or invalidate the other copies so that ==data stays consistent across cores=="
+  ],
+  "answer_note": "Not on the slides: how cache coherence works (MEM 12 only says write-back ensures consistency across cores, often using cache coherence protocols).",
+  "sources": [
+   "MEM 12"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.1.6",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how a data dependency can cause a pipeline hazard.",
+  "answer": [
+   "A data dependency occurs when an ==instruction needs the result of an earlier instruction== (e.g. ADD uses a value the previous LOAD is fetching)",
+   "but in a pipeline the earlier instruction ==has not yet reached write-back==, so the ==result is not ready== when the later instruction wants to execute",
+   "so the later instruction must ==wait (the pipeline stalls)==, losing clock cycles and reducing throughput"
+  ],
+  "answer_note": "Not on the slides: how a data dependency causes a stall (MEM 15 only names it as a hazard).",
+  "sources": [
+   "MEM 12, 15"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.1.6",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how a branch misprediction affects a pipeline.",
+  "answer": [
+   "The pipeline ==fetches the next instructions before a branch (e.g. IF/loop) has been executed==, so it must ==guess which way the branch will go==",
+   "If the ==guess is wrong==, the instructions already fetched and decoded are the ==wrong ones and must be discarded (flushed)==",
+   "so the pipeline has to ==refill from the correct instruction==, wasting clock cycles"
+  ],
+  "answer_note": "Not on the slides: what a branch misprediction is (MEM 15 only names it).",
+  "sources": [
+   "MEM 15"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.1.6",
+  "command": "Explain",
+  "marks": 4,
+  "question": "A video game runs its graphics on one core and its AI on another core of a multi-core processor. Explain how pipelining and multiple cores together improve the game's performance.",
+  "answer": [
+   "Each core runs ==its own pipeline==, so the graphics thread and the AI thread are ==processed in parallel==, not taking turns on one core",
+   "==Within each core==, pipelining overlaps the fetch, decode, execute and write-back of successive instructions, ==increasing instruction throughput==",
+   "So the game gets ==parallelism at two levels==: many instructions in progress per core and several cores at once",
+   "The cores ==share the L3 cache/memory==, so contention and dependencies (e.g. the AI's results needed for drawing) are handled by ==scheduling and cache management=="
+  ],
+  "sources": [
+   "MEM 13-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.6",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why doubling the number of cores in a processor does not necessarily double its performance.",
+  "answer": [
+   "Cores ==share resources== such as the L3 cache and memory controllers, so they compete for them (==resource contention==) and may have to wait",
+   "Tasks often ==depend on each other's data==, so cores must ==synchronise== and keep caches consistent, which costs time",
+   "and ==not every program can be split== into independent parallel parts (e.g. a single-threaded application only uses one core)"
+  ],
+  "answer_note": "Not on the slides: that some programs cannot be parallelised.",
+  "sources": [
+   "MEM 14-15",
+   "CPU 8"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.1.7",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term secondary storage.",
+  "answer": [
+   "==Non-volatile== storage that keeps programs and data ==permanently / when the power is off==",
+   "that is ==not directly accessed by the CPU== (data is loaded into primary memory/RAM first), e.g. SSD, HDD"
+  ],
+  "answer_note": "Not on the slides: a definition of secondary storage (the slides describe the devices, and SSDO 2 calls an SSD a non-volatile secondary storage device).",
+  "sources": [
+   "SEC 2",
+   "SSDO 2"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.1.7",
+  "command": "List",
+  "marks": 3,
+  "question": "List three types of internal secondary storage.",
+  "answer": [
+   "==Solid state drive (SSD)==",
+   "==Hard disk drive (HDD)==",
+   "==Embedded multimedia card (eMMC)=="
+  ],
+  "sources": [
+   "SEC 2"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.7",
+  "command": "List",
+  "marks": 3,
+  "question": "List three types of external secondary storage.",
+  "answer": [
+   "==External SSD==",
+   "==External HDD==",
+   "==Optical drive== (CD/DVD/Blu-ray)",
+   "==Flash drive==",
+   "==Memory card== (e.g. SD, microSD)",
+   "==Network attached storage (NAS)=="
+  ],
+  "answer_note": "Award [1] each, up to [3].",
+  "sources": [
+   "SEC 8-9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.7",
+  "command": "State",
+  "marks": 2,
+  "question": "State two types of device that commonly use eMMC storage.",
+  "answer": [
+   "==Smartphones==",
+   "==Tablets==",
+   "==Budget laptops==",
+   "==Embedded systems=="
+  ],
+  "answer_note": "Award [1] each, up to [2].",
+  "sources": [
+   "SEC 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.7",
+  "command": "State",
+  "marks": 2,
+  "question": "State the typical storage capacity of a DVD and of a Blu-ray disc.",
+  "answer": [
+   "DVD: ==4.7 GB==",
+   "Blu-ray: ==25-50 GB=="
+  ],
+  "answer_note": "SSDO 5 gives wider ranges (DVD 4.7-18 GB, Blu-ray 25-100 GB, CD about 700 MB), which are also acceptable.",
+  "sources": [
+   "SEC 8",
+   "SSDO 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.7",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by network attached storage (NAS).",
+  "answer": [
+   "A storage device ==connected to a network==, housing ==multiple HDDs or SSDs== for ==shared access==",
+   "used for ==centralised data storage, backups or media streaming== in homes or businesses"
+  ],
+  "sources": [
+   "SEC 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.7",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the features of a USB flash drive.",
+  "answer": [
+   "A ==small, portable, USB-based flash storage== device (e.g. 16 GB-1 TB) with ==moderate speeds== (e.g. 100-400 MB/s)",
+   "used for ==quick file transfers or temporary storage=="
+  ],
+  "sources": [
+   "SEC 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.7",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline the features of a memory card.",
+  "answer": [
+   "==Compact flash storage== (e.g. ==SD, microSD==) with a capacity of about 32 GB-1 TB; speed (e.g. 10-300 MB/s) ==varies with its class== (e.g. UHS-I, UHS-II)",
+   "used in ==cameras, phones and drones=="
+  ],
+  "sources": [
+   "SEC 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.7",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline how an SSD writes new data to a location that already contains data.",
+  "answer": [
+   "It is ==not possible to over-write existing data== directly",
+   "the ==old data must first be erased==, then the ==new data is written== in the same location"
+  ],
+  "sources": [
+   "SEC 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.7",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how a hard disk drive (HDD) stores and reads data.",
+  "answer": [
+   "An HDD has ==spinning platters==; each surface is coated in ==ferrous oxide==, which can be ==magnetised==",
+   "Data is stored on the surface in ==tracks and sectors==; a sector holds a ==fixed number of bytes==, and a file's sectors ==do not have to be next to each other==",
+   "A ==read/write head== made of ==electromagnets== on a moving arm magnetises the surface to write",
+   "and ==detects the different magnetic directions as 1s and 0s== to read"
+  ],
+  "sources": [
+   "SEC 4",
+   "HDD 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.7",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how data is stored in the NAND flash memory of a solid state drive (SSD).",
+  "answer": [
+   "Most SSDs use ==NAND-based flash memory== with ==no moving parts==",
+   "The memory is a ==grid of columns and rows== with ==two transistors at each intersection==: a ==floating gate== and a ==control gate==",
+   "Memory cells ==store voltages / electrical charges== that represent ==0 or 1==; data is read and written by ==controlling the movement of electrons==",
+   "The cells ==retain their charge when the power is off== (non-volatile), so data is kept"
+  ],
+  "sources": [
+   "SEC 5-6",
+   "SSDO 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.7",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the structure and function of an internal solid state drive (SSD).",
+  "answer": [
+   "SSDs use ==integrated circuit assemblies== (NAND memory chips, a ==controller chip== and a ==cache chip== on a logic board) to store data",
+   "They use ==flash memory== to ==retain data persistently== (non-volatile)",
+   "There are ==no moving parts==, giving ==lower latency and quicker access times==",
+   "They have ==higher data transfer rates== than HDDs"
+  ],
+  "sources": [
+   "A1REV",
+   "SEC 5",
+   "SSDO 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.7",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe embedded multimedia cards (eMMCs).",
+  "answer": [
+   "An eMMC is a ==non-volatile== storage that uses ==NAND flash memory==",
+   "The storage is ==built directly onto the device's motherboard==",
+   "It is ==cheaper than an SSD but slower==, so it is used in ==smartphones, tablets, budget laptops and embedded systems=="
+  ],
+  "sources": [
+   "SEC 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.7",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe how data is stored and read on an optical disc.",
+  "answer": [
+   "Data is stored as ==tiny pits (and lands)== arranged in a ==spiral== on the surface of the disc (CD, DVD or Blu-ray)",
+   "A ==laser== shines a beam of light onto the disc",
+   "If the light strikes a ==pit it scatters==; if it strikes a ==land it is reflected== back",
+   "The reflected light is deflected to a ==light-sensing diode==, which sends a ==1== to the computer; ==absence of reflected light is read as 0=="
+  ],
+  "sources": [
+   "SSDO 2, 4",
+   "SEC 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.7",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between a solid state drive (SSD) and a hard disk drive (HDD).",
+  "answer": [
+   "An SSD stores data ==electronically in NAND flash memory with no moving parts==, whereas an HDD uses ==spinning magnetic platters and a moving read/write head==",
+   "An SSD is ==much faster== (fast boot and load times, low latency), whereas an HDD is ==slower== as it must spin up and move the head",
+   "An SSD is ==more durable/shock resistant== and silent, whereas an HDD is ==more fragile== and louder",
+   "An SSD ==costs more per GB== and usually has a ==smaller capacity== (8 TB or less), whereas an HDD is ==cheap per GB== with ==large capacities== (up to about 20 TB)"
+  ],
+  "sources": [
+   "SEC 4-5, 8",
+   "HDD 3-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.7",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between an eMMC and an SSD.",
+  "answer": [
+   "An eMMC is ==built directly onto the motherboard==, whereas an SSD is a separate drive (internal or external, e.g. via USB/Thunderbolt)",
+   "An eMMC is ==cheaper but slower== in performance, whereas an SSD is ==faster but more expensive=="
+  ],
+  "sources": [
+   "SEC 7-8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.7",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between solid state drives and optical storage in terms of speed, capacity and durability.",
+  "answer": [
+   "Speed: an NVMe SSD transfers about ==3000-7000 MB/s== with access latency ==under 0.1 ms==, whereas optical discs are ==far slower== (CD ~0.15 MB/s, DVD ~1-11 MB/s, Blu-ray ~36 MB/s) with ==100-300 ms== latency",
+   "Capacity: SSDs hold ==256 GB-16 TB==, whereas optical discs hold much less (CD ~700 MB, DVD ==4.7-18 GB==, Blu-ray ==25-100 GB==)",
+   "Durability: SSDs are ==shock resistant (no moving parts)== and last ==5-10 years==, whereas optical discs are ==easily damaged by scratches and heat==",
+   "but data on Blu-ray/glass optical storage can last ==100-10,000+ years== (CDs/DVDs degrade after 5-20 years)"
+  ],
+  "sources": [
+   "SSDO 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.7",
+  "command": "Distinguish",
+  "marks": 2,
+  "question": "Distinguish between internal and external secondary storage.",
+  "answer": [
+   "Internal storage is ==built into / installed inside the device== (e.g. an internal SSD, HDD or eMMC on the motherboard), whereas external storage is ==connected from outside==, e.g. via ==USB, Thunderbolt or a network==",
+   "Internal storage holds the ==OS and applications== the device runs, whereas external storage is ==portable== and used for ==backups, data transfer or extending storage=="
+  ],
+  "sources": [
+   "SEC 2, 7-9",
+   "SSDO 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.7",
+  "command": "Compare",
+  "marks": 3,
+  "question": "Compare solid state drives, USB flash drives and memory cards.",
+  "answer": [
+   "All three are ==flash-based (NAND) storage==",
+   "All three have ==no moving parts==, so they are ==durable / shock resistant==",
+   "All three are ==non-volatile==: data is kept when the power is off",
+   "All three can be ==portable== (external SSDs, flash drives and memory cards connect to or move between devices)"
+  ],
+  "answer_note": "Similarities only. Award [1] per similarity, up to [3].",
+  "sources": [
+   "SEC 5, 8-9",
+   "SSDO 2-3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.7",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why an SSD can access data faster than an HDD.",
+  "answer": [
+   "An HDD must ==spin its platters== and ==move the read/write head== to the correct track and sector before it can read data",
+   "This ==mechanical movement takes time== (high latency), especially when a file's sectors are spread around the disk",
+   "An SSD has ==no moving parts==: data is accessed ==electronically== in its flash memory cells, giving ==very low latency== and high transfer rates"
+  ],
+  "sources": [
+   "SEC 4-5",
+   "HDD 3-9",
+   "A1REV"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.7",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why SSDs are the usual choice of internal storage for modern laptops.",
+  "answer": [
+   "Laptops are ==carried around== and may be dropped; an SSD has ==no moving parts==, so it is ==shock resistant / durable for mobile use==",
+   "SSDs give ==fast boot times and low latency==, so the OS and apps ==load quickly==",
+   "SSDs ==generate less heat== and are ==silent==, which suits a compact laptop"
+  ],
+  "sources": [
+   "HDD 5, 9, 11",
+   "SSDO 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.7",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why HDDs are still widely used for backups and servers.",
+  "answer": [
+   "HDDs have a ==very large capacity== (up to about 20 TB)",
+   "and are ==cheap per gigabyte==, so storing huge amounts of data costs less than with SSDs",
+   "For backups, media libraries, servers and surveillance, ==capacity and value matter more than speed==, and HDDs are ==reliable for long-term storage=="
+  ],
+  "sources": [
+   "SEC 4",
+   "HDD 3, 7, 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.7",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why optical storage is still used by governments, hospitals and film studios to store archives.",
+  "answer": [
+   "Archives are data that ==rarely needs to be accessed but might be needed in the future==, so slow access speed does not matter",
+   "Blu-ray and glass optical storage can keep data for a ==very long time (100-10,000+ years)=="
+  ],
+  "sources": [
+   "SSDO 5-6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.7",
+  "command": "Suggest",
+  "marks": 2,
+  "question": "A wildlife photographer takes thousands of photos on a camera while working outdoors. Suggest a suitable storage device for the camera, with a reason.",
+  "answer": [
+   "A ==memory card== (e.g. SD / microSD)",
+   "because it is ==compact flash storage designed for cameras==, with enough capacity (32 GB-1 TB) and speed (higher class, e.g. UHS-II, for fast shooting)"
+  ],
+  "sources": [
+   "SEC 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.7",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "A small business with ten employees wants all staff to be able to save files to one central place and to back them up every night. Suggest a suitable storage solution, with reasons.",
+  "answer": [
+   "==Network attached storage (NAS)==",
+   "It is ==connected to the network==, so ==all ten employees can share access== to the same files from their own computers",
+   "It houses ==multiple HDDs or SSDs==, giving large capacity for ==centralised storage and nightly backups=="
+  ],
+  "sources": [
+   "SEC 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.7",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "A shop installs a CCTV system that records video from eight cameras 24 hours a day and keeps the footage for 30 days. Suggest a suitable type of storage for the recordings, with reasons.",
+  "answer": [
+   "A ==hard disk drive (HDD)==",
+   "Continuous video from eight cameras needs a ==very large capacity== (HDDs hold up to about 20 TB)",
+   "HDDs are ==cheap per GB==, and recording does not need the speed of an SSD; HDDs are recommended for ==surveillance systems / mass storage=="
+  ],
+  "sources": [
+   "HDD 3, 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.7",
+  "command": "Suggest",
+  "marks": 2,
+  "question": "A manufacturer is designing a low-cost tablet. Suggest a suitable type of internal storage, with a reason.",
+  "answer": [
+   "An ==eMMC==",
+   "because it is ==cheaper than an SSD== and ==built directly onto the motherboard==, saving space; its slower speed is acceptable in a budget device"
+  ],
+  "sources": [
+   "SEC 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.7",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "A video editor travels between film sets with large 4K video projects that need to be edited on different computers. Suggest a suitable storage device, with reasons.",
+  "answer": [
+   "An ==external (portable) SSD==",
+   "It connects via ==USB or Thunderbolt== and has ==high speeds== (e.g. 500-2000 MB/s), so large 4K files can be ==edited directly and transferred quickly==",
+   "It has ==no moving parts==, so it is ==durable== when carried between sets"
+  ],
+  "sources": [
+   "SEC 8",
+   "HDD 5, 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.7",
+  "command": "Suggest",
+  "marks": 2,
+  "question": "A student needs to carry homework files between their school computer and their home computer. Suggest a suitable storage device, with a reason.",
+  "answer": [
+   "A ==USB flash drive==",
+   "because it is ==small, portable== and plugs into any USB port, with enough capacity and moderate speed for ==quick file transfers / temporary storage=="
+  ],
+  "sources": [
+   "SEC 9"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.7",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "A national archive must store scanned historic documents that will rarely be accessed but must be kept for over 100 years. Suggest a suitable type of storage, with reasons.",
+  "answer": [
+   "==Optical storage== such as ==Blu-ray / glass optical discs==",
+   "The data ==rarely needs to be accessed==, so the slow speed and high latency of optical discs ==do not matter==",
+   "Blu-ray and glass optical storage can keep data for ==100-10,000+ years==, much longer than an SSD (5-10 years); discs must be kept away from ==scratches and heat=="
+  ],
+  "sources": [
+   "SSDO 5-6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.7",
+  "command": "Justify",
+  "marks": 3,
+  "question": "A gamer is choosing the internal drive on which to install the operating system and games of their new gaming PC. Justify the choice of an SSD rather than an HDD.",
+  "answer": [
+   "An SSD has ==much higher read/write speeds== and ==ultra-low latency==, because it has ==no moving parts==",
+   "so the ==OS boots faster== and ==games and levels load in seconds==",
+   "The SSD's higher ==cost per GB== and smaller capacity are acceptable for the OS and games (an HDD could be added for bulk storage)"
+  ],
+  "sources": [
+   "HDD 5, 9, 11",
+   "SSDO 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "Define",
+  "marks": 1,
+  "question": "Define the term compression.",
+  "answer": [
+   "==Reducing the size of a file== (the number of bits needed to store or transmit the data)"
+  ],
+  "sources": [
+   "SEC 11-12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term lossy compression.",
+  "answer": [
+   "Compression that ==reduces file size by permanently discarding less critical data==",
+   "so the original is ==not fully recoverable=="
+  ],
+  "sources": [
+   "SEC 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term lossless compression.",
+  "answer": [
+   "Compression that ==reduces file size without losing any data==",
+   "allowing ==full reconstruction of the original=="
+  ],
+  "sources": [
+   "SEC 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "State",
+  "marks": 2,
+  "question": "State two file formats that use lossy compression.",
+  "answer": [
+   "==JPEG== (images)",
+   "==MP3== (audio)",
+   "==MPEG== (video)"
+  ],
+  "answer_note": "Award [1] each, up to [2].",
+  "sources": [
+   "SEC 11",
+   "TC 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "State",
+  "marks": 2,
+  "question": "State two file formats that use lossless compression.",
+  "answer": [
+   "==ZIP== (documents)",
+   "==PNG== (images)",
+   "==FLAC== (audio)",
+   "==GIF== (images)"
+  ],
+  "answer_note": "Award [1] each, up to [2].",
+  "sources": [
+   "SEC 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "State",
+  "marks": 3,
+  "question": "State three transforms that are used in transform coding.",
+  "answer": [
+   "==Fast Fourier Transform (FFT)==",
+   "==Discrete Cosine Transform (DCT)==",
+   "==Discrete Wavelet Transform (DWT)=="
+  ],
+  "sources": [
+   "TC 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "State",
+  "marks": 2,
+  "question": "State two real-world uses of run-length encoding (RLE).",
+  "answer": [
+   "File formats such as ==PNG images== and ==PDF==",
+   "Databases (e.g. ==Parquet==)",
+   "==Time-series / sensor data== storage",
+   "==Genomics== (DNA sequence compression)"
+  ],
+  "answer_note": "Award [1] each, up to [2].",
+  "sources": [
+   "RLE 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "Identify",
+  "marks": 1,
+  "question": "Identify whether run-length encoding is a lossy or a lossless compression method.",
+  "answer": [
+   "==Lossless== (the original data can be exactly reconstructed)"
+  ],
+  "sources": [
+   "RLE 2, 5, 9",
+   "SEC 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "Identify",
+  "marks": 2,
+  "question": "Identify which of these strings would be compressed most effectively using RLE, and show the encoded form: A) ABCDEF  B) AABBAABB  C) AAABBBAAAAACC  D) PAARTH",
+  "answer": [
+   "==C== (AAABBBAAAAACC)",
+   "It encodes as ==3A3B5A2C==: 13 characters become 8, because it has ==long runs of repeated characters== (A becomes 1A1B1C1D1E1F = 12, B becomes 2A2B2A2B = 8, D becomes 1P2A1R1T1H = 10, so none of the others gets smaller)"
+  ],
+  "sources": [
+   "RLE 10-11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline one advantage and one disadvantage of run-length encoding.",
+  "answer": [
+   "Advantage: it is ==lossless== so the original can be ==exactly reconstructed==; it is ==simple and fast== and very effective for data with ==many consecutive repeated values==",
+   "Disadvantage: the ==encoded data can be larger than the original== when there are few repeats; it has ==limited usefulness compared with more advanced methods=="
+  ],
+  "sources": [
+   "RLE 5",
+   "SEC 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe run-length encoding (RLE).",
+  "answer": [
+   "RLE is a ==lossless== compression technique",
+   "It ==replaces sequences (runs) of identical consecutive values with a single value and a count== — reading the data left to right and counting consecutive occurrences",
+   "e.g. \"AAAAA\" becomes ==\"5A\"==; it is effective for data with ==repetitive patterns== (simple images, long runs of the same character) but ==less effective for complex/non-repetitive data=="
+  ],
+  "sources": [
+   "SEC 13",
+   "RLE 2-3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe transform coding.",
+  "answer": [
+   "Transform coding is used ==primarily in lossy compression== of \"natural\" signals such as ==audio and images==",
+   "It ==transforms the data into a different domain==, generally converting spatial/audio data into ==frequency components== (e.g. using the ==DCT==)",
+   "In this form most of the signal is concentrated in a few coefficients, so ==less perceptible data== (e.g. ==high-frequency components== / small coefficients) can be ==removed==",
+   "This ==reduces file size while maintaining acceptable quality==, e.g. the DCT in ==JPEG and MP3=="
+  ],
+  "sources": [
+   "SEC 14",
+   "TC 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the Discrete Cosine Transform (DCT) as used in image compression.",
+  "answer": [
+   "The DCT ==converts a matrix of pixels into a matrix of coefficients==",
+   "the coefficients represent the ==amplitudes of various cosine waves== that together form the image",
+   "To compress, the ==zeros can be removed==, and for lossy compression the ==small values are removed==, which saves storage without greatly changing the image"
+  ],
+  "sources": [
+   "TC 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe the Fast Fourier Transform (FFT) as used in audio compression.",
+  "answer": [
+   "The FFT ==breaks a complex wave down into (simple) sine waves==",
+   "adding up the amplitudes of the sine waves gives the ==same value as the original wave==",
+   "For lossy compression, the ==waves with low amplitudes are removed==, reducing storage because they have ==little effect on the actual sound=="
+  ],
+  "sources": [
+   "TC 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "Describe",
+  "marks": 4,
+  "question": "Describe the Discrete Wavelet Transform (DWT).",
+  "answer": [
+   "It represents a signal (audio, images) using small, localised wave-like functions called ==wavelets==, at multiple scales and positions",
+   "It captures ==both location (time) and frequency== information",
+   "The sample is ==high-pass filtered==, giving ==detail coefficients== (locations of high detail such as ==edges==)",
+   "and ==low-pass filtered==, giving ==approximation coefficients== (the ==general trends== of the image); it is used in ==JPEG2000=="
+  ],
+  "sources": [
+   "TC 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between lossy and lossless compression.",
+  "answer": [
+   "Lossy compression ==permanently discards less critical data==, whereas lossless compression ==loses no data==",
+   "With lossy compression the original is ==not fully recoverable==, whereas lossless allows ==full reconstruction of the original==",
+   "Lossy gives ==significantly smaller files==, whereas lossless gives ==larger files== than lossy",
+   "Lossy suits ==multimedia== (images, audio, video) where minor quality loss is acceptable (e.g. ==JPEG, MP3==), whereas lossless is used for ==text, code or data where accuracy is critical== (e.g. ==ZIP, PNG, FLAC==)"
+  ],
+  "sources": [
+   "SEC 11-12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "Distinguish",
+  "marks": 4,
+  "question": "Distinguish between run-length encoding and transform coding.",
+  "answer": [
+   "RLE is ==lossless==, whereas transform coding is used ==primarily in lossy== compression",
+   "RLE ==replaces runs of identical values with a count and a value==, whereas transform coding ==converts data into frequency components== and removes the less perceptible ones",
+   "RLE works best on data with ==long runs of repeated values== (simple images, text), whereas transform coding suits ==natural signals== such as photos, audio and video",
+   "RLE gives ==small or no gains on complex data== (and can even increase size), whereas transform coding gives ==high compression ratios for multimedia== but cannot preserve data exactly"
+  ],
+  "sources": [
+   "SEC 13-14",
+   "RLE 2, 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "Calculate",
+  "marks": 3,
+  "question": "A row of pixels in a simple image is WWWWWWWWWWWWBWWWWWWWWWWWWBBBWWWWWWWWWWWWWWWWWWWWWWWWBWWWWWWWWWWWWWW (67 characters). Calculate the RLE encoding (count followed by value), its length, and the percentage reduction in size.",
+  "answer": [
+   "Encoding: ==12W1B12W3B24W1B14W==",
+   "Length: ==18 characters== (instead of 67)",
+   "Reduction: (67 − 18) / 67 × 100 ≈ ==73%== (the encoded row is about 27% of the original)"
+  ],
+  "answer_note": "Checked with Python. Counts: 12 + 1 + 12 + 3 + 24 + 1 + 14 = 67.",
+  "sources": [
+   "RLE 2-3",
+   "SEC 13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "Calculate",
+  "marks": 2,
+  "question": "The string ABCDEF is compressed using RLE (count followed by value). Calculate the length of the encoded data and use it to explain why RLE can make a file larger.",
+  "answer": [
+   "Encoded: ==1A1B1C1D1E1F== = ==12 characters==, ==double== the original 6",
+   "Every character is a run of length 1, so each one needs ==an extra count==; with ==no repeated values== the overhead makes the data ==larger than the original=="
+  ],
+  "sources": [
+   "RLE 5, 10"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "Construct",
+  "marks": 2,
+  "question": "Construct the run-length encoding (count followed by value) of the string AAAAABBBBCCCCCCDDDDDDDE.",
+  "answer": [
+   "Runs: A×5, B×4, C×6, D×7, E×1",
+   "Encoded: ==5A4B6C7D1E== (23 characters reduced to 10)"
+  ],
+  "sources": [
+   "RLE 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "Construct",
+  "marks": 3,
+  "question": "Construct the run-length encoding of the binary data [1,1,1,0,0,1,1,1,1,1,1,0,0,0,0,0,0,0,1,1,1,1,0,0,0] as (count, value) pairs, and state how many values are stored.",
+  "answer": [
+   "Runs: three 1s, two 0s, six 1s, seven 0s, four 1s, three 0s",
+   "Pairs: ==(3,1), (2,0), (6,1), (7,0), (4,1), (3,0)==, stored as ==312061704130==",
+   "==12 values== are stored instead of ==25=="
+  ],
+  "answer_note": "The slide says (3,0) ... stored as 302061704130, but the first run is three 1s, so the first pair must be (3,1) and the stored form 312061704130 (checked with Python).",
+  "sources": [
+   "RLE 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "Construct",
+  "marks": 3,
+  "question": "A 7 × 6 black-and-white image is shown row by row (W = white pixel, B = black pixel). Construct the run-length encoding of each row in the form colour followed by count (e.g. W2B3).",
+  "context": "```\nRow 1: W B W W W B W\nRow 2: B B B W B B B\nRow 3: B B B B B B B\nRow 4: W B B B B B W\nRow 5: W W B B B W W\nRow 6: W W W B W W W\n```",
+  "answer": [
+   "Row 1: ==W1B1W3B1W1==; Row 2: ==B3W1B3==",
+   "Row 3: ==B7==; Row 4: ==W1B5W1==",
+   "Row 5: ==W2B3W2==; Row 6: ==W3B1W3=="
+  ],
+  "answer_note": "Award [1] for every two correct rows. The image (a heart) is from the class RLE slide.",
+  "sources": [
+   "RLE 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "Deduce",
+  "marks": 2,
+  "question": "A string has been compressed using RLE as 3A2B1C4A. Deduce the original string and the number of characters in it.",
+  "answer": [
+   "Original string: ==AAABBCAAAA==",
+   "Number of characters: 3 + 2 + 1 + 4 = ==10=="
+  ],
+  "sources": [
+   "RLE 12-13"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "Explain",
+  "marks": 2,
+  "question": "An RLE-compressed file turns out to be exactly the same size as the original file. Explain the most reasonable conclusion.",
+  "answer": [
+   "The data had ==short runs== (e.g. runs of length 2, such as AABBAABB → 2A2B2A2B)",
+   "so the space saved by the runs was ==balanced out by the overhead== of storing a count with every value"
+  ],
+  "sources": [
+   "RLE 14-15"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain why run-length encoding is described as a data-dependent compression algorithm.",
+  "answer": [
+   "Its effectiveness ==depends on the frequency of repeated (consecutive) values== in the data",
+   "Data with ==long runs== compresses well, but data with ==few repeats== compresses little or even ==becomes larger=="
+  ],
+  "sources": [
+   "RLE 5, 16-17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how transform coding is used to compress a photograph.",
+  "answer": [
+   "The ==DCT converts the matrix of pixels into a matrix of coefficients== (frequency components)",
+   "Most of the image's information is concentrated in a ==few (low-frequency) coefficients==, while many coefficients are ==small or zero==",
+   "The ==small / high-frequency coefficients are removed== (and zeros dropped) because they are ==less perceptible== to the human eye",
+   "so the file is ==much smaller== while quality remains ==acceptable==; the removed data cannot be recovered, so this is ==lossy== (e.g. JPEG)"
+  ],
+  "sources": [
+   "SEC 14",
+   "TC 3, 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain how an MP3 file can be much smaller than the original recording without listeners noticing much difference.",
+  "answer": [
+   "MP3 uses ==lossy== compression with ==transform coding== (e.g. the DCT/FFT), converting the sound into ==frequency components==",
+   "It ==removes inaudible frequencies== / ==low-amplitude waves== that have ==little effect on the actual sound==",
+   "Because the removed data is ==not perceptible==, the file is much smaller while quality stays ==acceptable=="
+  ],
+  "sources": [
+   "SEC 11, 14",
+   "TC 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why lossy compression is unsuitable for text documents and program files.",
+  "answer": [
+   "Lossy compression ==permanently discards data==, so the original ==cannot be reconstructed exactly==",
+   "In text or program code ==every character matters==: losing or changing even one could change the meaning or ==stop a program from running==",
+   "so these need ==lossless== compression (e.g. ==ZIP==), where ==accuracy is critical=="
+  ],
+  "sources": [
+   "SEC 11-12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "Explain",
+  "marks": 2,
+  "question": "Explain one advantage that the Discrete Wavelet Transform (DWT) has over the FFT and DCT.",
+  "answer": [
+   "The DWT captures ==both location (time) and frequency== information",
+   "whereas the FFT and DCT only describe ==frequencies==, so the DWT can keep ==where== detail such as ==edges== occurs"
+  ],
+  "sources": [
+   "TC 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "A music streaming service wants to stream songs to mobile phones using as little data as possible. Suggest a suitable type of compression, with reasons.",
+  "answer": [
+   "==Lossy== compression (e.g. ==MP3==, using transform coding)",
+   "It gives ==significantly smaller files==, ideal for ==streaming== and limited mobile data",
+   "It ==removes inaudible frequencies==, so the minor loss in quality is ==acceptable== to listeners"
+  ],
+  "sources": [
+   "SEC 11, 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "A software company distributes its program files for download. Suggest a suitable type of compression, with reasons.",
+  "answer": [
+   "==Lossless== compression (e.g. ==ZIP==)",
+   "Program code must be ==reconstructed exactly==: a single changed bit could stop the program from working",
+   "Lossless compression ==preserves all data== while still reducing the download size"
+  ],
+  "sources": [
+   "SEC 12"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "A hospital stores X-ray and MRI images that doctors use for diagnosis. Suggest whether the images should be compressed using lossy or lossless compression, with reasons.",
+  "answer": [
+   "==Lossless== compression (e.g. PNG)",
+   "Medical images require ==exact reproduction==: lossy compression ==permanently discards detail==, which could ==hide small features== needed for a diagnosis",
+   "Lossless still ==reduces storage==, and the larger file size is an acceptable cost for ==accuracy=="
+  ],
+  "sources": [
+   "SEC 11-12",
+   "TC 8"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "A company logo has large areas of a single flat colour. Suggest a suitable compression method for the logo, with reasons.",
+  "answer": [
+   "==Run-length encoding== / a lossless format that uses it (e.g. ==PNG==)",
+   "The logo has ==long runs of identical pixels==, so RLE can replace each run with ==a single value and a count==, greatly reducing size",
+   "It is ==lossless==, so the logo's ==sharp edges and exact colours== are preserved"
+  ],
+  "sources": [
+   "SEC 13",
+   "RLE 2, 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.8",
+  "command": "Suggest",
+  "marks": 2,
+  "question": "An online shop wants the product photographs on its website to load quickly. Suggest a suitable compression method, with a reason.",
+  "answer": [
+   "==Lossy== compression (e.g. ==JPEG==, which uses transform coding / the DCT)",
+   "because it gives ==much smaller files== that ==load faster==, and the ==minor loss of fine detail== is acceptable for photos"
+  ],
+  "sources": [
+   "SEC 11, 14"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.9",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term software as a service (SaaS).",
+  "answer": [
+   "A cloud service model that ==delivers software applications over the internet==",
+   "==managed by a third-party provider==; users access them (e.g. via a web browser) ==without installing or maintaining the software=="
+  ],
+  "sources": [
+   "SEC 15",
+   "CLOUD2 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.9",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term platform as a service (PaaS).",
+  "answer": [
+   "A cloud service model that ==provides a platform for developers to build, deploy and manage applications==",
+   "==without handling the underlying infrastructure== (servers, storage, networking)"
+  ],
+  "sources": [
+   "SEC 16",
+   "CLOUD2 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.9",
+  "command": "Define",
+  "marks": 2,
+  "question": "Define the term infrastructure as a service (IaaS).",
+  "answer": [
+   "A cloud service model that offers ==virtualised computing resources over the internet== — servers, storage and networking",
+   "where ==users control the operating systems and applications== while the ==provider manages the (physical) hardware=="
+  ],
+  "sources": [
+   "SEC 17",
+   "CLOUD1 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.9",
+  "command": "State",
+  "marks": 3,
+  "question": "State one example of each of SaaS, PaaS and IaaS.",
+  "answer": [
+   "SaaS: e.g. ==Google Workspace== (Docs, Sheets), ==Microsoft 365==, ==Dropbox==, Zoom, Gmail",
+   "PaaS: e.g. ==Google App Engine==, ==Microsoft Azure App Services==, ==Heroku==",
+   "IaaS: e.g. ==Amazon Web Services== (EC2, S3), ==Microsoft Azure VMs==, ==Google Compute Engine==, Digital Ocean"
+  ],
+  "sources": [
+   "SEC 15-17",
+   "CLOUD1 3, 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.9",
+  "command": "Identify",
+  "marks": 3,
+  "question": "Identify the cloud service model (SaaS, PaaS or IaaS) of each of the following: (a) Gmail; (b) Heroku; (c) Amazon EC2; (d) Google App Engine; (e) Microsoft Azure virtual machines; (f) Zoom.",
+  "answer": [
+   "(a) ==SaaS==; (b) ==PaaS==",
+   "(c) ==IaaS==; (d) ==PaaS==",
+   "(e) ==IaaS==; (f) ==SaaS=="
+  ],
+  "answer_note": "Award [1] for every two correct.",
+  "sources": [
+   "SEC 15-17",
+   "CLOUD1 3",
+   "CLOUD3 17"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.9",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by a multi-tenant SaaS application.",
+  "answer": [
+   "The application is used by ==many clients (tenants)== who ==share the same resources== (servers, software instance)",
+   "which makes it ==efficient== for the provider; but all clients ==share the same security==, so one breach could affect many users"
+  ],
+  "sources": [
+   "CLOUD3 3-4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.9",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by the pay-as-you-go basis of IaaS.",
+  "answer": [
+   "Customers ==pay only for the resources they use== (e.g. servers, storage)",
+   "and ==can buy more if required== — resources are ==scaled up or down== easily as needs change"
+  ],
+  "sources": [
+   "CLOUD1 5"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.9",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by autoscaling in PaaS.",
+  "answer": [
+   "The platform ==automatically adjusts the resources== given to an application",
+   "==increasing resources when many people use the app and reducing them when demand falls==, without the developer managing servers"
+  ],
+  "sources": [
+   "CLOUD1 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.9",
+  "command": "Outline",
+  "marks": 2,
+  "question": "Outline what is meant by vendor lock-in as a disadvantage of SaaS.",
+  "answer": [
+   "The organisation becomes ==dependent on one provider's software, formats and services==",
+   "so it is ==difficult or costly to move== its data and work to a different provider"
+  ],
+  "answer_note": "Not on the slides: what vendor lock-in means (CLOUD1 7 lists it as a SaaS limitation).",
+  "sources": [
+   "CLOUD1 7"
+  ],
+  "beyond_slides": true
+ },
+ {
+  "statement": "A1.1.9",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe software as a service (SaaS).",
+  "answer": [
+   "SaaS provides ==ready-to-use applications== for ==end users==, accessed over the internet (e.g. via a web browser) from ==any compatible device==",
+   "The ==provider manages everything==: the application, ==updates, scaling, maintenance== and infrastructure; the user only manages their ==use of the app and their data==",
+   "It focuses on ==ease of use and accessibility== (no coding knowledge needed), usually paid by ==subscription==, e.g. Microsoft 365, Google Docs"
+  ],
+  "sources": [
+   "SEC 15, 18",
+   "CLOUD1 3",
+   "CLOUD2 3"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.9",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe platform as a service (PaaS).",
+  "answer": [
+   "PaaS gives ==developers a platform== (tools such as ==operating systems, server software and development frameworks==, a run-time environment) to ==build, deploy and manage applications==",
+   "The ==provider manages the infrastructure, OS, server maintenance and scaling== (e.g. autoscaling); the ==user manages the application code and data==",
+   "It ==simplifies development and deployment==, e.g. ==Google App Engine, Heroku==; used for app development, API management, microservices"
+  ],
+  "sources": [
+   "SEC 16, 18",
+   "CLOUD1 4",
+   "CLOUD2 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.9",
+  "command": "Describe",
+  "marks": 3,
+  "question": "Describe infrastructure as a service (IaaS).",
+  "answer": [
+   "IaaS provides ==virtualised computing resources== — ==servers, storage and networking== — over the internet, on demand (basically ==renting virtual computers and servers== in the cloud)",
+   "==Users control the OS, applications and configuration== and manage ==resource allocation== (e.g. CPU, storage); the ==provider manages the physical hardware==",
+   "It provides ==scalable, on-demand infrastructure== on a ==pay-as-you-go== basis, e.g. ==AWS EC2, Azure VMs=="
+  ],
+  "answer_note": "The student slides CLOUD1 5 / CLOUD3 6 say IaaS customers are \"required to manage physical hardware\" and title it \"Infrastructure as a Software\"; both are wrong: the provider manages the physical hardware (SEC 17-18) and the S stands for Service.",
+  "sources": [
+   "SEC 17-18",
+   "CLOUD1 5-6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.9",
+  "command": "Distinguish",
+  "marks": 6,
+  "question": "Distinguish between SaaS, PaaS and IaaS in terms of the control and flexibility they give the user.",
+  "answer": [
+   "Control: SaaS gives ==minimal control== (only settings within the app); the ==provider manages the application, updates and infrastructure==",
+   "PaaS gives ==moderate control==: users ==manage applications and data==, while the provider handles the ==OS and server maintenance==",
+   "IaaS gives ==high control==: users manage the ==OS, applications and configurations==; the provider only manages ==physical hardware==",
+   "Flexibility: SaaS has ==limited flexibility== — users are ==restricted to the provider's features and configurations==",
+   "PaaS has ==moderate flexibility==: it supports ==custom application development within the provider's framework== (only languages the platform supports)",
+   "IaaS has ==high flexibility==: users can ==configure virtual machines, storage and networks== to suit their needs"
+  ],
+  "answer_note": "Award [1] per point, up to [6]; a good answer covers all three models for both aspects.",
+  "sources": [
+   "SEC 18",
+   "CLOUD1 4, 6",
+   "CLOUD2 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.9",
+  "command": "Distinguish",
+  "marks": 6,
+  "question": "Distinguish between SaaS, PaaS and IaaS in terms of resource management and resource availability.",
+  "answer": [
+   "Resource management: in SaaS resources are ==fully managed by the provider==, including ==updates, scaling and maintenance==",
+   "in PaaS the ==provider manages infrastructure and scaling== (e.g. autoscaling), so ==users focus on application development==",
+   "in IaaS ==users manage resource allocation== (e.g. CPU, storage) themselves, while the provider ==ensures hardware availability==",
+   "Availability: SaaS has ==high availability== — accessible via the internet with ==minimal setup==, ideal for ==non-technical users==",
+   "PaaS is available to ==developers with internet access==, with the provider ==ensuring platform uptime== and a ready development/hosting environment",
+   "IaaS is ==highly available with scalable resources== but ==requires technical expertise for setup and maintenance== (if a program crashes, the user must fix it)"
+  ],
+  "answer_note": "Award [1] per point, up to [6].",
+  "sources": [
+   "SEC 18",
+   "CLOUD1 4, 6",
+   "CLOUD2 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.9",
+  "command": "Distinguish",
+  "marks": 3,
+  "question": "Distinguish between SaaS, PaaS and IaaS in terms of the technical skill required of the user.",
+  "answer": [
+   "SaaS requires ==low== technical skill: ==no coding knowledge==; the user just uses the application",
+   "PaaS requires ==medium== technical skill: users must ==write and manage application code==",
+   "IaaS requires ==high== technical skill: users must ==set up and maintain the OS, software and configuration== (networking, storage)"
+  ],
+  "sources": [
+   "CLOUD2 6",
+   "CLOUD1 3",
+   "SEC 18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.9",
+  "command": "Compare",
+  "marks": 3,
+  "question": "Compare SaaS, PaaS and IaaS.",
+  "answer": [
+   "All three are ==cloud service models==: resources are ==delivered over the internet== by a ==provider==",
+   "In all three the ==provider manages the physical hardware== and ensures it is available",
+   "All three are ==scalable== and flexible compared with buying your own hardware, and are usually paid for by ==subscription / pay-as-you-go==",
+   "All three are ==accessible from anywhere with an internet connection== and are ==easy to maintain== because the provider gives support"
+  ],
+  "answer_note": "Similarities only. Award [1] per similarity, up to [3].",
+  "sources": [
+   "CLOUD1 2",
+   "SEC 15-18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.9",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain two disadvantages of SaaS for an organisation.",
+  "answer": [
+   "==Lack of control and customisation==: the provider almost entirely manages the service",
+   "so users ==cannot customise it or add features== they need (e.g. Zoom decides which features it adds)",
+   "==Security==: SaaS apps store many people's important data and ==all share the same security==",
+   "so a security problem could lead to ==unauthorised access or data interception== for every customer; ==subscription costs== and ==vendor lock-in== are further disadvantages"
+  ],
+  "answer_note": "Award [1] for each disadvantage and [1] for each explanation, up to [4].",
+  "sources": [
+   "CLOUD3 4, 17",
+   "CLOUD1 7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.9",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain one advantage and one disadvantage of IaaS for a company.",
+  "answer": [
+   "Advantage: IaaS is ==easily scalable== (pay-as-you-go)",
+   "so the company can ==add or remove servers and storage as demand changes== without buying expensive hardware; it also has ==full control== of the infrastructure",
+   "Disadvantage: IaaS is ==complex and requires much more management and expertise==",
+   "because the company must ==set up, maintain and secure the OS and software== itself (e.g. access management, encryption), and if a program crashes ==it must fix it=="
+  ],
+  "sources": [
+   "CLOUD3 6-7, 11",
+   "CLOUD1 5-7"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.9",
+  "command": "Explain",
+  "marks": 4,
+  "question": "Explain how the degree of control given by each cloud service model influences how resources are managed.",
+  "answer": [
+   "The ==more control the user has, the more of the resource management they must do themselves==",
+   "In SaaS the user has ==minimal control==, so the ==provider handles all updates, scaling and maintenance== — easy, but the user cannot change how resources are used",
+   "In PaaS the user controls the ==application and data==, so the provider still manages infrastructure and ==scaling (autoscaling)== while the user manages the code",
+   "In IaaS the user controls the ==OS and configuration==, so they must ==allocate resources (CPU, storage) and configure networks manually== — most flexible but needs ==technical expertise=="
+  ],
+  "sources": [
+   "SEC 18",
+   "CLOUD1 4, 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.9",
+  "command": "Explain",
+  "marks": 3,
+  "question": "Explain why IaaS is suitable for disaster recovery.",
+  "answer": [
+   "Copies of the company's servers and data can be kept on ==virtual servers in the provider's data centres==, away from the company's own site",
+   "so if the office suffers a ==power outage or fire==, ==data loss is reduced==",
+   "and replacement servers can be ==scaled up quickly on demand==, without buying new hardware"
+  ],
+  "sources": [
+   "CLOUD1 6",
+   "CLOUD3 11"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.9",
+  "command": "Suggest",
+  "marks": 3,
+  "question": "A school wants all its students and teachers to collaborate on documents from any device, without the IT department installing or updating software. Suggest a suitable cloud service model, with reasons.",
+  "answer": [
+   "==SaaS== (e.g. ==Google Workspace / Microsoft 365==)",
+   "Applications are ==ready to use online via a web browser==, so ==nothing needs to be installed== and the provider handles ==automatic updates and maintenance==",
+   "It can be ==accessed from anywhere on any compatible device==, needs ==no technical knowledge==, and frees IT staff for more valuable tasks"
+  ],
+  "sources": [
+   "SEC 15",
+   "CLOUD3 3-4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.9",
+  "command": "Suggest",
+  "marks": 4,
+  "question": "A start-up company is developing a web application. Its developers want to focus on writing code, and the number of users is expected to rise and fall sharply. Suggest a suitable cloud service model, with reasons.",
+  "answer": [
+   "==PaaS== (e.g. Heroku, Google App Engine)",
+   "It provides the ==tools, OS, server software and frameworks==, so developers can ==build, deploy and manage the app without handling infrastructure==",
+   "It ==automatically handles autoscaling==: resources increase when many users arrive and decrease when demand falls",
+   "The provider ensures the ==development and hosting environment is ready and available==; the limitation is they can only use the ==languages the platform supports=="
+  ],
+  "sources": [
+   "SEC 16",
+   "CLOUD1 4"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.9",
+  "command": "Suggest",
+  "marks": 4,
+  "question": "A research company needs to analyse very large datasets for a few months using its own custom software and operating system settings, but does not want to buy a supercomputer. Suggest a suitable cloud service model, with reasons.",
+  "answer": [
+   "==IaaS== (e.g. AWS EC2, Azure VMs)",
+   "It gives ==raw processing power== to analyse large datasets ==without buying expensive supercomputers== — ==pay-as-you-go== for only the months needed",
+   "It gives ==high control and flexibility==: the company can install its ==own OS settings and custom software== and configure CPU, storage and networking",
+   "Resources can be ==scaled up or down== as the analysis needs; the company must have the ==technical expertise== to set it up"
+  ],
+  "sources": [
+   "CLOUD1 5-6",
+   "SEC 17-18"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.9",
+  "command": "Justify",
+  "marks": 3,
+  "question": "A small bakery with no IT staff needs email and accounting software. Justify the choice of SaaS rather than IaaS.",
+  "answer": [
+   "SaaS needs ==no technical skill==: the applications are ==ready to use== with ==minimal setup==",
+   "the ==provider manages updates, maintenance and scaling==, which the bakery could not do without IT staff",
+   "IaaS would require the bakery to ==install and manage the OS, software and configuration itself==, which needs ==technical expertise== it does not have"
+  ],
+  "sources": [
+   "SEC 18",
+   "CLOUD2 6"
+  ],
+  "beyond_slides": false
+ },
+ {
+  "statement": "A1.1.9",
+  "command": "Discuss",
+  "marks": 6,
+  "question": "A hospital is moving its patient-records system to the cloud. Discuss whether it should use SaaS or IaaS.",
+  "answer": [
+   "SaaS strength: ==ready to use with minimal setup==; the ==provider manages updates, maintenance and security patches==, so little IT expertise is needed",
+   "SaaS limitation: ==little control or customisation== to fit hospital procedures, and ==all customers share the same security==, so a breach could expose sensitive ==patient data==; subscription costs and vendor lock-in",
+   "IaaS strength: ==high control and flexibility==: the hospital controls the ==OS, software and configuration==, and can set its own ==access management and encryption==",
+   "IaaS limitation: it is ==complex== and needs ==technical expertise== to set up and maintain; the hospital is ==responsible for security== of its OS and data and must fix problems itself",
+   "Both are ==scalable== and ==available over the internet==, with the provider managing the physical hardware",
+   "Conclusion: a large hospital with its own IT team and ==strict privacy requirements== may prefer ==IaaS== for control over security; a small clinic without IT staff may prefer a specialist ==SaaS== records system"
+  ],
+  "answer_note": "Award up to [5] for balanced points about both models applied to the hospital and [1] for a reasoned conclusion. Either conclusion is acceptable if justified.",
+  "sources": [
+   "SEC 18",
+   "CLOUD1 3, 5",
+   "CLOUD3 4, 6-7"
+  ],
+  "beyond_slides": false
+ }
+]
