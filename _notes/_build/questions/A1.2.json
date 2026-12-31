@@ -3440,7 +3440,7 @@
    "The simplified expression has ==fewer terms and fewer inputs per term==, so it needs ==fewer logic gates== (3 NOT, 2 AND and 1 OR gate instead of 3 NOT, 4 AND and an OR with four inputs).",
    "Fewer gates means a ==cheaper== circuit with fewer transistors.",
    "It uses ==less power== and generates ==less heat==.",
-   "Signals pass through ==fewer gates==, so the output is produced ==faster==; both circuits give the ==same truth table==."
+   "Signals pass through ==fewer gates== (built from 2-input gates, the original's 3-input ANDs and 4-input OR need extra levels of gates), so the output is produced ==faster==; both circuits give the ==same truth table==."
   ],
   "answer_note": "Not on the slides: the cost/power/speed benefits (A1REV mentions power consumption and heat generation of gate designs). Gate counts assume a separate NOT gate per inverted input.",
   "sources": [

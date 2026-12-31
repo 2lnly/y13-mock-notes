@@ -3049,7 +3049,7 @@
   "question": "Distinguish between a centralized control system and a distributed control system for managing the temperature of a house.",
   "answer": [
    "A ==centralized== system is ==controlled by a single processor== at a central point, whereas a ==distributed== system is ==controlled by a collection of independent processors== (e.g. one per room/unit);",
-   "a centralized system is ==easier to use== (one control point) and ==more cost-efficient for small systems== such as a house, whereas a distributed system has a ==low cost/benefit ratio== for small systems;",
+   "a centralized system is ==easier to use== (one control point) and ==more cost-efficient for small systems== such as a house, whereas a distributed system is ==not worth building for a small system==, because its ==benefit is low compared with its cost==;",
    "in a centralized system a ==local failure usually stops the whole system== (no other node can respond), whereas in a distributed system ==all other processes continue to work==;",
    "a centralized system usually needs ==downtime to expand or modify==, whereas a distributed system is ==easier to modify/upgrade without disturbing other processes== and allows ==individual control of settings in each room==;"
   ],

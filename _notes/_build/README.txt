@@ -34,3 +34,27 @@ and from every statement on the syllabus page)
   The questions live in _build/questions/<subtopic>.json (A1.1.json ...), and the statement list in
   _build/questions/statements.json. Edit or add questions there, then run rebuild.py again.
   Text in those files: ==keyword== = highlighted, `code`, ``` code blocks, | markdown | tables |.
+  Answering: every question has a "Write your answer" box. "Check my answer" opens the mark scheme
+  with a tick box on each point; the ticks start as a guess from the highlighted keywords found in
+  what you typed, and you correct them. Marks show on each question, under each statement, in the
+  contents list and in the progress bar at the top, and the "Any progress" filter picks out questions
+  you haven't answered or didn't get full marks on. Answers are saved in the browser (localStorage key
+  notes-qbank-v1, keyed by a hash of each question's statement and wording, so adding or reordering
+  questions keeps them); "Save to file" / "Load file" move them between devices.
+  Listening: the Listen button opens a panel to choose what to hear: everything, whole topics or
+  single subtopics, command terms (by level or one by one), marks, HL or not, progress, words, random
+  or syllabus order, how many, and the thinking time. Each question is read out, then the thinking
+  time (1 minute by default), a chime, then the answer and why it is the answer. The play button on a
+  question plays from there on down the page. The browser remembers the choices (notes-qlisten-v1),
+  the exact queue and position so "Carry on" resumes even a random run (notes-qsession-v1), and which
+  questions you have heard (notes-qheard-v1, for "Skip questions I've already heard").
+  Spoken scripts: _build/audio/<subtopic>.json, one entry per question
+  {k (the question's key), skip, q, pts, why}; questions that only work on screen (long code, diagrams)
+  have skip: true. Render them with  python qaudio.py  (same offline voice model as podcast.py, uses
+  the GPU if there is one; about 25 minutes for everything). The MP3s go to <school>/cs-audio/ (with
+  index.json: each clip's length, used for the time estimates), which is published with the site.
+  The page plays them from ../../../cs-audio/, or from the address in _build/audio_base.txt if that
+  file exists (a full URL where the cs-audio folder is hosted somewhere else).
+  Size: the site plus audio is about 1.6 GB, over GitHub Pages' supported 1 GB (it still deploys, with
+  a warning). If deploys start failing, move cs-audio to its own repo and put its URL in audio_base.txt.
+  Spoken-text rules are at the top of qaudio.py.

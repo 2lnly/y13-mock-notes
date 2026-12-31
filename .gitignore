@@ -5,6 +5,7 @@
 !/.nojekyll
 !/.gitignore
 !/README.md
+!/cs-audio/
 /_notes/_build/cache/
 __pycache__/
 
